@@ -61,3 +61,66 @@ Follow [SUBMISSION.md](SUBMISSION.md) for local artifacts and uploads, and [agen
 Participants can upload manually from the HackerRank challenge page or ask for MCP-assisted upload. Present both options when asked how to submit. MCP is optional for browser upload.
 
 For upload slots, accepted formats, and deadlines, use the official December challenge page or the selected challenge's live Orchestrate MCP context. When asked where to submit, give the verified December challenge URL if available. If the URL or a deadline cannot be verified, say it is unavailable. Give a deadline with its timezone when the official source provides one.
+
+---
+
+# Multi-Agent Team Operating Manual
+
+This repository is built by a coordinated multi-agent AI stack. Every agent working in this checkout **MUST** follow the official HackerRank Orchestrate rules above (`log.txt`, `SUBMISSION.md`, `dataset/` integrity) **AND** its role-specific boundaries below.
+
+## 1. Non-Negotiable Shared Rules (All Agents)
+
+1. **Preserve `dataset/`:** Never modify, rename, or move files inside `dataset/`. Never copy `dataset/` into `code/`.
+2. **Never hand-edit `output.csv`:** All fixes must happen in `code/`, followed by re-running `python code/main.py`.
+3. **Strict `as_of` cutoff:** Every SQLite query and reasoning step must exclude records where `reported_on > as_of` or `delivery_date > as_of`, and mark metrics with `settles_on > as_of` as `pending` (`null`, never `0`).
+4. **No secrets in repo or logs:** Never write API keys, tokens, or `.env` files inside `code/` tracked artifacts, `log.txt`, `evaluation/`, or ZIP archives.
+5. **Log every turn in `log.txt`:** Before ending a coding turn, append a compliant entry to root `log.txt` using UTF-8 + LF line endings and the 4 plain-text headers (`User Prompt`, `Agent Response Summary`, `Actions`, `Context`).
+6. **Stay in your lane:** Respect file ownership boundaries below so parallel agents do not overwrite each other.
+
+---
+
+## 2. Agent Roles, Responsibilities & Efficiency Protocols
+
+### A. Antigravity Pro — *Lead Architect, Prompt Engineer & Evaluator*
+- **Primary Purpose:** System design, SQLite schema/edge-case analysis, Pydantic contracts, prompt engineering, evaluation pipeline, and final submission verification.
+- **Owned Files:**
+  - `roadmap.md`, `code/README.md`, `code/agent/schemas.py`, `code/prompts/*`, `code/evaluation/*`
+- **How to Work Efficiently:**
+  - Use `rg` / targeted SQLite schema scripts (`PRAGMA table_info`) and bounded `read_file` ranges instead of reading large CSVs in full.
+  - Lock down interfaces (`schemas.py` and tool signatures) before delegating implementation to Kiro.
+  - Own debugging when `evaluation/run_evals.py` reveals systemic reasoning or schema failures across `sample_output.csv`.
+
+### B. Kiro Pro Plus — *Disciplined Multi-File Implementer (2,000 Credits Budget)*
+- **Primary Purpose:** Implement clean, well-tested Python modules for the SQLite tool layer, deterministic plan verifier, async batch runner, and token/trace logger.
+- **Owned Files:**
+  - `code/tools/db.py`, `code/tools/briefs.py`, `code/tools/performance.py`, `code/tools/comparisons.py`, `code/tools/creative.py`, `code/tools/verifier.py`, `code/agent/llm_client.py`, `code/agent/runner.py`, `code/main.py`, `code/requirements.txt`
+- **Credit-Saving Efficiency Protocol:**
+  - **Never explore open-endedly.** Only implement against exact table/column names and Pydantic schemas already documented in `roadmap.md` / `code/agent/schemas.py`.
+  - **Implement one module at a time** and immediately run a targeted unit test (`python -m pytest ...` or a 3-case smoke test) before moving on.
+  - **No retry loops:** If a test fails twice, stop and hand the exact traceback to Antigravity rather than burning Kiro credits guessing.
+
+### C. Zed Student Plan — *Surgical QA, Diff Reviewer & Spot-Checker*
+- **Primary Purpose:** Fast human-in-the-loop inspection, diffing `sample_pred.csv` against `dataset/sample_output.csv`, inspecting media assets, and verifying submission archives.
+- **Owned Tasks:**
+  - Side-by-side comparison of sample predictions vs. `dataset/sample_output.csv`.
+  - Spot-checking `output.csv` formatting (501 lines, UTF-8, LF, valid single-line JSON arrays, `null` vs `0`).
+  - Reviewing `code/evaluation/evaluation.md`, `code/evaluation/usage_report.md`, and `log.txt` completeness before packaging `code.zip` and `chat_transcript.zip`.
+- **How to Work Efficiently:**
+  - Keep edits minimal and surgical; for multi-file logic bugs, log the failing `case_id` and delegate the fix back to Antigravity or Kiro.
+
+### D. OpenCode + FreeLLMAPI — *High-Volume Runtime Inference Engine (500M Tokens/Month)*
+- **Primary Purpose:** Power all runtime LLM inference inside `code/`—specifically the **Planner LLM**, **Critic/Auditor LLM**, and **LLM-as-a-Judge** across all 37 sample + 500 scored requests.
+- **Runtime Configuration:** OpenAI-compatible endpoint configured via `code/.env` (`LLM_BASE_URL`, `PLANNER_MODEL`, `CRITIC_MODEL`, `JUDGE_MODEL`).
+- **How to Work Efficiently:**
+  - Always call with `temperature=0` and strict JSON / Pydantic response parsing.
+  - Use **Planner → Verifier → Critic** (max 2 repair loops) to trade abundant free tokens for near-frontier constraint accuracy.
+  - Log every call's `model`, `prompt_tokens`, `completion_tokens`, and latency to populate `code/evaluation/usage_report.md`.
+  - Use async concurrency + exponential backoff + per-case JSONL checkpointing so a transient API error never restarts a 500-case run from zero.
+
+### E. Pair ($30 Credits) / VLM Asset Indexer — *One-Time Multimodal Specialist*
+- **Primary Purpose:** Perform a single pre-indexing pass over the **88** media assets in `dataset/media/` (`60 .jpg` + `28 .mp4`) to populate `code/cache/media_descriptions.json`.
+- **Owned Files:**
+  - `code/tools/index_media.py`, `code/cache/media_descriptions.json`
+- **How to Work Efficiently:**
+  - Extract video keyframes with exact `MM:SS` timestamps aligned to `video_segment_metrics.sqlite` windows.
+  - Run **once** across all 88 assets and cache the structured output; never invoke expensive VLM calls 500 times during the batch run.
