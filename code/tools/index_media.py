@@ -174,14 +174,37 @@ def _encode_image_b64(path: Path) -> str:
     return base64.b64encode(data).decode("ascii")
 
 
+def _extract_json(raw: str) -> dict[str, Any]:
+    """Parse JSON from model output, tolerating markdown code fences."""
+    text = (raw or "").strip()
+    try:
+        return json.loads(text)
+    except json.JSONDecodeError:
+        pass
+    if "```" in text:
+        for part in text.split("```"):
+            cand = part.strip()
+            if cand.lower().startswith("json"):
+                cand = cand[4:].strip()
+            if cand.startswith("{"):
+                try:
+                    return json.loads(cand)
+                except json.JSONDecodeError:
+                    continue
+    s, e = text.find("{"), text.rfind("}")
+    if s != -1 and e > s:
+        return json.loads(text[s : e + 1])
+    raise json.JSONDecodeError("No JSON object found", text, 0)
+
+
 async def _describe_one(
     client: Any,
-    model: str,
+    models: list[str],
     rel_path: str,
     entry: dict[str, Any],
     sem: asyncio.Semaphore,
 ) -> tuple[str, dict[str, Any], dict[str, int]]:
-    """Call multimodal VLM for one image or video keyframe sequence."""
+    """Call multimodal VLM for one image or video keyframe sequence with model fallback."""
     async with sem:
         content: list[dict[str, Any]] = []
         if entry["media_type"] == "image":
@@ -233,22 +256,31 @@ async def _describe_one(
                     {"type": "image_url", "image_url": {"url": f"data:image/jpeg;base64,{b64}"}}
                 )
 
-        resp = await client.chat.completions.create(
-            model=model,
-            temperature=0,
-            response_format={"type": "json_object"},
-            messages=[{"role": "user", "content": content}],
-        )
-        raw = resp.choices[0].message.content or "{}"
-        parsed = json.loads(raw)
-        parsed["media_path"] = rel_path
-        parsed["media_type"] = entry["media_type"]
-        parsed["ad_ids"] = entry["ad_ids"]
-        usage = {
-            "prompt_tokens": getattr(resp.usage, "prompt_tokens", 0) or 0,
-            "completion_tokens": getattr(resp.usage, "completion_tokens", 0) or 0,
-        }
-        return rel_path, parsed, usage
+        last_err: Exception | None = None
+        for attempt in range(3):
+            for model in models:
+                try:
+                    resp = await client.chat.completions.create(
+                        model=model,
+                        temperature=0,
+                        response_format={"type": "json_object"},
+                        messages=[{"role": "user", "content": content}],
+                    )
+                    raw = resp.choices[0].message.content or "{}"
+                    parsed = _extract_json(raw)
+                    parsed["media_path"] = rel_path
+                    parsed["media_type"] = entry["media_type"]
+                    parsed["ad_ids"] = entry["ad_ids"]
+                    usage = {
+                        "prompt_tokens": getattr(resp.usage, "prompt_tokens", 0) or 0,
+                        "completion_tokens": getattr(resp.usage, "completion_tokens", 0) or 0,
+                    }
+                    return rel_path, parsed, usage
+                except Exception as exc:
+                    last_err = exc
+                    continue
+            await asyncio.sleep(2 ** attempt)
+        raise RuntimeError(f"All VLM models failed for {rel_path}: {last_err}")
 
 
 async def run_vlm_pass(concurrency: int = 4, limit: int | None = None) -> None:
@@ -258,8 +290,9 @@ async def run_vlm_pass(concurrency: int = 4, limit: int | None = None) -> None:
     load_dotenv(REPO_ROOT / "code" / ".env")
     base_url = os.getenv("LLM_BASE_URL")
     api_key = os.getenv("LLM_API_KEY")
-    model = os.getenv("VLM_MODEL") or os.getenv("PLANNER_MODEL")
-    if not base_url or not api_key or not model:
+    raw_models = os.getenv("VLM_MODEL") or os.getenv("PLANNER_MODEL") or ""
+    models = [m.strip() for m in raw_models.split(",") if m.strip()]
+    if not base_url or not api_key or not models:
         raise RuntimeError(
             "Set LLM_BASE_URL, LLM_API_KEY, and VLM_MODEL in code/.env before --run-vlm."
         )
@@ -285,16 +318,24 @@ async def run_vlm_pass(concurrency: int = 4, limit: int | None = None) -> None:
     sem = asyncio.Semaphore(concurrency)
     total_in, total_out = 0, 0
 
-    tasks = [_describe_one(client, model, k, v, sem) for k, v in pending]
+    tasks = [_describe_one(client, models, k, v, sem) for k, v in pending]
+    failed: list[str] = []
     for coro in asyncio.as_completed(tasks):
-        rel_path, desc, usage = await coro
+        try:
+            rel_path, desc, usage = await coro
+        except Exception as exc:
+            print(f"ERROR: {exc}")
+            failed.append(str(exc))
+            continue
         existing[rel_path] = desc
         total_in += usage["prompt_tokens"]
         total_out += usage["completion_tokens"]
         DESCRIPTIONS_PATH.write_text(json.dumps(existing, indent=2, ensure_ascii=False), encoding="utf-8")
         print(f"Indexed {rel_path} ({len(existing)}/{len(manifest)})")
 
-    print(f"Done. Indexed {len(pending)} assets. Tokens: in={total_in}, out={total_out}")
+    print(f"Done. Indexed {len(existing)}/{len(manifest)} assets (failed={len(failed)}). Tokens: in={total_in}, out={total_out}")
+    if failed:
+        raise RuntimeError(f"{len(failed)} assets failed VLM indexing")
 
 
 def main() -> None:
