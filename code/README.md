@@ -1,90 +1,88 @@
-# Are the Campaigns Working? — End-to-End Solution Guide
+# Are the Campaigns Working? — Solution Guide
 
 > **Challenge:** HackerRank Orchestrate · December 2026  
 > **Task:** Build an evidence-grounded AI marketing-budget agent and end-to-end evaluator across 30 client campaigns and 500 scored budget-review requests.
 
 ---
 
-## 1. Problem Statement Summary
+## 1. Problem Overview
 
-At budget review time, a marketing agency must decide where each client's remaining budget should go across **30 client campaigns** (`dataset/campaign_briefs/*.md`) and **500 scored requests** (`dataset/marketing_requests.csv`, plus 37 worked samples in `dataset/sample_marketing_requests.csv` / `dataset/sample_output.csv`).
+At budget review time, a marketing agency must decide where each client's remaining budget should go across **30 client campaigns** (`dataset/campaign_briefs/*.md`) and **500 scored requests** (`dataset/marketing_requests.csv`, plus 37 worked samples in `dataset/sample_marketing_requests.csv` and `dataset/sample_output.csv`).
 
-Each request provides:
-- A `case_id`, `campaign_id`, `question`, `as_of` (strict evidence cutoff date), `decision_deadline`, `budget_usd`, `objective` (e.g., `cost_per_outcome`, `net_value`, `max_confirmed_outcomes`), `success_event`, and a `secondary_metric` with an operator and limit (`secondary_operator`, `secondary_limit_pct`, e.g., `seven_day_uninstall_rate <= 10%` or `late_gift_fulfillment_rate <= 6%`).
+Each request specifies `case_id`, `campaign_id`, `question`, `as_of` (strict evidence cutoff date), `decision_deadline`, `budget_usd`, `objective` (`cost_per_outcome`, `net_value`, or `max_confirmed_outcomes`), `success_event`, and a `secondary_metric` guardrail (`secondary_operator` and `secondary_limit_pct`, e.g., `seven_day_uninstall_rate <= 10%`).
 
-To produce a valid plan, the agent must join and reason across **8 SQLite databases**, **30 Markdown campaign briefs**, and **88 creative media assets** (`60 .jpg` images and `28 .mp4` videos):
+Producing a valid plan requires joining and reasoning across **8 SQLite databases**, **30 Markdown campaign briefs**, and **88 creative media assets** (`60 .jpg` images and `28 .mp4` videos):
 
 | Data Source | Role in Decision |
 | :--- | :--- |
-| `dataset/campaign_briefs/*.md` | Client goal, qualifying outcome rules, audience, budget, and constraints |
-| `dataset/case_scopes.sqlite` (`case_scopes`) | Candidate placements (`scope_id`), markets/audiences/devices/languages, `eligible` flag, and scope `max_spend_usd` caps |
+| `dataset/campaign_briefs/*.md` | Client goal, qualifying outcome rules, audience, budget, and deadlines |
+| `dataset/case_scopes.sqlite` (`case_scopes`) | Candidate placements (`scope_id`), markets/audiences/devices/languages, `eligible` flag, and `max_spend_usd` caps |
 | `dataset/ad_limits.sqlite` (`ad_limits`) | Ad-specific spend/capacity caps effective by `as_of` |
-| `dataset/ads.sqlite` (`ads`) & `dataset/media/` | Client (`ad_source`) and peer/competitor ad copy, CTA, brand, and `.jpg`/`.mp4` paths |
+| `dataset/ads.sqlite` (`ads`) & `dataset/media/` | Client (`campaign`) and peer/competitor (`peer`) ad copy, CTA, brand, and `.jpg`/`.mp4` paths |
 | `dataset/delivery_report.sqlite` (`delivery_report`) | Historical impressions, clicks, interactions, video starts, and `spend_usd` by `delivery_id` and `delivery_date` |
 | `dataset/outcome_reports.sqlite` (`outcome_reports`) | Funnel counts, qualifying outcomes, `reported_on`, `settles_on`, and `measurement_definition` |
 | `dataset/secondary_reports.sqlite` (`secondary_reports`) | Secondary metric `numerator`, `denominator`, `window_days`, `reported_on`, and `settles_on` |
 | `dataset/ab_tests.sqlite` (`ab_tests`) | Completed A/B test arms, `delivery_id` mappings, `changed_element`, `held_fixed`, and `reported_on` |
 | `dataset/video_segment_metrics.sqlite` (`video_segment_metrics`) | Video playback retention and CTA clicks by timestamp (`segment_start_ms`–`segment_end_ms`) |
 
-### Core Challenges
-1. **Strict `as_of` Evidence Cutoff:** Reports with `reported_on > as_of` must not leak into the decision; metrics with `settles_on > as_of` must be reported as `pending` (`null` value, `meets_limit: null`).
-2. **Primary Objective vs. Secondary Guardrail:** An ad with the lowest CPA or highest clicks must be rejected if it breaches `secondary_limit_pct` or lacks settled evidence.
-3. **Unallocated Budget Discipline:** Unsupported spend (when eligible scopes cap out, results are pending, or variants fail guardrails) must remain in `unallocated_budget_usd`, which is calculated solely from rollout allocations (excluding proposed future test costs).
-4. **Multimodal & A/B Reasoning:** When the request involves creative choices or comparisons, the agent must inspect copy, images, or video timestamps, analyze completed `ab_tests` (crediting isolated elements only when `held_fixed` supports it), and propose feasible future A/B tests (`estimated_cost_usd`, `available_for_test_usd`, `fits_budget`, `fits_deadline`).
+### Core Constraints
+1. **Strict `as_of` Evidence Cutoff:** Records with `reported_on > as_of`, `delivery_date > as_of`, or `effective_on > as_of` are excluded. Metrics with `settles_on > as_of` are treated as `pending` (`null` numeric value and `meets_limit: null` — never `0`).
+2. **Primary Objective vs. Secondary Guardrail:** Variants that breach `secondary_limit_pct` or lack settled guardrail evidence cannot be funded.
+3. **Unallocated Budget Discipline:** Unsupported spend (when eligible scopes cap out, results are pending, or variants fail guardrails) stays in `unallocated_budget_usd`, computed solely from rollout `allocations_json` (excluding proposed future test costs).
+4. **Multimodal & A/B Reasoning:** Creative copy, pre-indexed image/video frame descriptions, and `video_segment_metrics` timestamps inform creative recommendations, while `ab_tests` records govern A/B conclusions and future test proposals.
 
 ---
 
-## 2. End-to-End Solution Architecture
+## 2. Solution Architecture
 
-Instead of fragile pure-Python heuristics (penalized by scoring) or single-shot LLM prompts (which hallucinate SQL joins and arithmetic), we use a **4-Stage Hybrid Architecture**:
+To prevent LLM arithmetic errors and `as_of` date leaks while maintaining grounded natural-language reasoning, the solution uses a **4-Stage Hybrid Architecture**:
 
 ```text
 [marketing_requests.csv Row (case_id, campaign_id, as_of, budget_usd, constraints)]
         │
         ▼
 ┌──────────────────────────────────────────────────────────────────────┐
-│ Stage 1: Deterministic Evidence & Multimodal Tools (Python + VLM)    │
-│  • get_campaign_context(case_id, campaign_id, as_of)                 │
-│  • query_performance(case_id, as_of) -> exact rates, CPAs, statuses  │
-│  • query_ab_tests(case_id, campaign_id, as_of) -> arm rollups        │
-│  • inspect_creative(ad_id) -> ads.sqlite + cached VLM + video segs   │
+│ Stage 1: Deterministic Evidence & Multimodal Tools (Python + Cache)  │
+│  • load_brief(campaign_id)                                           │
+│  • query_case_performance(case_id, campaign_id, as_of, request_row)  │
+│  • query_ab_tests(case_id, as_of, request_row)                       │
+│  • inspect_creative(ad_id, case_id, as_of)                           │
 └──────────────────────────────────────────────────────────────────────┘
-        │  (Structured, grounded evidence packet + source_ids)
+        │  (Structured, as_of-filtered evidence packet + source_ids)
         ▼
 ┌──────────────────────────────────────────────────────────────────────┐
-│ Stage 2: Planner LLM (Structured Pydantic Output via FreeLLMAPI)     │
-│  • Selects eligible allocations, computes unallocated budget,        │
-│    synthesizes creative edits (exact copy/image/timestamp refs),     │
-│    analyzes/proposes A/B tests, and attaches evidence_refs_json.     │
+│ Stage 2: Planner LLM (Structured Pydantic Output via LLMClient)      │
+│  • Produces CampaignPlan JSON: allocations, unallocated budget,      │
+│    decision metrics, creative edits, A/B comparisons, citations,     │
+│    and rationale.                                                    │
 └──────────────────────────────────────────────────────────────────────┘
         │  (Draft CampaignPlan JSON)
         ▼
 ┌──────────────────────────────────────────────────────────────────────┐
-│ Stage 3: Deterministic Plan Verifier (Python Guardrail Check)        │
-│  • Checks sum(allocations) + unallocated == budget_usd               │
-│  • Checks case_scopes.eligible == 1, scope caps, and ad_limits       │
-│  • Checks secondary meets_limit == true on funded placements         │
-│  • Checks output_json.md schema, compact JSON, null vs 0 rules       │
+│ Stage 3: Deterministic Plan Verifier (tools/verifier.py)             │
+│  • Reconciles sum(allocations) + unallocated_budget_usd == budget    │
+│  • Validates case_scopes.eligible == 1, scope caps, and ad_limits    │
+│  • Enforces settled secondary meets_limit == true on funded rows     │
+│  • Checks decision_metrics exactness, schema, and null vs. 0 rules   │
 └──────────────────────────────────────────────────────────────────────┘
-        │  (Pass or exact error list)
+        │  (Pass/issues list)
         ▼
 ┌──────────────────────────────────────────────────────────────────────┐
-│ Stage 4: Critic / Auditor LLM Loop (Self-Verification Pass)          │
-│  • Audits Draft vs Brief + Raw Tool Outputs for:                     │
-│    1) as_of leakage or ungrounded numbers                            │
-│    2) Unsupported spend wrongly allocated instead of unallocated     │
-│    3) Missing creative timestamps/details or test feasibility math   │
-│  • On any failure from Stage 3 or 4 -> feeds errors back (max 2x)    │
+│ Stage 4: Critic / Auditor LLM + Repair Loop (max 2 repairs)          │
+│  • Audits draft against raw tool evidence and brief constraints for  │
+│    as_of compliance, headroom/unallocated logic, creative refs, and  │
+│    test feasibility math; feeds Verifier + Critic errors back to     │
+│    repair up to MAX_REPAIRS = 2 times.                               │
 └──────────────────────────────────────────────────────────────────────┘
         │
         ▼
-[output.csv Row + Per-Case Trace (traces/<case_id>.json) + Token Usage]
+[output.csv Row + Per-Case Trace (traces/<case_id>.json) + Usage Stats]
 ```
 
-### Why This Design Wins
-- **Zero LLM Arithmetic Errors:** All sums, CPAs, net-value calculations, and `numerator / denominator` secondary rates are computed deterministically in Python tools from SQLite records filtered by `as_of`.
-- **High-Throughput VLM Caching:** The 88 media files (`60 .jpg`, `28 .mp4`) are pre-indexed once with keyframe extraction (`MM:SS` timestamps) and a VLM into `code/cache/media_descriptions.json`, so `inspect_creative()` provides accurate visual/timestamp evidence across all 500 requests at near-zero runtime cost.
-- **Critic Compensates for Mid-Tier Models:** Using high-volume free tokens (`OpenCode / FreeLLMAPI`) to run an explicit **Critic/Auditor** pass catches constraint breaches, `as_of` slips, and missing citations before writing `output.csv`.
+### Key Engineering Choices
+- **Zero LLM Arithmetic:** All CPAs, `net_value` calculations (`qualifying_outcomes * (unit_value_usd - incentive_cost_usd) - spend_usd`), `numerator / denominator * 100` secondary rates, and scope/ad-limit headroom caps are computed deterministically in `tools/performance.py` and checked in `tools/verifier.py`.
+- **One-Time VLM Media Pre-Indexing:** All 88 media assets (`60 .jpg`, `28 .mp4`) were pre-indexed once into `cache/media_descriptions.json` (with extracted video keyframes under `cache/keyframes/` and `cache/media_manifest.json`) aligned to `video_segment_metrics` timestamps, eliminating 500× repeated multimodal API cost at runtime.
+- **Per-Role Provider Routing & Fallback Chains:** `agent/llm_client.py` supports independent `BASE_URL`, `API_KEY`, and comma-separated fallback model chains for `planner`, `critic`, `judge`, and `vlm` roles, with automatic `404`/`410`/rate-limit rotation, `response_format` fallback, `Soonest reset` cooldown handling, and JSONL checkpointing (`cache/checkpoint.jsonl`).
 
 ---
 
@@ -92,54 +90,65 @@ Instead of fragile pure-Python heuristics (penalized by scoring) or single-shot 
 
 ```text
 code/
-├── main.py                       # CLI entry point: batch-runs requests -> ../output.csv
-├── requirements.txt              # Python dependencies (pydantic, openai/httpx, opencv-python, etc.)
-├── .env.example                  # API base URL / model configuration template (no real keys)
-├── README.md                     # This file (included in code.zip)
-├── cache/
-│   └── media_descriptions.json   # Pre-indexed VLM descriptions + timestamps for all 88 media files
-├── tools/
-│   ├── db.py                     # Read-only SQLite connectors & as_of date helpers
-│   ├── briefs.py                 # Parser for dataset/campaign_briefs/*.md
-│   ├── performance.py            # Joins scopes, limits, deliveries, outcomes, secondary metrics
-│   ├── comparisons.py            # A/B test arm aggregation & isolation checks
-│   ├── creative.py               # Ad copy + cached VLM visual/video-segment inspection
-│   ├── index_media.py            # One-time keyframe extractor + VLM indexer for dataset/media/
-│   └── verifier.py               # Deterministic budget, eligibility, cap, and schema validator
+├── main.py                         # Batch CLI entry point -> writes output.csv & traces/
+├── requirements.txt                # Python dependencies (pydantic, openai, httpx, opencv-python-headless, pytest)
+├── .env.example                    # Multi-provider environment template (copy to code/.env; never commit)
+├── README.md                       # Solution & reproduction guide (ships at root of code.zip)
 ├── agent/
-│   ├── schemas.py                # Pydantic v2 models matching dataset/output_json.md
-│   ├── llm_client.py             # Async OpenAI-compatible client (FreeLLMAPI) + token/cost tracker
-│   └── runner.py                 # Evidence gathering -> Planner -> Verifier -> Critic loop + tracing
+│   ├── __init__.py
+│   ├── schemas.py                  # Pydantic v2 CampaignPlan & Critic/Judge models matching output_json.md
+│   ├── llm_client.py               # Async OpenAI-compatible client, per-role routing, fallback & usage tracker
+│   └── runner.py                   # Evidence gathering -> Planner -> Verifier -> Critic -> repair loop + tracing
+├── tools/
+│   ├── __init__.py
+│   ├── db.py                       # Read-only SQLite URI loaders, in-memory indexes & as_of cutoff helpers
+│   ├── briefs.py                   # Parser for dataset/campaign_briefs/*.md
+│   ├── performance.py              # Joins scopes, ad_limits, deliveries, outcomes & secondary metrics
+│   ├── comparisons.py              # A/B test arm aggregation & isolation helpers
+│   ├── creative.py                 # Ad copy + cached VLM descriptions + video_segment_metrics inspection
+│   ├── index_media.py              # One-time keyframe extractor & VLM indexer for dataset/media/
+│   └── verifier.py                 # Deterministic budget, eligibility, cap, metric & schema validator
 ├── prompts/
-│   ├── planner.md                # System prompt & output rules for Planner
-│   ├── critic.md                 # System prompt & audit checklist for Critic
-│   └── judge.md                  # Rubric for LLM-as-a-Judge evaluator
-├── traces/                       # Scored per-case agent execution traces (<case_id>.json)
+│   ├── phase0_spec.md              # Locked SQLite schema, formula & tool interface specification
+│   ├── planner.md                  # System prompt & output rules for Planner / Repair calls
+│   ├── critic.md                   # System prompt & audit checklist for Critic calls
+│   └── judge.md                    # Rubric for LLM-as-a-Judge evaluation
+├── cache/
+│   ├── keyframes/                  # Extracted .mp4 keyframe images used for VLM indexing
+│   ├── media_descriptions.json     # Pre-indexed visual/text descriptions & timestamps for all 88 media files
+│   ├── media_manifest.json         # Keyframe extraction manifest aligned to video segments
+│   └── usage_stats.json            # Recorded token/call usage from the 500-case production run
+├── traces/                         # 500 scored per-case agent execution traces (<case_id>.json)
+├── tests/
+│   ├── test_tools.py               # Unit tests for DB cutoff, briefs, comparisons, creative & verifier
+│   ├── test_performance.py         # Unit tests for performance rollups & net_value/pending edge cases
+│   ├── test_llm_client.py          # Unit tests for JSON parsing, fallback rotation & retry logic
+│   ├── test_runner.py              # Unit tests for end-to-end runner & repair loop
+│   └── test_evals.py               # Unit tests for evaluator pillars, judge chain & usage reports
 └── evaluation/
-    ├── run_evals.py              # Full evaluator (Evidence + Reasoning + Decision checks)
-    ├── evaluation.md             # Generated: one verdict per scored case_id
-    └── usage_report.md           # Generated: per-model calls, tokens, and cost report
+    ├── main.py                     # Thin CLI shim delegating to run_evals.py
+    ├── run_evals.py                # Full evaluator (Evidence + Decision + optional LLM-as-a-Judge)
+    ├── evaluation.md               # Final 500-case evaluation verdicts (one row per scored case_id)
+    ├── usage_report.md             # Final 500-case model calls, tokens & cost breakdown
+    ├── sample_eval_det.md          # 37-sample deterministic validation report (37/37 pass)
+    ├── sample_eval_judge.md        # 37-sample full Deterministic + LLM-as-a-Judge report (30/37 pass)
+    ├── sample_usage_det.md         # Token usage report for sample deterministic eval
+    └── sample_usage_judge.md       # Token usage report for sample LLM-as-a-Judge eval
 ```
 
 ---
 
-## 4. How the Solution Handles Key Requirements
+## 4. How the Solution Handles Comparisons & Evaluation
 
-### A/B Comparisons & Future Test Proposals
-- **Completed Tests (`status: "analyzed"`):** `query_ab_tests()` resolves `comparison_id` and `arm_id` records from `ab_tests.sqlite` where `reported_on <= as_of`, aggregates each arm's deliveries, and passes arm-level spend, qualifying outcomes, secondary rates, `changed_element`, and `held_fixed` to the Planner. The Planner credits an individual creative element only when `held_fixed` isolates it; otherwise it compares full ads.
-- **Proposed Tests (`status: "proposed"`):** When evidence is pending, inconclusive, or a creative edit (e.g., moving a late video demo to `00:00–00:03`) could improve performance, the Planner sets `comparison_id: null`, defines `arms`, `varied`, `held_fixed`, and a quantitative `decision_rule`. When test prices or deadlines appear in `question`, `verifier.py` and the Planner compute `estimated_cost_usd` (both arms + fees), `available_for_test_usd` (`budget_usd - sum(allocations)`), `fits_budget`, and `fits_deadline`.
+### A/B Comparisons & Proposed Tests (`tools/comparisons.py` + `prompts/planner.md`)
+- **Completed Comparisons (`status: "analyzed"`):** `query_ab_tests()` loads `ab_tests.sqlite` rows with `reported_on <= as_of`, aggregates every `delivery_id` belonging to each `arm_id` (handling multi-delivery arms), and computes each arm's spend, qualifying outcomes, primary metric, and secondary rate/status. In `prompts/planner.md`, the Planner is instructed to credit an isolated creative element only when `held_fixed` actually holds placement/audience/delivery conditions constant; otherwise it compares full ads and notes any confounding factors.
+- **Proposed Future Tests (`status: "proposed"`):** When evidence is pending, inconclusive, or a creative edit (e.g., moving a late product demonstration to `00:00–00:03`) could improve outcomes, the Planner sets `comparison_id: null`, specifies concrete `arms`, `varied`, `held_fixed`, and a quantitative `decision_rule`. When test costs or timelines appear in `question`, `verifier.py` and the Planner check `estimated_cost_usd`, `available_for_test_usd` (`budget_usd - sum(allocations)`), `fits_budget`, and `fits_deadline` against `decision_deadline`.
 
-### Evaluator Design (`code/evaluation/run_evals.py`)
-Every scored request in `output.csv` and its trace in `code/traces/` is evaluated across three axes:
-1. **Evidence Retrieval:** Verifies the trace retrieved brief, scope, performance, and (when relevant) creative/comparison records, and that every `source_id` in `evidence_refs_json` exists and satisfies `reported_on <= as_of`.
-2. **Reasoning & Grounding:**
-   - Deterministic check: Recomputes `primary` and `secondary` values in `decision_metrics_json` from SQLite to confirm exact calculation and `pending` (`null`) vs. `0` handling.
-   - LLM-as-a-Judge: Checks that `rationale`, `creative_recommendations_json`, and `comparisons_json` follow logically from cited evidence and respect A/B isolation rules.
-3. **Decision & Constraints:** Verifies CSV header, JSON syntax, `sum(allocations) + unallocated_budget_usd == budget_usd`, `case_scopes.eligible == 1`, scope/ad spend caps, and `secondary.meets_limit == true` for all funded placements.
-
-Outputs:
-- `code/evaluation/evaluation.md`: One Pass/Fail verdict per scored `case_id` with failure reasons and verified steps.
-- `code/evaluation/usage_report.md`: Model-by-model breakdown (Planner, Critic, Judge, VLM indexer) of call counts, input/output tokens, totals, per-request averages, and estimated USD cost.
+### How the Evaluator Reviews Decisions (`evaluation/run_evals.py`)
+Every generated plan and its execution trace in `traces/<case_id>.json` are evaluated across three pillars:
+1. **Evidence Check (Deterministic):** Verifies the trace exists (with `--require-traces`), confirms `load_brief` and `query_case_performance` (plus `query_ab_tests` when `ab_tests` exist) were called, and confirms no post-cutoff `source_id` (`reported_on > as_of` or `delivery_date > as_of`) appears in `evidence_refs_json`.
+2. **Decision & Contract Check (Deterministic):** Checks CSV header order, UTF-8 encoding, strict LF line endings, complete `case_id` coverage, `CampaignPlan` Pydantic validation, and `verify_plan()` rules (`sum(allocations) + unallocated_budget_usd == budget_usd`, `eligible == 1`, scope & `ad_limits` caps, settled `meets_limit == true` on funded placements, and exact `decision_metrics_json` recalculation with `null` vs. `0` enforcement).
+3. **Reasoning & Comparison Check (LLM-as-a-Judge via `prompts/judge.md`):** Evaluates whether `rationale`, `creative_recommendations_json`, and `comparisons_json` follow logically from `as_of`-filtered evidence, cite accurate copy/image/video timestamps, obey A/B isolation rules, and fully answer the client's `question`.
 
 ---
 
@@ -147,47 +156,112 @@ Outputs:
 
 ### Prerequisites
 - Python 3.10+
-- An OpenAI-compatible LLM endpoint configured via environment variables (copy `code/.env.example` to `code/.env` — never commit or zip `.env`).
+- An OpenAI-compatible LLM endpoint (or per-role endpoints for Planner, Critic, and Judge) configured in `code/.env`.
+
+### Installation
+From the repository root (containing both `dataset/` and `code/`):
 
 ```bash
 python -m venv .venv
 # Windows PowerShell:
 .venv\Scripts\Activate.ps1
-# macOS/Linux:
+# macOS / Linux:
 # source .venv/bin/activate
 
 pip install -r code/requirements.txt
 ```
 
+> **Note if extracting `code.zip` directly:** `code/main.py` resolves `REPO_ROOT = CODE_DIR.parent` and `tools/db.py` reads `DATASET_DIR` (defaulting to `<REPO_ROOT>/dataset`). Place the extracted contents of `code.zip` inside `<repo_root>/code/` alongside `<repo_root>/dataset/`, or set `DATASET_DIR=/path/to/dataset` and pass `--output /path/to/output.csv`.
+
 ### Configuration (`code/.env`)
+Copy `code/.env.example` to `code/.env` (never commit `code/.env` or include it in `code.zip`). `LLMClient` routes each role to its own `<ROLE>_BASE_URL` / `<ROLE>_API_KEY` / `<ROLE>_MODEL` and falls back to `LLM_BASE_URL` / `LLM_API_KEY` when role-specific variables are blank:
+
 ```env
+# Fallback defaults
 LLM_BASE_URL=http://localhost:20128/v1
-LLM_API_KEY=your_api_key_here
-PLANNER_MODEL=<your-planner-model>
-CRITIC_MODEL=<your-critic-model>
-JUDGE_MODEL=<your-judge-model>
-MAX_CONCURRENCY=8
+LLM_API_KEY=replace_with_key
+MAX_CONCURRENCY=3
+REQUEST_TIMEOUT_SECONDS=120
+
+# Per-role routing (supports comma-separated fallback model chains)
+PLANNER_BASE_URL=https://api.groq.com/openai/v1
+PLANNER_API_KEY=replace_with_groq_key
+PLANNER_MODEL=openai/gpt-oss-120b
+
+CRITIC_BASE_URL=https://api.cerebras.ai/v1
+CRITIC_API_KEY=replace_with_cerebras_key
+CRITIC_MODEL=replace_with_cerebras_model
+
+JUDGE_BASE_URL=https://openrouter.ai/api/v1
+JUDGE_API_KEY=replace_with_openrouter_key
+JUDGE_MODEL=replace_with_openrouter_model
+
+VLM_BASE_URL=https://generativelanguage.googleapis.com/v1beta/openai/
+VLM_API_KEY=replace_with_google_ai_studio_key
+VLM_MODEL=gemini-2.5-flash
 ```
 
 ### Reproduce `output.csv` (Single Command)
-Run from the repository root (so `dataset/` is read from `./dataset` and `output.csv` is written to `./output.csv`):
+Run from the repository root to process all 500 requests in `dataset/marketing_requests.csv` and write `output.csv` at the repository root:
 
 ```bash
 python code/main.py
 ```
 
-Optional flags for sample validation or resuming:
-```bash
-# Validate on the 37 sample requests first
-python code/main.py --input dataset/sample_marketing_requests.csv --output sample_pred.csv
+By default `code/main.py` resumes from `code/cache/checkpoint.jsonl` if present. To force a clean regeneration from scratch, pass `--no-resume`:
 
-# Run evaluator & generate evaluation/evaluation.md + evaluation/usage_report.md
-python code/evaluation/run_evals.py --requests dataset/marketing_requests.csv --output output.csv
+```bash
+python code/main.py --no-resume
 ```
+
+### Additional Verification & Evaluation Commands
+```bash
+# Run the unit test suite (107 tests)
+python -m pytest code/tests -q
+
+# Run on the 37 sample requests
+python code/main.py --input dataset/sample_marketing_requests.csv --output sample_pred.csv --no-resume
+
+# Reproduce deterministic evaluation report & usage report on output.csv
+python code/evaluation/run_evals.py --requests dataset/marketing_requests.csv --output output.csv --deterministic-only --require-traces
+
+# Run full evaluation including LLM-as-a-Judge (requires JUDGE_MODEL + JUDGE_BASE_URL/LLM_BASE_URL)
+python code/evaluation/run_evals.py --requests dataset/marketing_requests.csv --output output.csv --require-traces
+```
+
+*(Note: `code/evaluation/run_evals.py` reads `LLM_BASE_URL` and `LLM_API_KEY` for the Judge client; when running Judge evaluation, ensure those default variables point to your Judge endpoint.)*
 
 ---
 
-## 6. Model Costs, Caching & Nondeterminism Notes
+## 6. Verified Run Results, Model Costs & Nondeterminism
 
-- **Costs:** Primary inference runs through `OpenCode / FreeLLMAPI` (zero marginal API fee within the 500M token/month tier) with deterministic SQLite aggregation and pre-cached VLM media descriptions (`code/cache/media_descriptions.json`) keeping per-request token usage bounded. Exact token counts and estimated equivalent costs are recorded in `code/evaluation/usage_report.md`.
-- **Nondeterminism:** To minimize run-to-run variance across 500 requests, we set `temperature=0` on Planner, Critic, and Judge calls, enforce strict Pydantic JSON schemas, and ground all arithmetic and `as_of` filtering in deterministic Python tools. Remaining minor variance is limited to natural-language phrasing in `rationale`, `finding`, and `proposed_change` fields.
+### Verified Results (Submitted Run)
+- **Unit Test Suite (`python -m pytest code/tests -q`):** **107/107 passed** (verified after all code edits).
+- **37-Sample Validation (`sample_pred.csv`):**
+  - Deterministic checks (`sample_eval_det.md`): **37/37 (100.0%)** pass.
+  - Full Deterministic + LLM-as-a-Judge (`sample_eval_judge.md`): **30/37 (81.1%)** pass (`7` judge-flagged reasoning/wording/test-budget issues).
+- **500-Case Production Run (`output.csv` + `code/evaluation/evaluation.md`):**
+  - Output contract checks: Header match **PASS**, LF-only line endings **PASS**, `case_id` coverage **500/500**, JSON schema parse **500/500**.
+  - Evidence retrieval & `as_of` cutoff check: **500/500 PASS**.
+  - Deterministic evaluation (`--deterministic-only --require-traces`, `evaluation.md`): **491/500 (98.2%) PASS** (`9` deterministic decision failures: 2 budget/test math mismatches on `case_238`/`case_268`, 2 scope ID mismatches on `case_293`/`case_442`, 2 ad-limit cap overages on `case_386`/`case_515`, 2 secondary-operator label mismatches on `case_484`/`case_591`, and 1 pending-vs-confirmed mismatch on `case_366`). Note that the 500-case `evaluation.md` was run in `--deterministic-only` mode (LLM-as-a-Judge column marked `SKIP`), while full Judge validation was completed on the 37 sample requests.
+
+### Model Usage & Costs (`code/evaluation/usage_report.md`)
+During the 500-request production run, inference rotated across free-tier OpenAI-compatible endpoints (Google AI Studio, NVIDIA NIM, and Sarvam AI) as daily/rate quotas were encountered, tracked via `code/cache/usage_stats.json`:
+
+| Model | Calls | Input Tokens | Output Tokens | Total Tokens | Avg Tokens / Req | Est. Cost (USD) |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
+| `gemini-3.1-flash-lite` | 1,060 | 14,433,530 | 699,782 | 15,133,312 | 30,266.62 | $0.000000 |
+| `sarvam-105b` | 423 | 8,049,340 | 725,730 | 8,775,070 | 17,550.14 | $0.000000 |
+| `nvidia/nemotron-3.5-lightning-30b-a3b` | 28 | 437,153 | 379,533 | 816,686 | 1,633.37 | $0.000000 |
+| `gemma-4-31b-it` | 14 | 187,207 | 12,781 | 199,988 | 399.98 | $0.000000 |
+| **Total (500 requests)** | **1,525** | **23,107,230** | **1,817,826** | **24,925,056** | **49,850.11** | **$0.000000** |
+
+- **Cost Accounting:** All four models ran under zero-marginal-fee free/developer API quotas (`$0.000000` recorded cost). To estimate commercial API spend on a rerun, set `MODEL_INPUT_COST_PER_1M` and `MODEL_OUTPUT_COST_PER_1M` in `code/.env` before running `run_evals.py`. (In `usage_report.md`, the `Provider` column reflects the default `LLM_PROVIDER` label `OpenAI-Compatible / FreeLLMAPI`.)
+- **Media Pre-Indexing:** The 88 assets in `dataset/media/` were pre-cached once in `cache/media_descriptions.json`, so reproducing `output.csv` requires zero VLM calls unless `tools/index_media.py` is re-run explicitly.
+
+### Nondeterminism & Reproducibility Notes
+- **Deterministic Core:** All SQLite filtering (`as_of`), primary/secondary metric math, scope/ad-limit checks, and visual/segment caching (`cache/media_descriptions.json`) are 100% deterministic.
+- **LLM Variance Sources:** Planner, Critic, and Judge calls use `temperature=0` and strict Pydantic validation, but exact rerun outputs can still vary slightly due to:
+  1. Upstream provider non-determinism across remote MoE/inference backends even at `temperature=0`.
+  2. Provider/model fallback rotation when a configured endpoint hits rate limits or daily quota (as occurred across Google AI Studio, NVIDIA NIM, and Sarvam AI during the 500-case batch).
+  3. Repair-loop branching (`MAX_REPAIRS = 2`) when a Critic or Verifier issue triggers a second synthesis pass, and minor phrasing variations in `rationale`, `finding`, and `proposed_change`.

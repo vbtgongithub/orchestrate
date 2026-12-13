@@ -2,7 +2,22 @@
 
 > **Target Challenge:** *Are the Campaigns Working?* (`interviewstreet/hackerrank-orchestrate-december26`)  
 > **Scope:** 30 client campaigns · 37 sample requests (`dataset/sample_marketing_requests.csv`) · 500 scored requests (`dataset/marketing_requests.csv`) · 8 SQLite DBs · 88 media files (60 `.jpg`, 28 `.mp4`)  
-> **Deadline:** **Dec 13, 2026, 6:00 PM IST** (followed by a mandatory 30-min camera-on AI Interview window until 7:00 PM IST)
+> **Deadline:** **Dec 13, 2026, 6:00 PM IST** (followed by a mandatory 30-min camera-on AI Interview window until 7:00 PM IST)  
+> **Status:** **Complete (Phases 0–6 Finished)**
+
+## 0. Final Execution Summary
+
+| Phase | Outcome | Verified Result |
+| :--- | :--- | :--- |
+| **Phase 0** — Schema & Sample Audit | **Done** | Audited 8 SQLite DBs, 30 briefs, 37 samples, 500 scored requests; locked `code/prompts/phase0_spec.md` & `code/agent/schemas.py` (37/37 sample schema pass). |
+| **Phase 1A** — Deterministic SQLite Tools | **Done** | Implemented `db.py`, `briefs.py`, `performance.py`, `comparisons.py`, `verifier.py` with strict `as_of` cutoffs and zero-LLM arithmetic. |
+| **Phase 1B** — VLM Media Pre-Index | **Done** | Extracted keyframes (`code/cache/keyframes/`) and cached visual/timestamp descriptions for **88/88** assets in `code/cache/media_descriptions.json`. |
+| **Phase 1C** — Schemas & Prompts | **Done** | Authored `schemas.py`, `planner.md`, `critic.md`, and `judge.md`. |
+| **Phase 2** — Agent Loop & Runner | **Done** | Built `llm_client.py` (per-role routing + fallback chains + cooldowns), `runner.py` (Planner → Verifier → Critic, max 2 repairs), and `main.py` (JSONL checkpointing). |
+| **Phase 3** — Evaluator & Judge Suite | **Done** | Built `code/evaluation/run_evals.py` & `code/tests/` (**107/107** pytest pass). |
+| **Phase 4** — 37-Sample Validation | **Done** | `sample_pred.csv`: **37/37** deterministic pass (`sample_eval_det.md`); **30/37** full Deterministic + LLM-as-a-Judge pass (`sample_eval_judge.md`). |
+| **Phase 5** — Full 500-Request Run & Eval | **Done** | `output.csv`: **500/500** rows generated (0 failures, `1,525` calls / `24,925,056` tokens across `gemini-3.1-flash-lite`, `sarvam-105b`, `nvidia/nemotron-3.5-lightning-30b-a3b`, `gemma-4-31b-it`); **491/500 (98.2%)** deterministic pass (`code/evaluation/evaluation.md`). |
+| **Phase 6** — QA & Submission Packaging | **Done** | Validated `output.csv` (500 rows, UTF-8 LF, 0 JSON errors) and packaged `submission/code.zip`, `submission/output.csv`, and `submission/chat_transcript.zip`. |
 
 ---
 
