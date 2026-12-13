@@ -1,0 +1,569 @@
+{
+  "case_id": "case_411",
+  "request": {
+    "case_id": "case_411",
+    "campaign_id": "campaign_19",
+    "question": "The account team credits a single creative edit for the improvement in first paid delivered eligible app orders. What can we claim and where could we repeat it? A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.",
+    "as_of": "2026-11-20",
+    "decision_deadline": "2026-11-23",
+    "budget_usd": "120",
+    "objective": "cost_per_outcome",
+    "success_event": "first_paid_delivered_eligible_app_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "first_order_delivery_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_19"
+      },
+      "source_ids": [
+        "campaign_19"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_411",
+        "campaign_id": "campaign_19",
+        "as_of": "2026-11-20"
+      },
+      "source_ids": [
+        "ab-test_411",
+        "ad_171",
+        "ad_172",
+        "ad_189",
+        "ad_190",
+        "ad_216",
+        "ad_217",
+        "ad_85",
+        "ad_86",
+        "ad_87",
+        "ad_88",
+        "ad_89",
+        "ad_90",
+        "ad_91",
+        "campaign_19",
+        "case_411",
+        "delivery_1984",
+        "delivery_2187",
+        "delivery_637",
+        "delivery_638",
+        "delivery_639",
+        "delivery_734",
+        "delivery_735",
+        "delivery_736",
+        "delivery_737",
+        "outcome-report_1069",
+        "outcome-report_1070",
+        "outcome-report_1071",
+        "outcome-report_1072",
+        "outcome-report_1073",
+        "outcome-report_1074",
+        "outcome-report_1075",
+        "outcome-report_1076",
+        "outcome-report_1329",
+        "outcome-report_1330",
+        "outcome-report_1331",
+        "outcome-report_1332",
+        "outcome-report_1333",
+        "outcome-report_1334",
+        "outcome-report_4169",
+        "outcome-report_4170",
+        "outcome-report_4594",
+        "outcome-report_4595",
+        "scope_202",
+        "scope_203",
+        "secondary-report_731",
+        "secondary-report_732",
+        "secondary-report_733"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_411",
+        "as_of": "2026-11-20"
+      },
+      "source_ids": [
+        "ab-test_411"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_86",
+        "case_id": "case_411",
+        "as_of": "2026-11-20"
+      },
+      "source_ids": [
+        "ad_86"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_85",
+        "case_id": "case_411",
+        "as_of": "2026-11-20"
+      },
+      "source_ids": [
+        "ad_85"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_88",
+        "case_id": "case_411",
+        "as_of": "2026-11-20"
+      },
+      "source_ids": [
+        "ad_88"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_90",
+        "case_id": "case_411",
+        "as_of": "2026-11-20"
+      },
+      "source_ids": [
+        "ad_90"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_87",
+        "case_id": "case_411",
+        "as_of": "2026-11-20"
+      },
+      "source_ids": [
+        "ad_87"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_91",
+        "case_id": "case_411",
+        "as_of": "2026-11-20"
+      },
+      "source_ids": [
+        "ad_91"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_89",
+        "case_id": "case_411",
+        "as_of": "2026-11-20"
+      },
+      "source_ids": [
+        "ad_89"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_171",
+        "case_id": "case_411",
+        "as_of": "2026-11-20"
+      },
+      "source_ids": [
+        "ad_171"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_172",
+        "case_id": "case_411",
+        "as_of": "2026-11-20"
+      },
+      "source_ids": [
+        "ad_172"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_189",
+        "case_id": "case_411",
+        "as_of": "2026-11-20"
+      },
+      "source_ids": [
+        "ad_189"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_190",
+        "case_id": "case_411",
+        "as_of": "2026-11-20"
+      },
+      "source_ids": [
+        "ad_190"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_216",
+        "case_id": "case_411",
+        "as_of": "2026-11-20"
+      },
+      "source_ids": [
+        "ad_216"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_217",
+        "case_id": "case_411",
+        "as_of": "2026-11-20"
+      },
+      "source_ids": [
+        "ad_217"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ab-test_411",
+    "ad_171",
+    "ad_172",
+    "ad_189",
+    "ad_190",
+    "ad_216",
+    "ad_217",
+    "ad_85",
+    "ad_86",
+    "ad_87",
+    "ad_88",
+    "ad_89",
+    "ad_90",
+    "ad_91",
+    "campaign_19",
+    "case_411",
+    "delivery_1984",
+    "delivery_2187",
+    "delivery_637",
+    "delivery_638",
+    "delivery_639",
+    "delivery_734",
+    "delivery_735",
+    "delivery_736",
+    "delivery_737",
+    "outcome-report_1069",
+    "outcome-report_1070",
+    "outcome-report_1071",
+    "outcome-report_1072",
+    "outcome-report_1073",
+    "outcome-report_1074",
+    "outcome-report_1075",
+    "outcome-report_1076",
+    "outcome-report_1329",
+    "outcome-report_1330",
+    "outcome-report_1331",
+    "outcome-report_1332",
+    "outcome-report_1333",
+    "outcome-report_1334",
+    "outcome-report_4169",
+    "outcome-report_4170",
+    "outcome-report_4594",
+    "outcome-report_4595",
+    "scope_202",
+    "scope_203",
+    "secondary-report_731",
+    "secondary-report_732",
+    "secondary-report_733"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_411",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_171",
+            "scope": {
+              "scope_id": "scope_202"
+            },
+            "allocation_usd": 120.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_171",
+            "scope": {
+              "scope_id": "scope_202"
+            },
+            "spend_usd": 640.8,
+            "qualifying_outcomes": 168,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.81,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_order_delivery_failure_rate",
+              "value": 9.09,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 66,
+              "denominator": 726
+            }
+          },
+          {
+            "ad_variant_id": "ad_85",
+            "scope": {
+              "scope_id": "scope_202"
+            },
+            "spend_usd": 640.8,
+            "qualifying_outcomes": 84,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.63,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_order_delivery_failure_rate",
+              "value": 9.09,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 60,
+              "denominator": 660
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_171",
+            "element": "caption opening",
+            "proposed_change": "Apply this specific opening line to all new user acquisition ads in other eligible regions.",
+            "reference": "Check delivery for your PIN code before browsing the first-order offer.",
+            "reason": "A/B test ab-test_411 confirmed this edit doubled qualifying outcomes (168 vs 84) and halved CPA (3.81 vs 7.63 USD) while maintaining the delivery failure rate guardrail.",
+            "source_id": "ab-test_411"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_411",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "caption opening line"
+            ],
+            "held_fixed": [
+              "audience",
+              "platform",
+              "placement",
+              "delivery dates",
+              "media asset",
+              "offer",
+              "body copy",
+              "CTA",
+              "spend"
+            ],
+            "finding": "Arm B (ad_171) with the added opening line 'Check delivery for your PIN code...' achieved 168 outcomes at $3.81 CPA, compared to Arm A (ad_85) with 84 outcomes at $7.63 CPA. Both passed the 10% delivery failure rate limit.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "ab-test_411",
+            "detail": "Confirmed 100% lift in outcomes from the creative edit."
+          },
+          {
+            "source_id": "scope_202",
+            "detail": "Only eligible scope for funding."
+          }
+        ],
+        "rationale": "The account team can claim that adding the pre-check delivery instruction to the ad caption significantly improves conversion efficiency. A/B test ab-test_411 demonstrates a 100% lift in qualifying outcomes and a 50% reduction in CPA. This edit should be repeated across all new user acquisition campaigns. I have allocated the full $120 budget to ad_171 in scope_202, as it is the proven winner and meets all secondary guardrails."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the winning creative edit from the A/B test, validates it against the secondary metric guardrail, and allocates the budget to the eligible scope."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_411",
+      "prompt_tokens": 16439,
+      "completion_tokens": 1124,
+      "latency_ms": 4327,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_411",
+      "prompt_tokens": 15606,
+      "completion_tokens": 55,
+      "latency_ms": 9424,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_411",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_171",
+        "scope": {
+          "scope_id": "scope_202"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_171",
+        "scope": {
+          "scope_id": "scope_202"
+        },
+        "spend_usd": 640.8,
+        "qualifying_outcomes": 168,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.81,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 66,
+          "denominator": 726
+        }
+      },
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_202"
+        },
+        "spend_usd": 640.8,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.63,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 660
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_171",
+        "element": "caption opening",
+        "proposed_change": "Apply this specific opening line to all new user acquisition ads in other eligible regions.",
+        "reference": "Check delivery for your PIN code before browsing the first-order offer.",
+        "reason": "A/B test ab-test_411 confirmed this edit doubled qualifying outcomes (168 vs 84) and halved CPA (3.81 vs 7.63 USD) while maintaining the delivery failure rate guardrail.",
+        "source_id": "ab-test_411"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_411",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "caption opening line"
+        ],
+        "held_fixed": [
+          "audience",
+          "platform",
+          "placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "body copy",
+          "CTA",
+          "spend"
+        ],
+        "finding": "Arm B (ad_171) with the added opening line 'Check delivery for your PIN code...' achieved 168 outcomes at $3.81 CPA, compared to Arm A (ad_85) with 84 outcomes at $7.63 CPA. Both passed the 10% delivery failure rate limit.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_411",
+        "detail": "Confirmed 100% lift in outcomes from the creative edit."
+      },
+      {
+        "source_id": "scope_202",
+        "detail": "Only eligible scope for funding."
+      }
+    ],
+    "rationale": "The account team can claim that adding the pre-check delivery instruction to the ad caption significantly improves conversion efficiency. A/B test ab-test_411 demonstrates a 100% lift in qualifying outcomes and a 50% reduction in CPA. This edit should be repeated across all new user acquisition campaigns. I have allocated the full $120 budget to ad_171 in scope_202, as it is the proven winner and meets all secondary guardrails."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

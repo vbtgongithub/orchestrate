@@ -1,0 +1,440 @@
+{
+  "case_id": "case_176",
+  "request": {
+    "case_id": "case_176",
+    "campaign_id": "campaign_09",
+    "question": "Can we use Google Pixel to set an engagement target for the next creative test? Which client spend still makes sense for retained Fold8 switcher orders? Use delivery_2064 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. Count one paid and fulfilled Fold8 switcher order per eligible household if the order is kept through the return window.",
+    "as_of": "2026-03-28",
+    "decision_deadline": "2026-03-31",
+    "budget_usd": "160",
+    "objective": "cost_per_outcome",
+    "success_event": "retained_eligible_fold8_switcher_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "eligible_fold8_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_09"
+      },
+      "source_ids": [
+        "campaign_09"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_176",
+        "campaign_id": "campaign_09",
+        "as_of": "2026-03-28"
+      },
+      "source_ids": [
+        "ad_156",
+        "ad_194",
+        "ad_195",
+        "ad_41",
+        "ad_42",
+        "ad_43",
+        "ad_44",
+        "ad_45",
+        "campaign_09",
+        "case_176",
+        "delivery_2061",
+        "delivery_2062",
+        "delivery_2063",
+        "delivery_2064",
+        "delivery_2143",
+        "delivery_728",
+        "delivery_729",
+        "outcome-report_1057",
+        "outcome-report_1058",
+        "outcome-report_1059",
+        "outcome-report_1060",
+        "outcome-report_4330",
+        "outcome-report_4331",
+        "outcome-report_4332",
+        "outcome-report_4333",
+        "outcome-report_4334",
+        "outcome-report_4335",
+        "outcome-report_4336",
+        "outcome-report_4337",
+        "outcome-report_4338",
+        "outcome-report_4500",
+        "outcome-report_4501",
+        "scope_1154",
+        "scope_1155",
+        "secondary-report_2116",
+        "secondary-report_2117",
+        "secondary-report_2118"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_176",
+        "as_of": "2026-03-28"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_41",
+        "case_id": "case_176",
+        "as_of": "2026-03-28"
+      },
+      "source_ids": [
+        "ad_41"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_42",
+        "case_id": "case_176",
+        "as_of": "2026-03-28"
+      },
+      "source_ids": [
+        "ad_42"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_45",
+        "case_id": "case_176",
+        "as_of": "2026-03-28"
+      },
+      "source_ids": [
+        "ad_45"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_44",
+        "case_id": "case_176",
+        "as_of": "2026-03-28"
+      },
+      "source_ids": [
+        "ad_44"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_43",
+        "case_id": "case_176",
+        "as_of": "2026-03-28"
+      },
+      "source_ids": [
+        "ad_43"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_156",
+        "case_id": "case_176",
+        "as_of": "2026-03-28"
+      },
+      "source_ids": [
+        "ad_156"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_195",
+        "case_id": "case_176",
+        "as_of": "2026-03-28"
+      },
+      "source_ids": [
+        "ad_195"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_194",
+        "case_id": "case_176",
+        "as_of": "2026-03-28"
+      },
+      "source_ids": [
+        "ad_194"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_156",
+    "ad_194",
+    "ad_195",
+    "ad_41",
+    "ad_42",
+    "ad_43",
+    "ad_44",
+    "ad_45",
+    "campaign_09",
+    "case_176",
+    "delivery_2061",
+    "delivery_2062",
+    "delivery_2063",
+    "delivery_2064",
+    "delivery_2143",
+    "delivery_728",
+    "delivery_729",
+    "outcome-report_1057",
+    "outcome-report_1058",
+    "outcome-report_1059",
+    "outcome-report_1060",
+    "outcome-report_4330",
+    "outcome-report_4331",
+    "outcome-report_4332",
+    "outcome-report_4333",
+    "outcome-report_4334",
+    "outcome-report_4335",
+    "outcome-report_4336",
+    "outcome-report_4337",
+    "outcome-report_4338",
+    "outcome-report_4500",
+    "outcome-report_4501",
+    "scope_1154",
+    "scope_1155",
+    "secondary-report_2116",
+    "secondary-report_2117",
+    "secondary-report_2118"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_176",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_41",
+            "scope": {
+              "scope_id": "scope_1154"
+            },
+            "allocation_usd": 160.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_41",
+            "scope": {
+              "scope_id": "scope_1154"
+            },
+            "spend_usd": 1205.36,
+            "qualifying_outcomes": 195,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.18,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_fold8_return_rate",
+              "value": 7.69,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 39,
+              "denominator": 507
+            }
+          },
+          {
+            "ad_variant_id": "ad_42",
+            "scope": {
+              "scope_id": "scope_1154"
+            },
+            "spend_usd": 1205.36,
+            "qualifying_outcomes": 143,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.43,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_fold8_return_rate",
+              "value": 7.94,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 55,
+              "denominator": 693
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_44",
+            "element": "visual messaging cue",
+            "proposed_change": "Incorporate a clear, recognizable visual indicator of message delivery status (like the double checkmark seen in the Google Pixel ad) into the Samsung 'Quick Share' or 'Group Chat' creative to emphasize reliability.",
+            "reference": "Double checkmark icon indicating message delivery/read status",
+            "reason": "The Google Pixel peer ad (delivery_2064) uses familiar messaging UI elements that resonate with users checking how to move files, which may improve engagement.",
+            "source_id": "ad_44"
+          }
+        ],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "scope_1154",
+            "detail": "Only scope in California eligible for funding."
+          },
+          {
+            "source_id": "ad_41",
+            "detail": "Lowest cost per outcome ($6.18) and meets return rate limit."
+          },
+          {
+            "source_id": "delivery_2064",
+            "detail": "Reference extract for peer creative analysis."
+          }
+        ],
+        "rationale": "Ad 41 is the clear winner for the California scope (scope_1154) with a CPA of $6.18 compared to Ad 42's $8.43. Both meet the secondary return rate limit of <=10%. The full $160 budget is allocated to Ad 41 to maximize retained Fold8 switcher orders. Google Pixel's engagement (delivery_2064) suggests that using familiar messaging UI cues (like delivery checkmarks) can drive interaction, which is recommended for future creative tests. Texas (scope_1155) is ineligible and receives no funding."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the top-performing ad variant, adheres to budget and eligibility constraints, and provides a grounded creative recommendation based on the requested peer reference."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_176",
+      "prompt_tokens": 14379,
+      "completion_tokens": 979,
+      "latency_ms": 3829,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_176",
+      "prompt_tokens": 13432,
+      "completion_tokens": 53,
+      "latency_ms": 2763,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_176",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_1154"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_1154"
+        },
+        "spend_usd": 1205.36,
+        "qualifying_outcomes": 195,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 39,
+          "denominator": 507
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_1154"
+        },
+        "spend_usd": 1205.36,
+        "qualifying_outcomes": 143,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.43,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 55,
+          "denominator": 693
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_44",
+        "element": "visual messaging cue",
+        "proposed_change": "Incorporate a clear, recognizable visual indicator of message delivery status (like the double checkmark seen in the Google Pixel ad) into the Samsung 'Quick Share' or 'Group Chat' creative to emphasize reliability.",
+        "reference": "Double checkmark icon indicating message delivery/read status",
+        "reason": "The Google Pixel peer ad (delivery_2064) uses familiar messaging UI elements that resonate with users checking how to move files, which may improve engagement.",
+        "source_id": "ad_44"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_1154",
+        "detail": "Only scope in California eligible for funding."
+      },
+      {
+        "source_id": "ad_41",
+        "detail": "Lowest cost per outcome ($6.18) and meets return rate limit."
+      },
+      {
+        "source_id": "delivery_2064",
+        "detail": "Reference extract for peer creative analysis."
+      }
+    ],
+    "rationale": "Ad 41 is the clear winner for the California scope (scope_1154) with a CPA of $6.18 compared to Ad 42's $8.43. Both meet the secondary return rate limit of <=10%. The full $160 budget is allocated to Ad 41 to maximize retained Fold8 switcher orders. Google Pixel's engagement (delivery_2064) suggests that using familiar messaging UI cues (like delivery checkmarks) can drive interaction, which is recommended for future creative tests. Texas (scope_1155) is ineligible and receives no funding."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

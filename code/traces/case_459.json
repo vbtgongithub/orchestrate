@@ -1,0 +1,460 @@
+{
+  "case_id": "case_459",
+  "request": {
+    "case_id": "case_459",
+    "campaign_id": "campaign_05",
+    "question": "Can the Postman team run a meaningful opening-copy test by the February 25 readout after funding the supported US general guide? Use the latest eligible enrollment roster and approved slot quotes. Preserve the PDF, CTA and placement. Choose the larger sample if both fit. Count one successfully delivered intended guide per eligible downloader.",
+    "as_of": "2026-02-22",
+    "decision_deadline": "2026-02-25",
+    "budget_usd": "140",
+    "objective": "cost_per_outcome",
+    "success_event": "unique_confirmed_intended_guide_download",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "failed_guide_delivery_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_05"
+      },
+      "source_ids": [
+        "campaign_05"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_459",
+        "campaign_id": "campaign_05",
+        "as_of": "2026-02-22"
+      },
+      "source_ids": [
+        "ad-limit_700",
+        "ad-limit_701",
+        "ad_149",
+        "ad_150",
+        "ad_210",
+        "ad_211",
+        "ad_24",
+        "ad_25",
+        "ad_26",
+        "ad_27",
+        "campaign_05",
+        "case_459",
+        "delivery_2271",
+        "delivery_2272",
+        "delivery_2273",
+        "delivery_2274",
+        "outcome-report_4770",
+        "outcome-report_4771",
+        "outcome-report_4772",
+        "outcome-report_4773",
+        "outcome-report_4774",
+        "outcome-report_4775",
+        "outcome-report_4776",
+        "outcome-report_4777",
+        "scope_1305",
+        "scope_1306",
+        "scope_1307",
+        "secondary-report_2296",
+        "secondary-report_2297",
+        "secondary-report_2298"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_459",
+        "as_of": "2026-02-22"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_25",
+        "case_id": "case_459",
+        "as_of": "2026-02-22"
+      },
+      "source_ids": [
+        "ad_25"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_27",
+        "case_id": "case_459",
+        "as_of": "2026-02-22"
+      },
+      "source_ids": [
+        "ad_27"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_24",
+        "case_id": "case_459",
+        "as_of": "2026-02-22"
+      },
+      "source_ids": [
+        "ad_24"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_26",
+        "case_id": "case_459",
+        "as_of": "2026-02-22"
+      },
+      "source_ids": [
+        "ad_26"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_150",
+        "case_id": "case_459",
+        "as_of": "2026-02-22"
+      },
+      "source_ids": [
+        "ad_150"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_149",
+        "case_id": "case_459",
+        "as_of": "2026-02-22"
+      },
+      "source_ids": [
+        "ad_149"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_211",
+        "case_id": "case_459",
+        "as_of": "2026-02-22"
+      },
+      "source_ids": [
+        "ad_211"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_210",
+        "case_id": "case_459",
+        "as_of": "2026-02-22"
+      },
+      "source_ids": [
+        "ad_210"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_700",
+    "ad-limit_701",
+    "ad_149",
+    "ad_150",
+    "ad_210",
+    "ad_211",
+    "ad_24",
+    "ad_25",
+    "ad_26",
+    "ad_27",
+    "campaign_05",
+    "case_459",
+    "delivery_2271",
+    "delivery_2272",
+    "delivery_2273",
+    "delivery_2274",
+    "outcome-report_4770",
+    "outcome-report_4771",
+    "outcome-report_4772",
+    "outcome-report_4773",
+    "outcome-report_4774",
+    "outcome-report_4775",
+    "outcome-report_4776",
+    "outcome-report_4777",
+    "scope_1305",
+    "scope_1306",
+    "scope_1307",
+    "secondary-report_2296",
+    "secondary-report_2297",
+    "secondary-report_2298"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [
+      "ad-limit_702"
+    ],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_459",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_24",
+            "scope": {
+              "scope_id": "scope_1306"
+            },
+            "allocation_usd": 110.0
+          }
+        ],
+        "unallocated_budget_usd": 30.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_24",
+            "scope": {
+              "scope_id": "scope_1306"
+            },
+            "spend_usd": 74.04,
+            "qualifying_outcomes": 14,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.29,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "failed_guide_delivery_rate",
+              "value": 4.65,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 2,
+              "denominator": 43
+            }
+          },
+          {
+            "ad_variant_id": "ad_25",
+            "scope": {
+              "scope_id": "scope_1306"
+            },
+            "spend_usd": 74.04,
+            "qualifying_outcomes": 10,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.4,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "failed_guide_delivery_rate",
+              "value": 6.38,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 3,
+              "denominator": 47
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "A: Current opening copy",
+              "B: New opening copy"
+            ],
+            "varied": [
+              "opening sentence of ad copy"
+            ],
+            "held_fixed": [
+              "audience",
+              "placement",
+              "PDF guide",
+              "CTA",
+              "spend per arm"
+            ],
+            "finding": null,
+            "decision_rule": "Lower cost_per_outcome and failed_guide_delivery_rate <= 8% after settling.",
+            "estimated_cost_usd": 56.0,
+            "available_for_test_usd": 30.0,
+            "fits_budget": false,
+            "fits_deadline": false
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "scope_1306",
+            "detail": "Only eligible scope for US platform engineering leads."
+          },
+          {
+            "source_id": "ad-limit_701",
+            "detail": "Defines slot costs and capacity for US general guide."
+          },
+          {
+            "source_id": "campaign_05",
+            "detail": "Confirms total budget and testing allowance."
+          }
+        ],
+        "rationale": "The US general guide (ad_24) is the most efficient performer (CPA $5.29 vs $7.40 for ad_25) and is fully funded up to its scope cap of $110. The remaining $30 is insufficient to run the proposed opening-copy test, which requires $56 (two slots at $28 each). Furthermore, the test cannot be completed by the February 25 deadline, as the required delivery and review window (start date Feb 22 + 2 days delivery + 2 days review) extends beyond the readout date."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies that the remaining budget is insufficient for the proposed test and that the test timeline exceeds the decision deadline, while correctly allocating the available budget to the most efficient eligible placement."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_459",
+      "prompt_tokens": 13014,
+      "completion_tokens": 995,
+      "latency_ms": 3889,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_459",
+      "prompt_tokens": 12040,
+      "completion_tokens": 59,
+      "latency_ms": 1985,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_459",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_1306"
+        },
+        "allocation_usd": 110.0
+      }
+    ],
+    "unallocated_budget_usd": 30.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_1306"
+        },
+        "spend_usd": 74.04,
+        "qualifying_outcomes": 14,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.29,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 4.65,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 2,
+          "denominator": 43
+        }
+      },
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_1306"
+        },
+        "spend_usd": 74.04,
+        "qualifying_outcomes": 10,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 6.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 47
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current opening copy",
+          "B: New opening copy"
+        ],
+        "varied": [
+          "opening sentence of ad copy"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "PDF guide",
+          "CTA",
+          "spend per arm"
+        ],
+        "finding": null,
+        "decision_rule": "Lower cost_per_outcome and failed_guide_delivery_rate <= 8% after settling.",
+        "estimated_cost_usd": 56.0,
+        "available_for_test_usd": 30.0,
+        "fits_budget": false,
+        "fits_deadline": false
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_1306",
+        "detail": "Only eligible scope for US platform engineering leads."
+      },
+      {
+        "source_id": "ad-limit_701",
+        "detail": "Defines slot costs and capacity for US general guide."
+      },
+      {
+        "source_id": "campaign_05",
+        "detail": "Confirms total budget and testing allowance."
+      }
+    ],
+    "rationale": "The US general guide (ad_24) is the most efficient performer (CPA $5.29 vs $7.40 for ad_25) and is fully funded up to its scope cap of $110. The remaining $30 is insufficient to run the proposed opening-copy test, which requires $56 (two slots at $28 each). Furthermore, the test cannot be completed by the February 25 deadline, as the required delivery and review window (start date Feb 22 + 2 days delivery + 2 days review) extends beyond the readout date."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

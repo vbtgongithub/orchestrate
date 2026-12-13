@@ -1,0 +1,625 @@
+{
+  "case_id": "case_575",
+  "request": {
+    "case_id": "case_575",
+    "campaign_id": "campaign_07",
+    "question": "The latest performance deck credits one creative for retained eligible case orders. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Count eligible Stack Leatherette orders that were paid for, fulfilled, and kept after the return window.",
+    "as_of": "2026-05-14",
+    "decision_deadline": "2026-05-16",
+    "budget_usd": "150",
+    "objective": "cost_per_outcome",
+    "success_event": "retained_eligible_stack_case_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "eligible_case_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_07"
+      },
+      "source_ids": [
+        "campaign_07"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_575",
+        "campaign_id": "campaign_07",
+        "as_of": "2026-05-14"
+      },
+      "source_ids": [
+        "ad-limit_450",
+        "ad-limit_451",
+        "ad_153",
+        "ad_32",
+        "ad_33",
+        "ad_34",
+        "ad_35",
+        "ad_36",
+        "campaign_07",
+        "case_575",
+        "delivery_1877",
+        "delivery_1878",
+        "delivery_1879",
+        "outcome-report_3945",
+        "outcome-report_3946",
+        "outcome-report_3947",
+        "outcome-report_3948",
+        "outcome-report_3949",
+        "outcome-report_3950",
+        "outcome-report_3951",
+        "scope_1029",
+        "scope_1030",
+        "secondary-report_1946",
+        "secondary-report_1947",
+        "secondary-report_1948"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_575",
+        "as_of": "2026-05-14"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_36",
+        "case_id": "case_575",
+        "as_of": "2026-05-14"
+      },
+      "source_ids": [
+        "ad_36"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_32",
+        "case_id": "case_575",
+        "as_of": "2026-05-14"
+      },
+      "source_ids": [
+        "ad_32"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_35",
+        "case_id": "case_575",
+        "as_of": "2026-05-14"
+      },
+      "source_ids": [
+        "ad_35"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_34",
+        "case_id": "case_575",
+        "as_of": "2026-05-14"
+      },
+      "source_ids": [
+        "ad_34"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_33",
+        "case_id": "case_575",
+        "as_of": "2026-05-14"
+      },
+      "source_ids": [
+        "ad_33"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_153",
+        "case_id": "case_575",
+        "as_of": "2026-05-14"
+      },
+      "source_ids": [
+        "ad_153"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_450",
+    "ad-limit_451",
+    "ad_153",
+    "ad_32",
+    "ad_33",
+    "ad_34",
+    "ad_35",
+    "ad_36",
+    "campaign_07",
+    "case_575",
+    "delivery_1877",
+    "delivery_1878",
+    "delivery_1879",
+    "outcome-report_3945",
+    "outcome-report_3946",
+    "outcome-report_3947",
+    "outcome-report_3948",
+    "outcome-report_3949",
+    "outcome-report_3950",
+    "outcome-report_3951",
+    "scope_1029",
+    "scope_1030",
+    "secondary-report_1946",
+    "secondary-report_1947",
+    "secondary-report_1948"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_575",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_34",
+            "scope": {
+              "scope_id": "scope_1029"
+            },
+            "allocation_usd": 75.0
+          },
+          {
+            "ad_variant_id": "ad_34",
+            "scope": {
+              "scope_id": "scope_1030"
+            },
+            "allocation_usd": 35.0
+          },
+          {
+            "ad_variant_id": "ad_33",
+            "scope": {
+              "scope_id": "scope_1029"
+            },
+            "allocation_usd": 40.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_34",
+            "scope": {
+              "scope_id": "scope_1029"
+            },
+            "spend_usd": 521.36,
+            "qualifying_outcomes": 160,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.26,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_case_return_rate",
+              "value": 8.51,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 32,
+              "denominator": 376
+            }
+          },
+          {
+            "ad_variant_id": "ad_33",
+            "scope": {
+              "scope_id": "scope_1029"
+            },
+            "spend_usd": 521.36,
+            "qualifying_outcomes": 112,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.66,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_case_return_rate",
+              "value": 7.55,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 80,
+              "denominator": 1060
+            }
+          },
+          {
+            "ad_variant_id": "ad_34",
+            "scope": {
+              "scope_id": "scope_1030"
+            },
+            "spend_usd": 553.92,
+            "qualifying_outcomes": 88,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.29,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_case_return_rate",
+              "value": 7.76,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 108,
+              "denominator": 1392
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_575",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "scope_1029",
+            "detail": "Mumbai scope eligibility and cap."
+          },
+          {
+            "source_id": "scope_1030",
+            "detail": "Delhi NCR scope eligibility and cap."
+          },
+          {
+            "source_id": "ad-limit_450",
+            "detail": "Ad 34 limit in Mumbai."
+          },
+          {
+            "source_id": "ad-limit_451",
+            "detail": "Ad 33 limit in Mumbai."
+          }
+        ],
+        "rationale": "Ad 34 is the top performer with a CPA of 3.26 USD in Mumbai, significantly outperforming Ad 33 (4.66 USD). Both variants meet the secondary return rate limit of 10%. We prioritize funding Ad 34 in both Mumbai (75 USD cap) and Delhi NCR (35 USD cap). The remaining 40 USD of the 150 USD budget is allocated to Ad 33 in Mumbai, which is the next most efficient eligible placement."
+      },
+      "verifier_passed": false,
+      "verifier_issues": [
+        "ERROR scope_1029 total $115 exceeds scope cap $75"
+      ],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The total allocation for scope_1029 (Mumbai) is 115 USD (75 USD for ad_34 + 40 USD for ad_33), which exceeds the scope's max_spend_usd of 75 USD.",
+            "suggested_fix": "Reduce the total allocation for scope_1029 to 75 USD. Since ad_34 is the top performer, prioritize its full 75 USD allocation and remove the allocation for ad_33 in this scope."
+          },
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "unallocated_budget_usd",
+            "description": "The total budget is 150 USD. With 75 USD allocated to scope_1029 and 35 USD to scope_1030, the total allocated is 110 USD, leaving 40 USD unallocated, not 0 USD.",
+            "suggested_fix": "Correct the unallocated_budget_usd to 40.0 and ensure the sum of allocations equals 110.0."
+          }
+        ],
+        "summary": "The plan violates scope spending caps and contains incorrect budget arithmetic."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_575",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_34",
+            "scope": {
+              "scope_id": "scope_1029"
+            },
+            "allocation_usd": 75.0
+          },
+          {
+            "ad_variant_id": "ad_34",
+            "scope": {
+              "scope_id": "scope_1030"
+            },
+            "allocation_usd": 35.0
+          }
+        ],
+        "unallocated_budget_usd": 40.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_34",
+            "scope": {
+              "scope_id": "scope_1029"
+            },
+            "spend_usd": 521.36,
+            "qualifying_outcomes": 160,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.26,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_case_return_rate",
+              "value": 8.51,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 32,
+              "denominator": 376
+            }
+          },
+          {
+            "ad_variant_id": "ad_34",
+            "scope": {
+              "scope_id": "scope_1030"
+            },
+            "spend_usd": 553.92,
+            "qualifying_outcomes": 88,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.29,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_case_return_rate",
+              "value": 7.76,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 108,
+              "denominator": 1392
+            }
+          },
+          {
+            "ad_variant_id": "ad_33",
+            "scope": {
+              "scope_id": "scope_1029"
+            },
+            "spend_usd": 521.36,
+            "qualifying_outcomes": 112,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.66,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_case_return_rate",
+              "value": 7.55,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 80,
+              "denominator": 1060
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_575",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "scope_1029",
+            "detail": "Mumbai scope eligibility and cap."
+          },
+          {
+            "source_id": "scope_1030",
+            "detail": "Delhi NCR scope eligibility and cap."
+          },
+          {
+            "source_id": "ad-limit_450",
+            "detail": "Ad 34 limit in Mumbai."
+          }
+        ],
+        "rationale": "Ad 34 is the most efficient performer in Mumbai (CPA 3.26 USD) and Delhi NCR (CPA 6.29 USD), both meeting the secondary return rate limit of 10%. We have allocated the full available capacity for Ad 34 in both markets (75 USD for Mumbai, 35 USD for Delhi NCR). Ad 33 in Mumbai is also eligible and meets the secondary limit, but its CPA (4.66 USD) is higher than Ad 34's. Since the Mumbai scope cap is fully utilized by the more efficient Ad 34, no further budget can be allocated to Ad 33 in that scope. The remaining 40 USD of the 150 USD budget remains unallocated as there are no other eligible, passing placements with remaining headroom."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the most efficient creative (ad_34) and allocates the full available capacity in both eligible markets while adhering to all budget and secondary metric constraints."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_575",
+      "prompt_tokens": 20311,
+      "completion_tokens": 1192,
+      "latency_ms": 3908,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_575",
+      "prompt_tokens": 19467,
+      "completion_tokens": 335,
+      "latency_ms": 2240,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_575",
+      "prompt_tokens": 21391,
+      "completion_tokens": 1163,
+      "latency_ms": 7325,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_575",
+      "prompt_tokens": 19459,
+      "completion_tokens": 56,
+      "latency_ms": 2077,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_575",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_1029"
+        },
+        "allocation_usd": 75.0
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_1030"
+        },
+        "allocation_usd": 35.0
+      }
+    ],
+    "unallocated_budget_usd": 40.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_1029"
+        },
+        "spend_usd": 521.36,
+        "qualifying_outcomes": 160,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.26,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 8.51,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 376
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_1030"
+        },
+        "spend_usd": 553.92,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.29,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 108,
+          "denominator": 1392
+        }
+      },
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_1029"
+        },
+        "spend_usd": 521.36,
+        "qualifying_outcomes": 112,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.66,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 80,
+          "denominator": 1060
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_575",
+        "detail": "Objective, budget, and secondary limit."
+      },
+      {
+        "source_id": "scope_1029",
+        "detail": "Mumbai scope eligibility and cap."
+      },
+      {
+        "source_id": "scope_1030",
+        "detail": "Delhi NCR scope eligibility and cap."
+      },
+      {
+        "source_id": "ad-limit_450",
+        "detail": "Ad 34 limit in Mumbai."
+      }
+    ],
+    "rationale": "Ad 34 is the most efficient performer in Mumbai (CPA 3.26 USD) and Delhi NCR (CPA 6.29 USD), both meeting the secondary return rate limit of 10%. We have allocated the full available capacity for Ad 34 in both markets (75 USD for Mumbai, 35 USD for Delhi NCR). Ad 33 in Mumbai is also eligible and meets the secondary limit, but its CPA (4.66 USD) is higher than Ad 34's. Since the Mumbai scope cap is fully utilized by the more efficient Ad 34, no further budget can be allocated to Ad 33 in that scope. The remaining 40 USD of the 150 USD budget remains unallocated as there are no other eligible, passing placements with remaining headroom."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

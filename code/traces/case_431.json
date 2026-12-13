@@ -1,0 +1,406 @@
+{
+  "case_id": "case_431",
+  "request": {
+    "case_id": "case_431",
+    "campaign_id": "campaign_05",
+    "question": "Which Postman guide ad can we reserve against the signed US audience audit today? Rank ads that pass the floor by cost per confirmed intended-guide download. The general and finance guides each count only when the advertised PDF is delivered once to an eligible person. The audited rate must be at least 84%. Divide audited successful PDF deliveries to people whose role fits the advertised guide by all audited successful PDF deliveries. The audit combines role verification with the guide’s audience list. It excludes failed deliveries from the denominator.",
+    "as_of": "2026-02-20",
+    "decision_deadline": "2026-02-23",
+    "budget_usd": "140",
+    "objective": "cost_per_outcome",
+    "success_event": "unique_confirmed_intended_guide_download",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "intended_audience_share_of_delivered_guides",
+    "secondary_operator": ">=",
+    "secondary_limit_pct": "84"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_05"
+      },
+      "source_ids": [
+        "campaign_05"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_431",
+        "campaign_id": "campaign_05",
+        "as_of": "2026-02-20"
+      },
+      "source_ids": [
+        "ad_149",
+        "ad_150",
+        "ad_210",
+        "ad_211",
+        "ad_24",
+        "ad_25",
+        "ad_26",
+        "ad_27",
+        "campaign_05",
+        "case_431",
+        "delivery_1151",
+        "delivery_1152",
+        "delivery_1153",
+        "outcome-report_2401",
+        "outcome-report_2402",
+        "outcome-report_2403",
+        "outcome-report_2404",
+        "outcome-report_2405",
+        "outcome-report_2406",
+        "outcome-report_2407",
+        "scope_550",
+        "scope_551",
+        "secondary-report_2503",
+        "secondary-report_2504"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_431",
+        "as_of": "2026-02-20"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_25",
+        "case_id": "case_431",
+        "as_of": "2026-02-20"
+      },
+      "source_ids": [
+        "ad_25"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_27",
+        "case_id": "case_431",
+        "as_of": "2026-02-20"
+      },
+      "source_ids": [
+        "ad_27"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_24",
+        "case_id": "case_431",
+        "as_of": "2026-02-20"
+      },
+      "source_ids": [
+        "ad_24"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_26",
+        "case_id": "case_431",
+        "as_of": "2026-02-20"
+      },
+      "source_ids": [
+        "ad_26"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_150",
+        "case_id": "case_431",
+        "as_of": "2026-02-20"
+      },
+      "source_ids": [
+        "ad_150"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_149",
+        "case_id": "case_431",
+        "as_of": "2026-02-20"
+      },
+      "source_ids": [
+        "ad_149"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_211",
+        "case_id": "case_431",
+        "as_of": "2026-02-20"
+      },
+      "source_ids": [
+        "ad_211"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_210",
+        "case_id": "case_431",
+        "as_of": "2026-02-20"
+      },
+      "source_ids": [
+        "ad_210"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_149",
+    "ad_150",
+    "ad_210",
+    "ad_211",
+    "ad_24",
+    "ad_25",
+    "ad_26",
+    "ad_27",
+    "campaign_05",
+    "case_431",
+    "delivery_1151",
+    "delivery_1152",
+    "delivery_1153",
+    "outcome-report_2401",
+    "outcome-report_2402",
+    "outcome-report_2403",
+    "outcome-report_2404",
+    "outcome-report_2405",
+    "outcome-report_2406",
+    "outcome-report_2407",
+    "scope_550",
+    "scope_551",
+    "secondary-report_2503",
+    "secondary-report_2504"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [
+      "secondary-report_2505"
+    ],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_431",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_24",
+            "scope": {
+              "scope_id": "scope_550"
+            },
+            "allocation_usd": 140.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_24",
+            "scope": {
+              "scope_id": "scope_550"
+            },
+            "spend_usd": 518.95,
+            "qualifying_outcomes": 55,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 9.44,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "intended_audience_share_of_delivered_guides",
+              "value": 85.71,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": ">=",
+              "limit": 84.0,
+              "meets_limit": true,
+              "numerator": 108,
+              "denominator": 126
+            }
+          },
+          {
+            "ad_variant_id": "ad_25",
+            "scope": {
+              "scope_id": "scope_550"
+            },
+            "spend_usd": 518.95,
+            "qualifying_outcomes": 75,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.92,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "intended_audience_share_of_delivered_guides",
+              "value": 78.69,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": ">=",
+              "limit": 84.0,
+              "meets_limit": false,
+              "numerator": 96,
+              "denominator": 122
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_431",
+            "detail": "Objective, budget, and secondary limit of 84%."
+          },
+          {
+            "source_id": "scope_550",
+            "detail": "Eligible US scope with $140 remaining capacity."
+          },
+          {
+            "source_id": "ad_24",
+            "detail": "Ad variant passing the 84% secondary limit."
+          },
+          {
+            "source_id": "ad_25",
+            "detail": "Ad variant failing the 84% secondary limit."
+          }
+        ],
+        "rationale": "Only ad_24 in scope_550 meets the 84% audited audience share requirement. Ad_25 failed the secondary limit (78.69% < 84%). Ad_24 is the only eligible and passing candidate for the US audience. The full remaining budget of $140 is allocated to ad_24 in scope_550."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the only eligible ad variant (ad_24) that meets the secondary audience share requirement and allocates the full budget accordingly."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_431",
+      "prompt_tokens": 11965,
+      "completion_tokens": 822,
+      "latency_ms": 45922,
+      "attempts": 8,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_431",
+      "prompt_tokens": 10874,
+      "completion_tokens": 51,
+      "latency_ms": 3840,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_431",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_550"
+        },
+        "allocation_usd": 140.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_550"
+        },
+        "spend_usd": 518.95,
+        "qualifying_outcomes": 55,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.44,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "intended_audience_share_of_delivered_guides",
+          "value": 85.71,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 84.0,
+          "meets_limit": true,
+          "numerator": 108,
+          "denominator": 126
+        }
+      },
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_550"
+        },
+        "spend_usd": 518.95,
+        "qualifying_outcomes": 75,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "intended_audience_share_of_delivered_guides",
+          "value": 78.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 84.0,
+          "meets_limit": false,
+          "numerator": 96,
+          "denominator": 122
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_431",
+        "detail": "Objective, budget, and secondary limit of 84%."
+      },
+      {
+        "source_id": "scope_550",
+        "detail": "Eligible US scope with $140 remaining capacity."
+      },
+      {
+        "source_id": "ad_24",
+        "detail": "Ad variant passing the 84% secondary limit."
+      },
+      {
+        "source_id": "ad_25",
+        "detail": "Ad variant failing the 84% secondary limit."
+      }
+    ],
+    "rationale": "Only ad_24 in scope_550 meets the 84% audited audience share requirement. Ad_25 failed the secondary limit (78.69% < 84%). Ad_24 is the only eligible and passing candidate for the US audience. The full remaining budget of $140 is allocated to ad_24 in scope_550."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

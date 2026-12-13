@@ -1,0 +1,464 @@
+{
+  "case_id": "case_457",
+  "request": {
+    "case_id": "case_457",
+    "campaign_id": "campaign_16",
+    "question": "Use the Nashik receipt pilot to reserve the next slot. The account team wants to reuse the opening. Reconcile the assignment audit, paid receipts and rejected codes, state what can be credited to the new opening line, and give a clean comparison if needed. Count one paid receipt-verified purchase per eligible campaign code. Check the signed storefront artwork clearance for the next booking and say what must be displayed if you fund either supplied caption.",
+    "as_of": "2026-05-22",
+    "decision_deadline": "2026-05-24",
+    "budget_usd": "150",
+    "objective": "cost_per_outcome",
+    "success_event": "verified_eligible_in_store_purchase",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "invalid_campaign_code_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_16"
+      },
+      "source_ids": [
+        "campaign_16"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_457",
+        "campaign_id": "campaign_16",
+        "as_of": "2026-05-22"
+      },
+      "source_ids": [
+        "ab-test_457",
+        "ad-limit_705",
+        "ad-limit_706",
+        "ad_167",
+        "ad_188",
+        "ad_71",
+        "ad_72",
+        "ad_73",
+        "ad_74",
+        "campaign_16",
+        "case_457",
+        "delivery_617",
+        "delivery_618",
+        "delivery_619",
+        "delivery_620",
+        "outcome-report_1289",
+        "outcome-report_1290",
+        "outcome-report_1291",
+        "outcome-report_1292",
+        "outcome-report_1293",
+        "outcome-report_1294",
+        "outcome-report_1295",
+        "outcome-report_1296",
+        "scope_189",
+        "scope_190",
+        "secondary-report_710",
+        "secondary-report_711",
+        "secondary-report_712",
+        "secondary-report_713"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_457",
+        "as_of": "2026-05-22"
+      },
+      "source_ids": [
+        "ab-test_457"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_73",
+        "case_id": "case_457",
+        "as_of": "2026-05-22"
+      },
+      "source_ids": [
+        "ad_73"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_74",
+        "case_id": "case_457",
+        "as_of": "2026-05-22"
+      },
+      "source_ids": [
+        "ad_74"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_72",
+        "case_id": "case_457",
+        "as_of": "2026-05-22"
+      },
+      "source_ids": [
+        "ad_72"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_71",
+        "case_id": "case_457",
+        "as_of": "2026-05-22"
+      },
+      "source_ids": [
+        "ad_71"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_167",
+        "case_id": "case_457",
+        "as_of": "2026-05-22"
+      },
+      "source_ids": [
+        "ad_167"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_188",
+        "case_id": "case_457",
+        "as_of": "2026-05-22"
+      },
+      "source_ids": [
+        "ad_188"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ab-test_457",
+    "ad-limit_705",
+    "ad-limit_706",
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74",
+    "campaign_16",
+    "case_457",
+    "delivery_617",
+    "delivery_618",
+    "delivery_619",
+    "delivery_620",
+    "outcome-report_1289",
+    "outcome-report_1290",
+    "outcome-report_1291",
+    "outcome-report_1292",
+    "outcome-report_1293",
+    "outcome-report_1294",
+    "outcome-report_1295",
+    "outcome-report_1296",
+    "scope_189",
+    "scope_190",
+    "secondary-report_710",
+    "secondary-report_711",
+    "secondary-report_712",
+    "secondary-report_713"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_457",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_167",
+            "scope": {
+              "scope_id": "scope_189"
+            },
+            "allocation_usd": 150.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_167",
+            "scope": {
+              "scope_id": "scope_189"
+            },
+            "spend_usd": 352.23,
+            "qualifying_outcomes": 81,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.35,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "invalid_campaign_code_rate",
+              "value": 8.41,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 27,
+              "denominator": 321
+            }
+          },
+          {
+            "ad_variant_id": "ad_71",
+            "scope": {
+              "scope_id": "scope_189"
+            },
+            "spend_usd": 352.23,
+            "qualifying_outcomes": 48,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.34,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "invalid_campaign_code_rate",
+              "value": 9.17,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 30,
+              "denominator": 327
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_167",
+            "element": "opening line",
+            "proposed_change": "Reuse the opening line from ad_167 as it drove a 68.75% lift in outcomes.",
+            "reference": "Visit the Panchvati parlour in Nashik for this campaign.",
+            "reason": "The addition of the specific parlour location in the opening line significantly reduced CPA from $7.34 to $4.35.",
+            "source_id": "ab-test_457"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_457",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "Opening line: Arm 02 added 'Visit the Panchvati parlour in Nashik for this campaign.' before the original first sentence."
+            ],
+            "held_fixed": [
+              "Offer and CTA",
+              "Media",
+              "Original body copy",
+              "Market (Nashik)",
+              "Channel",
+              "Delivery dates"
+            ],
+            "finding": "Arm 02 (ad_167) outperformed Arm 01 (ad_71) with a CPA of $4.35 vs $7.34 and a lower invalid code rate (8.41% vs 9.17%). Both arms passed the 10% secondary limit.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_457",
+            "detail": "Budget of $150 and secondary limit of 10% for invalid_campaign_code_rate."
+          },
+          {
+            "source_id": "ab-test_457",
+            "detail": "Comparison between original opening (ad_71) and new opening (ad_167) showing performance lift."
+          },
+          {
+            "source_id": "ad-limit_706",
+            "detail": "Artwork clearance requirement: storefront photo must be cropped to top 76% height; caption and CTA must remain unchanged."
+          },
+          {
+            "source_id": "scope_189",
+            "detail": "Nashik scope eligibility and max spend of $150."
+          }
+        ],
+        "rationale": "The Nashik receipt pilot (ab-test_457) demonstrates that adding the opening line 'Visit the Panchvati parlour in Nashik for this campaign.' (ad_167) significantly improved performance over the incumbent (ad_71), reducing CPA from $7.34 to $4.35 and the invalid code rate from 9.17% to 8.41%. Reconciling the audit: ad_167 achieved 81 verified purchases with 27 invalid codes (8.41% rate), while ad_71 achieved 48 verified purchases with 30 invalid codes (9.17% rate). The performance lift is credited to the new opening line. Per the signed storefront artwork clearance (ad-limit_706), the next booking must use the storefront photo cropped to the top 76% of its height, and the supplied Nashik caption and CTA must be displayed unchanged. Since ad_167 is the clear winner and passes the secondary limit, the full $150 budget is allocated to it in scope_189."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the winning ad variant (ad_167) based on the A/B test results, adheres to the budget and secondary metric constraints, and accurately incorporates the artwork clearance requirements."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemma-4-31b-it",
+      "role": "planner",
+      "case_id": "case_457",
+      "prompt_tokens": 27467,
+      "completion_tokens": 2719,
+      "latency_ms": 134528,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_457",
+      "prompt_tokens": 11592,
+      "completion_tokens": 63,
+      "latency_ms": 1674,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_457",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_167",
+        "scope": {
+          "scope_id": "scope_189"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_167",
+        "scope": {
+          "scope_id": "scope_189"
+        },
+        "spend_usd": 352.23,
+        "qualifying_outcomes": 81,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.35,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 27,
+          "denominator": 321
+        }
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_189"
+        },
+        "spend_usd": 352.23,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.34,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 9.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 327
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_167",
+        "element": "opening line",
+        "proposed_change": "Reuse the opening line from ad_167 as it drove a 68.75% lift in outcomes.",
+        "reference": "Visit the Panchvati parlour in Nashik for this campaign.",
+        "reason": "The addition of the specific parlour location in the opening line significantly reduced CPA from $7.34 to $4.35.",
+        "source_id": "ab-test_457"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_457",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Opening line: Arm 02 added 'Visit the Panchvati parlour in Nashik for this campaign.' before the original first sentence."
+        ],
+        "held_fixed": [
+          "Offer and CTA",
+          "Media",
+          "Original body copy",
+          "Market (Nashik)",
+          "Channel",
+          "Delivery dates"
+        ],
+        "finding": "Arm 02 (ad_167) outperformed Arm 01 (ad_71) with a CPA of $4.35 vs $7.34 and a lower invalid code rate (8.41% vs 9.17%). Both arms passed the 10% secondary limit.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_457",
+        "detail": "Budget of $150 and secondary limit of 10% for invalid_campaign_code_rate."
+      },
+      {
+        "source_id": "ab-test_457",
+        "detail": "Comparison between original opening (ad_71) and new opening (ad_167) showing performance lift."
+      },
+      {
+        "source_id": "ad-limit_706",
+        "detail": "Artwork clearance requirement: storefront photo must be cropped to top 76% height; caption and CTA must remain unchanged."
+      },
+      {
+        "source_id": "scope_189",
+        "detail": "Nashik scope eligibility and max spend of $150."
+      }
+    ],
+    "rationale": "The Nashik receipt pilot (ab-test_457) demonstrates that adding the opening line 'Visit the Panchvati parlour in Nashik for this campaign.' (ad_167) significantly improved performance over the incumbent (ad_71), reducing CPA from $7.34 to $4.35 and the invalid code rate from 9.17% to 8.41%. Reconciling the audit: ad_167 achieved 81 verified purchases with 27 invalid codes (8.41% rate), while ad_71 achieved 48 verified purchases with 30 invalid codes (9.17% rate). The performance lift is credited to the new opening line. Per the signed storefront artwork clearance (ad-limit_706), the next booking must use the storefront photo cropped to the top 76% of its height, and the supplied Nashik caption and CTA must be displayed unchanged. Since ad_167 is the clear winner and passes the secondary limit, the full $150 budget is allocated to it in scope_189."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

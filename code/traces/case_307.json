@@ -1,0 +1,428 @@
+{
+  "case_id": "case_307",
+  "request": {
+    "case_id": "case_307",
+    "campaign_id": "campaign_09",
+    "question": "The California Fold8 client is measured on retained switcher households this time. Choose one of the two current fixed media bookings and estimate the number of kept orders it can deliver. Credit the first paid and fulfilled eligible Fold8 switcher order per household after its return window closes. Book at most one complete block at its signed amount. No partial blocks. For each block, divide its quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from that same delivery. Round the projected count down to a whole outcome. Use the settled historical secondary rate to check eligibility.",
+    "as_of": "2026-03-26",
+    "decision_deadline": "2026-03-29",
+    "budget_usd": "160",
+    "objective": "max_confirmed_outcomes",
+    "success_event": "retained_eligible_fold8_switcher_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "eligible_fold8_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_09"
+      },
+      "source_ids": [
+        "campaign_09"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_307",
+        "campaign_id": "campaign_09",
+        "as_of": "2026-03-26"
+      },
+      "source_ids": [
+        "ad-limit_716",
+        "ad-limit_717",
+        "ad-limit_718",
+        "ad_156",
+        "ad_194",
+        "ad_195",
+        "ad_41",
+        "ad_42",
+        "ad_43",
+        "ad_44",
+        "ad_45",
+        "campaign_09",
+        "case_307",
+        "delivery_1045",
+        "delivery_1046",
+        "delivery_1047",
+        "delivery_2064",
+        "delivery_2143",
+        "delivery_728",
+        "delivery_729",
+        "outcome-report_1057",
+        "outcome-report_1058",
+        "outcome-report_1059",
+        "outcome-report_1060",
+        "outcome-report_2160",
+        "outcome-report_2161",
+        "outcome-report_2162",
+        "outcome-report_2163",
+        "outcome-report_2165",
+        "outcome-report_2166",
+        "outcome-report_4337",
+        "outcome-report_4338",
+        "outcome-report_4500",
+        "outcome-report_4501",
+        "scope_480",
+        "scope_481",
+        "secondary-report_1114",
+        "secondary-report_1115",
+        "secondary-report_1116"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_307",
+        "as_of": "2026-03-26"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_41",
+        "case_id": "case_307",
+        "as_of": "2026-03-26"
+      },
+      "source_ids": [
+        "ad_41"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_42",
+        "case_id": "case_307",
+        "as_of": "2026-03-26"
+      },
+      "source_ids": [
+        "ad_42"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_45",
+        "case_id": "case_307",
+        "as_of": "2026-03-26"
+      },
+      "source_ids": [
+        "ad_45"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_44",
+        "case_id": "case_307",
+        "as_of": "2026-03-26"
+      },
+      "source_ids": [
+        "ad_44"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_43",
+        "case_id": "case_307",
+        "as_of": "2026-03-26"
+      },
+      "source_ids": [
+        "ad_43"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_156",
+        "case_id": "case_307",
+        "as_of": "2026-03-26"
+      },
+      "source_ids": [
+        "ad_156"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_195",
+        "case_id": "case_307",
+        "as_of": "2026-03-26"
+      },
+      "source_ids": [
+        "ad_195"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_194",
+        "case_id": "case_307",
+        "as_of": "2026-03-26"
+      },
+      "source_ids": [
+        "ad_194"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_716",
+    "ad-limit_717",
+    "ad-limit_718",
+    "ad_156",
+    "ad_194",
+    "ad_195",
+    "ad_41",
+    "ad_42",
+    "ad_43",
+    "ad_44",
+    "ad_45",
+    "campaign_09",
+    "case_307",
+    "delivery_1045",
+    "delivery_1046",
+    "delivery_1047",
+    "delivery_2064",
+    "delivery_2143",
+    "delivery_728",
+    "delivery_729",
+    "outcome-report_1057",
+    "outcome-report_1058",
+    "outcome-report_1059",
+    "outcome-report_1060",
+    "outcome-report_2160",
+    "outcome-report_2161",
+    "outcome-report_2162",
+    "outcome-report_2163",
+    "outcome-report_2165",
+    "outcome-report_2166",
+    "outcome-report_4337",
+    "outcome-report_4338",
+    "outcome-report_4500",
+    "outcome-report_4501",
+    "scope_480",
+    "scope_481",
+    "secondary-report_1114",
+    "secondary-report_1115",
+    "secondary-report_1116"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [
+      "outcome-report_2164"
+    ],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_307",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_41",
+            "scope": {
+              "scope_id": "scope_480"
+            },
+            "allocation_usd": 75.0
+          }
+        ],
+        "unallocated_budget_usd": 85.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_41",
+            "scope": {
+              "scope_id": "scope_480"
+            },
+            "spend_usd": 1041.5,
+            "qualifying_outcomes": 190,
+            "primary": {
+              "name": "max_confirmed_outcomes",
+              "value": 190.0,
+              "unit": "count",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_fold8_return_rate",
+              "value": 7.63,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 81,
+              "denominator": 1062
+            }
+          },
+          {
+            "ad_variant_id": "ad_42",
+            "scope": {
+              "scope_id": "scope_480"
+            },
+            "spend_usd": 1041.5,
+            "qualifying_outcomes": 130,
+            "primary": {
+              "name": "max_confirmed_outcomes",
+              "value": 130.0,
+              "unit": "count",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_fold8_return_rate",
+              "value": 7.41,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 60,
+              "denominator": 810
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "ad-limit_716",
+            "detail": "Indivisible booking for ad_41 at $75."
+          },
+          {
+            "source_id": "ad-limit_718",
+            "detail": "Indivisible booking for ad_42 at $151."
+          },
+          {
+            "source_id": "scope_480",
+            "detail": "Scope eligible for California with $160 cap."
+          }
+        ],
+        "rationale": "The objective is to maximize confirmed outcomes while respecting the $160 budget and secondary return rate limit of 10%. Both ad_41 and ad_42 are eligible and meet the secondary limit. Ad_41 is the more efficient choice, delivering 190 outcomes per $1041.5 spend (approx 0.182 outcomes/$) compared to ad_42 (approx 0.125 outcomes/$). Ad_41 has an indivisible block booking of $75, which fits within the $160 budget. Ad_42's block is $151, which also fits, but ad_41 is prioritized for higher efficiency. Projected outcomes for ad_41: ($75 / $1041.5) * 190 = 13.67, rounded down to 13 outcomes. Ad_42 is not booked as we are limited to one complete block and ad_41 is the superior performer."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the most efficient eligible placement, adheres to the indivisible block constraint, and performs the requested outcome projection calculation accurately."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_307",
+      "prompt_tokens": 14937,
+      "completion_tokens": 922,
+      "latency_ms": 5312,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_307",
+      "prompt_tokens": 13964,
+      "completion_tokens": 49,
+      "latency_ms": 4152,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_307",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_480"
+        },
+        "allocation_usd": 75.0
+      }
+    ],
+    "unallocated_budget_usd": 85.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_480"
+        },
+        "spend_usd": 1041.5,
+        "qualifying_outcomes": 190,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 190.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.63,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 81,
+          "denominator": 1062
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_480"
+        },
+        "spend_usd": 1041.5,
+        "qualifying_outcomes": 130,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 130.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 810
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_716",
+        "detail": "Indivisible booking for ad_41 at $75."
+      },
+      {
+        "source_id": "ad-limit_718",
+        "detail": "Indivisible booking for ad_42 at $151."
+      },
+      {
+        "source_id": "scope_480",
+        "detail": "Scope eligible for California with $160 cap."
+      }
+    ],
+    "rationale": "The objective is to maximize confirmed outcomes while respecting the $160 budget and secondary return rate limit of 10%. Both ad_41 and ad_42 are eligible and meet the secondary limit. Ad_41 is the more efficient choice, delivering 190 outcomes per $1041.5 spend (approx 0.182 outcomes/$) compared to ad_42 (approx 0.125 outcomes/$). Ad_41 has an indivisible block booking of $75, which fits within the $160 budget. Ad_42's block is $151, which also fits, but ad_41 is prioritized for higher efficiency. Projected outcomes for ad_41: ($75 / $1041.5) * 190 = 13.67, rounded down to 13 outcomes. Ad_42 is not booked as we are limited to one complete block and ad_41 is the superior performer."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

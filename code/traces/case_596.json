@@ -1,0 +1,639 @@
+{
+  "case_id": "case_596",
+  "request": {
+    "case_id": "case_596",
+    "campaign_id": "campaign_09",
+    "question": "Samsung has a strong Fold8 challenger result. Decide which version earns the next California booking and which part of the gain can be carried forward. Use the experiment delivery and household eligibility audit to specify any rerun. Count the first paid and fulfilled switcher order still kept after the return window, once per eligible household.",
+    "as_of": "2026-03-27",
+    "decision_deadline": "2026-03-30",
+    "budget_usd": "160",
+    "objective": "cost_per_outcome",
+    "success_event": "retained_eligible_fold8_switcher_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "eligible_fold8_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_09"
+      },
+      "source_ids": [
+        "campaign_09"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_596",
+        "campaign_id": "campaign_09",
+        "as_of": "2026-03-27"
+      },
+      "source_ids": [
+        "ab-test_596",
+        "ad_156",
+        "ad_194",
+        "ad_195",
+        "ad_41",
+        "ad_42",
+        "ad_43",
+        "ad_44",
+        "ad_45",
+        "campaign_09",
+        "case_596",
+        "delivery_2064",
+        "delivery_2143",
+        "delivery_577",
+        "delivery_578",
+        "delivery_579",
+        "delivery_580",
+        "delivery_728",
+        "delivery_729",
+        "outcome-report_1057",
+        "outcome-report_1058",
+        "outcome-report_1059",
+        "outcome-report_1060",
+        "outcome-report_1209",
+        "outcome-report_1210",
+        "outcome-report_1211",
+        "outcome-report_1212",
+        "outcome-report_1213",
+        "outcome-report_1214",
+        "outcome-report_1215",
+        "outcome-report_1216",
+        "outcome-report_4337",
+        "outcome-report_4338",
+        "outcome-report_4500",
+        "outcome-report_4501",
+        "scope_162",
+        "scope_163",
+        "scope_164",
+        "secondary-report_668",
+        "secondary-report_669",
+        "secondary-report_670",
+        "secondary-report_671"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_596",
+        "as_of": "2026-03-27"
+      },
+      "source_ids": [
+        "ab-test_596"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_41",
+        "case_id": "case_596",
+        "as_of": "2026-03-27"
+      },
+      "source_ids": [
+        "ad_41"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_42",
+        "case_id": "case_596",
+        "as_of": "2026-03-27"
+      },
+      "source_ids": [
+        "ad_42"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_45",
+        "case_id": "case_596",
+        "as_of": "2026-03-27"
+      },
+      "source_ids": [
+        "ad_45"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_44",
+        "case_id": "case_596",
+        "as_of": "2026-03-27"
+      },
+      "source_ids": [
+        "ad_44"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_43",
+        "case_id": "case_596",
+        "as_of": "2026-03-27"
+      },
+      "source_ids": [
+        "ad_43"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_156",
+        "case_id": "case_596",
+        "as_of": "2026-03-27"
+      },
+      "source_ids": [
+        "ad_156"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_195",
+        "case_id": "case_596",
+        "as_of": "2026-03-27"
+      },
+      "source_ids": [
+        "ad_195"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_194",
+        "case_id": "case_596",
+        "as_of": "2026-03-27"
+      },
+      "source_ids": [
+        "ad_194"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ab-test_596",
+    "ad_156",
+    "ad_194",
+    "ad_195",
+    "ad_41",
+    "ad_42",
+    "ad_43",
+    "ad_44",
+    "ad_45",
+    "campaign_09",
+    "case_596",
+    "delivery_2064",
+    "delivery_2143",
+    "delivery_577",
+    "delivery_578",
+    "delivery_579",
+    "delivery_580",
+    "delivery_728",
+    "delivery_729",
+    "outcome-report_1057",
+    "outcome-report_1058",
+    "outcome-report_1059",
+    "outcome-report_1060",
+    "outcome-report_1209",
+    "outcome-report_1210",
+    "outcome-report_1211",
+    "outcome-report_1212",
+    "outcome-report_1213",
+    "outcome-report_1214",
+    "outcome-report_1215",
+    "outcome-report_1216",
+    "outcome-report_4337",
+    "outcome-report_4338",
+    "outcome-report_4500",
+    "outcome-report_4501",
+    "scope_162",
+    "scope_163",
+    "scope_164",
+    "secondary-report_668",
+    "secondary-report_669",
+    "secondary-report_670",
+    "secondary-report_671"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_596",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_156",
+            "scope": {
+              "scope_id": "scope_162"
+            },
+            "allocation_usd": 160.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_156",
+            "scope": {
+              "scope_id": "scope_162"
+            },
+            "spend_usd": 349.44,
+            "qualifying_outcomes": 40,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.74,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_fold8_return_rate",
+              "value": 8.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 48,
+              "denominator": 600
+            }
+          },
+          {
+            "ad_variant_id": "ad_41",
+            "scope": {
+              "scope_id": "scope_162"
+            },
+            "spend_usd": 582.48,
+            "qualifying_outcomes": 80,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.28,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_fold8_return_rate",
+              "value": 8.7,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 48,
+              "denominator": 552
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_156",
+            "element": "caption",
+            "proposed_change": "Retain the caption added in ad_156 as it successfully drove higher engagement and outcome volume in the A/B test.",
+            "reference": "See what happens to your group chats when you switch to the Fold8.",
+            "reason": "The A/B test (ab-test_596) showed that adding the caption significantly increased outcome volume (168 vs 80) while maintaining a return rate (8.55%) well within the 10% limit.",
+            "source_id": "ab-test_596"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_596",
+            "arms": [
+              "arm_01 (ad_41)",
+              "arm_02 (ad_156)"
+            ],
+            "varied": [
+              "caption addition"
+            ],
+            "held_fixed": [
+              "offer",
+              "CTA",
+              "media",
+              "body copy",
+              "market",
+              "channel"
+            ],
+            "finding": "Arm 02 (ad_156) outperformed Arm 01 (ad_41) in outcome volume (168 vs 80) while both remained under the 10% return rate limit. Ad 156 is the clear winner for the California booking.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "ab-test_596",
+            "detail": "A/B test results confirming ad_156's superior outcome volume and passing secondary metrics."
+          },
+          {
+            "source_id": "scope_162",
+            "detail": "California scope eligibility and $160 max spend limit."
+          }
+        ],
+        "rationale": "Ad 156 is selected for the California booking (scope_162) because it demonstrated superior performance in the A/B test (ab-test_596) with a significantly higher outcome volume compared to the incumbent ad_41, while maintaining a return rate of 8.0% (well below the 10% limit). The full $160 budget is allocated to this variant to maximize outcomes within the scope cap. No budget remains for further testing."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [
+        "WARN ab-test_596 lists arms ['arm_01 (ad_41)', 'arm_02 (ad_156)'] not recorded in the test"
+      ],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "comparison_logic",
+            "severity": "blocker",
+            "field": "comparisons_json",
+            "description": "The comparison arms in the plan do not match the deterministic tool output. The tool defines arms as 'arm_01' and 'arm_02', not 'arm_01 (ad_41)'.",
+            "suggested_fix": "Update the arms field in comparisons_json to match the exact arm_id values from the ab_tests tool output: ['arm_01', 'arm_02']."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The rationale incorrectly claims ad_156 had a higher outcome volume (168) than ad_41 (80) in the context of the California booking, but the performance data shows ad_41 has a lower cost_per_outcome ($7.28) than ad_156 ($8.74). The A/B test pooled results for arm_02 (ad_156) include delivery_579 which occurred in scope_164 (not eligible for booking).",
+            "suggested_fix": "Re-evaluate the winner based on cost_per_outcome within the eligible scope (scope_162). Ad_41 is the more efficient variant in the eligible scope ($7.28 vs $8.74)."
+          }
+        ],
+        "summary": "The plan incorrectly identifies the winner by including ineligible scope data in the A/B test analysis and uses incorrect arm identifiers."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_596",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_41",
+            "scope": {
+              "scope_id": "scope_162"
+            },
+            "allocation_usd": 160.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_41",
+            "scope": {
+              "scope_id": "scope_162"
+            },
+            "spend_usd": 582.48,
+            "qualifying_outcomes": 80,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.28,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_fold8_return_rate",
+              "value": 8.7,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 48,
+              "denominator": 552
+            }
+          },
+          {
+            "ad_variant_id": "ad_156",
+            "scope": {
+              "scope_id": "scope_162"
+            },
+            "spend_usd": 349.44,
+            "qualifying_outcomes": 40,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.74,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_fold8_return_rate",
+              "value": 8.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 48,
+              "denominator": 600
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_596",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "caption addition"
+            ],
+            "held_fixed": [
+              "offer",
+              "CTA",
+              "media",
+              "body copy",
+              "market",
+              "channel"
+            ],
+            "finding": "Arm 01 (ad_41) is more efficient in the eligible scope (scope_162) with a cost_per_outcome of $7.28 compared to $8.74 for ad_156. While Arm 02 (ad_156) showed higher volume in the pooled test, that result included ineligible scope_164. Both variants meet the return rate limit.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "ab-test_596",
+            "detail": "A/B test comparing ad_41 and ad_156 performance."
+          },
+          {
+            "source_id": "scope_162",
+            "detail": "California scope eligibility and $160 max spend limit."
+          }
+        ],
+        "rationale": "Ad_41 is selected for the California booking (scope_162) because it is the most cost-efficient variant ($7.28 CPA) within the eligible scope. Although ad_156 appeared to have higher volume in the A/B test, that data was pooled with ineligible scope_164. Within the eligible scope_162, ad_41 outperforms ad_156 on cost-per-outcome while maintaining a return rate of 8.7%, which is within the 10% limit. The full $160 budget is allocated to ad_41."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the most cost-efficient variant (ad_41) for the eligible California scope, respects the budget, and correctly filters out ineligible scope data from the A/B test analysis."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_596",
+      "prompt_tokens": 16107,
+      "completion_tokens": 1128,
+      "latency_ms": 4608,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_596",
+      "prompt_tokens": 15328,
+      "completion_tokens": 391,
+      "latency_ms": 2654,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_596",
+      "prompt_tokens": 17294,
+      "completion_tokens": 1002,
+      "latency_ms": 6825,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_596",
+      "prompt_tokens": 15194,
+      "completion_tokens": 63,
+      "latency_ms": 1747,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_596",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_162"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_162"
+        },
+        "spend_usd": 582.48,
+        "qualifying_outcomes": 80,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 8.7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 552
+        }
+      },
+      {
+        "ad_variant_id": "ad_156",
+        "scope": {
+          "scope_id": "scope_162"
+        },
+        "spend_usd": 349.44,
+        "qualifying_outcomes": 40,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.74,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 600
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_596",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "caption addition"
+        ],
+        "held_fixed": [
+          "offer",
+          "CTA",
+          "media",
+          "body copy",
+          "market",
+          "channel"
+        ],
+        "finding": "Arm 01 (ad_41) is more efficient in the eligible scope (scope_162) with a cost_per_outcome of $7.28 compared to $8.74 for ad_156. While Arm 02 (ad_156) showed higher volume in the pooled test, that result included ineligible scope_164. Both variants meet the return rate limit.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_596",
+        "detail": "A/B test comparing ad_41 and ad_156 performance."
+      },
+      {
+        "source_id": "scope_162",
+        "detail": "California scope eligibility and $160 max spend limit."
+      }
+    ],
+    "rationale": "Ad_41 is selected for the California booking (scope_162) because it is the most cost-efficient variant ($7.28 CPA) within the eligible scope. Although ad_156 appeared to have higher volume in the A/B test, that data was pooled with ineligible scope_164. Within the eligible scope_162, ad_41 outperforms ad_156 on cost-per-outcome while maintaining a return rate of 8.7%, which is within the 10% limit. The full $160 budget is allocated to ad_41."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

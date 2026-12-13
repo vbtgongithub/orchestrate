@@ -1,0 +1,441 @@
+{
+  "case_id": "case_390",
+  "request": {
+    "case_id": "case_390",
+    "campaign_id": "campaign_25",
+    "question": "Can we commit the last $150 today? The client needs retained Soundgear Clips orders and wants a plan before the booking deadline. Require at least 9 confirmed outcomes before funding an unproven option. Count paid, fulfilled Soundgear Clips orders that customers keep through the return window.",
+    "as_of": "2026-07-14",
+    "decision_deadline": "2026-07-17",
+    "budget_usd": "150",
+    "objective": "cost_per_outcome",
+    "success_event": "retained_eligible_soundgear_clips_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "eligible_soundgear_clips_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_25"
+      },
+      "source_ids": [
+        "campaign_25"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_390",
+        "campaign_id": "campaign_25",
+        "as_of": "2026-07-14"
+      },
+      "source_ids": [
+        "ad-limit_107",
+        "ad_117",
+        "ad_118",
+        "ad_119",
+        "ad_120",
+        "ad_121",
+        "ad_122",
+        "ad_181",
+        "ad_200",
+        "ad_201",
+        "campaign_25",
+        "case_390",
+        "delivery_1119",
+        "delivery_1120",
+        "delivery_2014",
+        "delivery_2203",
+        "delivery_746",
+        "delivery_747",
+        "delivery_748",
+        "delivery_749",
+        "outcome-report_1093",
+        "outcome-report_1094",
+        "outcome-report_1095",
+        "outcome-report_1096",
+        "outcome-report_1097",
+        "outcome-report_1098",
+        "outcome-report_1099",
+        "outcome-report_1100",
+        "outcome-report_2330",
+        "outcome-report_2331",
+        "outcome-report_2332",
+        "outcome-report_2333",
+        "outcome-report_4231",
+        "outcome-report_4232",
+        "outcome-report_4628",
+        "outcome-report_4629",
+        "scope_529",
+        "secondary-report_1188",
+        "secondary-report_1189"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_390",
+        "as_of": "2026-07-14"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_121",
+        "case_id": "case_390",
+        "as_of": "2026-07-14"
+      },
+      "source_ids": [
+        "ad_121"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_118",
+        "case_id": "case_390",
+        "as_of": "2026-07-14"
+      },
+      "source_ids": [
+        "ad_118"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_120",
+        "case_id": "case_390",
+        "as_of": "2026-07-14"
+      },
+      "source_ids": [
+        "ad_120"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_122",
+        "case_id": "case_390",
+        "as_of": "2026-07-14"
+      },
+      "source_ids": [
+        "ad_122"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_117",
+        "case_id": "case_390",
+        "as_of": "2026-07-14"
+      },
+      "source_ids": [
+        "ad_117"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_119",
+        "case_id": "case_390",
+        "as_of": "2026-07-14"
+      },
+      "source_ids": [
+        "ad_119"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_181",
+        "case_id": "case_390",
+        "as_of": "2026-07-14"
+      },
+      "source_ids": [
+        "ad_181"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_200",
+        "case_id": "case_390",
+        "as_of": "2026-07-14"
+      },
+      "source_ids": [
+        "ad_200"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_201",
+        "case_id": "case_390",
+        "as_of": "2026-07-14"
+      },
+      "source_ids": [
+        "ad_201"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_107",
+    "ad_117",
+    "ad_118",
+    "ad_119",
+    "ad_120",
+    "ad_121",
+    "ad_122",
+    "ad_181",
+    "ad_200",
+    "ad_201",
+    "campaign_25",
+    "case_390",
+    "delivery_1119",
+    "delivery_1120",
+    "delivery_2014",
+    "delivery_2203",
+    "delivery_746",
+    "delivery_747",
+    "delivery_748",
+    "delivery_749",
+    "outcome-report_1093",
+    "outcome-report_1094",
+    "outcome-report_1095",
+    "outcome-report_1096",
+    "outcome-report_1097",
+    "outcome-report_1098",
+    "outcome-report_1099",
+    "outcome-report_1100",
+    "outcome-report_2330",
+    "outcome-report_2331",
+    "outcome-report_2332",
+    "outcome-report_2333",
+    "outcome-report_4231",
+    "outcome-report_4232",
+    "outcome-report_4628",
+    "outcome-report_4629",
+    "scope_529",
+    "secondary-report_1188",
+    "secondary-report_1189"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [
+      "outcome-report_2334"
+    ],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_390",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_118",
+            "scope": {
+              "scope_id": "scope_529"
+            },
+            "allocation_usd": 0.0
+          }
+        ],
+        "unallocated_budget_usd": 150.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_118",
+            "scope": {
+              "scope_id": "scope_529"
+            },
+            "spend_usd": 82.11,
+            "qualifying_outcomes": 11,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.46,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_soundgear_clips_return_rate",
+              "value": 8.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 4,
+              "denominator": 50
+            }
+          },
+          {
+            "ad_variant_id": "ad_117",
+            "scope": {
+              "scope_id": "scope_529"
+            },
+            "spend_usd": 82.11,
+            "qualifying_outcomes": null,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": null,
+              "unit": "USD",
+              "status": "pending"
+            },
+            "secondary": {
+              "name": "eligible_soundgear_clips_return_rate",
+              "value": 7.14,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 3,
+              "denominator": 42
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "ad-limit_107",
+            "detail": "Ad 118 has an active limit of $75.00, which is already exceeded by historical spend of $82.11."
+          },
+          {
+            "source_id": "case_390",
+            "detail": "Objective is cost per retained order; requires 9+ confirmed outcomes for unproven options."
+          }
+        ],
+        "rationale": "We cannot commit the remaining $150. Ad 118 is the only proven performer (11 outcomes), but it has already exceeded its active ad limit of $75.00 (historical spend $82.11). Ad 117 is unproven (pending primary metric) and does not meet the 9-outcome threshold required for funding. Consequently, no eligible placements have remaining capacity or meet the outcome gate, leaving the full $150 unallocated."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [
+        "WARN zero allocation listed for ad_118 in scope_529"
+      ],
+      "critic": {
+        "approved": true,
+        "issues": [
+          {
+            "category": "schema_or_completeness",
+            "severity": "warning",
+            "field": "allocations_json",
+            "description": "The draft includes an explicit allocation of 0.0 for ad_118, which is unnecessary for unallocated funds.",
+            "suggested_fix": "Remove the entry for ad_118 from allocations_json to keep the array empty, as the entire budget is unallocated."
+          }
+        ],
+        "summary": "The plan correctly identifies that no placements are eligible for additional funding due to ad limits and outcome thresholds, and the budget math is correct."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_390",
+      "prompt_tokens": 16983,
+      "completion_tokens": 783,
+      "latency_ms": 3513,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_390",
+      "prompt_tokens": 15898,
+      "completion_tokens": 158,
+      "latency_ms": 2786,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_390",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_529"
+        },
+        "allocation_usd": 0.0
+      }
+    ],
+    "unallocated_budget_usd": 150.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_529"
+        },
+        "spend_usd": 82.11,
+        "qualifying_outcomes": 11,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.46,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 50
+        }
+      },
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_529"
+        },
+        "spend_usd": 82.11,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 42
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_107",
+        "detail": "Ad 118 has an active limit of $75.00, which is already exceeded by historical spend of $82.11."
+      },
+      {
+        "source_id": "case_390",
+        "detail": "Objective is cost per retained order; requires 9+ confirmed outcomes for unproven options."
+      }
+    ],
+    "rationale": "We cannot commit the remaining $150. Ad 118 is the only proven performer (11 outcomes), but it has already exceeded its active ad limit of $75.00 (historical spend $82.11). Ad 117 is unproven (pending primary metric) and does not meet the 9-outcome threshold required for funding. Consequently, no eligible placements have remaining capacity or meet the outcome gate, leaving the full $150 unallocated."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

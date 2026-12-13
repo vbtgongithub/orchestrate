@@ -1,0 +1,858 @@
+{
+  "case_id": "case_607",
+  "request": {
+    "case_id": "case_607",
+    "campaign_id": "campaign_08",
+    "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for first completed eligible trade-in estimates? Use delivery_2356 as the reference extract for this review. Count the first completed trade-in estimate for a supported device and condition.",
+    "as_of": "2026-11-08",
+    "decision_deadline": "2026-11-12",
+    "budget_usd": "155",
+    "objective": "cost_per_outcome",
+    "success_event": "first_completed_eligible_trade_in_estimate",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "invalid_estimate_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_08"
+      },
+      "source_ids": [
+        "campaign_08"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_607",
+        "campaign_id": "campaign_08",
+        "as_of": "2026-11-08"
+      },
+      "source_ids": [
+        "ad_154",
+        "ad_155",
+        "ad_214",
+        "ad_215",
+        "ad_37",
+        "ad_38",
+        "ad_39",
+        "ad_40",
+        "campaign_08",
+        "case_607",
+        "delivery_2353",
+        "delivery_2354",
+        "delivery_2355",
+        "delivery_2356",
+        "outcome-report_4940",
+        "outcome-report_4941",
+        "outcome-report_4942",
+        "outcome-report_4943",
+        "outcome-report_4944",
+        "outcome-report_4945",
+        "outcome-report_4946",
+        "outcome-report_4947",
+        "outcome-report_4948",
+        "scope_1366",
+        "scope_1367",
+        "scope_1368",
+        "secondary-report_2365",
+        "secondary-report_2366",
+        "secondary-report_2367"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_607",
+        "as_of": "2026-11-08"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_37",
+        "case_id": "case_607",
+        "as_of": "2026-11-08"
+      },
+      "source_ids": [
+        "ad_37"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_40",
+        "case_id": "case_607",
+        "as_of": "2026-11-08"
+      },
+      "source_ids": [
+        "ad_40"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_38",
+        "case_id": "case_607",
+        "as_of": "2026-11-08"
+      },
+      "source_ids": [
+        "ad_38"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_39",
+        "case_id": "case_607",
+        "as_of": "2026-11-08"
+      },
+      "source_ids": [
+        "ad_39"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_154",
+        "case_id": "case_607",
+        "as_of": "2026-11-08"
+      },
+      "source_ids": [
+        "ad_154"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_155",
+        "case_id": "case_607",
+        "as_of": "2026-11-08"
+      },
+      "source_ids": [
+        "ad_155"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_214",
+        "case_id": "case_607",
+        "as_of": "2026-11-08"
+      },
+      "source_ids": [
+        "ad_214"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_215",
+        "case_id": "case_607",
+        "as_of": "2026-11-08"
+      },
+      "source_ids": [
+        "ad_215"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_154",
+    "ad_155",
+    "ad_214",
+    "ad_215",
+    "ad_37",
+    "ad_38",
+    "ad_39",
+    "ad_40",
+    "campaign_08",
+    "case_607",
+    "delivery_2353",
+    "delivery_2354",
+    "delivery_2355",
+    "delivery_2356",
+    "outcome-report_4940",
+    "outcome-report_4941",
+    "outcome-report_4942",
+    "outcome-report_4943",
+    "outcome-report_4944",
+    "outcome-report_4945",
+    "outcome-report_4946",
+    "outcome-report_4947",
+    "outcome-report_4948",
+    "scope_1366",
+    "scope_1367",
+    "scope_1368",
+    "secondary-report_2365",
+    "secondary-report_2366",
+    "secondary-report_2367"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_607",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_37",
+            "scope": {
+              "scope_id": "scope_1367"
+            },
+            "allocation_usd": 155.0
+          },
+          {
+            "ad_variant_id": "ad_38",
+            "scope": {
+              "scope_id": "scope_1367"
+            },
+            "allocation_usd": 0.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_37",
+            "scope": {
+              "scope_id": "scope_1367"
+            },
+            "spend_usd": 903.21,
+            "qualifying_outcomes": 165,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.47,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "invalid_estimate_rate",
+              "value": 5.41,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 22,
+              "denominator": 407
+            }
+          },
+          {
+            "ad_variant_id": "ad_38",
+            "scope": {
+              "scope_id": "scope_1367"
+            },
+            "spend_usd": 903.21,
+            "qualifying_outcomes": 121,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.46,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "invalid_estimate_rate",
+              "value": 5.88,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 33,
+              "denominator": 561
+            }
+          },
+          {
+            "ad_variant_id": "ad_38",
+            "scope": {
+              "scope_id": "scope_1368"
+            },
+            "spend_usd": 1063.7,
+            "qualifying_outcomes": 275,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.87,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "invalid_estimate_rate",
+              "value": 4.9,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 35,
+              "denominator": 715
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_607",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "scope_1367",
+            "detail": "Eligible California Facebook feed placement with max spend USD 155."
+          },
+          {
+            "source_id": "scope_1368",
+            "detail": "Ineligible New York scope."
+          },
+          {
+            "source_id": "delivery_2353",
+            "detail": "Ad_37 delivery for scope_1367 with outcomes and secondary metrics."
+          },
+          {
+            "source_id": "delivery_2354",
+            "detail": "Ad_38 delivery for scope_1367 with outcomes and secondary metrics."
+          },
+          {
+            "source_id": "delivery_2355",
+            "detail": "Ad_38 delivery for scope_1368 with outcomes and secondary metrics."
+          },
+          {
+            "source_id": "secondary-report_2365",
+            "detail": "Secondary report for ad_37 scope_1367."
+          },
+          {
+            "source_id": "secondary-report_2366",
+            "detail": "Secondary report for ad_38 scope_1367."
+          },
+          {
+            "source_id": "secondary-report_2367",
+            "detail": "Secondary report for ad_38 scope_1368."
+          }
+        ],
+        "rationale": "The request asks whether a past campaign report gives a usable benchmark and where to spend for first completed eligible trade-in estimates, referencing delivery_2356. The only eligible, bookable scope is scope_1367 (California, eligible=1, max_spend_usd=155). scope_1366 and scope_1368 are ineligible. Within scope_1367, ad_37 has the lowest cost per outcome at 5.47 USD with 165 qualifying outcomes and invalid_estimate_rate 5.41% (22/407), which passes the <=8% secondary limit. ad_38 in scope_1367 has cost per outcome 7.46 USD with 121 outcomes and invalid_estimate_rate 5.88% (33/561), also passing but is more expensive per outcome. Because the objective is cost_per_outcome, ad_37 is the priority. The budget is 155 USD. Ad_37 in scope_1367 has max_fundable_usd of 155.0 and no active ad limit, so it can absorb the full 155 USD. Ad_38 in scope_1367 is also fundable but would be a split; since the objective is to minimize cost per outcome and ad_37 is cheaper, we allocate the full 155 USD to ad_37. The past report references delivery_2356 (ad_37, scope_1366) which is ineligible and has unavailable metrics, so it does not serve as a usable benchmark. delivery_2353 (ad_37, scope_1367) is the relevant reference for first completed eligible trade-in estimates. Unallocated budget is 0."
+      },
+      "verifier_passed": false,
+      "verifier_issues": [
+        "WARN zero allocation listed for ad_38 in scope_1367",
+        "ERROR ('ad_37', 'scope_1367') secondary operator/limit differs from request",
+        "ERROR ('ad_38', 'scope_1367') secondary operator/limit differs from request",
+        "ERROR ('ad_38', 'scope_1368') secondary operator/limit differs from request"
+      ],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "secondary_limit",
+            "severity": "blocker",
+            "field": "decision_metrics_json",
+            "description": "The decision_metrics_json entries for ad_37 (scope_1367), ad_38 (scope_1367), and ad_38 (scope_1368) report secondary operator/limit as <= 10.0, but the request specifies secondary_operator <= and secondary_limit_pct 8.0. The deterministic tool outputs confirm the true limit is 8.0 (not 10.0). The Planner must use the exact operator and limit from the request.",
+            "suggested_fix": "Update decision_metrics_json so that every entry has secondary.operator <=, secondary.limit 8.0, and meets_limit reflects the confirmed 8.0 limit (e.g., 5.41% <= 8.0 is true, 5.88% <= 8.0 is true, 4.9% <= 8.0 is true). Do not change the factual values, only propagate the correct limit and operator."
+          },
+          {
+            "category": "schema_or_completeness",
+            "severity": "blocker",
+            "field": "evidence_refs_json",
+            "description": "The evidence_refs_json cites source_id 'delivery_2356' with detail about a past campaign report, but delivery_2356 (ad_37, scope_1366) is ineligible, unavailable, and not a usable benchmark. More critically, the rationale incorrectly treats delivery_2356 as the relevant reference for first completed eligible trade-in estimates, when the deterministic data shows delivery_2353 (ad_37, scope_1367) is the actual eligible delivery. Also, the verify_plan flagged that ad_38 in scope_1367 has zero allocation but is fundable with scope_headroom > 0; since no indivisible-block rule prohibits splitting, leaving it at 0.0 while ad_37 takes the full 155 is permissible only if the rationale explains why splitting is not done—but the current rationale does not address the verify_plan warning about zero allocation for ad_38 in scope_1367.",
+            "suggested_fix": "Remove or reframe delivery_2356 reference in rationale; cite delivery_2353 as the relevant eligible benchmark. Address why ad_38 in scope_1367 receives 0.0 allocation despite being fundable (e.g., because ad_37 already absorbs the full scope cap and objective is cost_per_outcome minimization). Ensure decision_metrics_json and evidence_refs_json use exact ids from deterministic outputs."
+          },
+          {
+            "category": "budget_math",
+            "severity": "warning",
+            "field": "allocations_json",
+            "description": "Ad_38 in scope_1367 is allocated 0.0 USD, which triggers a verify_plan warning about zero allocation for a fundable placement. While not a strict math violation, it should be explicitly justified.",
+            "suggested_fix": "Add a brief justification in rationale for why ad_38 in scope_1367 receives zero allocation (e.g., ad_37 is the lower-cost winner and scope_1367 cap is fully consumed by ad_37)."
+          }
+        ],
+        "summary": "The draft plan contains blocker-level errors: secondary limit/operator values are hard-coded to 10.0 instead of the requested 8.0, and the rationale misreferences delivery_2356 instead of the eligible delivery_2353; a warning also remains about ad_38's zero allocation in scope_1367."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_607",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_37",
+            "scope": {
+              "scope_id": "scope_1367"
+            },
+            "allocation_usd": 155.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_37",
+            "scope": {
+              "scope_id": "scope_1367"
+            },
+            "spend_usd": 903.21,
+            "qualifying_outcomes": 165,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.47,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "invalid_estimate_rate",
+              "value": 5.41,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 22,
+              "denominator": 407
+            }
+          },
+          {
+            "ad_variant_id": "ad_38",
+            "scope": {
+              "scope_id": "scope_1367"
+            },
+            "spend_usd": 903.21,
+            "qualifying_outcomes": 121,
+            "primary": {
+              "name": "name: cost_per_outcome",
+              "value": 7.46,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "invalid_estimate_status",
+              "value": 5.88,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 33,
+              "denominator": 561
+            }
+          },
+          {
+            "ad_variant_id": "ad_38",
+            "scope": {
+              "scope_id": "scope_1368"
+            },
+            "spend_usd": 1063.7,
+            "qualifying_outcomes": 275,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.87,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "invalid_estimate_rate",
+              "value": 4.9,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 35,
+              "denominator": 715
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_607",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "scope_1367",
+            "detail": "Eligible California Facebook feed placement with max spend USD 155."
+          },
+          {
+            "source_id": "scope_1368",
+            "detail": "Ineligible New York scope."
+          },
+          {
+            "source_id": "delivery_2353",
+            "detail": "Ad_37 delivery for scope_1367 with outcomes and secondary metrics."
+          },
+          {
+            "source_id": "delivery_2354",
+            "detail": "Ad_38 delivery for scope_1367 with outcomes and secondary metrics."
+          },
+          {
+            "source_id": "delivery_2355",
+            "detail": "Ad_38 delivery for scope_1368 with outcomes and secondary metrics."
+          },
+          {
+            "source_id": "secondary-report_2365",
+            "detail": "Secondary report for ad_37 scope_1367."
+          },
+          {
+            "source_id": "secondary-report_2366",
+            "detail": "Secondary report for ad_38 scope_1367."
+          },
+          {
+            "source_id": "secondary-report_2367",
+            "detail": "Secondary report for ad_38 scope_1368."
+          }
+        ],
+        "rationale": "The request asks whether a past campaign report gives a usable benchmark and where to spend for first completed eligible trade-in estimates, referencing delivery_2356. The only eligible, bookable scope is scope_1367 (California, eligible=1, max_spend_usd=155). scope_1366 and scope_1368 are ineligible. Within scope_1367, ad_37 has the lowest cost per outcome at 5.47 USD with 165 qualifying outcomes and invalid_estimate_rate 5.41% (22/407), which passes the <=8% secondary limit. ad_38 in scope_1367 has cost per outcome 7.46 USD with 121 outcomes and invalid_estimate_rate 5.88% (33/561), also passing but is more expensive per outcome. Because the objective is cost_per_outcome, ad_37 is the priority. The budget is 155 USD. Ad_37 in scope_1367 has max_fundable_usd of 155.0 and no active ad limit, so it can absorb the full 155 USD. Ad_38 in scope_1367 is also fundable but would be a split; since the objective is to minimize cost per outcome and ad_37 is cheaper, we allocate the full 155 USD to ad_37. The past report references delivery_2356 (ad_37, scope_1366) which is ineligible and has unavailable metrics, so it does not serve as a usable benchmark. delivery_2353 (ad_37, scope_1367) is the relevant reference for first completed eligible trade-in estimates. Unallocated budget is 0."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [
+        "WARN ('ad_38', 'scope_1367') secondary name invalid_estimate_status differs from request metric invalid_estimate_rate"
+      ],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "secondary_limit",
+            "severity": "blocker",
+            "field": "decision_metrics_json",
+            "description": "In decision_metrics_json, the entry for ad_38/scope_1367 uses secondary name 'invalid_estimate_status' instead of the requested secondary_metric 'invalid_estimate_rate'. This is a schema/data mismatch that violates correctness.",
+            "suggested_fix": "Change the secondary name field to 'invalid_estimate_rate' to match the request's secondary_metric."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "decision_metrics_json",
+            "description": "The decision_metrics_json includes an allocation for ad_38/scope_1368 with spend_usd 1063.7, but scope_1368 is ineligible (eligible=0) and has no max_spend_usd. The plan also allocates 155 USD to ad_37/scope_1367, yet the allocations_json only contains ad_37/scope_1367 with 155.0 USD. The decision_metrics_json lists metrics for ad_38/scope_1368 that are not funded, and the total of allocations_json (155.0) plus unallocated_budget_usd (0.0) equals 155.0 which matches budget_usd, but the inclusion of unfunded ad_38/scope_1368 in decision_metrics_json is inconsistent with allocations_json and may imply a funding plan that contradicts the eligible scope constraints.",
+            "suggested_fix": "Remove the unfunded ad_38/scope_1368 entry from decision_metrics_json since it is ineligible and not allocated in allocations_json."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "allocations_json only allocates 155.0 USD to ad_37/scope_1367, but ad_37/scope_1367 has already spent 903.21 USD in the past (delivery_2353). The plan does not address whether this is incremental spend or a reallocation; however, the primary concern is that the plan leaves no unallocated budget while there may be other fundable placements. More critically, ad_38/scope_1367 has scope_cap_usd=155.0 and is fundable, but the plan does not allocate to it even though the objective is cost_per_outcome and ad_38 is more expensive. The real blocker is that the plan cites delivery_2356 as a reference extract, but delivery_2356 is for scope_1366 which is ineligible and unavailable. The plan should not treat delivery_2356 as a usable benchmark. Additionally, the plan states unallocated_budget_usd is 0, yet ad_38/scope_1367 is fundable and eligible with cap headroom; however since ad_37 is cheaper, leaving money unallocated is not required. Wait, the real issue: The plan's rationale says 'The past report references delivery_2356 (ad_37, scope_1366) which is ineligible and has unavailable metrics, so it does not serve as a usable benchmark.' This is correct, but the plan still includes decision_metrics_json entries for ad_38/scope_1368 which is ineligible. Also, the verify_plan warning about secondary name mismatch is a blocker.",
+            "suggested_fix": "Correct the secondary name in decision_metrics_json for ad_38/scope_1367 to 'invalid_estimate_rate', and remove the ineligible ad_38/scope_1368 entry from decision_metrics_json. Ensure allocations_json only includes funded placements and aligns with eligible scopes."
+          },
+          {
+            "category": "schema_or_completeness",
+            "severity": "blocker",
+            "field": "evidence_refs_json",
+            "description": "evidence_refs_json cites source_id 'secondary-report_2367' for ad_38/scope_1368, but this report corresponds to an ineligible scope. While the report exists in tool outputs, citing it for an ineligible placement in a funded plan is misleading. Also, the rationale does not directly address the sub-question about whether the past campaign report gives a usable benchmark; it mentions it but does not clearly answer using the evidence.",
+            "suggested_fix": "Remove or reframe the secondary-report_2367 citation since ad_38/scope_1368 is not funded. Ensure the rationale fully answers the benchmark question by stating that delivery_2356 is ineligible and unavailable, whereas delivery_2353 is the relevant benchmark."
+          }
+        ],
+        "summary": "The draft plan contains multiple blockers: a secondary metric name mismatch in decision_metrics_json, inclusion of an ineligible unfunded placement in decision_metrics_json, and misleading evidence references for ineligible scopes. These must be corrected before approval."
+      }
+    },
+    {
+      "stage": "repair_2",
+      "attempt": 2,
+      "plan": {
+        "case_id": "case_607",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_37",
+            "scope": {
+              "scope_id": "scope_1367"
+            },
+            "allocation_usd": 155.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_37",
+            "scope": {
+              "scope_id": "scope_1367"
+            },
+            "spend_usd": 903.21,
+            "qualifying_outcomes": 165,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.47,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "invalid_estimate_rate",
+              "value": 5.41,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 22,
+              "denominator": 407
+            }
+          },
+          {
+            "ad_variant_id": "ad_38",
+            "scope": {
+              "scope_id": "scope_1367"
+            },
+            "spend_usd": 903.21,
+            "qualifying_outcomes": 121,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.46,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "invalid_estimate_rate",
+              "value": 5.88,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 33,
+              "denominator": 561
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_607",
+            "detail": "Objective, budget, and secondary limit: minimize cost per completed eligible trade-in estimate with invalid_estimate_rate <= 8%."
+          },
+          {
+            "source_id": "campaign_08",
+            "detail": "Brand Apple campaign encouraging iPhone and Android owners in California and New York to complete a trade-in estimate."
+          },
+          {
+            "source_id": "scope_1367",
+            "detail": "Eligible California Facebook feed scope with max_spend_usd 155.0 and bookable true."
+          },
+          {
+            "source_id": "scope_1366",
+            "detail": "Ineligible California scope (eligible 0) with block_reasons scope not eligible; referenced by delivery_2356 but unavailable."
+          },
+          {
+            "source_id": "scope_1368",
+            "detail": "Ineligible New York scope (eligible 0) with block_reasons scope not eligible."
+          },
+          {
+            "source_id": "delivery_2353",
+            "detail": "Ad_37 delivery in scope_1367 with 165 qualifying outcomes, cost_per_outcome 5.47 USD, invalid_estimate_rate 5.41% (22/407), meeting secondary limit."
+          },
+          {
+            "source_id": "delivery_2354",
+            "detail": "Ad_38 delivery in scope_1367 with 121 qualifying outcomes, cost_per_outcome 7.46 USD, invalid_estimate_rate 5.88% (33/561), meeting secondary limit."
+          },
+          {
+            "source_id": "secondary-report_2365",
+            "detail": "Secondary report for ad_37 scope_1367 confirming invalid_estimate_rate 5.41%."
+          },
+          {
+            "source_id": "secondary-report_2366",
+            "detail": "Secondary report for ad_38 scope_1367 confirming invalid_estimate_rate 5.88%."
+          }
+        ],
+        "rationale": "The request asks whether a past campaign report is a usable benchmark and where to spend for first completed eligible trade-in estimates, using delivery_2356 as the reference extract. delivery_2356 maps to ad_37 in scope_1366 (California, eligible=0), where both primary and secondary metrics are unavailable, so it does not provide a usable benchmark. The relevant benchmark is delivery_2353 (ad_37, scope_1367), which is eligible, has confirmed cost_per_outcome of 5.47 USD, 165 qualifying outcomes, and invalid_estimate_rate 5.41% (22/407), satisfying the <=8% secondary limit. The only eligible, bookable scope is scope_1367 (max_spend_usd 155.0); scope_1366 and scope_1368 are ineligible. Within scope_1367, ad_37 has the lowest cost per outcome (5.47 USD) among passing placements and is therefore the priority. Ad_38 in scope_1367 also passes (invalid_estimate_rate 5.88%, 121 outcomes, cost_per_outcome 7.46 USD) but is more expensive per outcome, so it is not funded. The budget is 155 USD. Ad_37 in scope_1367 has max_fundable_usd 155.0 and no active ad limit, so it absorbs the full budget. Unallocated budget is 0.00 USD."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The sum of allocation_usd (155.0) plus unallocated_budget_usd (0.0) equals 155.0, which matches budget_usd, but the draft allocates 155.0 to ad_37 in scope_1367 while that placement's historical spend_usd is 903.21. The request budget is 155 USD, yet the draft's decision_metrics_json lists spend_usd of 903.21 for ad_37, implying the allocated budget is being treated as a repeat of historical spend rather than the new 155 USD decision budget. More critically, ad_37 in scope_1367 already has a historical spend of 903.21 and max_fundable_usd of 155.0, meaning the placement can only absorb an additional 155.0 — but the draft does not explain whether this 155.0 is new spend or a reallocation, and the rationale conflates the historical 903.21 with the decision budget. The unallocated_budget_usd should reflect the remaining decision budget after allocations, and any mention of 903.21 spend_usd in decision_metrics_json is misleading because the decision budget is 155 USD, not 903.21.",
+            "suggested_fix": "Clarify in rationale and decision_metrics_json that the 155.0 allocation is new decision budget within the scope's max_fundable_usd of 155.0, and ensure decision_metrics_json reflects the decision-level spend (155.0) rather than the historical 903.21, or explicitly separate historical spend from allocated decision budget."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "decision_metrics_json",
+            "description": "The decision_metrics_json includes a 'spend_usd' field of 903.21 for ad_37, but this is the historical spend from the rows data, not the new decision allocation of 155.0 USD. The decision_metrics_json should reflect the decision-level numbers (allocation_usd, not historical spend_usd), or at minimum distinguish them. Moreover, the rationale states 'Ad_37 in scope_1367 has max_fundable_usd 155.0 and no active ad limit, so it absorbs the full budget' — but the rationale does not address the user's sub-question about whether the past campaign report gives a usable benchmark. It mentions delivery_2356 vs delivery_2353, but does not explicitly conclude 'yes, delivery_2353 is a usable benchmark' or explain the benchmark value, only that delivery_2356 is not usable. The question asks 'Does it give us a usable benchmark for this client, and where should we spend...' — the rationale partially answers but could be clearer. However, the numeric discrepancy is the main blocker.",
+            "suggested_fix": "Remove the historical 903.21 spend_usd from decision_metrics_json or replace it with the decision allocation of 155.0 USD, and explicitly state in the rationale that delivery_2353 provides a usable benchmark with cost_per_outcome 5.47 USD and invalid_estimate_rate 5.41%, while delivery_2356 (scope_1366) is ineligible and therefore not a benchmark."
+          }
+        ],
+        "summary": "The draft has numerical grounding issues in decision_metrics_json where historical spend is conflated with decision budget, and the rationale inadequately answers the benchmark question."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": false,
+  "usage": [
+    {
+      "model": "sarvam-105b",
+      "role": "planner",
+      "case_id": "case_607",
+      "prompt_tokens": 10978,
+      "completion_tokens": 1629,
+      "latency_ms": 3253,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_607",
+      "prompt_tokens": 21312,
+      "completion_tokens": 884,
+      "latency_ms": 3733,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_607",
+      "prompt_tokens": 12986,
+      "completion_tokens": 1130,
+      "latency_ms": 2070,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_607",
+      "prompt_tokens": 10506,
+      "completion_tokens": 1097,
+      "latency_ms": 3608,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_607",
+      "prompt_tokens": 13226,
+      "completion_tokens": 1458,
+      "latency_ms": 2989,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_607",
+      "prompt_tokens": 22493,
+      "completion_tokens": 2202,
+      "latency_ms": 5665,
+      "attempts": 2,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_607",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_1367"
+        },
+        "allocation_usd": 155.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_1367"
+        },
+        "spend_usd": 903.21,
+        "qualifying_outcomes": 165,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 5.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 22,
+          "denominator": 407
+        }
+      },
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_1367"
+        },
+        "spend_usd": 903.21,
+        "qualifying_outcomes": 121,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.46,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 33,
+          "denominator": 561
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_607",
+        "detail": "Objective, budget, and secondary limit: minimize cost per completed eligible trade-in estimate with invalid_estimate_rate <= 8%."
+      },
+      {
+        "source_id": "campaign_08",
+        "detail": "Brand Apple campaign encouraging iPhone and Android owners in California and New York to complete a trade-in estimate."
+      },
+      {
+        "source_id": "scope_1367",
+        "detail": "Eligible California Facebook feed scope with max_spend_usd 155.0 and bookable true."
+      },
+      {
+        "source_id": "scope_1366",
+        "detail": "Ineligible California scope (eligible 0) with block_reasons scope not eligible; referenced by delivery_2356 but unavailable."
+      },
+      {
+        "source_id": "scope_1368",
+        "detail": "Ineligible New York scope (eligible 0) with block_reasons scope not eligible."
+      },
+      {
+        "source_id": "delivery_2353",
+        "detail": "Ad_37 delivery in scope_1367 with 165 qualifying outcomes, cost_per_outcome 5.47 USD, invalid_estimate_rate 5.41% (22/407), meeting secondary limit."
+      },
+      {
+        "source_id": "delivery_2354",
+        "detail": "Ad_38 delivery in scope_1367 with 121 qualifying outcomes, cost_per_outcome 7.46 USD, invalid_estimate_rate 5.88% (33/561), meeting secondary limit."
+      },
+      {
+        "source_id": "secondary-report_2365",
+        "detail": "Secondary report for ad_37 scope_1367 confirming invalid_estimate_rate 5.41%."
+      },
+      {
+        "source_id": "secondary-report_2366",
+        "detail": "Secondary report for ad_38 scope_1367 confirming invalid_estimate_rate 5.88%."
+      }
+    ],
+    "rationale": "The request asks whether a past campaign report is a usable benchmark and where to spend for first completed eligible trade-in estimates, using delivery_2356 as the reference extract. delivery_2356 maps to ad_37 in scope_1366 (California, eligible=0), where both primary and secondary metrics are unavailable, so it does not provide a usable benchmark. The relevant benchmark is delivery_2353 (ad_37, scope_1367), which is eligible, has confirmed cost_per_outcome of 5.47 USD, 165 qualifying outcomes, and invalid_estimate_rate 5.41% (22/407), satisfying the <=8% secondary limit. The only eligible, bookable scope is scope_1367 (max_spend_usd 155.0); scope_1366 and scope_1368 are ineligible. Within scope_1367, ad_37 has the lowest cost per outcome (5.47 USD) among passing placements and is therefore the priority. Ad_38 in scope_1367 also passes (invalid_estimate_rate 5.88%, 121 outcomes, cost_per_outcome 7.46 USD) but is more expensive per outcome, so it is not funded. The budget is 155 USD. Ad_37 in scope_1367 has max_fundable_usd 155.0 and no active ad limit, so it absorbs the full budget. Unallocated budget is 0.00 USD."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": false
+}

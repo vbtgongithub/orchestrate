@@ -1,0 +1,362 @@
+{
+  "case_id": "case_148",
+  "request": {
+    "case_id": "case_148",
+    "campaign_id": "campaign_10",
+    "question": "Which additional spend can we actually use for unique confirmed AI factory guide downloads before the next operating cutoff? Credit the first confirmed delivery of the assigned AI factory guide after an eligible ad click.",
+    "as_of": "2026-08-20",
+    "decision_deadline": "2026-08-23",
+    "budget_usd": "120",
+    "objective": "cost_per_outcome",
+    "success_event": "unique_confirmed_ai_factory_guide_download",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "failed_guide_delivery_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_10"
+      },
+      "source_ids": [
+        "campaign_10"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_148",
+        "campaign_id": "campaign_10",
+        "as_of": "2026-08-20"
+      },
+      "source_ids": [
+        "ad-limit_180",
+        "ad-limit_181",
+        "ad-limit_182",
+        "ad-limit_183",
+        "ad_157",
+        "ad_158",
+        "ad_46",
+        "ad_47",
+        "ad_48",
+        "ad_49",
+        "campaign_10",
+        "case_148",
+        "delivery_1412",
+        "delivery_1413",
+        "outcome-report_2972",
+        "outcome-report_2973",
+        "outcome-report_2974",
+        "outcome-report_2975",
+        "scope_721",
+        "scope_722",
+        "secondary-report_1481",
+        "secondary-report_1482"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_148",
+        "as_of": "2026-08-20"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_49",
+        "case_id": "case_148",
+        "as_of": "2026-08-20"
+      },
+      "source_ids": [
+        "ad_49"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_47",
+        "case_id": "case_148",
+        "as_of": "2026-08-20"
+      },
+      "source_ids": [
+        "ad_47"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_48",
+        "case_id": "case_148",
+        "as_of": "2026-08-20"
+      },
+      "source_ids": [
+        "ad_48"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_46",
+        "case_id": "case_148",
+        "as_of": "2026-08-20"
+      },
+      "source_ids": [
+        "ad_46"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_158",
+        "case_id": "case_148",
+        "as_of": "2026-08-20"
+      },
+      "source_ids": [
+        "ad_158"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_157",
+        "case_id": "case_148",
+        "as_of": "2026-08-20"
+      },
+      "source_ids": [
+        "ad_157"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_180",
+    "ad-limit_181",
+    "ad-limit_182",
+    "ad-limit_183",
+    "ad_157",
+    "ad_158",
+    "ad_46",
+    "ad_47",
+    "ad_48",
+    "ad_49",
+    "campaign_10",
+    "case_148",
+    "delivery_1412",
+    "delivery_1413",
+    "outcome-report_2972",
+    "outcome-report_2973",
+    "outcome-report_2974",
+    "outcome-report_2975",
+    "scope_721",
+    "scope_722",
+    "secondary-report_1481",
+    "secondary-report_1482"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_148",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_47",
+            "scope": {
+              "scope_id": "scope_722"
+            },
+            "allocation_usd": 60.0
+          }
+        ],
+        "unallocated_budget_usd": 60.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_47",
+            "scope": {
+              "scope_id": "scope_722"
+            },
+            "spend_usd": 496.85,
+            "qualifying_outcomes": 60,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.28,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "failed_guide_delivery_rate",
+              "value": 5.73,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 22,
+              "denominator": 384
+            }
+          },
+          {
+            "ad_variant_id": "ad_46",
+            "scope": {
+              "scope_id": "scope_721"
+            },
+            "spend_usd": 496.85,
+            "qualifying_outcomes": 90,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.52,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "failed_guide_delivery_rate",
+              "value": 5.56,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 18,
+              "denominator": 324
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "ad-limit_181",
+            "detail": "Ad 46 in scope 721 is capped at $0 due to updated operations approval."
+          },
+          {
+            "source_id": "ad-limit_183",
+            "detail": "Ad 47 in scope 722 has $60 remaining capacity."
+          }
+        ],
+        "rationale": "The campaign objective is to maximize unique confirmed AI factory guide downloads. Ad 46 (Northeast) is currently ineligible for spend due to an active ad limit (ad-limit_181) capping capacity at $0 until 2026-08-24. Ad 47 (West Coast) is eligible and meets the secondary guardrail (5.73% <= 8%). We are allocating the full remaining capacity of $60 to Ad 47. The remaining $60 of the $120 budget is unallocated because no other eligible, passing placements have available capacity before the next operating cutoff."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the only available capacity for the requested objective and adheres to all budget, eligibility, and secondary metric constraints."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_148",
+      "prompt_tokens": 9017,
+      "completion_tokens": 805,
+      "latency_ms": 3556,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_148",
+      "prompt_tokens": 7936,
+      "completion_tokens": 48,
+      "latency_ms": 2263,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_148",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_722"
+        },
+        "allocation_usd": 60.0
+      }
+    ],
+    "unallocated_budget_usd": 60.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_722"
+        },
+        "spend_usd": 496.85,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.73,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 22,
+          "denominator": 384
+        }
+      },
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_721"
+        },
+        "spend_usd": 496.85,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.52,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 324
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_181",
+        "detail": "Ad 46 in scope 721 is capped at $0 due to updated operations approval."
+      },
+      {
+        "source_id": "ad-limit_183",
+        "detail": "Ad 47 in scope 722 has $60 remaining capacity."
+      }
+    ],
+    "rationale": "The campaign objective is to maximize unique confirmed AI factory guide downloads. Ad 46 (Northeast) is currently ineligible for spend due to an active ad limit (ad-limit_181) capping capacity at $0 until 2026-08-24. Ad 47 (West Coast) is eligible and meets the secondary guardrail (5.73% <= 8%). We are allocating the full remaining capacity of $60 to Ad 47. The remaining $60 of the $120 budget is unallocated because no other eligible, passing placements have available capacity before the next operating cutoff."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

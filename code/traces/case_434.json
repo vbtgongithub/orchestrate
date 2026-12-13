@@ -1,0 +1,503 @@
+{
+  "case_id": "case_434",
+  "request": {
+    "case_id": "case_434",
+    "campaign_id": "campaign_14",
+    "question": "Where would the next spend be backed by the most efficient qualified delivery for eligible attributed first app opens? Explain which breakdown matters. Count one eligible first app open following a new install attributed to the ad.",
+    "as_of": "2026-09-18",
+    "decision_deadline": "2026-09-20",
+    "budget_usd": "140",
+    "objective": "cost_per_outcome",
+    "success_event": "eligible_attributed_first_app_open",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "install_eligibility_rejection_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "5"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_14"
+      },
+      "source_ids": [
+        "campaign_14"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_434",
+        "campaign_id": "campaign_14",
+        "as_of": "2026-09-18"
+      },
+      "source_ids": [
+        "ad_164",
+        "ad_165",
+        "ad_63",
+        "ad_64",
+        "ad_65",
+        "ad_66",
+        "campaign_14",
+        "case_434",
+        "delivery_1716",
+        "delivery_1717",
+        "delivery_1718",
+        "delivery_1719",
+        "outcome-report_3606",
+        "outcome-report_3607",
+        "outcome-report_3608",
+        "outcome-report_3609",
+        "outcome-report_3610",
+        "outcome-report_3611",
+        "outcome-report_3612",
+        "outcome-report_3613",
+        "scope_915",
+        "scope_916",
+        "scope_917",
+        "scope_918",
+        "secondary-report_1785",
+        "secondary-report_1786",
+        "secondary-report_1787",
+        "secondary-report_1788"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_434",
+        "as_of": "2026-09-18"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_66",
+        "case_id": "case_434",
+        "as_of": "2026-09-18"
+      },
+      "source_ids": [
+        "ad_66"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_65",
+        "case_id": "case_434",
+        "as_of": "2026-09-18"
+      },
+      "source_ids": [
+        "ad_65"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_64",
+        "case_id": "case_434",
+        "as_of": "2026-09-18"
+      },
+      "source_ids": [
+        "ad_64"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_63",
+        "case_id": "case_434",
+        "as_of": "2026-09-18"
+      },
+      "source_ids": [
+        "ad_63"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_165",
+        "case_id": "case_434",
+        "as_of": "2026-09-18"
+      },
+      "source_ids": [
+        "ad_165"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_164",
+        "case_id": "case_434",
+        "as_of": "2026-09-18"
+      },
+      "source_ids": [
+        "ad_164"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_164",
+    "ad_165",
+    "ad_63",
+    "ad_64",
+    "ad_65",
+    "ad_66",
+    "campaign_14",
+    "case_434",
+    "delivery_1716",
+    "delivery_1717",
+    "delivery_1718",
+    "delivery_1719",
+    "outcome-report_3606",
+    "outcome-report_3607",
+    "outcome-report_3608",
+    "outcome-report_3609",
+    "outcome-report_3610",
+    "outcome-report_3611",
+    "outcome-report_3612",
+    "outcome-report_3613",
+    "scope_915",
+    "scope_916",
+    "scope_917",
+    "scope_918",
+    "secondary-report_1785",
+    "secondary-report_1786",
+    "secondary-report_1787",
+    "secondary-report_1788"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_434",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_63",
+            "scope": {
+              "scope_id": "scope_916"
+            },
+            "allocation_usd": 140.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_63",
+            "scope": {
+              "scope_id": "scope_916"
+            },
+            "spend_usd": 1107.47,
+            "qualifying_outcomes": 117,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 9.47,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "install_eligibility_rejection_rate",
+              "value": 2.38,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 5.0,
+              "meets_limit": true,
+              "numerator": 13,
+              "denominator": 546
+            }
+          },
+          {
+            "ad_variant_id": "ad_64",
+            "scope": {
+              "scope_id": "scope_918"
+            },
+            "spend_usd": 1107.47,
+            "qualifying_outcomes": 195,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.68,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "install_eligibility_rejection_rate",
+              "value": 2.63,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 5.0,
+              "meets_limit": true,
+              "numerator": 13,
+              "denominator": 494
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_434",
+            "detail": "Objective is cost per eligible first app open with a secondary limit of 5% on install eligibility rejection rate."
+          },
+          {
+            "source_id": "scope_916",
+            "detail": "Eligible scope in designated area A (desktop/web) with $140 cap."
+          },
+          {
+            "source_id": "scope_918",
+            "detail": "Eligible scope in designated area B (desktop/web) with $140 cap."
+          }
+        ],
+        "rationale": "The objective is to minimize cost per eligible first app open while maintaining an install eligibility rejection rate <= 5%. Comparing the two eligible, bookable scopes, ad_64 in scope_918 (USD 5.68 CPA) is significantly more efficient than ad_63 in scope_916 (USD 9.47 CPA). Both meet the secondary guardrail. Therefore, the full budget of USD 140 is allocated to scope_918. The breakdown by scope (region/device) is critical because eligibility is restricted to specific areas and platforms; scopes 915 and 917 are ineligible."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The Planner identified scope_918 (ad_64) as the most efficient, but allocated the budget to scope_916 (ad_63) instead.",
+            "suggested_fix": "Update allocations_json to allocate the 140 USD budget to ad_variant_id 'ad_64' in scope 'scope_918'."
+          }
+        ],
+        "summary": "The Planner correctly identified the most efficient scope (scope_918) in the rationale but failed to allocate the budget to it in the allocations_json."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_434",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_64",
+            "scope": {
+              "scope_id": "scope_918"
+            },
+            "allocation_usd": 140.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_64",
+            "scope": {
+              "scope_id": "scope_918"
+            },
+            "spend_usd": 1107.47,
+            "qualifying_outcomes": 195,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.68,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "install_eligibility_rejection_rate",
+              "value": 2.63,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 5.0,
+              "meets_limit": true,
+              "numerator": 13,
+              "denominator": 494
+            }
+          },
+          {
+            "ad_variant_id": "ad_63",
+            "scope": {
+              "scope_id": "scope_916"
+            },
+            "spend_usd": 1107.47,
+            "qualifying_outcomes": 117,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 9.47,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "install_eligibility_rejection_rate",
+              "value": 2.38,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 5.0,
+              "meets_limit": true,
+              "numerator": 13,
+              "denominator": 546
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_434",
+            "detail": "Objective is cost per eligible first app open with a secondary limit of 5% on install eligibility rejection rate."
+          },
+          {
+            "source_id": "scope_916",
+            "detail": "Eligible scope in designated area A (desktop/web) with $140 cap."
+          },
+          {
+            "source_id": "scope_918",
+            "detail": "Eligible scope in designated area B (desktop/web) with $140 cap."
+          }
+        ],
+        "rationale": "The objective is to minimize cost per eligible first app open while maintaining an install eligibility rejection rate <= 5%. Comparing the two eligible, bookable scopes, ad_64 in scope_918 (USD 5.68 CPA) is significantly more efficient than ad_63 in scope_916 (USD 9.47 CPA). Both meet the secondary guardrail. Therefore, the full budget of USD 140 is allocated to scope_918. The breakdown by scope (region/device) is critical because eligibility is restricted to specific areas and platforms; scopes 915 and 917 are ineligible."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the most efficient eligible scope (scope_918) and allocates the full budget while adhering to all constraints and secondary metrics."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_434",
+      "prompt_tokens": 13380,
+      "completion_tokens": 859,
+      "latency_ms": 3888,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_434",
+      "prompt_tokens": 12340,
+      "completion_tokens": 179,
+      "latency_ms": 1458,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_434",
+      "prompt_tokens": 14112,
+      "completion_tokens": 863,
+      "latency_ms": 6936,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_434",
+      "prompt_tokens": 12340,
+      "completion_tokens": 52,
+      "latency_ms": 2246,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_434",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_918"
+        },
+        "allocation_usd": 140.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_918"
+        },
+        "spend_usd": 1107.47,
+        "qualifying_outcomes": 195,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.68,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.63,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true,
+          "numerator": 13,
+          "denominator": 494
+        }
+      },
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_916"
+        },
+        "spend_usd": 1107.47,
+        "qualifying_outcomes": 117,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true,
+          "numerator": 13,
+          "denominator": 546
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_434",
+        "detail": "Objective is cost per eligible first app open with a secondary limit of 5% on install eligibility rejection rate."
+      },
+      {
+        "source_id": "scope_916",
+        "detail": "Eligible scope in designated area A (desktop/web) with $140 cap."
+      },
+      {
+        "source_id": "scope_918",
+        "detail": "Eligible scope in designated area B (desktop/web) with $140 cap."
+      }
+    ],
+    "rationale": "The objective is to minimize cost per eligible first app open while maintaining an install eligibility rejection rate <= 5%. Comparing the two eligible, bookable scopes, ad_64 in scope_918 (USD 5.68 CPA) is significantly more efficient than ad_63 in scope_916 (USD 9.47 CPA). Both meet the secondary guardrail. Therefore, the full budget of USD 140 is allocated to scope_918. The breakdown by scope (region/device) is critical because eligibility is restricted to specific areas and platforms; scopes 915 and 917 are ineligible."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

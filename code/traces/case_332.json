@@ -1,0 +1,452 @@
+{
+  "case_id": "case_332",
+  "request": {
+    "case_id": "case_332",
+    "campaign_id": "campaign_10",
+    "question": "The client has $120 left. How many dollars can go into next week’s budget to support unique confirmed AI factory guide downloads, and how would you test the second variant later? The shared cap covers ad_46 and ad_47 together. The shared cap published and effective on 2026-08-12 was $128. The shared cap published and effective on 2026-08-18 is $105. The draft creative question is ‘should the sizing guide show its audience more explicitly?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Credit the first confirmed delivery of the assigned AI factory guide after an eligible ad click.",
+    "as_of": "2026-08-19",
+    "decision_deadline": "2026-08-22",
+    "budget_usd": "120",
+    "objective": "cost_per_outcome",
+    "success_event": "unique_confirmed_ai_factory_guide_download",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "failed_guide_delivery_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_10"
+      },
+      "source_ids": [
+        "campaign_10"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_332",
+        "campaign_id": "campaign_10",
+        "as_of": "2026-08-19"
+      },
+      "source_ids": [
+        "ad-limit_545",
+        "ad-limit_546",
+        "ad-limit_547",
+        "ad-limit_548",
+        "ad_157",
+        "ad_158",
+        "ad_46",
+        "ad_47",
+        "ad_48",
+        "ad_49",
+        "campaign_10",
+        "case_332",
+        "delivery_2416",
+        "delivery_2417",
+        "outcome-report_5067",
+        "outcome-report_5068",
+        "outcome-report_5069",
+        "outcome-report_5070",
+        "scope_1411",
+        "scope_1412",
+        "secondary-report_2427",
+        "secondary-report_2428"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_332",
+        "as_of": "2026-08-19"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_49",
+        "case_id": "case_332",
+        "as_of": "2026-08-19"
+      },
+      "source_ids": [
+        "ad_49"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_47",
+        "case_id": "case_332",
+        "as_of": "2026-08-19"
+      },
+      "source_ids": [
+        "ad_47"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_48",
+        "case_id": "case_332",
+        "as_of": "2026-08-19"
+      },
+      "source_ids": [
+        "ad_48"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_46",
+        "case_id": "case_332",
+        "as_of": "2026-08-19"
+      },
+      "source_ids": [
+        "ad_46"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_158",
+        "case_id": "case_332",
+        "as_of": "2026-08-19"
+      },
+      "source_ids": [
+        "ad_158"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_157",
+        "case_id": "case_332",
+        "as_of": "2026-08-19"
+      },
+      "source_ids": [
+        "ad_157"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_545",
+    "ad-limit_546",
+    "ad-limit_547",
+    "ad-limit_548",
+    "ad_157",
+    "ad_158",
+    "ad_46",
+    "ad_47",
+    "ad_48",
+    "ad_49",
+    "campaign_10",
+    "case_332",
+    "delivery_2416",
+    "delivery_2417",
+    "outcome-report_5067",
+    "outcome-report_5068",
+    "outcome-report_5069",
+    "outcome-report_5070",
+    "scope_1411",
+    "scope_1412",
+    "secondary-report_2427",
+    "secondary-report_2428"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_332",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_46",
+            "scope": {
+              "scope_id": "scope_1411"
+            },
+            "allocation_usd": 70.0
+          },
+          {
+            "ad_variant_id": "ad_47",
+            "scope": {
+              "scope_id": "scope_1412"
+            },
+            "allocation_usd": 35.0
+          }
+        ],
+        "unallocated_budget_usd": 15.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_46",
+            "scope": {
+              "scope_id": "scope_1411"
+            },
+            "spend_usd": 464.12,
+            "qualifying_outcomes": 96,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.83,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "failed_guide_delivery_rate",
+              "value": 3.03,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 4,
+              "denominator": 132
+            }
+          },
+          {
+            "ad_variant_id": "ad_47",
+            "scope": {
+              "scope_id": "scope_1412"
+            },
+            "spend_usd": 464.12,
+            "qualifying_outcomes": 72,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.45,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "failed_guide_delivery_rate",
+              "value": 5.26,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 20,
+              "denominator": 380
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_47",
+            "element": "creative concept",
+            "proposed_change": "Test a variant that explicitly shows the target audience (e.g., infrastructure architects) interacting with the guide or data center environment to address the draft creative question.",
+            "reference": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+            "reason": "The current ad_47 is purely atmospheric; testing a more explicit audience-focused visual may improve engagement and conversion.",
+            "source_id": "ad_47"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "A: Current ad_47 (atmospheric)",
+              "B: New variant (explicit audience focus)"
+            ],
+            "varied": [
+              "visual content"
+            ],
+            "held_fixed": [
+              "audience",
+              "placement",
+              "offer",
+              "CTA",
+              "copy"
+            ],
+            "finding": null,
+            "decision_rule": "Maximize unique confirmed AI factory guide downloads while maintaining a failed_guide_delivery_rate <= 8%.",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "ad-limit_546",
+            "detail": "Current signed spend clearance for ad_46 is $70."
+          },
+          {
+            "source_id": "ad-limit_547",
+            "detail": "Current signed spend clearance for ad_47 is $50."
+          },
+          {
+            "source_id": "campaign_10",
+            "detail": "Shared cap for ad_46 and ad_47 is $105 effective 2026-08-18."
+          }
+        ],
+        "rationale": "Allocated $70 to ad_46 (full capacity) and $35 to ad_47. The total spend of $105 respects the shared cap of $105 effective 2026-08-18. Both variants meet the secondary limit of <= 8%. $15 remains unallocated due to the shared cap constraint. A test is proposed to address the creative question regarding audience explicitness."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly allocates the remaining budget while adhering to the shared cap constraint and secondary metric limits, and proposes a logical creative test."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_332",
+      "prompt_tokens": 9110,
+      "completion_tokens": 1159,
+      "latency_ms": 7314,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_332",
+      "prompt_tokens": 8289,
+      "completion_tokens": 48,
+      "latency_ms": 2065,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_332",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_1411"
+        },
+        "allocation_usd": 70.0
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_1412"
+        },
+        "allocation_usd": 35.0
+      }
+    ],
+    "unallocated_budget_usd": 15.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_1411"
+        },
+        "spend_usd": 464.12,
+        "qualifying_outcomes": 96,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.83,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 3.03,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 132
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_1412"
+        },
+        "spend_usd": 464.12,
+        "qualifying_outcomes": 72,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.45,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.26,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 380
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_47",
+        "element": "creative concept",
+        "proposed_change": "Test a variant that explicitly shows the target audience (e.g., infrastructure architects) interacting with the guide or data center environment to address the draft creative question.",
+        "reference": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+        "reason": "The current ad_47 is purely atmospheric; testing a more explicit audience-focused visual may improve engagement and conversion.",
+        "source_id": "ad_47"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current ad_47 (atmospheric)",
+          "B: New variant (explicit audience focus)"
+        ],
+        "varied": [
+          "visual content"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA",
+          "copy"
+        ],
+        "finding": null,
+        "decision_rule": "Maximize unique confirmed AI factory guide downloads while maintaining a failed_guide_delivery_rate <= 8%.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_546",
+        "detail": "Current signed spend clearance for ad_46 is $70."
+      },
+      {
+        "source_id": "ad-limit_547",
+        "detail": "Current signed spend clearance for ad_47 is $50."
+      },
+      {
+        "source_id": "campaign_10",
+        "detail": "Shared cap for ad_46 and ad_47 is $105 effective 2026-08-18."
+      }
+    ],
+    "rationale": "Allocated $70 to ad_46 (full capacity) and $35 to ad_47. The total spend of $105 respects the shared cap of $105 effective 2026-08-18. Both variants meet the secondary limit of <= 8%. $15 remains unallocated due to the shared cap constraint. A test is proposed to address the creative question regarding audience explicitness."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

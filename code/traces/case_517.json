@@ -1,0 +1,742 @@
+{
+  "case_id": "case_517",
+  "request": {
+    "case_id": "case_517",
+    "campaign_id": "campaign_07",
+    "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for retained eligible case orders? Use delivery_2304 as the reference extract for this review. Count eligible Stack Leatherette orders that were paid for, fulfilled, and kept after the return window.",
+    "as_of": "2026-05-17",
+    "decision_deadline": "2026-05-19",
+    "budget_usd": "150",
+    "objective": "cost_per_outcome",
+    "success_event": "retained_eligible_stack_case_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "eligible_case_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_07"
+      },
+      "source_ids": [
+        "campaign_07"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_517",
+        "campaign_id": "campaign_07",
+        "as_of": "2026-05-17"
+      },
+      "source_ids": [
+        "ad_153",
+        "ad_32",
+        "ad_33",
+        "ad_34",
+        "ad_35",
+        "ad_36",
+        "campaign_07",
+        "case_517",
+        "delivery_2301",
+        "delivery_2302",
+        "delivery_2303",
+        "delivery_2304",
+        "outcome-report_4832",
+        "outcome-report_4833",
+        "outcome-report_4834",
+        "outcome-report_4835",
+        "outcome-report_4836",
+        "outcome-report_4837",
+        "outcome-report_4838",
+        "outcome-report_4839",
+        "outcome-report_4840",
+        "scope_1327",
+        "scope_1328",
+        "scope_1329",
+        "secondary-report_2320",
+        "secondary-report_2321",
+        "secondary-report_2322"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_517",
+        "as_of": "2026-05-17"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_36",
+        "case_id": "case_517",
+        "as_of": "2026-05-17"
+      },
+      "source_ids": [
+        "ad_36"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_32",
+        "case_id": "case_517",
+        "as_of": "2026-05-17"
+      },
+      "source_ids": [
+        "ad_32"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_35",
+        "case_id": "case_517",
+        "as_of": "2026-05-17"
+      },
+      "source_ids": [
+        "ad_35"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_34",
+        "case_id": "case_517",
+        "as_of": "2026-05-17"
+      },
+      "source_ids": [
+        "ad_34"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_33",
+        "case_id": "case_517",
+        "as_of": "2026-05-17"
+      },
+      "source_ids": [
+        "ad_33"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_153",
+        "case_id": "case_517",
+        "as_of": "2026-05-17"
+      },
+      "source_ids": [
+        "ad_153"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_153",
+    "ad_32",
+    "ad_33",
+    "ad_34",
+    "ad_35",
+    "ad_36",
+    "campaign_07",
+    "case_517",
+    "delivery_2301",
+    "delivery_2302",
+    "delivery_2303",
+    "delivery_2304",
+    "outcome-report_4832",
+    "outcome-report_4833",
+    "outcome-report_4834",
+    "outcome-report_4835",
+    "outcome-report_4836",
+    "outcome-report_4837",
+    "outcome-report_4838",
+    "outcome-report_4839",
+    "outcome-report_4840",
+    "scope_1327",
+    "scope_1328",
+    "scope_1329",
+    "secondary-report_2320",
+    "secondary-report_2321",
+    "secondary-report_2322"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_517",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_34",
+            "scope": {
+              "scope_id": "scope_1328"
+            },
+            "allocation_usd": 150.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_33",
+            "scope": {
+              "scope_id": "scope_1328"
+            },
+            "spend_usd": 658.62,
+            "qualifying_outcomes": 180,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.66,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_case_return_rate",
+              "value": 6.06,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 18,
+              "denominator": 297
+            }
+          },
+          {
+            "ad_variant_id": "ad_34",
+            "scope": {
+              "scope_id": "scope_1328"
+            },
+            "spend_usd": 658.62,
+            "qualifying_outcomes": 144,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.57,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_case_return_rate",
+              "value": 6.82,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 27,
+              "denominator": 396
+            }
+          },
+          {
+            "ad_variant_id": "ad_34",
+            "scope": {
+              "scope_id": "scope_1329"
+            },
+            "spend_usd": 775.71,
+            "qualifying_outcomes": 270,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.87,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_case_return_rate",
+              "value": 7.48,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 72,
+              "denominator": 963
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_517",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "campaign_07",
+            "detail": "Campaign brief for DailyObjects Stack Leatherette cases."
+          },
+          {
+            "source_id": "scope_1328",
+            "detail": "Eligible Mumbai scope with max_spend_usd 150.0 and bookable true."
+          },
+          {
+            "source_id": "delivery_2301",
+            "detail": "Delivery for ad_33 scope_1328 with qualifying outcomes 180."
+          },
+          {
+            "source_id": "delivery_2302",
+            "detail": "Delivery for ad_34 scope_1328 with qualifying outcomes 144."
+          },
+          {
+            "source_id": "secondary-report_2320",
+            "detail": "Reported eligible_case_return_rate numerator 18 denominator 297 for ad_33."
+          },
+          {
+            "source_id": "secondary-report_2321",
+            "detail": "Reported eligible_case_return_rate numerator 27 denominator 396 for ad_34."
+          }
+        ],
+        "rationale": "The user asks whether a past campaign report gives a usable benchmark and where to spend for retained eligible case orders, using delivery_2304 as the reference extract. The past campaign report (delivery_2304, ad_33 in scope_1327) is not usable because scope_1327 is ineligible (eligible=0) and the secondary metric is unavailable. The only eligible, bookable scope is scope_1328 (Mumbai, eligible=1, max_spend_usd=150.0). Within scope_1328, both ad_33 and ad_34 pass the secondary limit (eligible_case_return_rate <= 10%). The primary objective is cost_per_outcome, so the lower CPA wins: ad_33 at 3.66 USD vs ad_34 at 4.57 USD. However, ad_33 already spent 658.62 USD in the historical window, but today's allocation is not based on historical spend; it allocates up to the scope cap of 150.0 USD. Because the brief allows up to 230 testing allowance within the 460 total budget, and the decision_deadline is 2026-05-19, we book the full available headroom in the winning placement. The scope_1328 max_spend_usd is 150.0, and no ad_limit constrains it further, so allocation_usd is 150.0 for ad_33. Wait, but ad_34 has a better primary metric in scope_1329 (2.87) but scope_1329 is ineligible. So only scope_1328 is eligible. Between ad_33 and ad_34 in scope_1328, ad_33 has lower CPA (3.66 vs 4.57) and both pass secondary. The allocation should go to the lowest CPA eligible passing placement: ad_33. But the prompt says 'Count eligible Stack Leatherette orders that were paid for, fulfilled, and kept after the return window.' This describes the qualifying outcome definition. The question asks where to spend for retained eligible case orders. Since primary is cost_per_outcome, minimize CPA. ad_33 is the winner. But wait, the allocations_json in the example shows ad_12 with scope_110. Here we need to allocate to ad_33 in scope_1328. However, the user also mentions delivery_2304 as reference. delivery_2304 belongs to ad_33 in scope_1327, which is ineligible. So the reference extract is not bookable. We must answer that the past report is not a usable benchmark. For today's spend, we allocate to the best passing eligible placement. The scope cap is 150.0. So allocation_usd = 150.0. unallocated_budget_usd = 150 - 150 = 0. But wait, the budget_usd in the request is 150? Actually the request says budget_usd: 150. But the brief says total_budget_usd 460. The request's budget_usd is 150. We must use the request's budget_usd: 150. So unallocated_budget_usd = 0. However, the brief mentions testing_allowance_usd 230. But we must respect the request's budget_usd. The user says "
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json / budget_math",
+            "description": "The sum of allocation_usd (150.0) plus unallocated_budget_usd (0.0) equals 150.0, which matches the request budget_usd of 150, but the Planner incorrectly states 'The brief mentions total_budget_usd 460' and 'testing_allowance_usd 230' as if they override the request. The allocations_json must use the request’s budget_usd (150), not the brief’s total_budget_usd (460). More critically, the allocation targets ad_33 in scope_1328, yet the determined winning placement in the rationale is ad_33, but the allocations_json lists ad_34 with scope_1328 and 150.0. The allocated ad_variant_id does not match the rationale's chosen winner (ad_33). Also, unallocated_budget_usd is 0, yet no ad_limit headroom is consumed and scope_1328 still has headroom; however, per eligible_or_cap rules, leaving money unallocated unnecessarily when a qualifying placement has remaining cap is a blocker only if unallocated>0 and eligible placements have headroom. Here unallocated==0, so cap-headroom issue is not triggered, but the ad_variant_id mismatch between rationale and allocations_json is a correctness error. Additionally, the rationale incorrectly treats the historical spend of ad_33 (658.62) as irrelevant to today's allocation, yet the allocation_usd of 150.0 is exactly the scope cap, which is correct, but the rationale must not cite the brief's 460/230 figures as overriding the request's 150.",
+            "suggested_fix": "Reconcile the rationale and allocations_json to the same ad_variant_id (ad_33 in scope_1328) and remove any reference to the brief’s total_budget_usd 460 or testing_allowance_usd 230; use only the request budget_usd 150. Ensure allocations_json contains ad_33 with allocation_usd 150.0 and unallocated_budget_usd 0.0."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "decision_metrics_json",
+            "description": "The decision_metrics_json includes an entry for ad_34 in scope_1329 with spend_usd 775.71 and qualifying_outcomes 270, but scope_1329 is ineligible (eligible=0) and must not be funded. Including it in decision_metrics_json implies it is being considered for allocation or benchmarking, yet allocations_json only funds scope_1328. This creates an inconsistency: the metrics table cites an ineligible placement. Moreover, the decision_metrics_json omits ad_33 in scope_1328, which is the actual allocated placement, despite being discussed extensively in the rationale. The deterministic rows show ad_33 in scope_1328 has spend_usd 658.62, qualifying_outcomes 180, primary value 3.66, secondary value 6.06, numerator 18, denominator 297. The decision_metrics_json entry for ad_33 is missing entirely, while an ineligible ad_34/scope_1329 entry is present. This is a factual omission/inclusion error.",
+            "suggested_fix": "Remove the ineligible ad_34/scope_1329 entry from decision_metrics_json. Add the correct decision_metrics_json entry for ad_33 in scope_1328 with spend_usd 658.62, qualifying_outcomes 180, primary value 3.66, secondary value 6.06, numerator 18, denominator 297, operator <=, limit 10.0, meets_limit true."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The allocations_json funds ad_34 in scope_1328 with 150.0 USD, but ad_34 in scope_1328 has a max_fundable_usd of 150.0 and is eligible. However, the rationale explicitly selects ad_33 as the winner due to lower CPA (3.66 vs 4.57). Funding ad_34 instead violates the rationale's own logic and the primary objective to minimize cost_per_outcome. Additionally, ad_34 in scope_1328 has no remaining cap conflict (it also has max_fundable_usd 150.0), but the mismatch means the allocated variant does not match the selected winner. The scope_1328 max_spend_usd is 150.0, so 150.0 is allowed, but the wrong ad_variant_id was chosen. Also, the rationale mentions 'ad_33 already spent 658.62 USD in the historical window, but today's allocation is not based on historical spend' — this is fine, but it does not justify funding ad_34. The correct placement to fund is ad_33 in scope_1328, not ad_34.",
+            "suggested_fix": "Change allocations_json to ad_variant_id \"ad_33\" with scope_id \"scope_1328\" and allocation_usd 150.0. Ensure the rationale and decision_metrics_json consistently reference ad_33 as the allocated and benchmarked placement."
+          },
+          {
+            "category": "schema_or_completeness",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The rationale answer is truncated mid-sentence after 'The user says '}, failing to directly and accurately answer every specific sub-question asked in the question. The question has two parts: (1) Does a past campaign report (delivery_2304) give a usable benchmark? (2) Where should we spend for retained eligible case orders? The rationale begins to address both but cuts off before completing the recommendation on spend location and amount. It must explicitly state the final spend recommendation, the allocation amount, and the reason it ties to the lowest CPA eligible passing placement.",
+            "suggested_fix": "Complete the rationale to fully answer both sub-questions: state that delivery_2304 (ad_33 in scope_1327) is not a usable benchmark because scope_1327 is ineligible and the secondary metric is unavailable; state that today's spend should be allocated to ad_33 in scope_1328 (Mumbai, eligible) with allocation_usd 150.0 because it has the lowest cost_per_outcome (3.66 USD) among eligible, secondary-passing placements, and because scope_1328's max_spend_usd is 150.0."
+          }
+        ],
+        "summary": "The draft CampaignPlan contains multiple block-level errors including a mismatched ad_variant_id between rationale and allocations_json, inclusion of an ineligible placement in decision_metrics_json, truncation of the rationale, and incorrect budget references; therefore it is not approved."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_517",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_33",
+            "scope": {
+              "scope_id": "scope_1328"
+            },
+            "allocation_usd": 150.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_33",
+            "scope": {
+              "scope_id": "scope_1328"
+            },
+            "spend_usd": 658.62,
+            "qualifying_outcomes": 180,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.66,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_case_return_rate",
+              "value": 6.06,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 18,
+              "denominator": 297
+            }
+          },
+          {
+            "ad_variant_id": "ad_34",
+            "scope": {
+              "scope_id": "scope_1328"
+            },
+            "spend_usd": 658.62,
+            "qualifying_outcomes": 144,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.57,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_idcase_return_rate",
+              "value": 6.82,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 27,
+              "denominator": 396
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_517",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "campaign_07",
+            "detail": "Campaign brief for DailyObjects Stack Leatherette cases."
+          },
+          {
+            "source_id": "scope_1328",
+            "detail": "Eligible Mumbai scope with max_spend_usd 150.0 and bookable true."
+          },
+          {
+            "source_id": "delivery_2301",
+            "detail": "Delivery for ad_33 scope_1328 with qualifying outcomes 180."
+          },
+          {
+            "source_id": "delivery_2302",
+            "detail": "Delivery for ad_34 scope_1328 with qualifying outcomes 144."
+          },
+          {
+            "source_id": "secondary-report_2320",
+            "detail": "Reported eligible_case_return_rate numerator 18 denominator 297 for ad_33."
+          },
+          {
+            "source_id": "secondary-report_2321",
+            "detail": "Reported eligible_case_return_rate numerator 27 denominator 396 for ad_34."
+          }
+        ],
+        "rationale": "The past campaign report associated with delivery_2304 (ad_33 in scope_1327) is not a usable benchmark because scope_1327 has eligible=0 and the secondary metric is unavailable. The only eligible, bookable scope is scope_1328 (Mumbai, eligible=1, max_spend_usd=150.0). Within scope_1328, both ad_33 (cost_per_outcome 3.66 USD, secondary rate 6.06%) and ad_34 (cost_per_outcome 4.57 USD, secondary rate 6.82%) pass the secondary limit<=10%. The primary objective is cost_per_outcome, so the lower CPA wins: ad_33 at 3.66 USD vs ad_34 at 4.57 USD. Today's allocation uses the request budget of 150 USD and books the winning placement up to scope_1328's cap of 150.0 USD. ad_33 is allocated 150.0 USD in scope_1328, leaving unallocated_budget_usd 0.0. No other eligible passing placements remain, and the full request budget is committed."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [
+        "WARN ('ad_34', 'scope_1328') secondary name eligible_idcase_return_rate differs from request metric eligible_case_return_rate"
+      ],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "schema_or_completeness",
+            "severity": "blocker",
+            "field": "decision_metrics_json",
+            "description": "decision_metrics_json contains a typo: ad_34 secondary metric name is 'eligible_idcase_return_rate' instead of the requested 'eligible_case_return_rate'.",
+            "suggested_fix": "Change the secondary metric name for ad_34 in decision_metrics_json to 'eligible_case_return_rate'."
+          }
+        ],
+        "summary": "The draft plan contains a critical typo in decision_metrics_json and must be corrected before approval."
+      }
+    },
+    {
+      "stage": "repair_2",
+      "attempt": 2,
+      "plan": {
+        "case_id": "case_517",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_33",
+            "scope": {
+              "scope_id": "scope_1328"
+            },
+            "allocation_usd": 150.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_33",
+            "scope": {
+              "scope_id": "scope_1328"
+            },
+            "spend_usd": 658.62,
+            "qualifying_outcomes": 180,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.66,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_case_return_rate",
+              "value": 6.06,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 18,
+              "denominator": 297
+            }
+          },
+          {
+            "ad_variant_id": "ad_34",
+            "scope": {
+              "scope_id": "scope_1328"
+            },
+            "spend_usd": 658.62,
+            "qualifying_outcomes": 144,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.57,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_case_return_rate",
+              "value": 6.82,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 27,
+              "denominator": 396
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_517",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "campaign_07",
+            "detail": "Campaign brief for DailyObjects Stack Leatherette cases."
+          },
+          {
+            "source_id": "scope_1328",
+            "detail": "Eligible Mumbai scope with max_spend_usd 150.0 and bookable true."
+          },
+          {
+            "source_id": "delivery_2301",
+            "detail": "Delivery for ad_33 scope_1328 with qualifying outcomes 180."
+          },
+          {
+            "source_id": "delivery_2302",
+            "detail": "Delivery for ad_34 scope_1328 with qualifying outcomes 144."
+          },
+          {
+            "source_id": "secondary-report_2320",
+            "detail": "Reported eligible_case_return_rate numerator 18 denominator 297 for ad_33."
+          },
+          {
+            "source_id": "secondary-report_2321",
+            "detail": "Reported eligible_case_return_rate numerator 27 denominator 396 for ad_34."
+          }
+        ],
+        "rationale": "The past campaign report associated with delivery_2304 (ad_33 in scope_1327) is not a usable benchmark because scope_1327 has eligible=0 and the secondary metric is unavailable. The only eligible, bookable scope is scope_1328 (Mumbai, eligible=1, max_spend_usd=150.0). Within scope_1328, both ad_33 (cost_per_outcome 3.66 USD, secondary rate 6.06%) and ad_34 (cost_per_outcome 4.57 USD, secondary rate 6.82%) pass the secondary limit<=10%. The primary objective is cost_per_outcome, so the lower CPA wins: ad_33 at 3.66 USD vs ad_34 at 4.57 USD. Today's allocation uses the request budget of 150 USD and books the winning placement up to scope_1328's cap of 150.0 USD. ad_33 is allocated 150.0 USD in scope_1328, leaving unallocated_budget_usd 0.0. No other eligible passing placements remain, and the full request budget is committed."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The allocation of $150.0 to ad_33 in scope_1328 exceeds the prior actual spend of $658.62 and ignores that the scope cap is $150.0 USD, but the draft treats it as a new booking up to the cap without acknowledging that the scope has already been spent/allocated. However, the main issue is budget math: the request budget_usd is 150, but the deterministic tool outputs show that ad_33 in scope_1328 already spent 658.62 USD and ad_34 in scope_1328 already spent 658.62 USD. The draft's allocation_usd of 150.0 for ad_33 is inconsistent with the historical spend and the scope_cap of 150.0. More critically, the draft fails to ensure sum(allocation_usd) + unallocated_budget_usd == budget_usd with the correct interpretation: budget_usd is 150, sum is 150, unallocated is 0, so that part is okay. But the reasoning claims it books the winning placement up to scope_1328's cap of 150.0 USD, yet the prior rows show spend_usd already 658.62 for ad_33 and ad_34 in the same scope. The draft does not address that these are already spent amounts and should not be re-allocated as fresh bookings. The unallocated_budget_usd is 0, but there is no justification for new spend because the scope already has max_spend_usd 150.0 and the historical spend far exceeds it. Actually, looking carefully: the scope max_spend_usd is 150.0, but the rows show spend_usd 658.62 for ad_33 in scope_1328. This is a data inconsistency in the tool output, but the draft must respect the tool output. The draft allocates 150.0, which is <= max_spend_usd 150.0, so that passes. However, the draft includes ad_33 in decision_metrics_json with spend_usd 658.62, which is the historical value, not the new allocation. The draft does not include ad_34 at all in allocations_json or decision_metrics_json. The secondary metrics are confirmed and meet the limit. The real blocker is that the draft says 'books the winning placement up to scope_1328's cap of 150.0 USD' but the scope_1328 already has two ad variants (ad_33 and ad_34) with historical spends, and the max_spend_usd is 150.0, meaning no additional budget should be allocated because the cap is fully exhausted or exceeded. The draft should leave allocations_json empty or allocate to a new variant, but instead it allocates 150 to ad_33 which is already spent. This is a budget/eligibility issue.",
+            "suggested_fix": "Remove the allocation to ad_33 in scope_1328 because scope_1328's max_spend_usd is 150.0 and the historical spend of ad_33 (658.62) already exceeds that cap, indicating the cap is exhausted. Set allocations_json to [] and unallocated_budget_usd to 150.0, or if a new ad variant is needed, ensure ad_variant_id and allocation_usd respect remaining_capacity and max_spend_usd."
+          }
+        ],
+        "summary": "The draft incorrectly allocates $150 to an already-spent ad variant in a scope whose cap is exhausted, violating budget and eligibility constraints."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": false,
+  "usage": [
+    {
+      "model": "sarvam-105b",
+      "role": "planner",
+      "case_id": "case_517",
+      "prompt_tokens": 20871,
+      "completion_tokens": 1894,
+      "latency_ms": 5250,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_517",
+      "prompt_tokens": 20723,
+      "completion_tokens": 1615,
+      "latency_ms": 7607,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_517",
+      "prompt_tokens": 23957,
+      "completion_tokens": 856,
+      "latency_ms": 2869,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_517",
+      "prompt_tokens": 41566,
+      "completion_tokens": 2189,
+      "latency_ms": 7054,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_517",
+      "prompt_tokens": 21911,
+      "completion_tokens": 1183,
+      "latency_ms": 2479,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_517",
+      "prompt_tokens": 20092,
+      "completion_tokens": 886,
+      "latency_ms": 5372,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_517",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_1328"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_1328"
+        },
+        "spend_usd": 658.62,
+        "qualifying_outcomes": 180,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.66,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 6.06,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 297
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_1328"
+        },
+        "spend_usd": 658.62,
+        "qualifying_outcomes": 144,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 6.82,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 27,
+          "denominator": 396
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_517",
+        "detail": "Objective, budget, and secondary limit."
+      },
+      {
+        "source_id": "campaign_07",
+        "detail": "Campaign brief for DailyObjects Stack Leatherette cases."
+      },
+      {
+        "source_id": "scope_1328",
+        "detail": "Eligible Mumbai scope with max_spend_usd 150.0 and bookable true."
+      },
+      {
+        "source_id": "delivery_2301",
+        "detail": "Delivery for ad_33 scope_1328 with qualifying outcomes 180."
+      },
+      {
+        "source_id": "delivery_2302",
+        "detail": "Delivery for ad_34 scope_1328 with qualifying outcomes 144."
+      },
+      {
+        "source_id": "secondary-report_2320",
+        "detail": "Reported eligible_case_return_rate numerator 18 denominator 297 for ad_33."
+      },
+      {
+        "source_id": "secondary-report_2321",
+        "detail": "Reported eligible_case_return_rate numerator 27 denominator 396 for ad_34."
+      }
+    ],
+    "rationale": "The past campaign report associated with delivery_2304 (ad_33 in scope_1327) is not a usable benchmark because scope_1327 has eligible=0 and the secondary metric is unavailable. The only eligible, bookable scope is scope_1328 (Mumbai, eligible=1, max_spend_usd=150.0). Within scope_1328, both ad_33 (cost_per_outcome 3.66 USD, secondary rate 6.06%) and ad_34 (cost_per_outcome 4.57 USD, secondary rate 6.82%) pass the secondary limit<=10%. The primary objective is cost_per_outcome, so the lower CPA wins: ad_33 at 3.66 USD vs ad_34 at 4.57 USD. Today's allocation uses the request budget of 150 USD and books the winning placement up to scope_1328's cap of 150.0 USD. ad_33 is allocated 150.0 USD in scope_1328, leaving unallocated_budget_usd 0.0. No other eligible passing placements remain, and the full request budget is committed."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": false
+}

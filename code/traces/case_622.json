@@ -1,0 +1,409 @@
+{
+  "case_id": "case_622",
+  "request": {
+    "case_id": "case_622",
+    "campaign_id": "campaign_21",
+    "question": "Which additional spend can we actually use for fulfilled first app orders before the next operating cutoff? Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+    "as_of": "2026-10-15",
+    "decision_deadline": "2026-10-19",
+    "budget_usd": "130",
+    "objective": "cost_per_outcome",
+    "success_event": "fulfilled_first_app_order_from_new_install",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "seven_day_uninstall_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_21"
+      },
+      "source_ids": [
+        "campaign_21"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_622",
+        "campaign_id": "campaign_21",
+        "as_of": "2026-10-15"
+      },
+      "source_ids": [
+        "ad-limit_475",
+        "ad-limit_476",
+        "ad-limit_477",
+        "ad-limit_478",
+        "ad_100",
+        "ad_174",
+        "ad_97",
+        "ad_98",
+        "ad_99",
+        "campaign_21",
+        "case_622",
+        "delivery_1945",
+        "delivery_1946",
+        "outcome-report_4088",
+        "outcome-report_4089",
+        "outcome-report_4090",
+        "outcome-report_4091",
+        "scope_1070",
+        "scope_1071",
+        "secondary-report_2014",
+        "secondary-report_2015"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_622",
+        "as_of": "2026-10-15"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_99",
+        "case_id": "case_622",
+        "as_of": "2026-10-15"
+      },
+      "source_ids": [
+        "ad_99"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_100",
+        "case_id": "case_622",
+        "as_of": "2026-10-15"
+      },
+      "source_ids": [
+        "ad_100"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_98",
+        "case_id": "case_622",
+        "as_of": "2026-10-15"
+      },
+      "source_ids": [
+        "ad_98"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_97",
+        "case_id": "case_622",
+        "as_of": "2026-10-15"
+      },
+      "source_ids": [
+        "ad_97"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_174",
+        "case_id": "case_622",
+        "as_of": "2026-10-15"
+      },
+      "source_ids": [
+        "ad_174"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_475",
+    "ad-limit_476",
+    "ad-limit_477",
+    "ad-limit_478",
+    "ad_100",
+    "ad_174",
+    "ad_97",
+    "ad_98",
+    "ad_99",
+    "campaign_21",
+    "case_622",
+    "delivery_1945",
+    "delivery_1946",
+    "outcome-report_4088",
+    "outcome-report_4089",
+    "outcome-report_4090",
+    "outcome-report_4091",
+    "scope_1070",
+    "scope_1071",
+    "secondary-report_2014",
+    "secondary-report_2015"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_622",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_97",
+            "scope": {
+              "scope_id": "scope_1070"
+            },
+            "allocation_usd": 130.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_97",
+            "scope": {
+              "scope_id": "scope_1070"
+            },
+            "spend_usd": 1642.35,
+            "qualifying_outcomes": 315,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.21,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 6.12,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 45,
+              "denominator": 735,
+              "max_numerator_within_limit": 73
+            }
+          },
+          {
+            "ad_variant_id": "ad_98",
+            "scope": {
+              "scope_id": "scope_1071"
+            },
+            "spend_usd": 1642.35,
+            "qualifying_outcomes": 225,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.3,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 6.45,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 60,
+              "denominator": 930,
+              "max_numerator_within_limit": 93
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "campaign_21",
+            "detail": "Objective, budget, and secondary limit: cost per fulfilled first app order, total budget 740 USD, testing allowance 370 USD, secondary seven_day_uninstall_rate <= 10 percent."
+          },
+          {
+            "source_id": "scope_1070",
+            "detail": "Eligible scope for Colorado mobile Google Display iOS 25-44 en-US with max_spend_usd 130."
+          },
+          {
+            "source_id": "scope_1071",
+            "detail": "Eligible scope for Texas mobile Google Display Android 25-44 en-US with max_spend_usd 115."
+          },
+          {
+            "source_id": "ad-limit_476",
+            "detail": "Active ad limit for ad_97 in scope_1070 with max_spend_usd 130 and remaining_capacity null (effective 2026-10-14)."
+          },
+          {
+            "source_id": "ad-limit_478",
+            "detail": "Active ad limit for ad_98 in scope_1071 with max_spend_usd 65 and remaining_capacity null (effective 2026-10-14)."
+          },
+          {
+            "source_id": "outcome-report_4089",
+            "detail": "Qualifying outcomes 315 for ad_97 in scope_1070."
+          },
+          {
+            "source_id": "outcome-report_4091",
+            "detail": "Qualifying outcomes 225 for ad_98 in scope_1071."
+          },
+          {
+            "source_id": "secondary-report_2014",
+            "detail": "Seven-day uninstall rate 6.12 percent for ad_97 with numerator 45 and denominator 735."
+          },
+          {
+            "source_id": "secondary-report_2015",
+            "detail": "Seven-day uninstall rate 6.45 percent for ad_98 with numerator 60 and denominator 930."
+          }
+        ],
+        "rationale": "The question asks which additional spend can be used before the next operating cutoff, relying on confirmed performance. The budget is 130 USD. Lead by primary objective cost_per_outcome. ad_97 in scope_1070 has a confirmed cost_per_outcome of 5.21 USD, qualifying_outcomes 315, and secondary seven_day_uninstall_rate 6.12 percent which is <= 10 percent and meets_limit true. Its scope_cap is 130.0 and ad_limit_476 max_spend_usd is 130.0 with remaining_capacity null, interpreted as full capacity available on or before as_of 2026-10-15. ad_98 in scope_1071 has cost_per_outcome 7.30 USD, qualifying_outcomes 225, and secondary 6.45 percent <= 10 percent, meets_limit true, but its ad_limit_478 max_spend_usd is 65.0. Because ad_97 offers the lower cost_per_outcome, it is funded first up to min(remaining_budget 130, scope_cap_remaining 130, ad_limit_remaining 130) = 130. After allocating 130 to ad_97, unallocated_budget_usd is 0. ad_98 is not funded because the budget is exhausted. ad_98 is included in decision_metrics_json as a relevant passing candidate but unfunded due to budget cap and priority order."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "All deterministic checks pass: secondary limits confirmed for the funded ad_97, budget math equals 130+0, eligibility and caps respected, no post-as-of data used, and rationale answers the question by identifying the full 130 USD additional spend as available on ad_97 before the next cutoff."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "sarvam-105b",
+      "role": "planner",
+      "case_id": "case_622",
+      "prompt_tokens": 20268,
+      "completion_tokens": 3196,
+      "latency_ms": 6230,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_622",
+      "prompt_tokens": 8587,
+      "completion_tokens": 80,
+      "latency_ms": 476,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_622",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_1070"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_1070"
+        },
+        "spend_usd": 1642.35,
+        "qualifying_outcomes": 315,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.12,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 45,
+          "denominator": 735,
+          "max_numerator_within_limit": 73
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_1071"
+        },
+        "spend_usd": 1642.35,
+        "qualifying_outcomes": 225,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.3,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 930,
+          "max_numerator_within_limit": 93
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "campaign_21",
+        "detail": "Objective, budget, and secondary limit: cost per fulfilled first app order, total budget 740 USD, testing allowance 370 USD, secondary seven_day_uninstall_rate <= 10 percent."
+      },
+      {
+        "source_id": "scope_1070",
+        "detail": "Eligible scope for Colorado mobile Google Display iOS 25-44 en-US with max_spend_usd 130."
+      },
+      {
+        "source_id": "scope_1071",
+        "detail": "Eligible scope for Texas mobile Google Display Android 25-44 en-US with max_spend_usd 115."
+      },
+      {
+        "source_id": "ad-limit_476",
+        "detail": "Active ad limit for ad_97 in scope_1070 with max_spend_usd 130 and remaining_capacity null (effective 2026-10-14)."
+      },
+      {
+        "source_id": "ad-limit_478",
+        "detail": "Active ad limit for ad_98 in scope_1071 with max_spend_usd 65 and remaining_capacity null (effective 2026-10-14)."
+      },
+      {
+        "source_id": "outcome-report_4089",
+        "detail": "Qualifying outcomes 315 for ad_97 in scope_1070."
+      },
+      {
+        "source_id": "outcome-report_4091",
+        "detail": "Qualifying outcomes 225 for ad_98 in scope_1071."
+      },
+      {
+        "source_id": "secondary-report_2014",
+        "detail": "Seven-day uninstall rate 6.12 percent for ad_97 with numerator 45 and denominator 735."
+      },
+      {
+        "source_id": "secondary-report_2015",
+        "detail": "Seven-day uninstall rate 6.45 percent for ad_98 with numerator 60 and denominator 930."
+      }
+    ],
+    "rationale": "The question asks which additional spend can be used before the next operating cutoff, relying on confirmed performance. The budget is 130 USD. Lead by primary objective cost_per_outcome. ad_97 in scope_1070 has a confirmed cost_per_outcome of 5.21 USD, qualifying_outcomes 315, and secondary seven_day_uninstall_rate 6.12 percent which is <= 10 percent and meets_limit true. Its scope_cap is 130.0 and ad_limit_476 max_spend_usd is 130.0 with remaining_capacity null, interpreted as full capacity available on or before as_of 2026-10-15. ad_98 in scope_1071 has cost_per_outcome 7.30 USD, qualifying_outcomes 225, and secondary 6.45 percent <= 10 percent, meets_limit true, but its ad_limit_478 max_spend_usd is 65.0. Because ad_97 offers the lower cost_per_outcome, it is funded first up to min(remaining_budget 130, scope_cap_remaining 130, ad_limit_remaining 130) = 130. After allocating 130 to ad_97, unallocated_budget_usd is 0. ad_98 is not funded because the budget is exhausted. ad_98 is included in decision_metrics_json as a relevant passing candidate but unfunded due to budget cap and priority order."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

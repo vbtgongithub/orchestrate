@@ -1,0 +1,485 @@
+{
+  "case_id": "case_539",
+  "request": {
+    "case_id": "case_539",
+    "campaign_id": "campaign_01",
+    "question": "The account team credits a single creative edit for the improvement in verified eligible kit requests. What can we claim and where could we repeat it? Count each eligible wall-anchoring kit request once, after fulfillment confirms it.",
+    "as_of": "2026-01-30",
+    "decision_deadline": "2026-02-02",
+    "budget_usd": "120",
+    "objective": "cost_per_outcome",
+    "success_event": "confirmed_eligible_kit_request",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "kit_eligibility_rejection_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "12"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_01"
+      },
+      "source_ids": [
+        "campaign_01"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_539",
+        "campaign_id": "campaign_01",
+        "as_of": "2026-01-30"
+      },
+      "source_ids": [
+        "ab-test_539",
+        "ad_01",
+        "ad_02",
+        "ad_03",
+        "ad_04",
+        "ad_05",
+        "ad_143",
+        "ad_144",
+        "ad_212",
+        "ad_213",
+        "campaign_01",
+        "case_539",
+        "delivery_523",
+        "delivery_524",
+        "delivery_525",
+        "outcome-report_1101",
+        "outcome-report_1102",
+        "outcome-report_1103",
+        "outcome-report_1104",
+        "outcome-report_1105",
+        "outcome-report_1106",
+        "scope_127",
+        "scope_128",
+        "secondary-report_612",
+        "secondary-report_613",
+        "secondary-report_614"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_539",
+        "as_of": "2026-01-30"
+      },
+      "source_ids": [
+        "ab-test_539"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_02",
+        "case_id": "case_539",
+        "as_of": "2026-01-30"
+      },
+      "source_ids": [
+        "ad_02"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_04",
+        "case_id": "case_539",
+        "as_of": "2026-01-30"
+      },
+      "source_ids": [
+        "ad_04"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_01",
+        "case_id": "case_539",
+        "as_of": "2026-01-30"
+      },
+      "source_ids": [
+        "ad_01"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_05",
+        "case_id": "case_539",
+        "as_of": "2026-01-30"
+      },
+      "source_ids": [
+        "ad_05"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_03",
+        "case_id": "case_539",
+        "as_of": "2026-01-30"
+      },
+      "source_ids": [
+        "ad_03"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_143",
+        "case_id": "case_539",
+        "as_of": "2026-01-30"
+      },
+      "source_ids": [
+        "ad_143"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_144",
+        "case_id": "case_539",
+        "as_of": "2026-01-30"
+      },
+      "source_ids": [
+        "ad_144"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_213",
+        "case_id": "case_539",
+        "as_of": "2026-01-30"
+      },
+      "source_ids": [
+        "ad_213"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_212",
+        "case_id": "case_539",
+        "as_of": "2026-01-30"
+      },
+      "source_ids": [
+        "ad_212"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ab-test_539",
+    "ad_01",
+    "ad_02",
+    "ad_03",
+    "ad_04",
+    "ad_05",
+    "ad_143",
+    "ad_144",
+    "ad_212",
+    "ad_213",
+    "campaign_01",
+    "case_539",
+    "delivery_523",
+    "delivery_524",
+    "delivery_525",
+    "outcome-report_1101",
+    "outcome-report_1102",
+    "outcome-report_1103",
+    "outcome-report_1104",
+    "outcome-report_1105",
+    "outcome-report_1106",
+    "scope_127",
+    "scope_128",
+    "secondary-report_612",
+    "secondary-report_613",
+    "secondary-report_614"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_539",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_143",
+            "scope": {
+              "scope_id": "scope_127"
+            },
+            "allocation_usd": 120.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_143",
+            "scope": {
+              "scope_id": "scope_127"
+            },
+            "spend_usd": 668.01,
+            "qualifying_outcomes": 182,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.67,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "kit_eligibility_rejection_rate",
+              "value": 11.02,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 78,
+              "denominator": 708
+            }
+          },
+          {
+            "ad_variant_id": "ad_01",
+            "scope": {
+              "scope_id": "scope_127"
+            },
+            "spend_usd": 668.01,
+            "qualifying_outcomes": 84,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.95,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "kit_eligibility_rejection_rate",
+              "value": 10.71,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 63,
+              "denominator": 588
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_143",
+            "element": "ad copy opening",
+            "proposed_change": "Retain this opening line across all creative assets to filter for eligible users, as it successfully reduced CPA by 53.8% compared to the control (ad_01).",
+            "reference": "Check your dresser model before requesting the free anchoring kit.",
+            "reason": "The A/B test (ab-test_539) confirmed that adding this specific instruction significantly improved outcome volume (182 vs 84) and efficiency (3.67 USD vs 7.95 USD) while maintaining eligibility rejection rates within the 12% limit.",
+            "source_id": "ab-test_539"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_539",
+            "arms": [
+              "arm_01 (Control)",
+              "arm_02 (Treatment)"
+            ],
+            "varied": [
+              "Opening line of ad copy"
+            ],
+            "held_fixed": [
+              "Audience eligibility",
+              "Platform/Placement",
+              "Media asset",
+              "Offer",
+              "CTA",
+              "Total arm spend"
+            ],
+            "finding": "The treatment (ad_143) outperformed the control (ad_01) with a 116.67% lift in confirmed kit requests. Both arms met the secondary eligibility rejection rate limit of 12%.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "ab-test_539",
+            "detail": "Confirmed the creative edit (opening line) improved outcomes by 116.67%."
+          },
+          {
+            "source_id": "scope_127",
+            "detail": "Only eligible scope for funding in NYC."
+          }
+        ],
+        "rationale": "The account team's credit to the creative edit is validated by ab-test_539, which shows that adding 'Check your dresser model before requesting the free anchoring kit' to the ad copy significantly improved performance. Ad_143 (treatment) achieved a CPA of 3.67 USD compared to 7.95 USD for the control (ad_01), while keeping the eligibility rejection rate at 11.02% (well within the 12% limit). I have allocated the full remaining budget of 120 USD to ad_143 in scope_127, as it is the most efficient, passing, and eligible placement. No other scopes are eligible for funding."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [
+        "WARN ab-test_539 lists arms ['arm_01 (Control)', 'arm_02 (Treatment)'] not recorded in the test"
+      ],
+      "critic": {
+        "approved": true,
+        "issues": [
+          {
+            "category": "comparison_logic",
+            "severity": "warning",
+            "field": "comparisons_json",
+            "description": "The arms listed in comparisons_json ('arm_01 (Control)', 'arm_02 (Treatment)') include descriptive text not present in the raw arm_id values ('arm_01', 'arm_02').",
+            "suggested_fix": "Update the arms array to match the exact arm_id values: ['arm_01', 'arm_02']."
+          }
+        ],
+        "summary": "The plan is mathematically sound and correctly identifies the winning creative edit, with only a minor formatting discrepancy in the comparison arm labels."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_539",
+      "prompt_tokens": 12323,
+      "completion_tokens": 1185,
+      "latency_ms": 10164,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_539",
+      "prompt_tokens": 11596,
+      "completion_tokens": 173,
+      "latency_ms": 2599,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_539",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_143",
+        "scope": {
+          "scope_id": "scope_127"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_143",
+        "scope": {
+          "scope_id": "scope_127"
+        },
+        "spend_usd": 668.01,
+        "qualifying_outcomes": 182,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.67,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 11.02,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 78,
+          "denominator": 708
+        }
+      },
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_127"
+        },
+        "spend_usd": 668.01,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.95,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 10.71,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 63,
+          "denominator": 588
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_143",
+        "element": "ad copy opening",
+        "proposed_change": "Retain this opening line across all creative assets to filter for eligible users, as it successfully reduced CPA by 53.8% compared to the control (ad_01).",
+        "reference": "Check your dresser model before requesting the free anchoring kit.",
+        "reason": "The A/B test (ab-test_539) confirmed that adding this specific instruction significantly improved outcome volume (182 vs 84) and efficiency (3.67 USD vs 7.95 USD) while maintaining eligibility rejection rates within the 12% limit.",
+        "source_id": "ab-test_539"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_539",
+        "arms": [
+          "arm_01 (Control)",
+          "arm_02 (Treatment)"
+        ],
+        "varied": [
+          "Opening line of ad copy"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "Platform/Placement",
+          "Media asset",
+          "Offer",
+          "CTA",
+          "Total arm spend"
+        ],
+        "finding": "The treatment (ad_143) outperformed the control (ad_01) with a 116.67% lift in confirmed kit requests. Both arms met the secondary eligibility rejection rate limit of 12%.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_539",
+        "detail": "Confirmed the creative edit (opening line) improved outcomes by 116.67%."
+      },
+      {
+        "source_id": "scope_127",
+        "detail": "Only eligible scope for funding in NYC."
+      }
+    ],
+    "rationale": "The account team's credit to the creative edit is validated by ab-test_539, which shows that adding 'Check your dresser model before requesting the free anchoring kit' to the ad copy significantly improved performance. Ad_143 (treatment) achieved a CPA of 3.67 USD compared to 7.95 USD for the control (ad_01), while keeping the eligibility rejection rate at 11.02% (well within the 12% limit). I have allocated the full remaining budget of 120 USD to ad_143 in scope_127, as it is the most efficient, passing, and eligible placement. No other scopes are eligible for funding."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

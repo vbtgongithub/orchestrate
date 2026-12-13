@@ -1,0 +1,401 @@
+{
+  "case_id": "case_213",
+  "request": {
+    "case_id": "case_213",
+    "campaign_id": "campaign_13",
+    "question": "Where would the next spend be backed by the most efficient qualified delivery for first verified two-channel cross-posts? Explain which breakdown matters. A workspace counts once its first announcement is confirmed live on both assigned channels.",
+    "as_of": "2026-04-10",
+    "decision_deadline": "2026-04-13",
+    "budget_usd": "135",
+    "objective": "cost_per_outcome",
+    "success_event": "first_confirmed_two_channel_cross_post",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "two_channel_publication_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "12"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_13"
+      },
+      "source_ids": [
+        "campaign_13"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_213",
+        "campaign_id": "campaign_13",
+        "as_of": "2026-04-10"
+      },
+      "source_ids": [
+        "ad_162",
+        "ad_163",
+        "ad_58",
+        "ad_59",
+        "ad_60",
+        "ad_61",
+        "ad_62",
+        "campaign_13",
+        "case_213",
+        "delivery_1499",
+        "delivery_1500",
+        "delivery_1501",
+        "delivery_1502",
+        "delivery_1503",
+        "delivery_1504",
+        "outcome-report_3153",
+        "outcome-report_3154",
+        "outcome-report_3155",
+        "outcome-report_3156",
+        "outcome-report_3157",
+        "outcome-report_3158",
+        "outcome-report_3159",
+        "outcome-report_3160",
+        "outcome-report_3161",
+        "outcome-report_3162",
+        "outcome-report_3163",
+        "outcome-report_3164",
+        "scope_774",
+        "scope_775",
+        "scope_776",
+        "secondary-report_1568",
+        "secondary-report_1569",
+        "secondary-report_1570",
+        "secondary-report_1571",
+        "secondary-report_1572",
+        "secondary-report_1573"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_213",
+        "as_of": "2026-04-10"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_59",
+        "case_id": "case_213",
+        "as_of": "2026-04-10"
+      },
+      "source_ids": [
+        "ad_59"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_62",
+        "case_id": "case_213",
+        "as_of": "2026-04-10"
+      },
+      "source_ids": [
+        "ad_62"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_58",
+        "case_id": "case_213",
+        "as_of": "2026-04-10"
+      },
+      "source_ids": [
+        "ad_58"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_61",
+        "case_id": "case_213",
+        "as_of": "2026-04-10"
+      },
+      "source_ids": [
+        "ad_61"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_60",
+        "case_id": "case_213",
+        "as_of": "2026-04-10"
+      },
+      "source_ids": [
+        "ad_60"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_163",
+        "case_id": "case_213",
+        "as_of": "2026-04-10"
+      },
+      "source_ids": [
+        "ad_163"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_162",
+        "case_id": "case_213",
+        "as_of": "2026-04-10"
+      },
+      "source_ids": [
+        "ad_162"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_162",
+    "ad_163",
+    "ad_58",
+    "ad_59",
+    "ad_60",
+    "ad_61",
+    "ad_62",
+    "campaign_13",
+    "case_213",
+    "delivery_1499",
+    "delivery_1500",
+    "delivery_1501",
+    "delivery_1502",
+    "delivery_1503",
+    "delivery_1504",
+    "outcome-report_3153",
+    "outcome-report_3154",
+    "outcome-report_3155",
+    "outcome-report_3156",
+    "outcome-report_3157",
+    "outcome-report_3158",
+    "outcome-report_3159",
+    "outcome-report_3160",
+    "outcome-report_3161",
+    "outcome-report_3162",
+    "outcome-report_3163",
+    "outcome-report_3164",
+    "scope_774",
+    "scope_775",
+    "scope_776",
+    "secondary-report_1568",
+    "secondary-report_1569",
+    "secondary-report_1570",
+    "secondary-report_1571",
+    "secondary-report_1572",
+    "secondary-report_1573"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_213",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_58",
+            "scope": {
+              "scope_id": "scope_774"
+            },
+            "allocation_usd": 135.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_58",
+            "scope": {
+              "scope_id": "scope_774"
+            },
+            "spend_usd": 209.01,
+            "qualifying_outcomes": 57,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.67,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "two_channel_publication_failure_rate",
+              "value": 9.71,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 30,
+              "denominator": 309
+            }
+          },
+          {
+            "ad_variant_id": "ad_61",
+            "scope": {
+              "scope_id": "scope_774"
+            },
+            "spend_usd": 209.01,
+            "qualifying_outcomes": 33,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.33,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "two_channel_publication_failure_rate",
+              "value": 10.53,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 18,
+              "denominator": 171
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "scope_774",
+            "detail": "Only scope eligible for funding with remaining capacity."
+          },
+          {
+            "source_id": "ad_58",
+            "detail": "Most efficient ad variant in scope_774 with confirmed outcomes and passing secondary metric."
+          }
+        ],
+        "rationale": "The only eligible scope for funding is scope_774, which has a max_spend_usd of 135.0. Within this scope, ad_58 (CPA 3.67 USD) is more efficient than ad_61 (CPA 6.33 USD). Both variants meet the secondary failure rate limit of 12%. Therefore, the entire remaining budget of 135 USD is allocated to ad_58 in scope_774. Other scopes (scope_775, scope_776) are ineligible."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the only eligible scope and allocates the full budget to the most efficient ad variant within that scope, adhering to all constraints."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_213",
+      "prompt_tokens": 8213,
+      "completion_tokens": 785,
+      "latency_ms": 3404,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_213",
+      "prompt_tokens": 7112,
+      "completion_tokens": 50,
+      "latency_ms": 1307,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_213",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_774"
+        },
+        "allocation_usd": 135.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_774"
+        },
+        "spend_usd": 209.01,
+        "qualifying_outcomes": 57,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.67,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.71,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 309
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_774"
+        },
+        "spend_usd": 209.01,
+        "qualifying_outcomes": 33,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 10.53,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 171
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_774",
+        "detail": "Only scope eligible for funding with remaining capacity."
+      },
+      {
+        "source_id": "ad_58",
+        "detail": "Most efficient ad variant in scope_774 with confirmed outcomes and passing secondary metric."
+      }
+    ],
+    "rationale": "The only eligible scope for funding is scope_774, which has a max_spend_usd of 135.0. Within this scope, ad_58 (CPA 3.67 USD) is more efficient than ad_61 (CPA 6.33 USD). Both variants meet the secondary failure rate limit of 12%. Therefore, the entire remaining budget of 135 USD is allocated to ad_58 in scope_774. Other scopes (scope_775, scope_776) are ineligible."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

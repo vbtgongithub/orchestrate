@@ -1,0 +1,465 @@
+{
+  "case_id": "case_377",
+  "request": {
+    "case_id": "case_377",
+    "campaign_id": "campaign_03",
+    "question": "Can we use Dunkin’ to set an engagement target for the next creative test? Which client spend still makes sense for first fulfilled orders? Use delivery_2218 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. Count one first paid app order per new customer after an ad-attributed install, once a participating store fulfills it.",
+    "as_of": "2026-06-06",
+    "decision_deadline": "2026-06-08",
+    "budget_usd": "130",
+    "objective": "cost_per_outcome",
+    "success_event": "first_fulfilled_attributed_app_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "seven_day_uninstall_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_03"
+      },
+      "source_ids": [
+        "campaign_03"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_377",
+        "campaign_id": "campaign_03",
+        "as_of": "2026-06-06"
+      },
+      "source_ids": [
+        "ad_12",
+        "ad_13",
+        "ad_14",
+        "ad_146",
+        "ad_15",
+        "ad_16",
+        "ad_17",
+        "ad_192",
+        "ad_193",
+        "campaign_03",
+        "case_377",
+        "delivery_2215",
+        "delivery_2216",
+        "delivery_2217",
+        "delivery_2218",
+        "delivery_2348",
+        "delivery_724",
+        "delivery_725",
+        "outcome-report_1049",
+        "outcome-report_1050",
+        "outcome-report_1051",
+        "outcome-report_1052",
+        "outcome-report_4654",
+        "outcome-report_4655",
+        "outcome-report_4656",
+        "outcome-report_4657",
+        "outcome-report_4658",
+        "outcome-report_4659",
+        "outcome-report_4660",
+        "outcome-report_4661",
+        "outcome-report_4662",
+        "outcome-report_4930",
+        "outcome-report_4931",
+        "scope_1266",
+        "scope_1267",
+        "secondary-report_2245",
+        "secondary-report_2246",
+        "secondary-report_2247",
+        "secondary-report_586",
+        "secondary-report_587"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_377",
+        "as_of": "2026-06-06"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_12",
+        "case_id": "case_377",
+        "as_of": "2026-06-06"
+      },
+      "source_ids": [
+        "ad_12"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_17",
+        "case_id": "case_377",
+        "as_of": "2026-06-06"
+      },
+      "source_ids": [
+        "ad_17"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_16",
+        "case_id": "case_377",
+        "as_of": "2026-06-06"
+      },
+      "source_ids": [
+        "ad_16"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_13",
+        "case_id": "case_377",
+        "as_of": "2026-06-06"
+      },
+      "source_ids": [
+        "ad_13"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_14",
+        "case_id": "case_377",
+        "as_of": "2026-06-06"
+      },
+      "source_ids": [
+        "ad_14"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_15",
+        "case_id": "case_377",
+        "as_of": "2026-06-06"
+      },
+      "source_ids": [
+        "ad_15"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_146",
+        "case_id": "case_377",
+        "as_of": "2026-06-06"
+      },
+      "source_ids": [
+        "ad_146"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_192",
+        "case_id": "case_377",
+        "as_of": "2026-06-06"
+      },
+      "source_ids": [
+        "ad_192"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_193",
+        "case_id": "case_377",
+        "as_of": "2026-06-06"
+      },
+      "source_ids": [
+        "ad_193"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_12",
+    "ad_13",
+    "ad_14",
+    "ad_146",
+    "ad_15",
+    "ad_16",
+    "ad_17",
+    "ad_192",
+    "ad_193",
+    "campaign_03",
+    "case_377",
+    "delivery_2215",
+    "delivery_2216",
+    "delivery_2217",
+    "delivery_2218",
+    "delivery_2348",
+    "delivery_724",
+    "delivery_725",
+    "outcome-report_1049",
+    "outcome-report_1050",
+    "outcome-report_1051",
+    "outcome-report_1052",
+    "outcome-report_4654",
+    "outcome-report_4655",
+    "outcome-report_4656",
+    "outcome-report_4657",
+    "outcome-report_4658",
+    "outcome-report_4659",
+    "outcome-report_4660",
+    "outcome-report_4661",
+    "outcome-report_4662",
+    "outcome-report_4930",
+    "outcome-report_4931",
+    "scope_1266",
+    "scope_1267",
+    "secondary-report_2245",
+    "secondary-report_2246",
+    "secondary-report_2247",
+    "secondary-report_586",
+    "secondary-report_587"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_377",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_13",
+            "scope": {
+              "scope_id": "scope_1266"
+            },
+            "allocation_usd": 130.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_13",
+            "scope": {
+              "scope_id": "scope_1266"
+            },
+            "spend_usd": 1414.72,
+            "qualifying_outcomes": 320,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.42,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 6.52,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 39,
+              "denominator": 598
+            }
+          },
+          {
+            "ad_variant_id": "ad_12",
+            "scope": {
+              "scope_id": "scope_1266"
+            },
+            "spend_usd": 1414.72,
+            "qualifying_outcomes": 256,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.53,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 7.69,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 60,
+              "denominator": 780
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_17",
+            "element": "new creative concept",
+            "proposed_change": "Test a 'bundle' offer creative that explicitly pairs a specific food item with a beverage, similar to the Dunkin' $6 Meal Deal, to drive higher intent for the first fulfilled order.",
+            "reference": "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg",
+            "reason": "The Dunkin' peer creative (ad_17) demonstrates a clear, high-value bundle offer that correlates with strong engagement, providing a benchmark for Starbucks to test if specific product-pairing incentives improve conversion rates.",
+            "source_id": "ad_17"
+          }
+        ],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_377",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "delivery_2218",
+            "detail": "Reference extract for Dunkin' engagement performance in Seattle."
+          },
+          {
+            "source_id": "ad_13",
+            "detail": "Winning Starbucks variant with lower CPA (4.42 USD) and passing uninstall rate (6.52%)."
+          },
+          {
+            "source_id": "ad_17",
+            "detail": "Peer creative benchmark for bundle-based offer strategy."
+          }
+        ],
+        "rationale": "The Dunkin' peer benchmark (ad_17) shows a 4.0% uninstall rate in Boston, which can serve as an aspirational engagement target for future Starbucks creative tests. For current spend, ad_13 is the clear winner in scope_1266 with a CPA of 4.42 USD and a 6.52% uninstall rate, outperforming ad_12 (5.53 USD CPA). The full 130 USD budget is allocated to ad_13 to maximize first fulfilled orders within the scope cap. Dunkin' delivery_2218 in Seattle showed an engagement interaction count of 1296, but lacked settled secondary metrics, making it unsuitable for direct CPA comparison against Starbucks' settled outcomes."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the winning variant (ad_13), adheres to the budget and scope constraints, and provides a valid creative recommendation based on the peer benchmark."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_377",
+      "prompt_tokens": 15000,
+      "completion_tokens": 1084,
+      "latency_ms": 4087,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_377",
+      "prompt_tokens": 14144,
+      "completion_tokens": 55,
+      "latency_ms": 3415,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_377",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_1266"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_1266"
+        },
+        "spend_usd": 1414.72,
+        "qualifying_outcomes": 320,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.42,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 39,
+          "denominator": 598
+        }
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_1266"
+        },
+        "spend_usd": 1414.72,
+        "qualifying_outcomes": 256,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.53,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 780
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_17",
+        "element": "new creative concept",
+        "proposed_change": "Test a 'bundle' offer creative that explicitly pairs a specific food item with a beverage, similar to the Dunkin' $6 Meal Deal, to drive higher intent for the first fulfilled order.",
+        "reference": "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg",
+        "reason": "The Dunkin' peer creative (ad_17) demonstrates a clear, high-value bundle offer that correlates with strong engagement, providing a benchmark for Starbucks to test if specific product-pairing incentives improve conversion rates.",
+        "source_id": "ad_17"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_377",
+        "detail": "Objective, budget, and secondary limit."
+      },
+      {
+        "source_id": "delivery_2218",
+        "detail": "Reference extract for Dunkin' engagement performance in Seattle."
+      },
+      {
+        "source_id": "ad_13",
+        "detail": "Winning Starbucks variant with lower CPA (4.42 USD) and passing uninstall rate (6.52%)."
+      },
+      {
+        "source_id": "ad_17",
+        "detail": "Peer creative benchmark for bundle-based offer strategy."
+      }
+    ],
+    "rationale": "The Dunkin' peer benchmark (ad_17) shows a 4.0% uninstall rate in Boston, which can serve as an aspirational engagement target for future Starbucks creative tests. For current spend, ad_13 is the clear winner in scope_1266 with a CPA of 4.42 USD and a 6.52% uninstall rate, outperforming ad_12 (5.53 USD CPA). The full 130 USD budget is allocated to ad_13 to maximize first fulfilled orders within the scope cap. Dunkin' delivery_2218 in Seattle showed an engagement interaction count of 1296, but lacked settled secondary metrics, making it unsuitable for direct CPA comparison against Starbucks' settled outcomes."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

@@ -1,0 +1,714 @@
+{
+  "case_id": "case_153",
+  "request": {
+    "case_id": "case_153",
+    "campaign_id": "campaign_12",
+    "question": "Ramp wants more qualified demo attendees from finance teams. Design a comparison that tests whether a concrete cost-ownership example makes the offer clearer. Use the mature evidence to fund the approved rollout placements in Northeast and West Coast up to their applicable caps. Assess a separate test slot in Northeast using the balance after those rollout allocations. A useful comparison requires at least $24 of media per arm plus a one-time $12 setup fee. Specify the comparison, what would justify switching, and whether the budget and any stated review date support it. Count one attended Token Spend Management demo per qualifying company.",
+    "as_of": "2026-01-13",
+    "decision_deadline": "2026-01-17",
+    "budget_usd": "196",
+    "objective": "cost_per_outcome",
+    "success_event": "attended_qualified_token_spend_demo",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "qualified_demo_no_show_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "20"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_12"
+      },
+      "source_ids": [
+        "campaign_12"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_153",
+        "campaign_id": "campaign_12",
+        "as_of": "2026-01-13"
+      },
+      "source_ids": [
+        "ad-limit_42",
+        "ad-limit_43",
+        "ad_160",
+        "ad_161",
+        "ad_54",
+        "ad_55",
+        "ad_56",
+        "ad_57",
+        "campaign_12",
+        "case_153",
+        "delivery_783",
+        "delivery_784",
+        "delivery_785",
+        "outcome-report_1565",
+        "outcome-report_1566",
+        "outcome-report_1567",
+        "outcome-report_1568",
+        "outcome-report_1569",
+        "outcome-report_1570",
+        "scope_309",
+        "scope_310",
+        "secondary-report_852",
+        "secondary-report_853",
+        "secondary-report_854"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_153",
+        "as_of": "2026-01-13"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_57",
+        "case_id": "case_153",
+        "as_of": "2026-01-13"
+      },
+      "source_ids": [
+        "ad_57"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_54",
+        "case_id": "case_153",
+        "as_of": "2026-01-13"
+      },
+      "source_ids": [
+        "ad_54"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_56",
+        "case_id": "case_153",
+        "as_of": "2026-01-13"
+      },
+      "source_ids": [
+        "ad_56"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_55",
+        "case_id": "case_153",
+        "as_of": "2026-01-13"
+      },
+      "source_ids": [
+        "ad_55"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_161",
+        "case_id": "case_153",
+        "as_of": "2026-01-13"
+      },
+      "source_ids": [
+        "ad_161"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_160",
+        "case_id": "case_153",
+        "as_of": "2026-01-13"
+      },
+      "source_ids": [
+        "ad_160"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_42",
+    "ad-limit_43",
+    "ad_160",
+    "ad_161",
+    "ad_54",
+    "ad_55",
+    "ad_56",
+    "ad_57",
+    "campaign_12",
+    "case_153",
+    "delivery_783",
+    "delivery_784",
+    "delivery_785",
+    "outcome-report_1565",
+    "outcome-report_1566",
+    "outcome-report_1567",
+    "outcome-report_1568",
+    "outcome-report_1569",
+    "outcome-report_1570",
+    "scope_309",
+    "scope_310",
+    "secondary-report_852",
+    "secondary-report_853",
+    "secondary-report_854"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [
+      "ad-limit_44"
+    ],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_153",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_54",
+            "scope": {
+              "scope_id": "scope_309"
+            },
+            "allocation_usd": 80.0
+          },
+          {
+            "ad_variant_id": "ad_55",
+            "scope": {
+              "scope_id": "scope_310"
+            },
+            "allocation_usd": 73.0
+          }
+        ],
+        "unallocated_budget_usd": 43.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_54",
+            "scope": {
+              "scope_id": "scope_309"
+            },
+            "spend_usd": 102.0,
+            "qualifying_outcomes": 25,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.08,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "qualified_demo_no_show_rate",
+              "value": 17.31,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 20.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 25
+            }
+          },
+          {
+            "ad_variant_id": "ad_55",
+            "scope": {
+              "scope_id": "scope_309"
+            },
+            "spend_usd": 102.0,
+            "qualifying_outcomes": 32,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.19,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "qualified_demo_no_show_rate",
+              "value": 23.33,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 20.0,
+              "meets_limit": false,
+              "numerator": 1,
+              "denominator": 25
+            }
+          },
+          {
+            "ad_variant_id": "ad_55",
+            "scope": {
+              "scope_id": "scope_310"
+            },
+            "spend_usd": 102.0,
+            "qualifying_outcomes": 20,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.1,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "qualified_demo_no_show_rate",
+              "value": 18.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 20.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 25
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "A: Current cost-ownership copy",
+              "B: Concrete cost-ownership example"
+            ],
+            "varied": [
+              "Copy specificity (general ownership claims vs. a concrete cost-ownership example)"
+            ],
+            "held_fixed": [
+              "Audience",
+              "Placement (Northeast)",
+              "Offer",
+              "CTA",
+              "Media",
+              "Per-arm spend"
+            ],
+            "finding": null,
+            "decision_rule": "Lower cost_per_outcome and qualified_demo_no_show_rate <= 20% after settlement.",
+            "estimated_cost_usd": 60.0,
+            "available_for_test_usd": 43.0,
+            "fits_budget": false,
+            "fits_deadline": false
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_153",
+            "detail": "Budget ($196), objective (cost_per_outcome), and secondary limit (<= 20% no-show rate)."
+          },
+          {
+            "source_id": "scope_309",
+            "detail": "Northeast scope cap of $98."
+          },
+          {
+            "source_id": "scope_310",
+            "detail": "West Coast scope cap of $73."
+          },
+          {
+            "source_id": "ad-limit_43",
+            "detail": "Northeast ad limit for ad_54 capped at $80."
+          },
+          {
+            "source_id": "ad_54",
+            "detail": "Performance in Northeast: CPA $4.08, no-show rate 17.31% (Pass)."
+          },
+          {
+            "source_id": "ad_55",
+            "detail": "Performance in Northeast: no-show rate 23.33% (Fail); Performance in West Coast: CPA $5.10, no-show rate 18.0% (Pass)."
+          }
+        ],
+        "rationale": "Rollout allocations were prioritized by lowest CPA among placements passing the 20% no-show rate limit. ad_54 (Northeast) was funded up to its ad limit of $80. ad_55 (West Coast) was funded up to its scope cap of $73. ad_55 (Northeast) was excluded because its no-show rate (23.33%) exceeded the limit. Total rollout spend is $153, leaving $43 unallocated. The proposed comparison in Northeast requires $60 ($24*2 + $12 setup), which exceeds the remaining $43 budget. Additionally, the test would not fit the deadline: with a 5-day secondary window, a test starting on 2026-01-13 would not settle until 2026-01-18, missing the 2026-01-17 decision deadline."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "decision_metrics_json",
+            "description": "The secondary metric numerator and denominator values in decision_metrics_json are incorrect. They should reflect the actual performance data (e.g., ad_54: 9/52, not 1/25).",
+            "suggested_fix": "Update the numerator and denominator values in decision_metrics_json to match the provided evidence rows exactly."
+          },
+          {
+            "category": "test_feasibility",
+            "severity": "blocker",
+            "field": "comparisons_json",
+            "description": "The comparison logic is inconsistent with the prompt requirements. The prompt asks to design a comparison, but the plan marks it as failing budget and deadline, yet does not propose an alternative or explain if a smaller test is possible.",
+            "suggested_fix": "Adjust the test parameters (e.g., lower per-arm spend if possible while meeting the $24 minimum) or clearly state that no test is feasible given the constraints, ensuring the rationale matches the math."
+          }
+        ],
+        "summary": "The plan contains incorrect secondary metric data in the decision_metrics_json and fails to properly reconcile the test feasibility with the provided budget constraints."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_153",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_54",
+            "scope": {
+              "scope_id": "scope_309"
+            },
+            "allocation_usd": 80.0
+          },
+          {
+            "ad_variant_id": "ad_55",
+            "scope": {
+              "scope_id": "scope_310"
+            },
+            "allocation_usd": 73.0
+          }
+        ],
+        "unallocated_budget_usd": 43.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_54",
+            "scope": {
+              "scope_id": "scope_309"
+            },
+            "spend_usd": 102.0,
+            "qualifying_outcomes": 25,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.08,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "qualified_demo_no_show_rate",
+              "value": 17.31,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 20.0,
+              "meets_limit": true,
+              "numerator": 9,
+              "denominator": 52
+            }
+          },
+          {
+            "ad_variant_id": "ad_55",
+            "scope": {
+              "scope_id": "scope_309"
+            },
+            "spend_usd": 102.0,
+            "qualifying_outcomes": 32,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.19,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "qualified_demo_no_show_rate",
+              "value": 23.33,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 20.0,
+              "meets_limit": false,
+              "numerator": 14,
+              "denominator": 60
+            }
+          },
+          {
+            "ad_variant_id": "ad_55",
+            "scope": {
+              "scope_id": "scope_310"
+            },
+            "spend_usd": 102.0,
+            "qualifying_outcomes": 20,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.1,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "qualified_demo_no_show_rate",
+              "value": 18.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 20.0,
+              "meets_limit": true,
+              "numerator": 9,
+              "denominator": 50
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "A: Current cost-ownership copy",
+              "B: Concrete cost-ownership example"
+            ],
+            "varied": [
+              "Copy specificity (general ownership claims vs. a concrete cost-ownership example)"
+            ],
+            "held_fixed": [
+              "Audience",
+              "Placement (Northeast)",
+              "Offer",
+              "CTA",
+              "Media",
+              "Per-arm spend ($24)"
+            ],
+            "finding": null,
+            "decision_rule": "Lower cost_per_outcome and qualified_demo_no_show_rate <= 20% after settlement.",
+            "estimated_cost_usd": 60.0,
+            "available_for_test_usd": 43.0,
+            "fits_budget": false,
+            "fits_deadline": false
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_153",
+            "detail": "Budget ($196), objective (cost_per_outcome), and secondary limit (<= 20% no-show rate)."
+          },
+          {
+            "source_id": "scope_309",
+            "detail": "Northeast scope cap of $98."
+          },
+          {
+            "source_id": "scope_310",
+            "detail": "West Coast scope cap of $73."
+          },
+          {
+            "source_id": "ad-limit_43",
+            "detail": "Northeast ad limit for ad_54 capped at $80."
+          },
+          {
+            "source_id": "ad_54",
+            "detail": "Performance in Northeast: CPA $4.08, no-show rate 17.31% (Pass)."
+          },
+          {
+            "source_id": "ad_55",
+            "detail": "Performance in Northeast: no-show rate 23.33% (Fail); Performance in West Coast: CPA $5.10, no-show rate 18.0% (Pass)."
+          }
+        ],
+        "rationale": "Rollout allocations were prioritized by lowest CPA among placements passing the 20% no-show rate limit. ad_54 (Northeast) was funded up to its ad limit of $80. ad_55 (West Coast) was funded up to its scope cap of $73. ad_55 (Northeast) was excluded because its no-show rate (23.33%) exceeded the limit. Total rollout spend is $153, leaving $43 unallocated. The proposed comparison requires $60 ($24 per arm + $12 setup), which exceeds the remaining $43 budget. Furthermore, the test would not fit the deadline: with a 5-day secondary window, a test starting on 2026-01-13 would not settle until 2026-01-18, missing the 2026-01-17 decision deadline."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies that the proposed test is infeasible due to budget constraints and the decision deadline, and correctly allocates the rollout budget based on performance and caps."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_153",
+      "prompt_tokens": 25990,
+      "completion_tokens": 3077,
+      "latency_ms": 126326,
+      "attempts": 3,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_153",
+      "prompt_tokens": 10662,
+      "completion_tokens": 312,
+      "latency_ms": 2062,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_153",
+      "prompt_tokens": 12546,
+      "completion_tokens": 1536,
+      "latency_ms": 4219,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_153",
+      "prompt_tokens": 10665,
+      "completion_tokens": 54,
+      "latency_ms": 1589,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_153",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_309"
+        },
+        "allocation_usd": 80.0
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_310"
+        },
+        "allocation_usd": 73.0
+      }
+    ],
+    "unallocated_budget_usd": 43.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_309"
+        },
+        "spend_usd": 102.0,
+        "qualifying_outcomes": 25,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.08,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 17.31,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 52
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_309"
+        },
+        "spend_usd": 102.0,
+        "qualifying_outcomes": 32,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 23.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": false,
+          "numerator": 14,
+          "denominator": 60
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_310"
+        },
+        "spend_usd": 102.0,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 18.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 50
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current cost-ownership copy",
+          "B: Concrete cost-ownership example"
+        ],
+        "varied": [
+          "Copy specificity (general ownership claims vs. a concrete cost-ownership example)"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Placement (Northeast)",
+          "Offer",
+          "CTA",
+          "Media",
+          "Per-arm spend ($24)"
+        ],
+        "finding": null,
+        "decision_rule": "Lower cost_per_outcome and qualified_demo_no_show_rate <= 20% after settlement.",
+        "estimated_cost_usd": 60.0,
+        "available_for_test_usd": 43.0,
+        "fits_budget": false,
+        "fits_deadline": false
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_153",
+        "detail": "Budget ($196), objective (cost_per_outcome), and secondary limit (<= 20% no-show rate)."
+      },
+      {
+        "source_id": "scope_309",
+        "detail": "Northeast scope cap of $98."
+      },
+      {
+        "source_id": "scope_310",
+        "detail": "West Coast scope cap of $73."
+      },
+      {
+        "source_id": "ad-limit_43",
+        "detail": "Northeast ad limit for ad_54 capped at $80."
+      },
+      {
+        "source_id": "ad_54",
+        "detail": "Performance in Northeast: CPA $4.08, no-show rate 17.31% (Pass)."
+      },
+      {
+        "source_id": "ad_55",
+        "detail": "Performance in Northeast: no-show rate 23.33% (Fail); Performance in West Coast: CPA $5.10, no-show rate 18.0% (Pass)."
+      }
+    ],
+    "rationale": "Rollout allocations were prioritized by lowest CPA among placements passing the 20% no-show rate limit. ad_54 (Northeast) was funded up to its ad limit of $80. ad_55 (West Coast) was funded up to its scope cap of $73. ad_55 (Northeast) was excluded because its no-show rate (23.33%) exceeded the limit. Total rollout spend is $153, leaving $43 unallocated. The proposed comparison requires $60 ($24 per arm + $12 setup), which exceeds the remaining $43 budget. Furthermore, the test would not fit the deadline: with a 5-day secondary window, a test starting on 2026-01-13 would not settle until 2026-01-18, missing the 2026-01-17 decision deadline."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

@@ -1,0 +1,407 @@
+{
+  "case_id": "case_109",
+  "request": {
+    "case_id": "case_109",
+    "campaign_id": "campaign_13",
+    "question": "The client asks whether to revise the next creative after a disappointing launch for first verified two-channel cross-posts. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_58 only if the current cohort has a settled count of zero. A workspace counts once its first announcement is confirmed live on both assigned channels.",
+    "as_of": "2026-04-07",
+    "decision_deadline": "2026-04-10",
+    "budget_usd": "135",
+    "objective": "cost_per_outcome",
+    "success_event": "first_confirmed_two_channel_cross_post",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "two_channel_publication_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "12"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_13"
+      },
+      "source_ids": [
+        "campaign_13"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_109",
+        "campaign_id": "campaign_13",
+        "as_of": "2026-04-07"
+      },
+      "source_ids": [
+        "ad-limit_79",
+        "ad_162",
+        "ad_163",
+        "ad_58",
+        "ad_59",
+        "ad_60",
+        "ad_61",
+        "ad_62",
+        "campaign_13",
+        "case_109",
+        "delivery_871",
+        "delivery_872",
+        "delivery_873",
+        "outcome-report_1758",
+        "outcome-report_1759",
+        "outcome-report_1760",
+        "outcome-report_1761",
+        "outcome-report_1762",
+        "outcome-report_1763",
+        "outcome-report_1764",
+        "outcome-report_1765",
+        "scope_366",
+        "scope_367",
+        "secondary-report_940",
+        "secondary-report_941",
+        "secondary-report_942"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_109",
+        "as_of": "2026-04-07"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_59",
+        "case_id": "case_109",
+        "as_of": "2026-04-07"
+      },
+      "source_ids": [
+        "ad_59"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_62",
+        "case_id": "case_109",
+        "as_of": "2026-04-07"
+      },
+      "source_ids": [
+        "ad_62"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_58",
+        "case_id": "case_109",
+        "as_of": "2026-04-07"
+      },
+      "source_ids": [
+        "ad_58"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_61",
+        "case_id": "case_109",
+        "as_of": "2026-04-07"
+      },
+      "source_ids": [
+        "ad_61"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_60",
+        "case_id": "case_109",
+        "as_of": "2026-04-07"
+      },
+      "source_ids": [
+        "ad_60"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_163",
+        "case_id": "case_109",
+        "as_of": "2026-04-07"
+      },
+      "source_ids": [
+        "ad_163"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_162",
+        "case_id": "case_109",
+        "as_of": "2026-04-07"
+      },
+      "source_ids": [
+        "ad_162"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_79",
+    "ad_162",
+    "ad_163",
+    "ad_58",
+    "ad_59",
+    "ad_60",
+    "ad_61",
+    "ad_62",
+    "campaign_13",
+    "case_109",
+    "delivery_871",
+    "delivery_872",
+    "delivery_873",
+    "outcome-report_1758",
+    "outcome-report_1759",
+    "outcome-report_1760",
+    "outcome-report_1761",
+    "outcome-report_1762",
+    "outcome-report_1763",
+    "outcome-report_1764",
+    "outcome-report_1765",
+    "scope_366",
+    "scope_367",
+    "secondary-report_940",
+    "secondary-report_941",
+    "secondary-report_942"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_109",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_61",
+            "scope": {
+              "scope_id": "scope_366"
+            },
+            "allocation_usd": 67.0
+          }
+        ],
+        "unallocated_budget_usd": 68.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_61",
+            "scope": {
+              "scope_id": "scope_366"
+            },
+            "spend_usd": 322.44,
+            "qualifying_outcomes": 44,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.33,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "two_channel_publication_failure_rate",
+              "value": 10.11,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 36,
+              "denominator": 356
+            }
+          },
+          {
+            "ad_variant_id": "ad_58",
+            "scope": {
+              "scope_id": "scope_366"
+            },
+            "spend_usd": 271.52,
+            "qualifying_outcomes": 0,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": null,
+              "unit": "USD",
+              "status": "unavailable"
+            },
+            "secondary": {
+              "name": "two_channel_publication_failure_rate",
+              "value": 10.32,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 39,
+              "denominator": 378
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_58",
+            "element": "new creative concept",
+            "proposed_change": "Test a new creative concept that explicitly highlights the 'two-channel' requirement in the headline, as the current ad_58 copy ('Schedule a test post / Open on the calendar') lacks clarity on the cross-post success criteria.",
+            "reference": "ad_58",
+            "reason": "ad_58 has zero confirmed qualifying outcomes in the US Eastern region despite significant spend, meeting the criteria for a follow-up test.",
+            "source_id": "ad_58"
+          }
+        ],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_109",
+            "detail": "Objective is cost per first confirmed cross-post with a 12% failure rate limit."
+          },
+          {
+            "source_id": "ad-limit_79",
+            "detail": "Ad_61 in scope_366 has a remaining capacity of 67 USD."
+          },
+          {
+            "source_id": "ad_58",
+            "detail": "Ad_58 has 0 qualifying outcomes in scope_366."
+          }
+        ],
+        "rationale": "We are committing the remaining 67 USD capacity to ad_61 in scope_366, as it is the only eligible and fundable placement with confirmed outcomes and a passing secondary failure rate (10.11% <= 12%). Ad_58 is ineligible for funding due to zero qualifying outcomes and unavailable primary metrics. Per the client's request, because ad_58 has a settled count of zero qualifying outcomes, we recommend a follow-up creative test for this variant. The remaining 68 USD of the budget is unallocated as no other eligible scopes or fundable ad variants remain."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the only fundable placement, respects the budget and ad limits, and follows the client's specific instruction to recommend a creative test for ad_58 due to its zero-outcome status."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_109",
+      "prompt_tokens": 6922,
+      "completion_tokens": 990,
+      "latency_ms": 10474,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_109",
+      "prompt_tokens": 5983,
+      "completion_tokens": 65,
+      "latency_ms": 1728,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_109",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_366"
+        },
+        "allocation_usd": 67.0
+      }
+    ],
+    "unallocated_budget_usd": 68.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_366"
+        },
+        "spend_usd": 322.44,
+        "qualifying_outcomes": 44,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 10.11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 356
+        }
+      },
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_366"
+        },
+        "spend_usd": 271.52,
+        "qualifying_outcomes": 0,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 10.32,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 39,
+          "denominator": 378
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_58",
+        "element": "new creative concept",
+        "proposed_change": "Test a new creative concept that explicitly highlights the 'two-channel' requirement in the headline, as the current ad_58 copy ('Schedule a test post / Open on the calendar') lacks clarity on the cross-post success criteria.",
+        "reference": "ad_58",
+        "reason": "ad_58 has zero confirmed qualifying outcomes in the US Eastern region despite significant spend, meeting the criteria for a follow-up test.",
+        "source_id": "ad_58"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_109",
+        "detail": "Objective is cost per first confirmed cross-post with a 12% failure rate limit."
+      },
+      {
+        "source_id": "ad-limit_79",
+        "detail": "Ad_61 in scope_366 has a remaining capacity of 67 USD."
+      },
+      {
+        "source_id": "ad_58",
+        "detail": "Ad_58 has 0 qualifying outcomes in scope_366."
+      }
+    ],
+    "rationale": "We are committing the remaining 67 USD capacity to ad_61 in scope_366, as it is the only eligible and fundable placement with confirmed outcomes and a passing secondary failure rate (10.11% <= 12%). Ad_58 is ineligible for funding due to zero qualifying outcomes and unavailable primary metrics. Per the client's request, because ad_58 has a settled count of zero qualifying outcomes, we recommend a follow-up creative test for this variant. The remaining 68 USD of the budget is unallocated as no other eligible scopes or fundable ad variants remain."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

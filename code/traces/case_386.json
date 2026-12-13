@@ -1,0 +1,883 @@
+{
+  "case_id": "case_386",
+  "request": {
+    "case_id": "case_386",
+    "campaign_id": "campaign_23",
+    "question": "The client has $140 left. How many dollars can go into next week’s budget to support first completed assigned test-mode checkouts, and how would you test the second variant later? The shared cap covers ad_107 and ad_108 together. The shared cap published and effective on 2026-10-14 was $148. The shared cap published and effective on 2026-10-20 is $140. The draft creative question is ‘should test mode be shown before the first payment interaction?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Credit the merchant’s first completed checkout on the assigned Payment Link in test mode.",
+    "as_of": "2026-10-21",
+    "decision_deadline": "2026-10-24",
+    "budget_usd": "140",
+    "objective": "cost_per_outcome",
+    "success_event": "first_completed_assigned_test_mode_checkout",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "live_mode_misrouting_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "2"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_23"
+      },
+      "source_ids": [
+        "campaign_23"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_386",
+        "campaign_id": "campaign_23",
+        "as_of": "2026-10-21"
+      },
+      "source_ids": [
+        "ad-limit_561",
+        "ad-limit_562",
+        "ad-limit_563",
+        "ad-limit_564",
+        "ad_107",
+        "ad_108",
+        "ad_109",
+        "ad_110",
+        "ad_111",
+        "ad_112",
+        "ad_177",
+        "ad_178",
+        "ad_191",
+        "ad_204",
+        "ad_205",
+        "campaign_23",
+        "case_386",
+        "delivery_2057",
+        "delivery_2159",
+        "delivery_2424",
+        "delivery_2425",
+        "delivery_742",
+        "delivery_743",
+        "delivery_744",
+        "delivery_745",
+        "outcome-report_1085",
+        "outcome-report_1086",
+        "outcome-report_1087",
+        "outcome-report_1088",
+        "outcome-report_1089",
+        "outcome-report_1090",
+        "outcome-report_1091",
+        "outcome-report_1092",
+        "outcome-report_4322",
+        "outcome-report_4323",
+        "outcome-report_4535",
+        "outcome-report_4536",
+        "outcome-report_5083",
+        "outcome-report_5084",
+        "outcome-report_5085",
+        "outcome-report_5086",
+        "scope_1419",
+        "scope_1420",
+        "secondary-report_2435",
+        "secondary-report_2436"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_386",
+        "as_of": "2026-10-21"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_107",
+        "case_id": "case_386",
+        "as_of": "2026-10-21"
+      },
+      "source_ids": [
+        "ad_107"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_108",
+        "case_id": "case_386",
+        "as_of": "2026-10-21"
+      },
+      "source_ids": [
+        "ad_108"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_111",
+        "case_id": "case_386",
+        "as_of": "2026-10-21"
+      },
+      "source_ids": [
+        "ad_111"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_110",
+        "case_id": "case_386",
+        "as_of": "2026-10-21"
+      },
+      "source_ids": [
+        "ad_110"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_112",
+        "case_id": "case_386",
+        "as_of": "2026-10-21"
+      },
+      "source_ids": [
+        "ad_112"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_109",
+        "case_id": "case_386",
+        "as_of": "2026-10-21"
+      },
+      "source_ids": [
+        "ad_109"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_177",
+        "case_id": "case_386",
+        "as_of": "2026-10-21"
+      },
+      "source_ids": [
+        "ad_177"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_178",
+        "case_id": "case_386",
+        "as_of": "2026-10-21"
+      },
+      "source_ids": [
+        "ad_178"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_191",
+        "case_id": "case_386",
+        "as_of": "2026-10-21"
+      },
+      "source_ids": [
+        "ad_191"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_205",
+        "case_id": "case_386",
+        "as_of": "2026-10-21"
+      },
+      "source_ids": [
+        "ad_205"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_204",
+        "case_id": "case_386",
+        "as_of": "2026-10-21"
+      },
+      "source_ids": [
+        "ad_204"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_561",
+    "ad-limit_562",
+    "ad-limit_563",
+    "ad-limit_564",
+    "ad_107",
+    "ad_108",
+    "ad_109",
+    "ad_110",
+    "ad_111",
+    "ad_112",
+    "ad_177",
+    "ad_178",
+    "ad_191",
+    "ad_204",
+    "ad_205",
+    "campaign_23",
+    "case_386",
+    "delivery_2057",
+    "delivery_2159",
+    "delivery_2424",
+    "delivery_2425",
+    "delivery_742",
+    "delivery_743",
+    "delivery_744",
+    "delivery_745",
+    "outcome-report_1085",
+    "outcome-report_1086",
+    "outcome-report_1087",
+    "outcome-report_1088",
+    "outcome-report_1089",
+    "outcome-report_1090",
+    "outcome-report_1091",
+    "outcome-report_1092",
+    "outcome-report_4322",
+    "outcome-report_4323",
+    "outcome-report_4535",
+    "outcome-report_4536",
+    "outcome-report_5083",
+    "outcome-report_5084",
+    "outcome-report_5085",
+    "outcome-report_5086",
+    "scope_1419",
+    "scope_1420",
+    "secondary-report_2435",
+    "secondary-report_2436"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_386",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_107",
+            "scope": {
+              "scope_id": "scope_1419"
+            },
+            "allocation_usd": 80.0
+          },
+          {
+            "ad_variant_id": "ad_108",
+            "scope": {
+              "scope_id": "scope_1420"
+            },
+            "allocation_usd": 60.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_107",
+            "scope": {
+              "scope_id": "scope_1419"
+            },
+            "spend_usd": 434.05,
+            "qualifying_outcomes": 125,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.47,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "live_mode_misrouting_rate",
+              "value": 0.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 2.0,
+              "meets_limit": true,
+              "numerator": 0,
+              "denominator": 655
+            }
+          },
+          {
+            "ad_variant_id": "ad_108",
+            "scope": {
+              "scope_id": "scope_1420"
+            },
+            "spend_usd": 434.05,
+            "qualifying_outcomes": 95,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.57,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "live_mode_misrouting_rate",
+              "value": 0.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 2.0,
+              "meets_limit": true,
+              "numerator": 0,
+              "denominator": 545
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_107",
+            "element": "new creative concept",
+            "proposed_change": "Test a variant showing the test-mode checkout interface before the first payment interaction to address the draft creative question.",
+            "reference": "N/A",
+            "reason": "The current creative hook is generic; testing the specific user flow (test mode before payment) directly addresses the client's hypothesis.",
+            "source_id": "ad_107"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "A: Current ad_107 flow",
+              "B: Test-mode checkout shown before payment interaction"
+            ],
+            "varied": [
+              "Creative sequence: showing test-mode checkout interface before payment interaction"
+            ],
+            "held_fixed": [
+              "Audience",
+              "Placement",
+              "Offer",
+              "CTA",
+              "Spend"
+            ],
+            "finding": null,
+            "decision_rule": "Improvement in cost_per_outcome while maintaining live_mode_misrouting_rate <= 2.0%.",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "ad-limit_562",
+            "detail": "Current signed spend clearance for ad_107 is $80."
+          },
+          {
+            "source_id": "ad-limit_563",
+            "detail": "Current signed spend clearance for ad_108 is $60."
+          },
+          {
+            "source_id": "campaign_23",
+            "detail": "Total budget $620, testing allowance $310."
+          }
+        ],
+        "rationale": "The client has $140 available. Ad_107 (US Eastern) and Ad_108 (US Pacific) are both eligible and meet the secondary guardrail (0% misrouting rate). Ad_107 has a current limit of $80 and Ad_108 has a limit of $60, totaling $140. These are fully allocated to the current rollout. No budget remains for a test; the proposed test should be funded from the testing allowance once the current booking window closes on 2026-10-25."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The user asked how many dollars can go into next week's budget to support the test. The current plan allocates the entire $140 to the current rollout, leaving $0 for the test, despite the campaign having a $310 testing allowance.",
+            "suggested_fix": "Re-evaluate the allocation. The current ad limits (ad-limit_562 and ad-limit_563) are for the current window. The user specifically asked about next week's budget. You should allocate the $140 to the upcoming window (ad-limit_564) or reserve a portion of the $140 for the proposed test."
+          },
+          {
+            "category": "test_feasibility",
+            "severity": "blocker",
+            "field": "comparisons_json",
+            "description": "The proposed test lacks estimated costs, available budget, and feasibility checks (fits_budget, fits_deadline).",
+            "suggested_fix": "Provide an estimated cost for the test (e.g., media minimums) and calculate if it fits within the remaining testing allowance."
+          }
+        ],
+        "summary": "The plan fails to address the user's request regarding next week's budget for testing and incorrectly allocates the entire current budget to the current rollout without considering the testing allowance."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_386",
+        "allocations_json": [],
+        "unallocated_budget_usd": 140.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_107",
+            "scope": {
+              "scope_id": "scope_1419"
+            },
+            "spend_usd": 434.05,
+            "qualifying_outcomes": 125,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.47,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "live_mode_misrouting_rate",
+              "value": 0.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 2.0,
+              "meets_limit": true,
+              "numerator": 0,
+              "denominator": 655
+            }
+          },
+          {
+            "ad_variant_id": "ad_108",
+            "scope": {
+              "scope_id": "scope_1420"
+            },
+            "spend_usd": 434.05,
+            "qualifying_outcomes": 95,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.57,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "live_mode_misrouting_rate",
+              "value": 0.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 2.0,
+              "meets_limit": true,
+              "numerator": 0,
+              "denominator": 545
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_107",
+            "element": "creative sequence",
+            "proposed_change": "Reorder video to show the test-mode checkout interface before the first payment interaction.",
+            "reference": "00:00–00:40",
+            "reason": "Addresses the draft creative question of whether showing test-mode checkout earlier improves conversion or clarity.",
+            "source_id": "ad_107"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "A: Current ad_107 flow",
+              "B: Test-mode checkout shown before payment interaction"
+            ],
+            "varied": [
+              "Creative sequence: showing test-mode checkout interface before payment interaction"
+            ],
+            "held_fixed": [
+              "Audience",
+              "Placement",
+              "Offer",
+              "CTA",
+              "Spend"
+            ],
+            "finding": null,
+            "decision_rule": "Improvement in cost_per_outcome while maintaining live_mode_misrouting_rate <= 2.0%.",
+            "estimated_cost_usd": 100.0,
+            "available_for_test_usd": 140.0,
+            "fits_budget": true,
+            "fits_deadline": true
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "ad-limit_564",
+            "detail": "Upcoming limit for ad_107 effective 2026-10-25 is $140."
+          },
+          {
+            "source_id": "campaign_23",
+            "detail": "Total testing allowance is $310."
+          }
+        ],
+        "rationale": "The client has $140 remaining. Current active limits for ad_107 and ad_108 are exhausted for the current window (effective 2026-10-20). The $140 should be reserved for the upcoming window (ad-limit_564, effective 2026-10-25) to support the proposed A/B test. The test is estimated to cost $100, which fits within the $140 available budget and the $310 total testing allowance. No rollout allocation is made today as current limits are reached; the budget is held for the test to address the creative hypothesis."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The planner failed to allocate the $140 budget to the upcoming window for ad_107, despite the user asking how many dollars can go into next week's budget to support the test.",
+            "suggested_fix": "Allocate the $140 to ad_107 for the upcoming window (ad-limit_564) in the allocations_json array."
+          },
+          {
+            "category": "creative_citation",
+            "severity": "blocker",
+            "field": "creative_recommendations_json",
+            "description": "The proposed creative change references a timestamp '00:00–00:40' which is not a specific segment but the entire video length, and the rationale for the test sequence is not grounded in the provided creative inspection.",
+            "suggested_fix": "Ensure the creative recommendation references specific visual details or segments from the provided inspection data and clearly links the proposed change to the test hypothesis."
+          }
+        ],
+        "summary": "The plan failed to allocate the budget to the upcoming window as requested and provided imprecise creative citations."
+      }
+    },
+    {
+      "stage": "repair_2",
+      "attempt": 2,
+      "plan": {
+        "case_id": "case_386",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_107",
+            "scope": {
+              "scope_id": "scope_1419"
+            },
+            "allocation_usd": 140.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_107",
+            "scope": {
+              "scope_id": "scope_1419"
+            },
+            "spend_usd": 434.05,
+            "qualifying_outcomes": 125,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.47,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "live_mode_misrouting_rate",
+              "value": 0.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 2.0,
+              "meets_limit": true,
+              "numerator": 0,
+              "denominator": 655
+            }
+          },
+          {
+            "ad_variant_id": "ad_108",
+            "scope": {
+              "scope_id": "scope_1420"
+            },
+            "spend_usd": 434.05,
+            "qualifying_outcomes": 95,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.57,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "live_mode_misrouting_rate",
+              "value": 0.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 2.0,
+              "meets_limit": true,
+              "numerator": 0,
+              "denominator": 545
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_107",
+            "element": "video opening",
+            "proposed_change": "Insert a direct visual of the test-mode checkout interface before the creator introduction.",
+            "reference": "00:00–00:00.5",
+            "reason": "The current hook is generic; showing the test-mode checkout interface immediately addresses the hypothesis that early exposure to the test environment improves checkout completion.",
+            "source_id": "ad_107"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "A: Current ad_107 flow",
+              "B: Test-mode checkout interface shown before payment interaction"
+            ],
+            "varied": [
+              "Creative sequence: showing test-mode checkout interface before payment interaction"
+            ],
+            "held_fixed": [
+              "Audience",
+              "Placement",
+              "Offer",
+              "CTA",
+              "Spend"
+            ],
+            "finding": null,
+            "decision_rule": "Improvement in cost_per_outcome while maintaining live_mode_misrouting_rate <= 2.0%.",
+            "estimated_cost_usd": 100.0,
+            "available_for_test_usd": 140.0,
+            "fits_budget": true,
+            "fits_deadline": true
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "ad-limit_564",
+            "detail": "Upcoming limit for ad_107 effective 2026-10-25 is $140."
+          },
+          {
+            "source_id": "campaign_23",
+            "detail": "Total testing allowance is $310."
+          },
+          {
+            "source_id": "ad_107",
+            "detail": "Current video hook is generic and lacks immediate product value signal."
+          }
+        ],
+        "rationale": "The client has $140 remaining. Current active limits for ad_107 and ad_108 are exhausted for the current window. The $140 is allocated to the upcoming window for ad_107 (ad-limit_564, effective 2026-10-25) to support the proposed A/B test. This allocation fully utilizes the remaining budget. The proposed test compares the current flow against a variant showing the test-mode checkout interface earlier, addressing the draft creative question. The test cost of $100 fits within the $140 budget and the $310 total testing allowance."
+      },
+      "verifier_passed": false,
+      "verifier_issues": [
+        "ERROR ad_107 in scope_1419: $140 exceeds ad-limit_562 cap $80",
+        "WARN available_for_test_usd $140 exceeds unallocated budget $0"
+      ],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The allocation of $140 to ad_107 exceeds the current active limit (ad-limit_562) of $80.",
+            "suggested_fix": "Reduce the allocation to $80 or wait for the next window. Note that the budget must be allocated to active, fundable limits."
+          },
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "unallocated_budget_usd",
+            "description": "The plan allocates $140 but the budget is $140, leaving $0 unallocated, yet the rationale claims the test cost of $100 fits within the $140 budget.",
+            "suggested_fix": "Ensure unallocated_budget_usd reflects the actual remaining funds after rollout allocations. If the budget is $140 and you allocate $80 to a rollout, $60 remains for testing."
+          },
+          {
+            "category": "test_feasibility",
+            "severity": "blocker",
+            "field": "comparisons_json",
+            "description": "The proposed test cost of $100 exceeds the available unallocated budget.",
+            "suggested_fix": "Adjust the test cost or the rollout allocation so that estimated_cost_usd <= unallocated_budget_usd."
+          }
+        ],
+        "summary": "The plan violates active ad caps and contains inconsistent budget math regarding the testing allowance and unallocated funds."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": false,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_386",
+      "prompt_tokens": 37854,
+      "completion_tokens": 2320,
+      "latency_ms": 7206,
+      "attempts": 3,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_386",
+      "prompt_tokens": 17484,
+      "completion_tokens": 346,
+      "latency_ms": 8170,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_386",
+      "prompt_tokens": 19395,
+      "completion_tokens": 1083,
+      "latency_ms": 4291,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_386",
+      "prompt_tokens": 17415,
+      "completion_tokens": 299,
+      "latency_ms": 5966,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_386",
+      "prompt_tokens": 19296,
+      "completion_tokens": 1190,
+      "latency_ms": 3890,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_386",
+      "prompt_tokens": 17531,
+      "completion_tokens": 388,
+      "latency_ms": 2661,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_386",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_1419"
+        },
+        "allocation_usd": 140.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_1419"
+        },
+        "spend_usd": 434.05,
+        "qualifying_outcomes": 125,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true,
+          "numerator": 0,
+          "denominator": 655
+        }
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_1420"
+        },
+        "spend_usd": 434.05,
+        "qualifying_outcomes": 95,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true,
+          "numerator": 0,
+          "denominator": 545
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_107",
+        "element": "video opening",
+        "proposed_change": "Insert a direct visual of the test-mode checkout interface before the creator introduction.",
+        "reference": "00:00–00:00.5",
+        "reason": "The current hook is generic; showing the test-mode checkout interface immediately addresses the hypothesis that early exposure to the test environment improves checkout completion.",
+        "source_id": "ad_107"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current ad_107 flow",
+          "B: Test-mode checkout interface shown before payment interaction"
+        ],
+        "varied": [
+          "Creative sequence: showing test-mode checkout interface before payment interaction"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Placement",
+          "Offer",
+          "CTA",
+          "Spend"
+        ],
+        "finding": null,
+        "decision_rule": "Improvement in cost_per_outcome while maintaining live_mode_misrouting_rate <= 2.0%.",
+        "estimated_cost_usd": 100.0,
+        "available_for_test_usd": 140.0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_564",
+        "detail": "Upcoming limit for ad_107 effective 2026-10-25 is $140."
+      },
+      {
+        "source_id": "campaign_23",
+        "detail": "Total testing allowance is $310."
+      },
+      {
+        "source_id": "ad_107",
+        "detail": "Current video hook is generic and lacks immediate product value signal."
+      }
+    ],
+    "rationale": "The client has $140 remaining. Current active limits for ad_107 and ad_108 are exhausted for the current window. The $140 is allocated to the upcoming window for ad_107 (ad-limit_564, effective 2026-10-25) to support the proposed A/B test. This allocation fully utilizes the remaining budget. The proposed test compares the current flow against a variant showing the test-mode checkout interface earlier, addressing the draft creative question. The test cost of $100 fits within the $140 budget and the $310 total testing allowance."
+  },
+  "final_verifier_passed": false,
+  "final_critic_approved": false
+}

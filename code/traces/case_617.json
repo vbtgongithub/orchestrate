@@ -1,0 +1,612 @@
+{
+  "case_id": "case_617",
+  "request": {
+    "case_id": "case_617",
+    "campaign_id": "campaign_20",
+    "question": "Which additional spend can we actually use for retained eligible Air Monarch IV orders before the next operating cutoff? An Air Monarch IV order counts once it is paid for, fulfilled, and kept through the return window.",
+    "as_of": "2026-09-24",
+    "decision_deadline": "2026-09-27",
+    "budget_usd": "125",
+    "objective": "cost_per_outcome",
+    "success_event": "retained_eligible_air_monarch_iv_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "eligible_air_monarch_iv_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_20"
+      },
+      "source_ids": [
+        "campaign_20"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_617",
+        "campaign_id": "campaign_20",
+        "as_of": "2026-09-24"
+      },
+      "source_ids": [
+        "ad-limit_469",
+        "ad-limit_470",
+        "ad-limit_471",
+        "ad-limit_472",
+        "ad_173",
+        "ad_218",
+        "ad_219",
+        "ad_92",
+        "ad_93",
+        "ad_94",
+        "ad_95",
+        "ad_96",
+        "campaign_20",
+        "case_617",
+        "delivery_1940",
+        "delivery_1941",
+        "delivery_1977",
+        "delivery_2225",
+        "delivery_738",
+        "delivery_739",
+        "outcome-report_1077",
+        "outcome-report_1078",
+        "outcome-report_1079",
+        "outcome-report_1080",
+        "outcome-report_4077",
+        "outcome-report_4078",
+        "outcome-report_4079",
+        "outcome-report_4080",
+        "outcome-report_4154",
+        "outcome-report_4155",
+        "outcome-report_4676",
+        "outcome-report_4677",
+        "scope_1066",
+        "scope_1067",
+        "secondary-report_2009",
+        "secondary-report_2010"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_617",
+        "as_of": "2026-09-24"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_95",
+        "case_id": "case_617",
+        "as_of": "2026-09-24"
+      },
+      "source_ids": [
+        "ad_95"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_94",
+        "case_id": "case_617",
+        "as_of": "2026-09-24"
+      },
+      "source_ids": [
+        "ad_94"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_96",
+        "case_id": "case_617",
+        "as_of": "2026-09-24"
+      },
+      "source_ids": [
+        "ad_96"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_92",
+        "case_id": "case_617",
+        "as_of": "2026-09-24"
+      },
+      "source_ids": [
+        "ad_92"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_93",
+        "case_id": "case_617",
+        "as_of": "2026-09-24"
+      },
+      "source_ids": [
+        "ad_93"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_173",
+        "case_id": "case_617",
+        "as_of": "2026-09-24"
+      },
+      "source_ids": [
+        "ad_173"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_219",
+        "case_id": "case_617",
+        "as_of": "2026-09-24"
+      },
+      "source_ids": [
+        "ad_219"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_218",
+        "case_id": "case_617",
+        "as_of": "2026-09-24"
+      },
+      "source_ids": [
+        "ad_218"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_469",
+    "ad-limit_470",
+    "ad-limit_471",
+    "ad-limit_472",
+    "ad_173",
+    "ad_218",
+    "ad_219",
+    "ad_92",
+    "ad_93",
+    "ad_94",
+    "ad_95",
+    "ad_96",
+    "campaign_20",
+    "case_617",
+    "delivery_1940",
+    "delivery_1941",
+    "delivery_1977",
+    "delivery_2225",
+    "delivery_738",
+    "delivery_739",
+    "outcome-report_1077",
+    "outcome-report_1078",
+    "outcome-report_1079",
+    "outcome-report_1080",
+    "outcome-report_4077",
+    "outcome-report_4078",
+    "outcome-report_4079",
+    "outcome-report_4080",
+    "outcome-report_4154",
+    "outcome-report_4155",
+    "outcome-report_4676",
+    "outcome-report_4677",
+    "scope_1066",
+    "scope_1067",
+    "secondary-report_2009",
+    "secondary-report_2010"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_617",
+        "allocations_json": [],
+        "unallocated_budget_usd": 125.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_92",
+            "scope": {
+              "scope_id": "scope_1066"
+            },
+            "spend_usd": 642.24,
+            "qualifying_outcomes": 162,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.96,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_air_monarch_iv_return_rate",
+              "value": 7.41,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 46,
+              "denominator": 621
+            }
+          },
+          {
+            "ad_variant_id": "ad_93",
+            "scope": {
+              "scope_id": "scope_1067"
+            },
+            "spend_usd": 642.24,
+            "qualifying_outcomes": 108,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.95,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_air_monarch_iv_return_rate",
+              "value": 7.64,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 48,
+              "denominator": 628
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "campaign_20",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "scope_1066",
+            "detail": "Eligible California scope with max_spend_usd 125.0 and active ad-limit_470 for ad_92 with remaining_capacity null."
+          },
+          {
+            "source_id": "scope_1067",
+            "detail": "Eligible New York scope with max_spend_usd 80.0 and active ad-limit_472 for ad_93 with max_spend_usd 62.0 and remaining_capacity null."
+          },
+          {
+            "source_id": "ad-limit_470",
+            "detail": "Active ad limit for ad_92 in scope_1066 effective on 2026-09-23 reported on 2026-09-23; remaining_capacity is null, implying full cap of 125.0 but no remaining spend capacity to allocate today."
+          },
+          {
+            "source_id": "ad-limit_472",
+            "detail": "Active ad limit for ad_93 in scope_1067 effective on 2026-09-23 reported on 2026-09-23; remaining_capacity is null, implying full cap of 62.0 but no remaining spend capacity to allocate today."
+          },
+          {
+            "source_id": "ad_92",
+            "detail": "Historical performance: spend 642.24, qualifying_outcomes 162, cost_per_outcome 3.96, return rate 7.41% (46/621), meets limit."
+          },
+          {
+            "source_id": "ad_93",
+            "detail": "Historical performance: spend 642.24, qualifying_outputs 108, cost_per_outcome 5.95, return rate 7.64% (48/628), meets limit."
+          },
+          {
+            "source_id": "outcome-report_4078",
+            "detail": "Outcome report for ad_92 qualifying outcomes 162."
+          },
+          {
+            "source_id": "outcome-report_4080",
+            "detail": "Outcome report for ad_93 qualifying outcomes 108."
+          }
+        ],
+        "rationale": "The client asks which additional spend can be used for retained eligible Air Monarch IV orders before the next operating cutoff (as_of 2026-09-24, decision_deadline 2026-09-27). The available budget is 125 USD. The objective is cost_per_outcome. The two eligible campaign scopes are scope_1066 (California, max 125.0) and scope_1067 (New York, max 80.0). Both scopes have active ad limits: ad_92 in scope_1066 under ad-limit_470 with max_spend_usd 125.0 and remaining_capacity null; ad_93 in scope_1067 under ad-limit_472 with max_spend_usd 62.0 and remaining_capacity null. Because remaining_capacity is null for both active ad limits, there is no remaining headroom to book additional spend; the historical spend of 642.24 in each scope far exceeds any cap, and the ad limits report no remaining capacity. Peer rows (ad_95) are ineligible (eligible null). Therefore no allocation can be made. Unallocated budget equals the full 125 USD. Both ad_92 and ad_93 pass the secondary limit (return rates 7.41% and 7.64% both <= 10%). Primary metrics are cost_per_outcome 3.96 and 5.95 USD respectively. No creative recommendations or A/B comparisons are requested."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "allocations_json is empty [] but unallocated_budget_usd is 125.0, which equals the full budget. However, scope_1066 has max_spend_usd 125.0 with remaining_capacity null, and scope_1067 has max_spend_usd 80.0 but its ad_limit_472 max_spend_usd is only 62.0 with remaining_capacity null. The Planner claims 'no remaining headroom to book additional spend' because remaining_capacity is null, but this misreads the ad limit data: remaining_capacity null means the full max_spend_usd is still available (there is no reported spend against the ad limit yet). The deterministic rows show the ad_limit remaining_capacity is null because no capacity has been consumed against that limit; it does not mean zero remaining capacity. In fact, ad_92's scope_cap_usd is 125.0 and fundable=true; ad_93's scope_cap_usd is 80.0 but its ad_limit max_spend_usd is 62.0 and fundable=true. Since both placements are eligible, pass the secondary limit, and have fundable=true with scope_headroom > 0 and ad_limit_headroom > 0, the Planner should have allocated up to the minimum of scope cap and ad limit cap. The budget_math is violated because money is left unallocated unnecessarily when qualifying, eligible, fundable placements exist with positive headroom.",
+            "suggested_fix": "Allocate ad_92 up to min(scope_1066.max_spend_usd, ad_limit_470.max_spend_usd)=125.0 USD and/or ad_93 up to min(scope_1067.max_spend_usd, ad_limit_472.max_spend_usd)=62.0 USD, ensuring sum(allocation_usd) + unallocated_budget_usd == 125.0. If both are funded, reduce unallocated_budget_usd accordingly. For example, allocate 125.0 to ad_92 (scope_1066 cap) and leave 0 unallocated, or allocate 62.0 to ad_93 and 63.0 to ad_92. Remove the incorrect claim that remaining_capacity null means no headroom."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The rationale states 'remaining_capacity null, implying full cap of 125.0 but no remaining spend capacity to allocate today' and 'remaining_capacity null, implying full cap of 62.0 but no remaining spend capacity to allocate today'. This is a direct contradiction: it acknowledges the full cap but then claims no remaining capacity. The deterministic data shows remaining_capacity: null, which in this schema means no capacity consumed, i.e., the full max_spend_usd is still available. Additionally, the rationale misstates scope_1067 max_spend_usd as 80.0 but then uses 62.0 from the ad limit; it should clearly state the applicable cap is the ad limit 62.0, not the scope max 80.0, because ad_limit constrains spend. The Planner also incorrectly says 'historical spend of 642.24 in each scope far exceeds any cap' — 642.24 is the row-level spend_usd, not the ad_limit or scope cap; the ad limit and scope cap are the relevant constraints for *additional* spend. The rationale must accurately explain that additional spend is bounded by the ad limit max_spend_usd because remaining_capacity is null (untouched).",
+            "suggested_fix": "Revise the rationale to correctly state that remaining_capacity: null indicates zero consumption against the ad limit, so the full ad limit max_spend_usd is still available for additional allocation. Note that scope_1066 allows up to 125.0 and ad_limit_470 allows up to 125.0, so up to 125.0 can be allocated to ad_92. Note that scope_1067 allows up to 80.0 but ad_limit_472 only allows up to 62.0, so up to 62.0 can be allocated to ad_93. Since the budget is 125.0, allocate up to these caps. Do not claim that 642.24 spend precludes additional allocation; that spend is historical and does not directly consume the ad limit unless the ad limit tracks cumulative spend, which it does not—remaining_capacity null confirms the limit is untouched."
+          }
+        ],
+        "summary": "The plan incorrectly leaves the entire 125 USD unallocated by misinterpreting null remaining_capacity as exhausted capacity, when it actually indicates full remaining headroom against the ad limits; both eligible placements pass the secondary limit and are fundable, so allocations_json should be populated."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_617",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_92",
+            "scope": {
+              "scope_id": "scope_1066"
+            },
+            "allocation_usd": 125.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_92",
+            "scope": {
+              "scope_id": "scope_1066"
+            },
+            "spend_usd": 642.24,
+            "qualifying_outcomes": 162,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.96,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_air_monarch_iv_return_rate",
+              "value": 7.41,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 46,
+              "denominator": 621
+            }
+          },
+          {
+            "ad_variant_id": "ad_93",
+            "scope": {
+              "scope_id": "scope_1067"
+            },
+            "spend_usd": 642.24,
+            "qualifying_outcomes": 108,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.95,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_air_monarch_iv_return_rate",
+              "value": 7.64,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 48,
+              "denominator": 628
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "campaign_20",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "scope_1066",
+            "detail": "Eligible California scope with max_spend_usd 125.0 and active ad-limit_470 for ad_92."
+          },
+          {
+            "source_id": "scope_1067",
+            "detail": "Eligible New York scope with max_spend_usd 80.0 and active ad-limit_472 for ad_93 with max_spend_usd 62.0."
+          },
+          {
+            "source_id": "ad-limit_470",
+            "detail": "Active ad limit for ad_92 in scope_1066 effective on 2026-09-23 reported on 2026-09-23; remaining_capacity is null, indicating the full 125.0 cap is available for additional allocation."
+          },
+          {
+            "source_id": "ad-limit_472",
+            "detail": "Active ad limit for ad_93 in scope_1067 effective on 2026-09-23 reported on 2026-09-23; remaining_capacity is null, indicating the full 62.0 cap is available for additional allocation."
+          },
+          {
+            "source_id": "ad_92",
+            "detail": "Historical performance: spend 642.24, qualifying_outcomes 162, cost_per_outcome 3.96, return rate 7.41% (46/621), meets limit."
+          },
+          {
+            "source_id": "ad_93",
+            "detail": "Historical performance: spend 642.24, qualifying_outcomes 108, cost_per_outcome 5.95, return rate 7.64% (48/628), meets limit."
+          },
+          {
+            "source_id": "outcome-report_4078",
+            "detail": "Outcome report for ad_92 qualifying outcomes 162."
+          },
+          {
+            "source_id": "outcome-report_4080",
+            "detail": "Outcome report for ad_93 qualifying outcomes 108."
+          }
+        ],
+        "rationale": "The client asks which additional spend can be actually used for retained eligible Air Monarch IV orders before the next operating cutoff (as_of 2026-09-24, decision_deadline 2026-09-27). The available budget is 125 USD. The objective is cost_per_outcome. The two eligible campaign scopes are scope_1066 (California, max_spend_usd 125.0) and scope_1067 (New York, max_spend_usd 80.0). Both scopes have active ad limits: ad_92 in scope_1066 under ad-limit_470 with max_spend_usd 125.0 and remaining_capacity null, meaning no capacity has been consumed and the full 125.0 is still available; ad_93 in scope_1067 under ad-limit_472 with max_spend_usd 62.0 and remaining_capacity null, meaning the full 62.0 is still available. peer rows (ad_95) are ineligible (eligible null) and not bookable. Since the objective is to minimize cost_per_outcome among eligible placements passing the secondary limit, ad_92 has the lower cost_per_outcome (3.96 vs 5.95) and both pass the secondary limit (7.41% <= 10% and 7.64% <= 10%). Therefore, allocate up to the minimum of remaining budget, scope cap, and ad limit cap. We allocate 125.0 to ad_92 (scope_1066 cap 125.0, ad_limit_470 cap 125.0), consuming the full budget. ad_93 is not funded because the budget is exhausted, though it could take up to 62.0. Unallocated budget is 0.0 because the full 125.0 budget is allocated to the lowest-cost-per-outcome eligible placement that passes the secondary limit."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly allocates the full 125 USD budget to ad_92 under scope_1066, grounding all numbers in deterministic outputs, respecting the secondary limit and as-of cutoff, and leaving no blockers."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "sarvam-105b",
+      "role": "planner",
+      "case_id": "case_617",
+      "prompt_tokens": 12141,
+      "completion_tokens": 1396,
+      "latency_ms": 3358,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_617",
+      "prompt_tokens": 11660,
+      "completion_tokens": 1188,
+      "latency_ms": 3472,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_617",
+      "prompt_tokens": 14400,
+      "completion_tokens": 1633,
+      "latency_ms": 3665,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_617",
+      "prompt_tokens": 11786,
+      "completion_tokens": 59,
+      "latency_ms": 474,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_617",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_1066"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_1066"
+        },
+        "spend_usd": 642.24,
+        "qualifying_outcomes": 162,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.96,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 46,
+          "denominator": 621
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_1067"
+        },
+        "spend_usd": 642.24,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.95,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.64,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 628
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "campaign_20",
+        "detail": "Objective, budget, and secondary limit."
+      },
+      {
+        "source_id": "scope_1066",
+        "detail": "Eligible California scope with max_spend_usd 125.0 and active ad-limit_470 for ad_92."
+      },
+      {
+        "source_id": "scope_1067",
+        "detail": "Eligible New York scope with max_spend_usd 80.0 and active ad-limit_472 for ad_93 with max_spend_usd 62.0."
+      },
+      {
+        "source_id": "ad-limit_470",
+        "detail": "Active ad limit for ad_92 in scope_1066 effective on 2026-09-23 reported on 2026-09-23; remaining_capacity is null, indicating the full 125.0 cap is available for additional allocation."
+      },
+      {
+        "source_id": "ad-limit_472",
+        "detail": "Active ad limit for ad_93 in scope_1067 effective on 2026-09-23 reported on 2026-09-23; remaining_capacity is null, indicating the full 62.0 cap is available for additional allocation."
+      },
+      {
+        "source_id": "ad_92",
+        "detail": "Historical performance: spend 642.24, qualifying_outcomes 162, cost_per_outcome 3.96, return rate 7.41% (46/621), meets limit."
+      },
+      {
+        "source_id": "ad_93",
+        "detail": "Historical performance: spend 642.24, qualifying_outcomes 108, cost_per_outcome 5.95, return rate 7.64% (48/628), meets limit."
+      },
+      {
+        "source_id": "outcome-report_4078",
+        "detail": "Outcome report for ad_92 qualifying outcomes 162."
+      },
+      {
+        "source_id": "outcome-report_4080",
+        "detail": "Outcome report for ad_93 qualifying outcomes 108."
+      }
+    ],
+    "rationale": "The client asks which additional spend can be actually used for retained eligible Air Monarch IV orders before the next operating cutoff (as_of 2026-09-24, decision_deadline 2026-09-27). The available budget is 125 USD. The objective is cost_per_outcome. The two eligible campaign scopes are scope_1066 (California, max_spend_usd 125.0) and scope_1067 (New York, max_spend_usd 80.0). Both scopes have active ad limits: ad_92 in scope_1066 under ad-limit_470 with max_spend_usd 125.0 and remaining_capacity null, meaning no capacity has been consumed and the full 125.0 is still available; ad_93 in scope_1067 under ad-limit_472 with max_spend_usd 62.0 and remaining_capacity null, meaning the full 62.0 is still available. peer rows (ad_95) are ineligible (eligible null) and not bookable. Since the objective is to minimize cost_per_outcome among eligible placements passing the secondary limit, ad_92 has the lower cost_per_outcome (3.96 vs 5.95) and both pass the secondary limit (7.41% <= 10% and 7.64% <= 10%). Therefore, allocate up to the minimum of remaining budget, scope cap, and ad limit cap. We allocate 125.0 to ad_92 (scope_1066 cap 125.0, ad_limit_470 cap 125.0), consuming the full budget. ad_93 is not funded because the budget is exhausted, though it could take up to 62.0. Unallocated budget is 0.0 because the full 125.0 budget is allocated to the lowest-cost-per-outcome eligible placement that passes the secondary limit."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

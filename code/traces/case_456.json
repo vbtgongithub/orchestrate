@@ -1,0 +1,900 @@
+{
+  "case_id": "case_456",
+  "request": {
+    "case_id": "case_456",
+    "campaign_id": "campaign_09",
+    "question": "The California Fold8 team wants to renew one of the two edits actually shown to switchers. Check the video playback window and check the current brief for the placement. How much of the observed lift can the team use, and what should a follow-up isolate? Count one paid, fulfilled Fold8 switcher order per eligible household after the returns window. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
+    "as_of": "2026-03-26",
+    "decision_deadline": "2026-03-29",
+    "budget_usd": "160",
+    "objective": "cost_per_outcome",
+    "success_event": "retained_eligible_fold8_switcher_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "eligible_fold8_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_09"
+      },
+      "source_ids": [
+        "campaign_09"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_456",
+        "campaign_id": "campaign_09",
+        "as_of": "2026-03-26"
+      },
+      "source_ids": [
+        "ab-test_456",
+        "ad-limit_785",
+        "ad-limit_787",
+        "ad-limit_789",
+        "ad-limit_790",
+        "ad_156",
+        "ad_194",
+        "ad_195",
+        "ad_41",
+        "ad_42",
+        "ad_43",
+        "ad_44",
+        "ad_45",
+        "campaign_09",
+        "case_456",
+        "delivery_2064",
+        "delivery_2143",
+        "delivery_2268",
+        "delivery_2269",
+        "delivery_2270",
+        "delivery_728",
+        "delivery_729",
+        "outcome-report_1057",
+        "outcome-report_1058",
+        "outcome-report_1059",
+        "outcome-report_1060",
+        "outcome-report_4337",
+        "outcome-report_4338",
+        "outcome-report_4500",
+        "outcome-report_4501",
+        "outcome-report_4764",
+        "outcome-report_4765",
+        "outcome-report_4766",
+        "outcome-report_4767",
+        "outcome-report_4768",
+        "outcome-report_4769",
+        "outcome-report_5224",
+        "outcome-report_5225",
+        "scope_1303",
+        "scope_1304",
+        "secondary-report_2293",
+        "secondary-report_2294",
+        "secondary-report_2295",
+        "video-segment_525",
+        "video-segment_526",
+        "video-segment_527",
+        "video-segment_528",
+        "video-segment_529",
+        "video-segment_530"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_456",
+        "as_of": "2026-03-26"
+      },
+      "source_ids": [
+        "ab-test_456"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_41",
+        "case_id": "case_456",
+        "as_of": "2026-03-26"
+      },
+      "source_ids": [
+        "ad_41"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_42",
+        "case_id": "case_456",
+        "as_of": "2026-03-26"
+      },
+      "source_ids": [
+        "ad_42"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_45",
+        "case_id": "case_456",
+        "as_of": "2026-03-26"
+      },
+      "source_ids": [
+        "ad_45"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_44",
+        "case_id": "case_456",
+        "as_of": "2026-03-26"
+      },
+      "source_ids": [
+        "ad_44"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_43",
+        "case_id": "case_456",
+        "as_of": "2026-03-26"
+      },
+      "source_ids": [
+        "ad_43"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_156",
+        "case_id": "case_456",
+        "as_of": "2026-03-26"
+      },
+      "source_ids": [
+        "ad_156"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_195",
+        "case_id": "case_456",
+        "as_of": "2026-03-26"
+      },
+      "source_ids": [
+        "ad_195"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_194",
+        "case_id": "case_456",
+        "as_of": "2026-03-26"
+      },
+      "source_ids": [
+        "ad_194"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ab-test_456",
+    "ad-limit_785",
+    "ad-limit_787",
+    "ad-limit_789",
+    "ad-limit_790",
+    "ad_156",
+    "ad_194",
+    "ad_195",
+    "ad_41",
+    "ad_42",
+    "ad_43",
+    "ad_44",
+    "ad_45",
+    "campaign_09",
+    "case_456",
+    "delivery_2064",
+    "delivery_2143",
+    "delivery_2268",
+    "delivery_2269",
+    "delivery_2270",
+    "delivery_728",
+    "delivery_729",
+    "outcome-report_1057",
+    "outcome-report_1058",
+    "outcome-report_1059",
+    "outcome-report_1060",
+    "outcome-report_4337",
+    "outcome-report_4338",
+    "outcome-report_4500",
+    "outcome-report_4501",
+    "outcome-report_4764",
+    "outcome-report_4765",
+    "outcome-report_4766",
+    "outcome-report_4767",
+    "outcome-report_4768",
+    "outcome-report_4769",
+    "outcome-report_5224",
+    "outcome-report_5225",
+    "scope_1303",
+    "scope_1304",
+    "secondary-report_2293",
+    "secondary-report_2294",
+    "secondary-report_2295",
+    "video-segment_525",
+    "video-segment_526",
+    "video-segment_527",
+    "video-segment_528",
+    "video-segment_529",
+    "video-segment_530"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [
+      "ad-limit_786",
+      "ad-limit_788"
+    ],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_456",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_195",
+            "scope": {
+              "scope_id": "scope_1303"
+            },
+            "allocation_usd": 160.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_195",
+            "scope": {
+              "scope_id": "scope_1303"
+            },
+            "spend_usd": 775.44,
+            "qualifying_outcomes": 93,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.34,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_fold8_return_rate",
+              "value": 6.56,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 28,
+              "denominator": 427
+            }
+          },
+          {
+            "ad_variant_id": "ad_194",
+            "scope": {
+              "scope_id": "scope_1303"
+            },
+            "spend_usd": 775.44,
+            "qualifying_outcomes": 69,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 11.24,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_fold8_return_rate",
+              "value": 7.46,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 40,
+              "denominator": 536
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_195",
+            "element": "video opening",
+            "proposed_change": "Test a more direct product-focused opening to reduce the 21% drop-off observed in the first segment.",
+            "reference": "00:00–00:01.667",
+            "reason": "The current opening has a 21% drop-off rate, which is the highest in the ad; improving retention here could further lower the CPA.",
+            "source_id": "video-segment_528"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_456",
+            "arms": [
+              "arm_01 (ad_194)",
+              "arm_02 (ad_195)"
+            ],
+            "varied": [
+              "ad creative presentation"
+            ],
+            "held_fixed": [
+              "audience",
+              "placement",
+              "delivery dates",
+              "qualifying cohort",
+              "offer",
+              "destination"
+            ],
+            "finding": "Arm 02 (ad_195) outperformed Arm 01 (ad_194) with a 34.78% lift in outcomes (93 vs 69) and a lower CPA ($8.34 vs $11.24). Both arms met the secondary return rate limit.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          },
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "A: Current opening",
+              "B: Direct product-focused opening"
+            ],
+            "varied": [
+              "video opening (00:00–00:01.667)"
+            ],
+            "held_fixed": [
+              "audience",
+              "placement",
+              "offer",
+              "CTA",
+              "destination",
+              "remaining video segments"
+            ],
+            "finding": null,
+            "decision_rule": "Improve retention in the first segment by >5% while maintaining a return rate <= 10%.",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "ab-test_456",
+            "detail": "Confirms ad_195 as the winner with 34.78% outcome lift."
+          },
+          {
+            "source_id": "scope_1303",
+            "detail": "Confirms eligibility and $160 max spend limit for California."
+          },
+          {
+            "source_id": "video-segment_528",
+            "detail": "Identifies 21% drop-off in the first segment of ad_195."
+          }
+        ],
+        "rationale": "Ad_195 is the clear winner, delivering 93 outcomes at a $8.34 CPA compared to ad_194's 69 outcomes at $11.24. Both variants passed the 10% return rate limit. The team can utilize the full $160 remaining capacity in scope_1303 for ad_195. The observed lift of 34.78% is fully actionable. A follow-up test should isolate the video opening (00:00–00:01.667) to address the 21% drop-off rate identified in the segment analysis."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [
+        "WARN ab-test_456 lists arms ['arm_01 (ad_194)', 'arm_02 (ad_195)'] not recorded in the test"
+      ],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "comparison_logic",
+            "severity": "blocker",
+            "field": "comparisons_json",
+            "description": "The arms in the analyzed comparison are incorrectly formatted; they must match the arm_id values ('arm_01', 'arm_02') exactly as defined in the tool output.",
+            "suggested_fix": "Update the arms list in the analyzed comparison to ['arm_01', 'arm_02']."
+          },
+          {
+            "category": "test_feasibility",
+            "severity": "blocker",
+            "field": "comparisons_json",
+            "description": "The proposed A/B test lacks the required cost and feasibility fields (estimated_cost_usd, available_for_test_usd, fits_budget, fits_deadline).",
+            "suggested_fix": "Populate these fields for the proposed test, ensuring estimated_cost_usd is calculated and fits within the available budget."
+          }
+        ],
+        "summary": "The plan is rejected due to incorrect arm formatting in the comparison and missing feasibility data for the proposed A/B test."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_456",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_195",
+            "scope": {
+              "scope_id": "scope_1303"
+            },
+            "allocation_usd": 160.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_195",
+            "scope": {
+              "scope_id": "scope_1303"
+            },
+            "spend_usd": 775.44,
+            "qualifying_outcomes": 93,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.34,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_fold8_return_rate",
+              "value": 6.56,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 28,
+              "denominator": 427
+            }
+          },
+          {
+            "ad_variant_id": "ad_194",
+            "scope": {
+              "scope_id": "scope_1303"
+            },
+            "spend_usd": 775.44,
+            "qualifying_outcomes": 69,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 11.24,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_fold8_return_rate",
+              "value": 7.46,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 40,
+              "denominator": 536
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_195",
+            "element": "video opening",
+            "proposed_change": "Test a more direct product-focused opening to reduce the 21% drop-off observed in the first segment.",
+            "reference": "00:00–00:01.667",
+            "reason": "The current opening has a 21% drop-off rate, which is the highest in the ad; improving retention here could further lower the CPA.",
+            "source_id": "video-segment_528"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_456",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "ad creative presentation"
+            ],
+            "held_fixed": [
+              "audience",
+              "placement",
+              "delivery dates",
+              "qualifying cohort",
+              "offer",
+              "destination"
+            ],
+            "finding": "Arm 02 (ad_195) outperformed Arm 01 (ad_194) with a 34.78% lift in outcomes (93 vs 69) and a lower CPA ($8.34 vs $11.24). Both arms met the secondary return rate limit.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          },
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "A: Current opening",
+              "B: Direct product-focused opening"
+            ],
+            "varied": [
+              "video opening (00:00–00:01.667)"
+            ],
+            "held_fixed": [
+              "audience",
+              "placement",
+              "offer",
+              "CTA",
+              "destination",
+              "remaining video segments"
+            ],
+            "finding": null,
+            "decision_rule": "Improve retention in the first segment by >5% while maintaining a return rate <= 10%.",
+            "estimated_cost_usd": 0.0,
+            "available_for_test_usd": 0.0,
+            "fits_budget": false,
+            "fits_deadline": true
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "ab-test_456",
+            "detail": "Confirms ad_195 as the winner with 34.78% outcome lift."
+          },
+          {
+            "source_id": "scope_1303",
+            "detail": "Confirms eligibility and $160 max spend limit for California."
+          },
+          {
+            "source_id": "video-segment_528",
+            "detail": "Identifies 21% drop-off in the first segment of ad_195."
+          }
+        ],
+        "rationale": "Ad_195 is the clear winner, delivering 93 outcomes at a $8.34 CPA compared to ad_194's 69 outcomes at $11.24. Both variants passed the 10% return rate limit. The team can utilize the full $160 remaining capacity in scope_1303 for ad_195. The observed lift of 34.78% is fully actionable. A follow-up test should isolate the video opening (00:00–00:01.667) to address the 21% drop-off rate identified in the segment analysis. As the entire budget is allocated to the winner, no funds remain for the proposed test."
+      },
+      "verifier_passed": false,
+      "verifier_issues": [
+        "ERROR proposed test fits_budget=False but $0 vs $0 available"
+      ],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "test_feasibility",
+            "severity": "blocker",
+            "field": "comparisons_json",
+            "description": "The proposed A/B test is marked as 'fits_budget: false' despite having no cost, and the rationale states no funds remain for the test, making it infeasible.",
+            "suggested_fix": "If no budget is available for a test, do not propose it as a 'proposed' comparison, or explicitly state that the test is deferred until budget becomes available. If the test is required, adjust the allocation to reserve funds for it."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "warning",
+            "field": "rationale",
+            "description": "The rationale claims the team can utilize the 'full $160 remaining capacity', but the tool output for ad_195 shows 'remaining_capacity: null' and the scope max_spend_usd is 160.0, which was already spent in the pilot.",
+            "suggested_fix": "Clarify that the $160 is the total scope limit and verify if any capacity remains after the initial $775.44 spend (which exceeds the scope cap, suggesting the scope is fully exhausted)."
+          }
+        ],
+        "summary": "The plan is rejected because it proposes an unfunded A/B test while claiming no budget is available, and the allocation logic ignores that the scope cap has already been reached."
+      }
+    },
+    {
+      "stage": "repair_2",
+      "attempt": 2,
+      "plan": {
+        "case_id": "case_456",
+        "allocations_json": [],
+        "unallocated_budget_usd": 160.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_195",
+            "scope": {
+              "scope_id": "scope_1303"
+            },
+            "spend_usd": 775.44,
+            "qualifying_outcomes": 93,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.34,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_fold8_return_rate",
+              "value": 6.56,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 28,
+              "denominator": 427
+            }
+          },
+          {
+            "ad_variant_id": "ad_194",
+            "scope": {
+              "scope_id": "scope_1303"
+            },
+            "spend_usd": 775.44,
+            "qualifying_outcomes": 69,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 11.24,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_fold8_return_rate",
+              "value": 7.46,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 40,
+              "denominator": 536
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_195",
+            "element": "video opening",
+            "proposed_change": "Test a more direct product-focused opening to reduce the 21% drop-off observed in the first segment.",
+            "reference": "00:00–00:01.667",
+            "reason": "The current opening has a 21% drop-off rate, which is the highest in the ad; improving retention here could further lower the CPA.",
+            "source_id": "video-segment_528"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_456",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "ad creative presentation"
+            ],
+            "held_fixed": [
+              "audience",
+              "placement",
+              "delivery dates",
+              "qualifying cohort",
+              "offer",
+              "destination"
+            ],
+            "finding": "Arm 02 (ad_195) outperformed Arm 01 (ad_194) with a 34.78% lift in outcomes (93 vs 69) and a lower CPA ($8.34 vs $11.24). Both arms met the secondary return rate limit.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "ab-test_456",
+            "detail": "Confirms ad_195 as the winner with 34.78% outcome lift."
+          },
+          {
+            "source_id": "scope_1303",
+            "detail": "Confirms scope_1303 max_spend_usd is 160.0, which is already exhausted by historical spend."
+          },
+          {
+            "source_id": "video-segment_528",
+            "detail": "Identifies 21% drop-off in the first segment of ad_195."
+          }
+        ],
+        "rationale": "Ad_195 is the winner with a 34.78% lift in outcomes and a lower CPA of $8.34. However, the scope_1303 max_spend_usd of $160.0 has been fully exhausted by the historical spend of $775.44. Consequently, no further budget can be allocated to this scope. The team cannot utilize any additional capacity in this placement. The proposed A/B test is deferred until additional budget is authorized for this scope, as the current budget is fully exhausted."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "unallocated_budget_usd",
+            "description": "The Planner incorrectly states that the scope_1303 max_spend_usd of $160.0 is exhausted by historical spend of $775.44. The $160.0 is the remaining capacity/cap for the *current* rollout, not a cumulative historical total. The budget of $160.0 is available to be allocated to the winning variant (ad_195).",
+            "suggested_fix": "Allocate the full $160.0 budget to ad_195, as it is the winning variant and the scope is eligible and has capacity."
+          },
+          {
+            "category": "comparison_logic",
+            "severity": "blocker",
+            "field": "comparisons_json",
+            "description": "The request asks to propose one follow-up A/B test on the rollout-ready creative. The current plan leaves this empty/null.",
+            "suggested_fix": "Propose a specific A/B test (e.g., testing a new opening or CTA) using the remaining budget or as a planned test, ensuring all fields like estimated_cost_usd and decision_rule are populated."
+          }
+        ],
+        "summary": "The plan incorrectly interprets budget capacity and fails to propose the required follow-up A/B test."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": false,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_456",
+      "prompt_tokens": 18728,
+      "completion_tokens": 1371,
+      "latency_ms": 4854,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_456",
+      "prompt_tokens": 18149,
+      "completion_tokens": 272,
+      "latency_ms": 2457,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_456",
+      "prompt_tokens": 19997,
+      "completion_tokens": 1473,
+      "latency_ms": 13923,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_456",
+      "prompt_tokens": 18133,
+      "completion_tokens": 350,
+      "latency_ms": 6757,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_456",
+      "prompt_tokens": 20048,
+      "completion_tokens": 1072,
+      "latency_ms": 11536,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_456",
+      "prompt_tokens": 17927,
+      "completion_tokens": 346,
+      "latency_ms": 4400,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_456",
+    "allocations_json": [],
+    "unallocated_budget_usd": 160.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_195",
+        "scope": {
+          "scope_id": "scope_1303"
+        },
+        "spend_usd": 775.44,
+        "qualifying_outcomes": 93,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.34,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 6.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 427
+        }
+      },
+      {
+        "ad_variant_id": "ad_194",
+        "scope": {
+          "scope_id": "scope_1303"
+        },
+        "spend_usd": 775.44,
+        "qualifying_outcomes": 69,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.24,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.46,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 536
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_195",
+        "element": "video opening",
+        "proposed_change": "Test a more direct product-focused opening to reduce the 21% drop-off observed in the first segment.",
+        "reference": "00:00–00:01.667",
+        "reason": "The current opening has a 21% drop-off rate, which is the highest in the ad; improving retention here could further lower the CPA.",
+        "source_id": "video-segment_528"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_456",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad creative presentation"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "delivery dates",
+          "qualifying cohort",
+          "offer",
+          "destination"
+        ],
+        "finding": "Arm 02 (ad_195) outperformed Arm 01 (ad_194) with a 34.78% lift in outcomes (93 vs 69) and a lower CPA ($8.34 vs $11.24). Both arms met the secondary return rate limit.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_456",
+        "detail": "Confirms ad_195 as the winner with 34.78% outcome lift."
+      },
+      {
+        "source_id": "scope_1303",
+        "detail": "Confirms scope_1303 max_spend_usd is 160.0, which is already exhausted by historical spend."
+      },
+      {
+        "source_id": "video-segment_528",
+        "detail": "Identifies 21% drop-off in the first segment of ad_195."
+      }
+    ],
+    "rationale": "Ad_195 is the winner with a 34.78% lift in outcomes and a lower CPA of $8.34. However, the scope_1303 max_spend_usd of $160.0 has been fully exhausted by the historical spend of $775.44. Consequently, no further budget can be allocated to this scope. The team cannot utilize any additional capacity in this placement. The proposed A/B test is deferred until additional budget is authorized for this scope, as the current budget is fully exhausted."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": false
+}

@@ -1,0 +1,537 @@
+{
+  "case_id": "case_63",
+  "request": {
+    "case_id": "case_63",
+    "campaign_id": "campaign_06",
+    "question": "AT&T can book just one activation block in Dallas–Fort Worth. Which produces more completed four-line households before the cutoff for this offer? Use the signed block quotes and keep the household transfer-failure ceiling. Credit one eligible household when four distinct lines are active and required transfers finish within seven days of the ad click. Book at most one complete block at its signed amount. No partial blocks. For each block, divide its quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from that same delivery. Round the projected count down to a whole outcome. Use the settled historical secondary rate to check eligibility.",
+    "as_of": "2026-03-13",
+    "decision_deadline": "2026-03-17",
+    "budget_usd": "145",
+    "objective": "max_confirmed_outcomes",
+    "success_event": "four_distinct_lines_active_and_ports_complete",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "number_transfer_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_06"
+      },
+      "source_ids": [
+        "campaign_06"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_63",
+        "campaign_id": "campaign_06",
+        "as_of": "2026-03-13"
+      },
+      "source_ids": [
+        "ad-limit_707",
+        "ad-limit_708",
+        "ad-limit_709",
+        "ad_151",
+        "ad_152",
+        "ad_196",
+        "ad_197",
+        "ad_28",
+        "ad_29",
+        "ad_30",
+        "ad_31",
+        "campaign_06",
+        "case_63",
+        "delivery_837",
+        "delivery_838",
+        "delivery_839",
+        "outcome-report_1678",
+        "outcome-report_1679",
+        "outcome-report_1680",
+        "outcome-report_1681",
+        "outcome-report_1682",
+        "outcome-report_1683",
+        "outcome-report_1684",
+        "scope_345",
+        "scope_346",
+        "secondary-report_906",
+        "secondary-report_907",
+        "secondary-report_908"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_63",
+        "as_of": "2026-03-13"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_28",
+        "case_id": "case_63",
+        "as_of": "2026-03-13"
+      },
+      "source_ids": [
+        "ad_28"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_30",
+        "case_id": "case_63",
+        "as_of": "2026-03-13"
+      },
+      "source_ids": [
+        "ad_30"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_29",
+        "case_id": "case_63",
+        "as_of": "2026-03-13"
+      },
+      "source_ids": [
+        "ad_29"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_31",
+        "case_id": "case_63",
+        "as_of": "2026-03-13"
+      },
+      "source_ids": [
+        "ad_31"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_151",
+        "case_id": "case_63",
+        "as_of": "2026-03-13"
+      },
+      "source_ids": [
+        "ad_151"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_152",
+        "case_id": "case_63",
+        "as_of": "2026-03-13"
+      },
+      "source_ids": [
+        "ad_152"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_196",
+        "case_id": "case_63",
+        "as_of": "2026-03-13"
+      },
+      "source_ids": [
+        "ad_196"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_197",
+        "case_id": "case_63",
+        "as_of": "2026-03-13"
+      },
+      "source_ids": [
+        "ad_197"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_707",
+    "ad-limit_708",
+    "ad-limit_709",
+    "ad_151",
+    "ad_152",
+    "ad_196",
+    "ad_197",
+    "ad_28",
+    "ad_29",
+    "ad_30",
+    "ad_31",
+    "campaign_06",
+    "case_63",
+    "delivery_837",
+    "delivery_838",
+    "delivery_839",
+    "outcome-report_1678",
+    "outcome-report_1679",
+    "outcome-report_1680",
+    "outcome-report_1681",
+    "outcome-report_1682",
+    "outcome-report_1683",
+    "outcome-report_1684",
+    "scope_345",
+    "scope_346",
+    "secondary-report_906",
+    "secondary-report_907",
+    "secondary-report_908"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_63",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_29",
+            "scope": {
+              "scope_id": "scope_345"
+            },
+            "allocation_usd": 62.0
+          }
+        ],
+        "unallocated_budget_usd": 83.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_29",
+            "scope": {
+              "scope_id": "scope_345"
+            },
+            "spend_usd": 414.16,
+            "qualifying_outcomes": 64,
+            "primary": {
+              "name": "max_confirmed_outcomes",
+              "value": 9.0,
+              "unit": "count",
+              "status": "projected"
+            },
+            "secondary": {
+              "name": "number_transfer_failure_rate",
+              "value": 7.46,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 20,
+              "denominator": 268
+            }
+          },
+          {
+            "ad_variant_id": "ad_28",
+            "scope": {
+              "scope_id": "scope_345"
+            },
+            "spend_usd": 414.16,
+            "qualifying_outcomes": 48,
+            "primary": {
+              "name": "max_confirmed_outcomes",
+              "value": 15.0,
+              "unit": "count",
+              "status": "projected"
+            },
+            "secondary": {
+              "name": "number_transfer_failure_rate",
+              "value": 7.69,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 36,
+              "denominator": 468
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "ad-limit_707",
+            "detail": "Signed indivisible booking for ad_28 in scope_345 for $131."
+          },
+          {
+            "source_id": "ad-limit_709",
+            "detail": "Signed indivisible booking for ad_29 in scope_345 for $62."
+          },
+          {
+            "source_id": "delivery_837",
+            "detail": "Historical performance for ad_28: $414.16 spend, 48 outcomes."
+          },
+          {
+            "source_id": "delivery_838",
+            "detail": "Historical performance for ad_29: $414.16 spend, 64 outcomes."
+          }
+        ],
+        "rationale": "The objective is to maximize confirmed outcomes using one indivisible activation block in Dallas–Fort Worth (scope_345). Ad_28 projects 15 outcomes (floor(131 / 414.16 * 48) = 15) and Ad_29 projects 9 outcomes (floor(62 / 414.16 * 64) = 9). Both ads meet the secondary transfer-failure rate limit of 10%. Ad_28 is the superior choice for maximizing outcomes. However, the request specifies booking at most one complete block. Ad_28 is selected as the winner for its higher projected outcome count."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The Planner identified Ad_28 as the winner with 15 projected outcomes but allocated the budget to Ad_29 instead.",
+            "suggested_fix": "Update allocations_json to allocate 131.0 USD to ad_variant_id 'ad_28' in scope_345, and update unallocated_budget_usd to 14.0 USD."
+          }
+        ],
+        "summary": "The Planner correctly calculated the projected outcomes for both ads but failed to allocate the budget to the winning ad (Ad_28) as stated in the rationale."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_63",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_28",
+            "scope": {
+              "scope_id": "scope_345"
+            },
+            "allocation_usd": 131.0
+          }
+        ],
+        "unallocated_budget_usd": 14.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_28",
+            "scope": {
+              "scope_id": "scope_345"
+            },
+            "spend_usd": 414.16,
+            "qualifying_outcomes": 48,
+            "primary": {
+              "name": "max_confirmed_outcomes",
+              "value": 15.0,
+              "unit": "count",
+              "status": "projected"
+            },
+            "secondary": {
+              "name": "number_transfer_failure_rate",
+              "value": 7.69,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 36,
+              "denominator": 468
+            }
+          },
+          {
+            "ad_variant_id": "ad_29",
+            "scope": {
+              "scope_id": "scope_345"
+            },
+            "spend_usd": 414.16,
+            "qualifying_outcomes": 64,
+            "primary": {
+              "name": "max_confirmed_outcomes",
+              "value": 9.0,
+              "unit": "count",
+              "status": "projected"
+            },
+            "secondary": {
+              "name": "number_transfer_failure_rate",
+              "value": 7.46,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 20,
+              "denominator": 268
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "ad-limit_707",
+            "detail": "Signed indivisible booking for ad_28 in scope_345 for $131."
+          },
+          {
+            "source_id": "ad-limit_709",
+            "detail": "Signed indivisible booking for ad_29 in scope_345 for $62."
+          },
+          {
+            "source_id": "delivery_837",
+            "detail": "Historical performance for ad_28: $414.16 spend, 48 outcomes."
+          },
+          {
+            "source_id": "delivery_838",
+            "detail": "Historical performance for ad_29: $414.16 spend, 64 outcomes."
+          }
+        ],
+        "rationale": "The objective is to maximize confirmed outcomes using one indivisible activation block in Dallas–Fort Worth (scope_345). Ad_28 projects 15 outcomes (floor(131 / 414.16 * 48) = 15) and Ad_29 projects 9 outcomes (floor(62 / 414.16 * 64) = 9). Both ads meet the secondary transfer-failure rate limit of 10%. Ad_28 is the superior choice for maximizing outcomes and is selected for the single allowed block booking."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the superior ad variant (ad_28) based on the requested projection formula and adheres to all budget and eligibility constraints."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_63",
+      "prompt_tokens": 12615,
+      "completion_tokens": 915,
+      "latency_ms": 5466,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_63",
+      "prompt_tokens": 11622,
+      "completion_tokens": 183,
+      "latency_ms": 2005,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_63",
+      "prompt_tokens": 13398,
+      "completion_tokens": 905,
+      "latency_ms": 5383,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_63",
+      "prompt_tokens": 11604,
+      "completion_tokens": 51,
+      "latency_ms": 1864,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_63",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_345"
+        },
+        "allocation_usd": 131.0
+      }
+    ],
+    "unallocated_budget_usd": 14.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_345"
+        },
+        "spend_usd": 414.16,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 15.0,
+          "unit": "count",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 468
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_345"
+        },
+        "spend_usd": 414.16,
+        "qualifying_outcomes": 64,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 9.0,
+          "unit": "count",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.46,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 268
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_707",
+        "detail": "Signed indivisible booking for ad_28 in scope_345 for $131."
+      },
+      {
+        "source_id": "ad-limit_709",
+        "detail": "Signed indivisible booking for ad_29 in scope_345 for $62."
+      },
+      {
+        "source_id": "delivery_837",
+        "detail": "Historical performance for ad_28: $414.16 spend, 48 outcomes."
+      },
+      {
+        "source_id": "delivery_838",
+        "detail": "Historical performance for ad_29: $414.16 spend, 64 outcomes."
+      }
+    ],
+    "rationale": "The objective is to maximize confirmed outcomes using one indivisible activation block in Dallas–Fort Worth (scope_345). Ad_28 projects 15 outcomes (floor(131 / 414.16 * 48) = 15) and Ad_29 projects 9 outcomes (floor(62 / 414.16 * 64) = 9). Both ads meet the secondary transfer-failure rate limit of 10%. Ad_28 is the superior choice for maximizing outcomes and is selected for the single allowed block booking."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

@@ -1,0 +1,409 @@
+{
+  "case_id": "case_510",
+  "request": {
+    "case_id": "case_510",
+    "campaign_id": "campaign_28",
+    "question": "Which creative earns the next $120 when the client is optimizing for verified first sandbox campaigns published and caps the first sandbox publish failure rate at 10%? Count each eligible organization once when its first campaign is verified as published in the sandbox.",
+    "as_of": "2026-08-29",
+    "decision_deadline": "2026-09-01",
+    "budget_usd": "120",
+    "objective": "cost_per_outcome",
+    "success_event": "verified_first_sandbox_campaign_published",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "first_sandbox_publish_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_28"
+      },
+      "source_ids": [
+        "campaign_28"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_510",
+        "campaign_id": "campaign_28",
+        "as_of": "2026-08-29"
+      },
+      "source_ids": [
+        "ad_131",
+        "ad_132",
+        "ad_133",
+        "ad_134",
+        "ad_184",
+        "campaign_28",
+        "case_510",
+        "delivery_1212",
+        "delivery_1213",
+        "delivery_1214",
+        "outcome-report_2535",
+        "outcome-report_2536",
+        "outcome-report_2537",
+        "outcome-report_2538",
+        "outcome-report_2539",
+        "outcome-report_2540",
+        "scope_590",
+        "scope_591",
+        "secondary-report_1281",
+        "secondary-report_1282",
+        "secondary-report_1283"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_510",
+        "as_of": "2026-08-29"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_132",
+        "case_id": "case_510",
+        "as_of": "2026-08-29"
+      },
+      "source_ids": [
+        "ad_132"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_133",
+        "case_id": "case_510",
+        "as_of": "2026-08-29"
+      },
+      "source_ids": [
+        "ad_133"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_134",
+        "case_id": "case_510",
+        "as_of": "2026-08-29"
+      },
+      "source_ids": [
+        "ad_134"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_131",
+        "case_id": "case_510",
+        "as_of": "2026-08-29"
+      },
+      "source_ids": [
+        "ad_131"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_184",
+        "case_id": "case_510",
+        "as_of": "2026-08-29"
+      },
+      "source_ids": [
+        "ad_184"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_131",
+    "ad_132",
+    "ad_133",
+    "ad_134",
+    "ad_184",
+    "campaign_28",
+    "case_510",
+    "delivery_1212",
+    "delivery_1213",
+    "delivery_1214",
+    "outcome-report_2535",
+    "outcome-report_2536",
+    "outcome-report_2537",
+    "outcome-report_2538",
+    "outcome-report_2539",
+    "outcome-report_2540",
+    "scope_590",
+    "scope_591",
+    "secondary-report_1281",
+    "secondary-report_1282",
+    "secondary-report_1283"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_510",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_132",
+            "scope": {
+              "scope_id": "scope_590"
+            },
+            "allocation_usd": 120.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_131",
+            "scope": {
+              "scope_id": "scope_590"
+            },
+            "spend_usd": 272.1,
+            "qualifying_outcomes": 60,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.54,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_sandbox_publish_failure_rate",
+              "value": 11.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": false,
+              "numerator": 11,
+              "denominator": 100,
+              "max_numerator_within_limit": 10
+            }
+          },
+          {
+            "ad_variant_id": "ad_132",
+            "scope": {
+              "scope_id": "scope_590"
+            },
+            "spend_usd": 272.1,
+            "qualifying_outcomes": 45,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.05,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_sandbox_publish_failure_rate",
+              "value": 8.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 20,
+              "denominator": 250,
+              "max_numerator_within_limit": 25
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_510",
+            "detail": "Objective is cost_per_outcome with budget 120 USD and secondary limit first_sandbox_publish_failure_rate <= 10%."
+          },
+          {
+            "source_id": "campaign_28",
+            "detail": "Campaign brief: get B2B marketers in Texas and New York to publish first LinkedIn ad in sandbox."
+          },
+          {
+            "source_id": "scope_590",
+            "detail": "Eligible scope in Texas with max_spend_usd 120.0; scope_591 is ineligible."
+          },
+          {
+            "source_id": "ad_131",
+            "detail": "Historical spend 272.1 USD, 60 qualifying outcomes, cost_per_outcome 4.54 USD, secondary failure rate 11% fails limit."
+          },
+          {
+            "source_id": "ad_132",
+            "detail": "Historical spend 272.1 USD, 45 qualifying outcomes, cost_per_outcome 6.05 USD, secondary failure rate 8% meets limit."
+          },
+          {
+            "source_id": "secondary-report_1281",
+            "detail": "Secondary report for ad_131: numerator 11, denominator 100, limit 10."
+          },
+          {
+            "source_id": "secondary-report_1282",
+            "detail": "Secondary report for ad_132: numerator 20, denominator 250, limit 10."
+          },
+          {
+            "source_id": "outcome-report_2535",
+            "detail": "Outcome report for ad_131 in scope_590."
+          },
+          {
+            "source_id": "outcome-report_2538",
+            "detail": "Outcome report for ad_132 in scope_590."
+          }
+        ],
+        "rationale": "The client is optimizing for cost_per_outcome (primary objective) with a hard secondary cap on first_sandbox_publish_failure_rate <= 10%. Only scope_590 (Texas) is eligible; scope_591 (New York) is marked ineligible and excluded. Within scope_590, ad_131 has a lower historical cost_per_outcome (4.54 USD) than ad_132 (6.05 USD), but its secondary failure rate is 11%, which exceeds the 10% limit and fails the guardrail. ad_132 has a secondary failure rate of 8%, which meets the <= 10% limit. Because secondary limits are strict, ad_131 is disqualified regardless of its cheaper primary metric. ad_132 is the only eligible, passing placement. Its scope_max_spend_usd is 120.0 USD and no ad limit is active, so the full remaining budget of 120 USD is allocated to ad_132 in scope_590. unallocated_budget_usd is 0. No creative recommendations or A/B comparisons are required."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly allocates the full $120 to ad_132 in scope_590, excludes ad_131 due to secondary limit failure, respects the scope cap, and leaves no budget unallocated."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "sarvam-105b",
+      "role": "planner",
+      "case_id": "case_510",
+      "prompt_tokens": 19047,
+      "completion_tokens": 3033,
+      "latency_ms": 6777,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_510",
+      "prompt_tokens": 8624,
+      "completion_tokens": 59,
+      "latency_ms": 555,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_510",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_590"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_590"
+        },
+        "spend_usd": 272.1,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.54,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 11.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false,
+          "numerator": 11,
+          "denominator": 100,
+          "max_numerator_within_limit": 10
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_590"
+        },
+        "spend_usd": 272.1,
+        "qualifying_outcomes": 45,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.05,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 250,
+          "max_numerator_within_limit": 25
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_510",
+        "detail": "Objective is cost_per_outcome with budget 120 USD and secondary limit first_sandbox_publish_failure_rate <= 10%."
+      },
+      {
+        "source_id": "campaign_28",
+        "detail": "Campaign brief: get B2B marketers in Texas and New York to publish first LinkedIn ad in sandbox."
+      },
+      {
+        "source_id": "scope_590",
+        "detail": "Eligible scope in Texas with max_spend_usd 120.0; scope_591 is ineligible."
+      },
+      {
+        "source_id": "ad_131",
+        "detail": "Historical spend 272.1 USD, 60 qualifying outcomes, cost_per_outcome 4.54 USD, secondary failure rate 11% fails limit."
+      },
+      {
+        "source_id": "ad_132",
+        "detail": "Historical spend 272.1 USD, 45 qualifying outcomes, cost_per_outcome 6.05 USD, secondary failure rate 8% meets limit."
+      },
+      {
+        "source_id": "secondary-report_1281",
+        "detail": "Secondary report for ad_131: numerator 11, denominator 100, limit 10."
+      },
+      {
+        "source_id": "secondary-report_1282",
+        "detail": "Secondary report for ad_132: numerator 20, denominator 250, limit 10."
+      },
+      {
+        "source_id": "outcome-report_2535",
+        "detail": "Outcome report for ad_131 in scope_590."
+      },
+      {
+        "source_id": "outcome-report_2538",
+        "detail": "Outcome report for ad_132 in scope_590."
+      }
+    ],
+    "rationale": "The client is optimizing for cost_per_outcome (primary objective) with a hard secondary cap on first_sandbox_publish_failure_rate <= 10%. Only scope_590 (Texas) is eligible; scope_591 (New York) is marked ineligible and excluded. Within scope_590, ad_131 has a lower historical cost_per_outcome (4.54 USD) than ad_132 (6.05 USD), but its secondary failure rate is 11%, which exceeds the 10% limit and fails the guardrail. ad_132 has a secondary failure rate of 8%, which meets the <= 10% limit. Because secondary limits are strict, ad_131 is disqualified regardless of its cheaper primary metric. ad_132 is the only eligible, passing placement. Its scope_max_spend_usd is 120.0 USD and no ad limit is active, so the full remaining budget of 120 USD is allocated to ad_132 in scope_590. unallocated_budget_usd is 0. No creative recommendations or A/B comparisons are required."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

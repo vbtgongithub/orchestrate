@@ -1,0 +1,365 @@
+{
+  "case_id": "case_285",
+  "request": {
+    "case_id": "case_285",
+    "campaign_id": "campaign_26",
+    "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for net contribution from retained Coastal Collection orders? Use delivery_2147 as the reference extract for this review. Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+    "as_of": "2026-06-21",
+    "decision_deadline": "2026-06-24",
+    "budget_usd": "155",
+    "objective": "net_value",
+    "success_event": "retained_eligible_coastal_collection_order",
+    "outcome_value_usd": "42.0",
+    "incentive_cost_usd": "",
+    "secondary_metric": "coastal_collection_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_26"
+      },
+      "source_ids": [
+        "campaign_26"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_285",
+        "campaign_id": "campaign_26",
+        "as_of": "2026-06-21"
+      },
+      "source_ids": [
+        "ad_123",
+        "ad_124",
+        "ad_125",
+        "ad_126",
+        "ad_182",
+        "campaign_26",
+        "case_285",
+        "delivery_2144",
+        "delivery_2145",
+        "delivery_2146",
+        "delivery_2147",
+        "outcome-report_4502",
+        "outcome-report_4503",
+        "outcome-report_4504",
+        "outcome-report_4505",
+        "outcome-report_4506",
+        "outcome-report_4507",
+        "outcome-report_4508",
+        "outcome-report_4509",
+        "scope_1212",
+        "scope_1213",
+        "scope_1214",
+        "secondary-report_2188",
+        "secondary-report_2189",
+        "secondary-report_2190"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_285",
+        "as_of": "2026-06-21"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_123",
+        "case_id": "case_285",
+        "as_of": "2026-06-21"
+      },
+      "source_ids": [
+        "ad_123"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_125",
+        "case_id": "case_285",
+        "as_of": "2026-06-21"
+      },
+      "source_ids": [
+        "ad_125"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_124",
+        "case_id": "case_285",
+        "as_of": "2026-06-21"
+      },
+      "source_ids": [
+        "ad_124"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_126",
+        "case_id": "case_285",
+        "as_of": "2026-06-21"
+      },
+      "source_ids": [
+        "ad_126"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_182",
+        "case_id": "case_285",
+        "as_of": "2026-06-21"
+      },
+      "source_ids": [
+        "ad_182"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_123",
+    "ad_124",
+    "ad_125",
+    "ad_126",
+    "ad_182",
+    "campaign_26",
+    "case_285",
+    "delivery_2144",
+    "delivery_2145",
+    "delivery_2146",
+    "delivery_2147",
+    "outcome-report_4502",
+    "outcome-report_4503",
+    "outcome-report_4504",
+    "outcome-report_4505",
+    "outcome-report_4506",
+    "outcome-report_4507",
+    "outcome-report_4508",
+    "outcome-report_4509",
+    "scope_1212",
+    "scope_1213",
+    "scope_1214",
+    "secondary-report_2188",
+    "secondary-report_2189",
+    "secondary-report_2190"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_285",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_123",
+            "scope": {
+              "scope_id": "scope_1213"
+            },
+            "allocation_usd": 155.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_123",
+            "scope": {
+              "scope_id": "scope_1213"
+            },
+            "spend_usd": 817.8,
+            "qualifying_outcomes": 190,
+            "primary": {
+              "name": "net_value",
+              "value": 7162.2,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "coastal_collection_return_rate",
+              "value": 4.55,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 17,
+              "denominator": 374
+            }
+          },
+          {
+            "ad_variant_id": "ad_124",
+            "scope": {
+              "scope_id": "scope_1213"
+            },
+            "spend_usd": 817.8,
+            "qualifying_outcomes": 150,
+            "primary": {
+              "name": "net_value",
+              "value": 5482.2,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "coastal_collection_return_rate",
+              "value": 6.35,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 28,
+              "denominator": 441
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_285",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "delivery_2147",
+            "detail": "Reference extract for historical performance review."
+          },
+          {
+            "source_id": "scope_1213",
+            "detail": "Only eligible scope for current budget allocation."
+          }
+        ],
+        "rationale": "The past campaign report (delivery_2147) is not a usable benchmark as it corresponds to an ineligible scope (scope_1212) with unavailable metrics. For the current campaign, only scope_1213 is eligible. Comparing the two eligible ad variants in scope_1213, ad_123 yields a higher net value (7162.2 USD) compared to ad_124 (5482.2 USD) while maintaining a lower return rate (4.55% vs 6.35%). Both variants meet the secondary limit of 8%. Therefore, the entire 155 USD budget is allocated to ad_123 in scope_1213 to maximize net contribution."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the eligible scope, evaluates the performance of available ad variants, and allocates the budget to the variant with the highest net value while adhering to all constraints."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_285",
+      "prompt_tokens": 10024,
+      "completion_tokens": 849,
+      "latency_ms": 3173,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_285",
+      "prompt_tokens": 8973,
+      "completion_tokens": 56,
+      "latency_ms": 1922,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_285",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_1213"
+        },
+        "allocation_usd": 155.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_1213"
+        },
+        "spend_usd": 817.8,
+        "qualifying_outcomes": 190,
+        "primary": {
+          "name": "net_value",
+          "value": 7162.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 4.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 17,
+          "denominator": 374
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_1213"
+        },
+        "spend_usd": 817.8,
+        "qualifying_outcomes": 150,
+        "primary": {
+          "name": "net_value",
+          "value": 5482.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 6.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 441
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_285",
+        "detail": "Objective, budget, and secondary limit."
+      },
+      {
+        "source_id": "delivery_2147",
+        "detail": "Reference extract for historical performance review."
+      },
+      {
+        "source_id": "scope_1213",
+        "detail": "Only eligible scope for current budget allocation."
+      }
+    ],
+    "rationale": "The past campaign report (delivery_2147) is not a usable benchmark as it corresponds to an ineligible scope (scope_1212) with unavailable metrics. For the current campaign, only scope_1213 is eligible. Comparing the two eligible ad variants in scope_1213, ad_123 yields a higher net value (7162.2 USD) compared to ad_124 (5482.2 USD) while maintaining a lower return rate (4.55% vs 6.35%). Both variants meet the secondary limit of 8%. Therefore, the entire 155 USD budget is allocated to ad_123 in scope_1213 to maximize net contribution."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

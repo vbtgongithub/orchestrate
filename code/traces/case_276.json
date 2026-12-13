@@ -1,0 +1,388 @@
+{
+  "case_id": "case_276",
+  "request": {
+    "case_id": "case_276",
+    "campaign_id": "campaign_10",
+    "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Should the sizing guide show its audience more explicitly? Placement approval requires the shipped creative to use AI factory build and infrastructure guide message. Credit the first confirmed delivery of the assigned AI factory guide after an eligible ad click.",
+    "as_of": "2026-08-21",
+    "decision_deadline": "2026-08-24",
+    "budget_usd": "120",
+    "objective": "cost_per_outcome",
+    "success_event": "unique_confirmed_ai_factory_guide_download",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "failed_guide_delivery_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_10"
+      },
+      "source_ids": [
+        "campaign_10"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_276",
+        "campaign_id": "campaign_10",
+        "as_of": "2026-08-21"
+      },
+      "source_ids": [
+        "ad_157",
+        "ad_158",
+        "ad_46",
+        "ad_47",
+        "ad_48",
+        "ad_49",
+        "campaign_10",
+        "case_276",
+        "delivery_2133",
+        "delivery_2134",
+        "delivery_2135",
+        "outcome-report_4479",
+        "outcome-report_4480",
+        "outcome-report_4481",
+        "outcome-report_4482",
+        "outcome-report_4483",
+        "outcome-report_4484",
+        "scope_1204",
+        "scope_1205",
+        "secondary-report_2179",
+        "secondary-report_2180",
+        "secondary-report_2181"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_276",
+        "as_of": "2026-08-21"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_49",
+        "case_id": "case_276",
+        "as_of": "2026-08-21"
+      },
+      "source_ids": [
+        "ad_49"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_47",
+        "case_id": "case_276",
+        "as_of": "2026-08-21"
+      },
+      "source_ids": [
+        "ad_47"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_48",
+        "case_id": "case_276",
+        "as_of": "2026-08-21"
+      },
+      "source_ids": [
+        "ad_48"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_46",
+        "case_id": "case_276",
+        "as_of": "2026-08-21"
+      },
+      "source_ids": [
+        "ad_46"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_158",
+        "case_id": "case_276",
+        "as_of": "2026-08-21"
+      },
+      "source_ids": [
+        "ad_158"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_157",
+        "case_id": "case_276",
+        "as_of": "2026-08-21"
+      },
+      "source_ids": [
+        "ad_157"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_157",
+    "ad_158",
+    "ad_46",
+    "ad_47",
+    "ad_48",
+    "ad_49",
+    "campaign_10",
+    "case_276",
+    "delivery_2133",
+    "delivery_2134",
+    "delivery_2135",
+    "outcome-report_4479",
+    "outcome-report_4480",
+    "outcome-report_4481",
+    "outcome-report_4482",
+    "outcome-report_4483",
+    "outcome-report_4484",
+    "scope_1204",
+    "scope_1205",
+    "secondary-report_2179",
+    "secondary-report_2180",
+    "secondary-report_2181"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_276",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_46",
+            "scope": {
+              "scope_id": "scope_1204"
+            },
+            "allocation_usd": 120.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_46",
+            "scope": {
+              "scope_id": "scope_1204"
+            },
+            "spend_usd": 400.56,
+            "qualifying_outcomes": 90,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.45,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "failed_guide_delivery_rate",
+              "value": 5.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 18,
+              "denominator": 360
+            }
+          },
+          {
+            "ad_variant_id": "ad_47",
+            "scope": {
+              "scope_id": "scope_1204"
+            },
+            "spend_usd": 400.56,
+            "qualifying_outcomes": 90,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.45,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "failed_guide_delivery_rate",
+              "value": 6.12,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 18,
+              "denominator": 294
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_46",
+            "element": "ad_copy",
+            "proposed_change": "Update the copy to explicitly mention the 'AI factory build and infrastructure guide' to align with the required messaging for placement approval.",
+            "reference": "Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.",
+            "reason": "The current copy is effective but needs to explicitly state the guide name to meet the specific placement approval requirements.",
+            "source_id": "ad_46"
+          }
+        ],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "campaign_10",
+            "detail": "Campaign objective, success criteria, and budget."
+          },
+          {
+            "source_id": "scope_1204",
+            "detail": "Eligible scope for Northeast region with $120 max spend."
+          },
+          {
+            "source_id": "ad_46",
+            "detail": "Confirmed performance metrics and creative content."
+          }
+        ],
+        "rationale": "Ad 46 and Ad 47 are both eligible and meet the secondary metric guardrail (failed_guide_delivery_rate <= 8%). Ad 46 is selected for the full $120 allocation because it shares the same primary cost-per-outcome as Ad 47 but maintains a lower failed delivery rate (5.0% vs 6.12%). The creative for Ad 46 should be updated to explicitly reference the 'AI factory build and infrastructure guide' to satisfy the placement approval requirement. The sizing guide should be updated to be more explicit about the audience to improve relevance. No other scopes are eligible."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the eligible ad (ad_46) based on performance metrics, adheres to the budget constraints, and addresses the creative requirements for placement approval."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_276",
+      "prompt_tokens": 8924,
+      "completion_tokens": 959,
+      "latency_ms": 4973,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_276",
+      "prompt_tokens": 7954,
+      "completion_tokens": 55,
+      "latency_ms": 1572,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_276",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_1204"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_1204"
+        },
+        "spend_usd": 400.56,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.45,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 360
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_1204"
+        },
+        "spend_usd": 400.56,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.45,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 6.12,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 294
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "element": "ad_copy",
+        "proposed_change": "Update the copy to explicitly mention the 'AI factory build and infrastructure guide' to align with the required messaging for placement approval.",
+        "reference": "Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.",
+        "reason": "The current copy is effective but needs to explicitly state the guide name to meet the specific placement approval requirements.",
+        "source_id": "ad_46"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "campaign_10",
+        "detail": "Campaign objective, success criteria, and budget."
+      },
+      {
+        "source_id": "scope_1204",
+        "detail": "Eligible scope for Northeast region with $120 max spend."
+      },
+      {
+        "source_id": "ad_46",
+        "detail": "Confirmed performance metrics and creative content."
+      }
+    ],
+    "rationale": "Ad 46 and Ad 47 are both eligible and meet the secondary metric guardrail (failed_guide_delivery_rate <= 8%). Ad 46 is selected for the full $120 allocation because it shares the same primary cost-per-outcome as Ad 47 but maintains a lower failed delivery rate (5.0% vs 6.12%). The creative for Ad 46 should be updated to explicitly reference the 'AI factory build and infrastructure guide' to satisfy the placement approval requirement. The sizing guide should be updated to be more explicit about the audience to improve relevance. No other scopes are eligible."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

@@ -1,0 +1,365 @@
+{
+  "case_id": "case_247",
+  "request": {
+    "case_id": "case_247",
+    "campaign_id": "campaign_28",
+    "question": "LinkedIn can buy one Texas placement block for the next Campaign Manager exercise. Which signed block should it reserve to get more organizations to their first verified sandbox publish? Count each eligible organization once when its first sandbox campaign is verified as published. Book at most one complete block at its signed amount. No partial blocks. For each block, divide its quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from that same delivery. Round the projected count down to a whole outcome. Use the settled historical secondary rate to check eligibility.",
+    "as_of": "2026-08-27",
+    "decision_deadline": "2026-08-30",
+    "budget_usd": "120",
+    "objective": "max_confirmed_outcomes",
+    "success_event": "verified_first_sandbox_campaign_published",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "first_sandbox_publish_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_28"
+      },
+      "source_ids": [
+        "campaign_28"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_247",
+        "campaign_id": "campaign_28",
+        "as_of": "2026-08-27"
+      },
+      "source_ids": [
+        "ad-limit_731",
+        "ad-limit_732",
+        "ad-limit_733",
+        "ad_131",
+        "ad_132",
+        "ad_133",
+        "ad_134",
+        "ad_184",
+        "campaign_28",
+        "case_247",
+        "delivery_1000",
+        "delivery_1001",
+        "delivery_1002",
+        "outcome-report_2055",
+        "outcome-report_2056",
+        "outcome-report_2057",
+        "outcome-report_2058",
+        "outcome-report_2060",
+        "outcome-report_2061",
+        "scope_451",
+        "scope_452",
+        "secondary-report_1069",
+        "secondary-report_1070",
+        "secondary-report_1071"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_247",
+        "as_of": "2026-08-27"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_132",
+        "case_id": "case_247",
+        "as_of": "2026-08-27"
+      },
+      "source_ids": [
+        "ad_132"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_133",
+        "case_id": "case_247",
+        "as_of": "2026-08-27"
+      },
+      "source_ids": [
+        "ad_133"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_134",
+        "case_id": "case_247",
+        "as_of": "2026-08-27"
+      },
+      "source_ids": [
+        "ad_134"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_131",
+        "case_id": "case_247",
+        "as_of": "2026-08-27"
+      },
+      "source_ids": [
+        "ad_131"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_184",
+        "case_id": "case_247",
+        "as_of": "2026-08-27"
+      },
+      "source_ids": [
+        "ad_184"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_731",
+    "ad-limit_732",
+    "ad-limit_733",
+    "ad_131",
+    "ad_132",
+    "ad_133",
+    "ad_134",
+    "ad_184",
+    "campaign_28",
+    "case_247",
+    "delivery_1000",
+    "delivery_1001",
+    "delivery_1002",
+    "outcome-report_2055",
+    "outcome-report_2056",
+    "outcome-report_2057",
+    "outcome-report_2058",
+    "outcome-report_2060",
+    "outcome-report_2061",
+    "scope_451",
+    "scope_452",
+    "secondary-report_1069",
+    "secondary-report_1070",
+    "secondary-report_1071"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [
+      "outcome-report_2059"
+    ],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_247",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_131",
+            "scope": {
+              "scope_id": "scope_451"
+            },
+            "allocation_usd": 53.0
+          }
+        ],
+        "unallocated_budget_usd": 67.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_131",
+            "scope": {
+              "scope_id": "scope_451"
+            },
+            "spend_usd": 590.1,
+            "qualifying_outcomes": 140,
+            "primary": {
+              "name": "max_confirmed_outcomes",
+              "value": 140.0,
+              "unit": "count",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_sandbox_publish_failure_rate",
+              "value": 7.92,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 16,
+              "denominator": 202
+            }
+          },
+          {
+            "ad_variant_id": "ad_132",
+            "scope": {
+              "scope_id": "scope_451"
+            },
+            "spend_usd": 590.1,
+            "qualifying_outcomes": 98,
+            "primary": {
+              "name": "max_confirmed_outcomes",
+              "value": 98.0,
+              "unit": "count",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_sandbox_publish_failure_rate",
+              "value": 7.04,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 30,
+              "denominator": 426
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "ad-limit_731",
+            "detail": "Signed indivisible booking for ad_131 in scope_451 for $53."
+          },
+          {
+            "source_id": "ad-limit_733",
+            "detail": "Signed indivisible booking for ad_132 in scope_451 for $107."
+          },
+          {
+            "source_id": "campaign_28",
+            "detail": "Objective is to maximize verified first sandbox publishes."
+          }
+        ],
+        "rationale": "To maximize verified first sandbox publishes, we evaluated the two available Texas (scope_451) blocks. Ad_131 has a projected outcome count of 12 (floor(53 / 590.1 * 140) = 12). Ad_132 has a projected outcome count of 8 (floor(107 / 590.1 * 98) = 8). Ad_131 is the superior choice for maximizing outcomes and fits within the $120 budget. Both ads meet the secondary failure rate limit of 10%."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the optimal Texas placement block based on the requested projection formula and budget constraints."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_247",
+      "prompt_tokens": 9879,
+      "completion_tokens": 849,
+      "latency_ms": 2782,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_247",
+      "prompt_tokens": 8832,
+      "completion_tokens": 41,
+      "latency_ms": 1233,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_247",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_451"
+        },
+        "allocation_usd": 53.0
+      }
+    ],
+    "unallocated_budget_usd": 67.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_451"
+        },
+        "spend_usd": 590.1,
+        "qualifying_outcomes": 140,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 140.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.92,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 202
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_451"
+        },
+        "spend_usd": 590.1,
+        "qualifying_outcomes": 98,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 98.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.04,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 426
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_731",
+        "detail": "Signed indivisible booking for ad_131 in scope_451 for $53."
+      },
+      {
+        "source_id": "ad-limit_733",
+        "detail": "Signed indivisible booking for ad_132 in scope_451 for $107."
+      },
+      {
+        "source_id": "campaign_28",
+        "detail": "Objective is to maximize verified first sandbox publishes."
+      }
+    ],
+    "rationale": "To maximize verified first sandbox publishes, we evaluated the two available Texas (scope_451) blocks. Ad_131 has a projected outcome count of 12 (floor(53 / 590.1 * 140) = 12). Ad_132 has a projected outcome count of 8 (floor(107 / 590.1 * 98) = 8). Ad_131 is the superior choice for maximizing outcomes and fits within the $120 budget. Both ads meet the secondary failure rate limit of 10%."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

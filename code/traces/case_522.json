@@ -1,0 +1,462 @@
+{
+  "case_id": "case_522",
+  "request": {
+    "case_id": "case_522",
+    "campaign_id": "campaign_20",
+    "question": "Can we commit the last $125 today? The client needs retained eligible Air Monarch IV orders and wants a plan before the booking deadline. Require at least 8 confirmed outcomes before funding an unproven option. An Air Monarch IV order counts once it is paid for, fulfilled, and kept through the return window.",
+    "as_of": "2026-09-23",
+    "decision_deadline": "2026-09-26",
+    "budget_usd": "125",
+    "objective": "cost_per_outcome",
+    "success_event": "retained_eligible_air_monarch_iv_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "eligible_air_monarch_iv_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_20"
+      },
+      "source_ids": [
+        "campaign_20"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_522",
+        "campaign_id": "campaign_20",
+        "as_of": "2026-09-23"
+      },
+      "source_ids": [
+        "ad-limit_116",
+        "ad_173",
+        "ad_218",
+        "ad_219",
+        "ad_92",
+        "ad_93",
+        "ad_94",
+        "ad_95",
+        "ad_96",
+        "campaign_20",
+        "case_522",
+        "delivery_1227",
+        "delivery_1228",
+        "delivery_1977",
+        "delivery_2225",
+        "delivery_738",
+        "delivery_739",
+        "outcome-report_1077",
+        "outcome-report_1078",
+        "outcome-report_1079",
+        "outcome-report_1080",
+        "outcome-report_2567",
+        "outcome-report_2568",
+        "outcome-report_2569",
+        "outcome-report_2570",
+        "outcome-report_4154",
+        "outcome-report_4155",
+        "outcome-report_4676",
+        "outcome-report_4677",
+        "scope_600",
+        "secondary-report_1296",
+        "secondary-report_1297"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_522",
+        "as_of": "2026-09-23"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_95",
+        "case_id": "case_522",
+        "as_of": "2026-09-23"
+      },
+      "source_ids": [
+        "ad_95"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_94",
+        "case_id": "case_522",
+        "as_of": "2026-09-23"
+      },
+      "source_ids": [
+        "ad_94"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_96",
+        "case_id": "case_522",
+        "as_of": "2026-09-23"
+      },
+      "source_ids": [
+        "ad_96"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_92",
+        "case_id": "case_522",
+        "as_of": "2026-09-23"
+      },
+      "source_ids": [
+        "ad_92"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_93",
+        "case_id": "case_522",
+        "as_of": "2026-09-23"
+      },
+      "source_ids": [
+        "ad_93"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_173",
+        "case_id": "case_522",
+        "as_of": "2026-09-23"
+      },
+      "source_ids": [
+        "ad_173"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_219",
+        "case_id": "case_522",
+        "as_of": "2026-09-23"
+      },
+      "source_ids": [
+        "ad_219"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_218",
+        "case_id": "case_522",
+        "as_of": "2026-09-23"
+      },
+      "source_ids": [
+        "ad_218"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_116",
+    "ad_173",
+    "ad_218",
+    "ad_219",
+    "ad_92",
+    "ad_93",
+    "ad_94",
+    "ad_95",
+    "ad_96",
+    "campaign_20",
+    "case_522",
+    "delivery_1227",
+    "delivery_1228",
+    "delivery_1977",
+    "delivery_2225",
+    "delivery_738",
+    "delivery_739",
+    "outcome-report_1077",
+    "outcome-report_1078",
+    "outcome-report_1079",
+    "outcome-report_1080",
+    "outcome-report_2567",
+    "outcome-report_2568",
+    "outcome-report_2569",
+    "outcome-report_2570",
+    "outcome-report_4154",
+    "outcome-report_4155",
+    "outcome-report_4676",
+    "outcome-report_4677",
+    "scope_600",
+    "secondary-report_1296",
+    "secondary-report_1297"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [
+      "outcome-report_2571"
+    ],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_522",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_93",
+            "scope": {
+              "scope_id": "scope_600"
+            },
+            "allocation_usd": 62.0
+          }
+        ],
+        "unallocated_budget_usd": 63.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_92",
+            "scope": {
+              "scope_id": "scope_600"
+            },
+            "spend_usd": 81.98,
+            "qualifying_outcomes": null,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": null,
+              "unit": "USD",
+              "status": "pending"
+            },
+            "secondary": {
+              "name": "eligible_air_monarch_iv_return_rate",
+              "value": 7.89,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 6,
+              "denominator": 76
+            }
+          },
+          {
+            "ad_variant_id": "ad_93",
+            "scope": {
+              "scope_id": "scope_600"
+            },
+            "spend_usd": 81.98,
+            "qualifying_outcomes": 10,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.2,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_air_monarch_iv_return_rate",
+              "value": 7.69,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 4,
+              "denominator": 52
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_522",
+            "detail": "Objective, budget, and secondary limit: cost_per_outcome, $125 budget, eligible_air_monarch_iv_return_rate <= 10%."
+          },
+          {
+            "source_id": "campaign_20",
+            "detail": "Campaign brief: Sell Air Monarch IV to adults in eligible California and New York delivery areas with total budget $540 and testing allowance $270."
+          },
+          {
+            "source_id": "scope_600",
+            "detail": "Scope eligibility for California Air Monarch IV visitors who opened the size guide on Facebook mobile iOS en-US 55+; max_spend_usd null (no explicit cap), bookable true."
+          },
+          {
+            "source_id": "ad-limit_116",
+            "detail": "Ad limit for ad_93 in scope_600: max_spend_usd 62.0, remaining_capacity null (fully available as of 2026-09-22), effective_on 2026-09-22, reported_on 2026-09-22."
+          },
+          {
+            "source_id": "outcome-report_2567",
+            "detail": "Ad_92 funnel: air_monarch_order_placed count 76, report_id outcome-report_2567."
+          },
+          {
+            "source_id": "outcome-report_2568",
+            "detail": "Ad_93 funnel: air_monarch_order_placed count 52, report_id outcome-report_2568."
+          },
+          {
+            "source_id": "outcome-report_2569",
+            "detail": "Ad_93 outcomes: qualifying_outcomes 10, report_id outcome-report_2569."
+          },
+          {
+            "source_id": "secondary-report_1296",
+            "detail": "Ad_92 secondary: eligible_air_monarch_iv_return_rate 7.89% with 6/76, confirmed, meets limit."
+          },
+          {
+            "source_id": "secondary-report_1297",
+            "detail": "Ad_93 secondary: eligible_air_monarch_iv_return_rate 7.69% with 4/52, confirmed, meets limit."
+          }
+        ],
+        "rationale": "The client asked to commit the last $125 today before the booking deadline, targeting retained eligible Air Monarch IV orders. The primary objective is cost_per_outcome, and the required minimum is at least 8 confirmed outcomes before funding an unproven option. The only eligible, fundable scope is scope_600 (eligible=1, bookable=true). ad_92 has primary status pending and qualifying_outcomes null, so it fails the 8-outcome gate and cannot be funded. ad_93 has 10 confirmed qualifying outcomes, primary cost_per_outcome $8.20 confirmed, and secondary eligible_air_monarch_iv_return_rate 7.69% (4/52) which is <= 10% and passes. However, ad_93 is subject to ad-limit_116 with max_spend_usd 62.0 and remaining_capacity null (interpreted as full remaining capacity available). Therefore the maximum allocation to ad_93 is $62.0, allocated in full. This leaves $125 - $62 = $63 unallocated. No other eligible, passing placements exist in scope_600. The $63 remains unallocated because ad_92 is blocked by the pending primary and missing qualifying outcomes, and no other scopes are eligible or passing. If ad_92 settles with >=8 outcomes and primary confirmed, it could be considered next after ad_93’s cap is reached, but as of 2026-09-23 it cannot be booked."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies ad_93 as the only fundable placement meeting the 8-outcome gate and secondary limit, caps allocation at the ad limit $62.0 with $63 unallocated, and leaves ad_92 unfunded due to pending primary and null outcomes, satisfying all deterministic constraints."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "sarvam-105b",
+      "role": "planner",
+      "case_id": "case_522",
+      "prompt_tokens": 11617,
+      "completion_tokens": 1516,
+      "latency_ms": 3963,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_522",
+      "prompt_tokens": 11147,
+      "completion_tokens": 77,
+      "latency_ms": 1335,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_522",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_600"
+        },
+        "allocation_usd": 62.0
+      }
+    ],
+    "unallocated_budget_usd": 63.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_600"
+        },
+        "spend_usd": 81.98,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 76
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_600"
+        },
+        "spend_usd": 81.98,
+        "qualifying_outcomes": 10,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 52
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_522",
+        "detail": "Objective, budget, and secondary limit: cost_per_outcome, $125 budget, eligible_air_monarch_iv_return_rate <= 10%."
+      },
+      {
+        "source_id": "campaign_20",
+        "detail": "Campaign brief: Sell Air Monarch IV to adults in eligible California and New York delivery areas with total budget $540 and testing allowance $270."
+      },
+      {
+        "source_id": "scope_600",
+        "detail": "Scope eligibility for California Air Monarch IV visitors who opened the size guide on Facebook mobile iOS en-US 55+; max_spend_usd null (no explicit cap), bookable true."
+      },
+      {
+        "source_id": "ad-limit_116",
+        "detail": "Ad limit for ad_93 in scope_600: max_spend_usd 62.0, remaining_capacity null (fully available as of 2026-09-22), effective_on 2026-09-22, reported_on 2026-09-22."
+      },
+      {
+        "source_id": "outcome-report_2567",
+        "detail": "Ad_92 funnel: air_monarch_order_placed count 76, report_id outcome-report_2567."
+      },
+      {
+        "source_id": "outcome-report_2568",
+        "detail": "Ad_93 funnel: air_monarch_order_placed count 52, report_id outcome-report_2568."
+      },
+      {
+        "source_id": "outcome-report_2569",
+        "detail": "Ad_93 outcomes: qualifying_outcomes 10, report_id outcome-report_2569."
+      },
+      {
+        "source_id": "secondary-report_1296",
+        "detail": "Ad_92 secondary: eligible_air_monarch_iv_return_rate 7.89% with 6/76, confirmed, meets limit."
+      },
+      {
+        "source_id": "secondary-report_1297",
+        "detail": "Ad_93 secondary: eligible_air_monarch_iv_return_rate 7.69% with 4/52, confirmed, meets limit."
+      }
+    ],
+    "rationale": "The client asked to commit the last $125 today before the booking deadline, targeting retained eligible Air Monarch IV orders. The primary objective is cost_per_outcome, and the required minimum is at least 8 confirmed outcomes before funding an unproven option. The only eligible, fundable scope is scope_600 (eligible=1, bookable=true). ad_92 has primary status pending and qualifying_outcomes null, so it fails the 8-outcome gate and cannot be funded. ad_93 has 10 confirmed qualifying outcomes, primary cost_per_outcome $8.20 confirmed, and secondary eligible_air_monarch_iv_return_rate 7.69% (4/52) which is <= 10% and passes. However, ad_93 is subject to ad-limit_116 with max_spend_usd 62.0 and remaining_capacity null (interpreted as full remaining capacity available). Therefore the maximum allocation to ad_93 is $62.0, allocated in full. This leaves $125 - $62 = $63 unallocated. No other eligible, passing placements exist in scope_600. The $63 remains unallocated because ad_92 is blocked by the pending primary and missing qualifying outcomes, and no other scopes are eligible or passing. If ad_92 settles with >=8 outcomes and primary confirmed, it could be considered next after ad_93’s cap is reached, but as of 2026-09-23 it cannot be booked."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

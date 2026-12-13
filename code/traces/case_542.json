@@ -1,0 +1,728 @@
+{
+  "case_id": "case_542",
+  "request": {
+    "case_id": "case_542",
+    "campaign_id": "campaign_23",
+    "question": "Which creative earns the next $140 when the client is optimizing for first completed assigned test-mode checkouts and caps the live-mode misrouting rate at 2%? Credit the merchant’s first completed checkout on the assigned Payment Link in test mode.",
+    "as_of": "2026-10-25",
+    "decision_deadline": "2026-10-28",
+    "budget_usd": "140",
+    "objective": "cost_per_outcome",
+    "success_event": "first_completed_assigned_test_mode_checkout",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "live_mode_misrouting_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "2"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_23"
+      },
+      "source_ids": [
+        "campaign_23"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_542",
+        "campaign_id": "campaign_23",
+        "as_of": "2026-10-25"
+      },
+      "source_ids": [
+        "ad_107",
+        "ad_108",
+        "ad_109",
+        "ad_110",
+        "ad_111",
+        "ad_112",
+        "ad_177",
+        "ad_178",
+        "ad_191",
+        "ad_204",
+        "ad_205",
+        "campaign_23",
+        "case_542",
+        "delivery_1237",
+        "delivery_1238",
+        "delivery_1239",
+        "delivery_2057",
+        "delivery_2159",
+        "delivery_742",
+        "delivery_743",
+        "delivery_744",
+        "delivery_745",
+        "outcome-report_1085",
+        "outcome-report_1086",
+        "outcome-report_1087",
+        "outcome-report_1088",
+        "outcome-report_1089",
+        "outcome-report_1090",
+        "outcome-report_1091",
+        "outcome-report_1092",
+        "outcome-report_2592",
+        "outcome-report_2593",
+        "outcome-report_2594",
+        "outcome-report_2595",
+        "outcome-report_2596",
+        "outcome-report_2597",
+        "outcome-report_4322",
+        "outcome-report_4323",
+        "outcome-report_4535",
+        "outcome-report_4536",
+        "scope_606",
+        "scope_607",
+        "secondary-report_1306",
+        "secondary-report_1307",
+        "secondary-report_1308"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_542",
+        "as_of": "2026-10-25"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_107",
+        "case_id": "case_542",
+        "as_of": "2026-10-25"
+      },
+      "source_ids": [
+        "ad_107"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_108",
+        "case_id": "case_542",
+        "as_of": "2026-10-25"
+      },
+      "source_ids": [
+        "ad_108"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_111",
+        "case_id": "case_542",
+        "as_of": "2026-10-25"
+      },
+      "source_ids": [
+        "ad_111"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_110",
+        "case_id": "case_542",
+        "as_of": "2026-10-25"
+      },
+      "source_ids": [
+        "ad_110"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_112",
+        "case_id": "case_542",
+        "as_of": "2026-10-25"
+      },
+      "source_ids": [
+        "ad_112"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_109",
+        "case_id": "case_542",
+        "as_of": "2026-10-25"
+      },
+      "source_ids": [
+        "ad_109"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_177",
+        "case_id": "case_542",
+        "as_of": "2026-10-25"
+      },
+      "source_ids": [
+        "ad_177"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_178",
+        "case_id": "case_542",
+        "as_of": "2026-10-25"
+      },
+      "source_ids": [
+        "ad_178"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_191",
+        "case_id": "case_542",
+        "as_of": "2026-10-25"
+      },
+      "source_ids": [
+        "ad_191"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_205",
+        "case_id": "case_542",
+        "as_of": "2026-10-25"
+      },
+      "source_ids": [
+        "ad_205"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_204",
+        "case_id": "case_542",
+        "as_of": "2026-10-25"
+      },
+      "source_ids": [
+        "ad_204"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_107",
+    "ad_108",
+    "ad_109",
+    "ad_110",
+    "ad_111",
+    "ad_112",
+    "ad_177",
+    "ad_178",
+    "ad_191",
+    "ad_204",
+    "ad_205",
+    "campaign_23",
+    "case_542",
+    "delivery_1237",
+    "delivery_1238",
+    "delivery_1239",
+    "delivery_2057",
+    "delivery_2159",
+    "delivery_742",
+    "delivery_743",
+    "delivery_744",
+    "delivery_745",
+    "outcome-report_1085",
+    "outcome-report_1086",
+    "outcome-report_1087",
+    "outcome-report_1088",
+    "outcome-report_1089",
+    "outcome-report_1090",
+    "outcome-report_1091",
+    "outcome-report_1092",
+    "outcome-report_2592",
+    "outcome-report_2593",
+    "outcome-report_2594",
+    "outcome-report_2595",
+    "outcome-report_2596",
+    "outcome-report_2597",
+    "outcome-report_4322",
+    "outcome-report_4323",
+    "outcome-report_4535",
+    "outcome-report_4536",
+    "scope_606",
+    "scope_607",
+    "secondary-report_1306",
+    "secondary-report_1307",
+    "secondary-report_1308"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_542",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_108",
+            "scope": {
+              "scope_id": "scope_606"
+            },
+            "allocation_usd": 140.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_107",
+            "scope": {
+              "scope_id": "scope_606"
+            },
+            "spend_usd": 432.54,
+            "qualifying_outcomes": 114,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.79,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "live_mode_misrouting_rate",
+              "value": 3.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 2.0,
+              "meets_limit": false,
+              "numerator": 9,
+              "denominator": 300,
+              "max_numerator_within_limit": 6
+            }
+          },
+          {
+            "ad_variant_id": "ad_108",
+            "scope": {
+              "scope_id": "scope_606"
+            },
+            "spend_usd": 432.54,
+            "qualifying_outcomes": 84,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.15,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "live_mode_misrouting_rate",
+              "value": 0.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 2.0,
+              "meets_limit": true,
+              "numerator": 0,
+              "denominator": 405,
+              "max_numerator_within_limit": 8
+            }
+          },
+          {
+            "ad_variant_id": "ad_107",
+            "scope": {
+              "scope_id": "scope_607"
+            },
+            "spend_usd": 540.66,
+            "qualifying_outcomes": 150,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.6,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "live_mode_misrouting_rate",
+              "value": 1.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 2.0,
+              "meets_limit": true,
+              "numerator": 2,
+              "denominator": 200,
+              "max_numerator_within_limit": 4
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_542",
+            "detail": "Objective, budget, and secondary limit: optimize for first completed assigned test-mode checkouts with live-mode misrouting rate capped at 2%."
+          },
+          {
+            "source_id": "campaign_23",
+            "detail": "Campaign brief for Stripe: total budget USD 620, testing allowance USD 310, primary metric cost per completed test checkout, qualifying outcome first completed Stripe test checkout on the Payment Link for the assigned exercise."
+          },
+          {
+            "source_id": "ad_107",
+            "detail": "ad_107 in scope_606 failed secondary limit (live_mode_misrouting_rate 3.0% > 2.0%) and is blocked."
+          },
+          {
+            "source_id": "ad_108",
+            "detail": "ad_108 in scope_606 passes secondary limit (live_mode_misrouting_rate 0.0% <= 2.0%) and has the lowest cost per outcome among passing eligible placements in the Eastern market."
+          },
+          {
+            "source_id": "scope_606",
+            "detail": "scope_606 is eligible (eligible=1) and bookable with no max_spend_usd cap or ad_limit restricting allocation."
+          },
+          {
+            "source_id": "ad_107_scope_607",
+            "detail": "ad_107 in scope_607 passes secondary limit (live_mode_misrouting_rate 1.0% <= 2.0%) but scope_607 is ineligible (eligible=0), so it is excluded from allocation."
+          }
+        ],
+        "rationale": "The client asks which creative earns the next $140 under an objective to minimize cost per completed test checkout, with a secondary cap on live-mode misrouting rate at 2%. As of 2026-10-25, only ad_108 in scope_606 (US Eastern) is both eligible and passes the secondary guardrail (live_mode_misrouting_rate 0.0%, numerator 0/405, meets_limit true). ad_107 in scope_606 fails the secondary limit (3.0% > 2.0%) and is blocked. ad_107 in scope_607 passes the secondary limit (1.0%) but scope_607 has eligible=0, so it is ineligible. The budget for this decision is $140. Since ad_108 in scope_606 is the sole eligible, passing, bookable placement in the Eastern market, it receives the full $140 allocation. scope_606 has no max_spend_usd cap and no ad_limit constraints, so the full amount is fundable. No other placements qualify, so unallocated_budget_usd is 0. The pending/counterfactual consideration of ad_107 in scope_607 is noted: it has a lower cost per outcome (3.60 USD) than ad_108 (5.15 USD), but because scope_607 is ineligible, it cannot be funded regardless of pending secondary outcomes."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [
+        "WARN evidence_refs_json cites unknown source ad_107_scope_607"
+      ],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "schema_or_completeness",
+            "severity": "blocker",
+            "field": "evidence_refs_json",
+            "description": "The evidence_refs_json contains a source_id 'ad_107_scope_607' which is not a real ID present in the deterministic tool outputs. The reference should use a valid source_id such as the actual ad_variant_id or scope_id.",
+            "suggested_fix": "Replace 'ad_107_scope_607' with a valid real ID from the tool outputs, for example 'ad_107' or 'scope_607', and ensure the detail string accurately reflects the scope context."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "scope_606 has no max_spend_usd and no ad_limit, so cap_headroom is effectively infinite. However, the draft leaves unallocated_budget_usd = 0 while there are no other qualifying placements, which is acceptable per the rules, but the rationale incorrectly states 'No other placements qualify, so unallocated_budget_usd is 0' without checking whether ad_108's scope_headroom and ad_limit_headroom allow the full $140. More importantly, the draft does not verify that ad_108 in scope_606 is fundable given its existing spend_usd and any implied cap; since max_spend_usd is null and there is no ad_limit, it is fundable, but the rationale should explicitly confirm fundability rather than just stating it. Also, the draft does not address the bookable flag correctly: scope_606 is bookable=true, but the allocation must ensure the placement is actually bookable and eligible. The bigger issue is that the draft's evidence_refs_json has an invalid source_id, and the rationale mentions 'pending/counterfactual consideration' of ad_107 in scope_607 which is not a funded placement and should not be discussed as a funded option.",
+            "suggested_fix": "Remove the invalid evidence_ref source_id 'ad_107_scope_607'. Ensure the rationale focuses only on funded allocations and does not treat ineligible or non-funded placements as actionable options. Confirm that ad_108 in scope_606 is the only eligible, passing, bookable placement and that its remaining headroom supports the $140 allocation."
+          },
+          {
+            "category": "secondary_limit",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The allocation includes ad_108 in scope_606, which passes the secondary limit. However, the draft's decision_metrics_json includes ad_107 in scope_606 with meets_limit=false. Since the draft is supposed to show decision metrics for all relevant placements, the presence of a non-passing placement in the decision metrics is not necessarily a blocker if it is correctly identified as blocked, but the verification system flagged an issue. Actually, the real issue is that the draft does not include ad_107 in scope_607 in allocations_json, which is correct because it's ineligible. But the decision_metrics_json includes it. The verification system only flagged the unknown source_id. The main blocker is the invalid source_id.",
+            "suggested_fix": "Ensure all source_ids in evidence_refs_json are valid IDs from the deterministic outputs. Remove any reference to 'ad_107_scope_607'."
+          }
+        ],
+        "summary": "The draft contains an invalid evidence reference ID and should be revised to use only real source IDs before approval."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_542",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_108",
+            "scope": {
+              "scope_id": "scope_606"
+            },
+            "allocation_usd": 140.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_107",
+            "scope": {
+              "scope_id": "scope_606"
+            },
+            "spend_usd": 432.54,
+            "qualifying_outcomes": 114,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.79,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "live_mode_misrouting_rate",
+              "value": 3.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 2.0,
+              "meets_limit": false,
+              "numerator": 9,
+              "denominator": 300,
+              "max_numerator_within_limit": 6
+            }
+          },
+          {
+            "ad_variant_id": "ad_108",
+            "scope": {
+              "scope_id": "scope_606"
+            },
+            "spend_usd": 432.54,
+            "qualifying_outcomes": 84,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.15,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "live_mode_misrouting_rate",
+              "value": 0.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 2.0,
+              "meets_limit": true,
+              "numerator": 0,
+              "denominator": 405,
+              "max_numerator_within_limit": 8
+            }
+          },
+          {
+            "ad_variant_id": "ad_107",
+            "scope": {
+              "scope_id": "scope_607"
+            },
+            "spend_usd": 540.66,
+            "qualifying_outcomes": 150,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.6,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "live_mode_misrouting_rate",
+              "value": 1.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 2.0,
+              "meets_limit": true,
+              "numerator": 2,
+              "denominator": 200,
+              "max_numerator_within_limit": 4
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_542",
+            "detail": "Objective, budget, and secondary limit: optimize for first completed assigned test-mode checkouts with live-mode misrouting rate capped at 2%."
+          },
+          {
+            "source_id": "campaign_23",
+            "detail": "Campaign brief for Stripe: total budget USD 620, testing allowance USD 310, primary metric cost per completed test checkout, qualifying outcome first completed Stripe test checkout on the Payment Link for the assigned exercise."
+          },
+          {
+            "source_id": "ad_107",
+            "detail": "ad_107 in scope_606 failed secondary limit (live_mode_misrouting_rate 3.0% > 2.0%) and is blocked."
+          },
+          {
+            "source_id": "ad_108",
+            "detail": "ad_108 in scope_606 passes secondary limit (live_mode_misrouting_rate 0.0% <= 2.0%) and is the only eligible, passing, bookable placement in the Eastern market."
+          },
+          {
+            "source_id": "scope_606",
+            "detail": "scope_606 is eligible (eligible=1), bookable=true, has no max_spend_usd cap or ad_limit restricting allocation."
+          },
+          {
+            "source_id": "scope_607",
+            "detail": "scope_607 has eligible=0 (not eligible) and is excluded from allocation despite ad_107 passing the secondary limit."
+          }
+        ],
+        "rationale": "The client asks which creative earns the next $140 under an objective to minimize cost per completed test checkout, with a secondary cap on live-mode misrouting rate at 2%. As of 2026-10-25, the only eligible and bookable scope is scope_606 (US Eastern). Within scope_606, ad_107 fails the secondary limit (live_mode_misrouting_rate 3.0% > 2.0%) and is blocked. ad_108 passes the secondary limit (live_mode_misrouting_rate 0.0% <= 2.0%, numerator 0/405) and is fundable. scope_607 is ineligible (eligible=0), so ad_107 in scope_607 cannot be booked regardless of its passing secondary metric. ad_108 in scope_606 is the sole eligible, passing, bookable placement. Its scope has no max_spend_usd cap and no active ad_limit, so the full $140 is fundable. The allocation assigns $140 to ad_108 in scope_606, leaving $0 unallocated. No creative recommendations or comparisons are requested."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies ad_108 in scope_606 as the only eligible, passing, bookable placement and allocates the full $140 there with zero unallocated, satisfying all secondary-limit, eligibility, budget-math, and as-of constraints."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "sarvam-105b",
+      "role": "planner",
+      "case_id": "case_542",
+      "prompt_tokens": 38138,
+      "completion_tokens": 2760,
+      "latency_ms": 6051,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_542",
+      "prompt_tokens": 17686,
+      "completion_tokens": 875,
+      "latency_ms": 2701,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_542",
+      "prompt_tokens": 40748,
+      "completion_tokens": 3538,
+      "latency_ms": 6761,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_542",
+      "prompt_tokens": 17575,
+      "completion_tokens": 69,
+      "latency_ms": 563,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_542",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_606"
+        },
+        "allocation_usd": 140.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_606"
+        },
+        "spend_usd": 432.54,
+        "qualifying_outcomes": 114,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 3.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": false,
+          "numerator": 9,
+          "denominator": 300,
+          "max_numerator_within_limit": 6
+        }
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_606"
+        },
+        "spend_usd": 432.54,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true,
+          "numerator": 0,
+          "denominator": 405,
+          "max_numerator_within_limit": 8
+        }
+      },
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_607"
+        },
+        "spend_usd": 540.66,
+        "qualifying_outcomes": 150,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 1.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true,
+          "numerator": 2,
+          "denominator": 200,
+          "max_numerator_within_limit": 4
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_542",
+        "detail": "Objective, budget, and secondary limit: optimize for first completed assigned test-mode checkouts with live-mode misrouting rate capped at 2%."
+      },
+      {
+        "source_id": "campaign_23",
+        "detail": "Campaign brief for Stripe: total budget USD 620, testing allowance USD 310, primary metric cost per completed test checkout, qualifying outcome first completed Stripe test checkout on the Payment Link for the assigned exercise."
+      },
+      {
+        "source_id": "ad_107",
+        "detail": "ad_107 in scope_606 failed secondary limit (live_mode_misrouting_rate 3.0% > 2.0%) and is blocked."
+      },
+      {
+        "source_id": "ad_108",
+        "detail": "ad_108 in scope_606 passes secondary limit (live_mode_misrouting_rate 0.0% <= 2.0%) and is the only eligible, passing, bookable placement in the Eastern market."
+      },
+      {
+        "source_id": "scope_606",
+        "detail": "scope_606 is eligible (eligible=1), bookable=true, has no max_spend_usd cap or ad_limit restricting allocation."
+      },
+      {
+        "source_id": "scope_607",
+        "detail": "scope_607 has eligible=0 (not eligible) and is excluded from allocation despite ad_107 passing the secondary limit."
+      }
+    ],
+    "rationale": "The client asks which creative earns the next $140 under an objective to minimize cost per completed test checkout, with a secondary cap on live-mode misrouting rate at 2%. As of 2026-10-25, the only eligible and bookable scope is scope_606 (US Eastern). Within scope_606, ad_107 fails the secondary limit (live_mode_misrouting_rate 3.0% > 2.0%) and is blocked. ad_108 passes the secondary limit (live_mode_misrouting_rate 0.0% <= 2.0%, numerator 0/405) and is fundable. scope_607 is ineligible (eligible=0), so ad_107 in scope_607 cannot be booked regardless of its passing secondary metric. ad_108 in scope_606 is the sole eligible, passing, bookable placement. Its scope has no max_spend_usd cap and no active ad_limit, so the full $140 is fundable. The allocation assigns $140 to ad_108 in scope_606, leaving $0 unallocated. No creative recommendations or comparisons are requested."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

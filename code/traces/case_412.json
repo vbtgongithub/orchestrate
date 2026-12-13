@@ -1,0 +1,527 @@
+{
+  "case_id": "case_412",
+  "request": {
+    "case_id": "case_412",
+    "campaign_id": "campaign_03",
+    "question": "Seattle needs one version of the Starbucks pickup ad for the next booking. Review the two delivery blocks behind the reported caption lift. Can we credit the new opening and promote it, or does the next test need a different assignment? Count the first paid app order from an attributed new install only when a participating store fulfills it.",
+    "as_of": "2026-06-05",
+    "decision_deadline": "2026-06-07",
+    "budget_usd": "130",
+    "objective": "cost_per_outcome",
+    "success_event": "first_fulfilled_attributed_app_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "seven_day_uninstall_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_03"
+      },
+      "source_ids": [
+        "campaign_03"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_412",
+        "campaign_id": "campaign_03",
+        "as_of": "2026-06-05"
+      },
+      "source_ids": [
+        "ab-test_412",
+        "ad_12",
+        "ad_13",
+        "ad_14",
+        "ad_146",
+        "ad_15",
+        "ad_16",
+        "ad_17",
+        "ad_192",
+        "ad_193",
+        "campaign_03",
+        "case_412",
+        "delivery_2218",
+        "delivery_2348",
+        "delivery_535",
+        "delivery_536",
+        "delivery_537",
+        "delivery_538",
+        "delivery_724",
+        "delivery_725",
+        "outcome-report_1049",
+        "outcome-report_1050",
+        "outcome-report_1051",
+        "outcome-report_1052",
+        "outcome-report_1125",
+        "outcome-report_1126",
+        "outcome-report_1127",
+        "outcome-report_1128",
+        "outcome-report_1129",
+        "outcome-report_1130",
+        "outcome-report_1131",
+        "outcome-report_1132",
+        "outcome-report_4661",
+        "outcome-report_4662",
+        "outcome-report_4930",
+        "outcome-report_4931",
+        "scope_135",
+        "scope_136",
+        "secondary-report_586",
+        "secondary-report_587",
+        "secondary-report_625",
+        "secondary-report_626",
+        "secondary-report_627",
+        "secondary-report_628"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_412",
+        "as_of": "2026-06-05"
+      },
+      "source_ids": [
+        "ab-test_412"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_12",
+        "case_id": "case_412",
+        "as_of": "2026-06-05"
+      },
+      "source_ids": [
+        "ad_12"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_17",
+        "case_id": "case_412",
+        "as_of": "2026-06-05"
+      },
+      "source_ids": [
+        "ad_17"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_16",
+        "case_id": "case_412",
+        "as_of": "2026-06-05"
+      },
+      "source_ids": [
+        "ad_16"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_13",
+        "case_id": "case_412",
+        "as_of": "2026-06-05"
+      },
+      "source_ids": [
+        "ad_13"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_14",
+        "case_id": "case_412",
+        "as_of": "2026-06-05"
+      },
+      "source_ids": [
+        "ad_14"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_15",
+        "case_id": "case_412",
+        "as_of": "2026-06-05"
+      },
+      "source_ids": [
+        "ad_15"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_146",
+        "case_id": "case_412",
+        "as_of": "2026-06-05"
+      },
+      "source_ids": [
+        "ad_146"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_192",
+        "case_id": "case_412",
+        "as_of": "2026-06-05"
+      },
+      "source_ids": [
+        "ad_192"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_193",
+        "case_id": "case_412",
+        "as_of": "2026-06-05"
+      },
+      "source_ids": [
+        "ad_193"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ab-test_412",
+    "ad_12",
+    "ad_13",
+    "ad_14",
+    "ad_146",
+    "ad_15",
+    "ad_16",
+    "ad_17",
+    "ad_192",
+    "ad_193",
+    "campaign_03",
+    "case_412",
+    "delivery_2218",
+    "delivery_2348",
+    "delivery_535",
+    "delivery_536",
+    "delivery_537",
+    "delivery_538",
+    "delivery_724",
+    "delivery_725",
+    "outcome-report_1049",
+    "outcome-report_1050",
+    "outcome-report_1051",
+    "outcome-report_1052",
+    "outcome-report_1125",
+    "outcome-report_1126",
+    "outcome-report_1127",
+    "outcome-report_1128",
+    "outcome-report_1129",
+    "outcome-report_1130",
+    "outcome-report_1131",
+    "outcome-report_1132",
+    "outcome-report_4661",
+    "outcome-report_4662",
+    "outcome-report_4930",
+    "outcome-report_4931",
+    "scope_135",
+    "scope_136",
+    "secondary-report_586",
+    "secondary-report_587",
+    "secondary-report_625",
+    "secondary-report_626",
+    "secondary-report_627",
+    "secondary-report_628"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_412",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_146",
+            "scope": {
+              "scope_id": "scope_135"
+            },
+            "allocation_usd": 130.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_146",
+            "scope": {
+              "scope_id": "scope_135"
+            },
+            "spend_usd": 880.16,
+            "qualifying_outcomes": 192,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.58,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 8.89,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 64,
+              "denominator": 720
+            }
+          },
+          {
+            "ad_variant_id": "ad_13",
+            "scope": {
+              "scope_id": "scope_135"
+            },
+            "spend_usd": 880.16,
+            "qualifying_outcomes": 104,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.46,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 8.73,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 88,
+              "denominator": 1008
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_146",
+            "element": "caption",
+            "proposed_change": "Retain the new opening caption as it significantly improved performance.",
+            "reference": "Choose a pickup time in the Starbucks app before you leave.",
+            "reason": "The A/B test (ab-test_412) demonstrated an 84.62% lift in qualifying outcomes compared to the control (ad_13), with a CPA of $4.58 vs $8.46, while maintaining a 7-day uninstall rate of 8.89% (well within the 10% limit).",
+            "source_id": "ab-test_412"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_412",
+            "arms": [
+              "arm_01 (ad_13)",
+              "arm_02 (ad_146)"
+            ],
+            "varied": [
+              "caption opening"
+            ],
+            "held_fixed": [
+              "media",
+              "body copy",
+              "CTA",
+              "market",
+              "channel"
+            ],
+            "finding": "The new opening in ad_146 (arm_02) outperformed the control (ad_13) with 192 outcomes vs 104, and a lower CPA ($4.58 vs $8.46). Both variants passed the 10% uninstall rate guardrail.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "ab-test_412",
+            "detail": "A/B test results confirming the performance lift of the new caption opening."
+          },
+          {
+            "source_id": "scope_135",
+            "detail": "Seattle scope eligibility and $130 max spend limit."
+          },
+          {
+            "source_id": "ad_146",
+            "detail": "Performance metrics for the winning ad variant."
+          }
+        ],
+        "rationale": "The A/B test (ab-test_412) confirms that the new caption opening in ad_146 significantly improves performance (84.62% lift in outcomes) while remaining well within the 10% secondary uninstall rate limit. As ad_146 is the clear winner and meets all guardrails, it is allocated the full remaining scope capacity of $130 for Seattle (scope_135). No further testing is required for this assignment."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [
+        "WARN ab-test_412 lists arms ['arm_01 (ad_13)', 'arm_02 (ad_146)'] not recorded in the test"
+      ],
+      "critic": {
+        "approved": true,
+        "issues": [
+          {
+            "category": "comparison_logic",
+            "severity": "warning",
+            "field": "comparisons_json",
+            "description": "The arms listed in comparisons_json ('arm_01 (ad_13)', 'arm_02 (ad_146)') do not match the exact arm_id values ('arm_01', 'arm_02') provided in the tool output.",
+            "suggested_fix": "Update the arms field in comparisons_json to use the exact arm_id values: ['arm_01', 'arm_02']."
+          }
+        ],
+        "summary": "The plan correctly identifies the winning ad variant based on the A/B test results and adheres to all budget and secondary metric constraints."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_412",
+      "prompt_tokens": 16232,
+      "completion_tokens": 1168,
+      "latency_ms": 5907,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_412",
+      "prompt_tokens": 15482,
+      "completion_tokens": 187,
+      "latency_ms": 2522,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_412",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_146",
+        "scope": {
+          "scope_id": "scope_135"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_146",
+        "scope": {
+          "scope_id": "scope_135"
+        },
+        "spend_usd": 880.16,
+        "qualifying_outcomes": 192,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 8.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 64,
+          "denominator": 720
+        }
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_135"
+        },
+        "spend_usd": 880.16,
+        "qualifying_outcomes": 104,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.46,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 8.73,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 88,
+          "denominator": 1008
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_146",
+        "element": "caption",
+        "proposed_change": "Retain the new opening caption as it significantly improved performance.",
+        "reference": "Choose a pickup time in the Starbucks app before you leave.",
+        "reason": "The A/B test (ab-test_412) demonstrated an 84.62% lift in qualifying outcomes compared to the control (ad_13), with a CPA of $4.58 vs $8.46, while maintaining a 7-day uninstall rate of 8.89% (well within the 10% limit).",
+        "source_id": "ab-test_412"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_412",
+        "arms": [
+          "arm_01 (ad_13)",
+          "arm_02 (ad_146)"
+        ],
+        "varied": [
+          "caption opening"
+        ],
+        "held_fixed": [
+          "media",
+          "body copy",
+          "CTA",
+          "market",
+          "channel"
+        ],
+        "finding": "The new opening in ad_146 (arm_02) outperformed the control (ad_13) with 192 outcomes vs 104, and a lower CPA ($4.58 vs $8.46). Both variants passed the 10% uninstall rate guardrail.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_412",
+        "detail": "A/B test results confirming the performance lift of the new caption opening."
+      },
+      {
+        "source_id": "scope_135",
+        "detail": "Seattle scope eligibility and $130 max spend limit."
+      },
+      {
+        "source_id": "ad_146",
+        "detail": "Performance metrics for the winning ad variant."
+      }
+    ],
+    "rationale": "The A/B test (ab-test_412) confirms that the new caption opening in ad_146 significantly improves performance (84.62% lift in outcomes) while remaining well within the 10% secondary uninstall rate limit. As ad_146 is the clear winner and meets all guardrails, it is allocated the full remaining scope capacity of $130 for Seattle (scope_135). No further testing is required for this assignment."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

@@ -1,0 +1,406 @@
+{
+  "case_id": "case_240",
+  "request": {
+    "case_id": "case_240",
+    "campaign_id": "campaign_29",
+    "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for first submitted reviews of passing agent changes? Use delivery_2106 as the reference extract for this review. Credit one review per eligible developer once the assigned change passes the tests and they submit the review.",
+    "as_of": "2026-10-10",
+    "decision_deadline": "2026-10-13",
+    "budget_usd": "125",
+    "objective": "cost_per_outcome",
+    "success_event": "first_submitted_review_of_passing_agent_change",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "first_exercise_test_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "12"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_29"
+      },
+      "source_ids": [
+        "campaign_29"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_240",
+        "campaign_id": "campaign_29",
+        "as_of": "2026-10-10"
+      },
+      "source_ids": [
+        "ad_135",
+        "ad_136",
+        "ad_137",
+        "ad_138",
+        "ad_185",
+        "ad_186",
+        "ad_206",
+        "ad_207",
+        "campaign_29",
+        "case_240",
+        "delivery_2103",
+        "delivery_2104",
+        "delivery_2105",
+        "delivery_2106",
+        "outcome-report_4417",
+        "outcome-report_4418",
+        "outcome-report_4419",
+        "outcome-report_4420",
+        "outcome-report_4421",
+        "outcome-report_4422",
+        "outcome-report_4423",
+        "outcome-report_4424",
+        "outcome-report_4425",
+        "scope_1183",
+        "scope_1184",
+        "scope_1185",
+        "secondary-report_2152",
+        "secondary-report_2153",
+        "secondary-report_2154"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_240",
+        "as_of": "2026-10-10"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_136",
+        "case_id": "case_240",
+        "as_of": "2026-10-10"
+      },
+      "source_ids": [
+        "ad_136"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_138",
+        "case_id": "case_240",
+        "as_of": "2026-10-10"
+      },
+      "source_ids": [
+        "ad_138"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_137",
+        "case_id": "case_240",
+        "as_of": "2026-10-10"
+      },
+      "source_ids": [
+        "ad_137"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_135",
+        "case_id": "case_240",
+        "as_of": "2026-10-10"
+      },
+      "source_ids": [
+        "ad_135"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_186",
+        "case_id": "case_240",
+        "as_of": "2026-10-10"
+      },
+      "source_ids": [
+        "ad_186"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_185",
+        "case_id": "case_240",
+        "as_of": "2026-10-10"
+      },
+      "source_ids": [
+        "ad_185"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_206",
+        "case_id": "case_240",
+        "as_of": "2026-10-10"
+      },
+      "source_ids": [
+        "ad_206"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_207",
+        "case_id": "case_240",
+        "as_of": "2026-10-10"
+      },
+      "source_ids": [
+        "ad_207"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_135",
+    "ad_136",
+    "ad_137",
+    "ad_138",
+    "ad_185",
+    "ad_186",
+    "ad_206",
+    "ad_207",
+    "campaign_29",
+    "case_240",
+    "delivery_2103",
+    "delivery_2104",
+    "delivery_2105",
+    "delivery_2106",
+    "outcome-report_4417",
+    "outcome-report_4418",
+    "outcome-report_4419",
+    "outcome-report_4420",
+    "outcome-report_4421",
+    "outcome-report_4422",
+    "outcome-report_4423",
+    "outcome-report_4424",
+    "outcome-report_4425",
+    "scope_1183",
+    "scope_1184",
+    "scope_1185",
+    "secondary-report_2152",
+    "secondary-report_2153",
+    "secondary-report_2154"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_240",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_135",
+            "scope": {
+              "scope_id": "scope_1184"
+            },
+            "allocation_usd": 125.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_135",
+            "scope": {
+              "scope_id": "scope_1184"
+            },
+            "spend_usd": 425.6,
+            "qualifying_outcomes": 76,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.6,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_exercise_test_failure_rate",
+              "value": 10.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 16,
+              "denominator": 160
+            }
+          },
+          {
+            "ad_variant_id": "ad_136",
+            "scope": {
+              "scope_id": "scope_1184"
+            },
+            "spend_usd": 425.6,
+            "qualifying_outcomes": 60,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.09,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_exercise_test_failure_rate",
+              "value": 9.8,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 20,
+              "denominator": 204
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "delivery_2106",
+            "detail": "Reference extract for review; shows Northeast scope (scope_1183) is ineligible."
+          },
+          {
+            "source_id": "scope_1184",
+            "detail": "Only eligible scope for Northeast region with remaining capacity."
+          },
+          {
+            "source_id": "ad_135",
+            "detail": "Lowest cost per outcome ($5.60) among eligible, passing variants in scope_1184."
+          }
+        ],
+        "rationale": "The past campaign report (delivery_2106) confirms that the Northeast scope (scope_1183) is ineligible, making it an unusable benchmark for current spend. Within the eligible scope_1184, both ad_135 and ad_136 meet the secondary failure rate limit of <=12%. Ad_135 is the clear winner with a cost per outcome of $5.60 compared to $7.09 for ad_136. I have allocated the full $125 budget to ad_135 in scope_1184 to maximize outcomes."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the eligible scope, selects the most cost-effective variant, and adheres to all budget and secondary metric constraints."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_240",
+      "prompt_tokens": 11081,
+      "completion_tokens": 849,
+      "latency_ms": 3435,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_240",
+      "prompt_tokens": 10031,
+      "completion_tokens": 48,
+      "latency_ms": 1329,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_240",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_1184"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_1184"
+        },
+        "spend_usd": 425.6,
+        "qualifying_outcomes": 76,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 160
+        }
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_1184"
+        },
+        "spend_usd": 425.6,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.09,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 9.8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 204
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "delivery_2106",
+        "detail": "Reference extract for review; shows Northeast scope (scope_1183) is ineligible."
+      },
+      {
+        "source_id": "scope_1184",
+        "detail": "Only eligible scope for Northeast region with remaining capacity."
+      },
+      {
+        "source_id": "ad_135",
+        "detail": "Lowest cost per outcome ($5.60) among eligible, passing variants in scope_1184."
+      }
+    ],
+    "rationale": "The past campaign report (delivery_2106) confirms that the Northeast scope (scope_1183) is ineligible, making it an unusable benchmark for current spend. Within the eligible scope_1184, both ad_135 and ad_136 meet the secondary failure rate limit of <=12%. Ad_135 is the clear winner with a cost per outcome of $5.60 compared to $7.09 for ad_136. I have allocated the full $125 budget to ad_135 in scope_1184 to maximize outcomes."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

@@ -1,0 +1,391 @@
+{
+  "case_id": "case_142",
+  "request": {
+    "case_id": "case_142",
+    "campaign_id": "campaign_27",
+    "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for retained orders containing a featured Creme Bar? Use delivery_2039 as the reference extract for this review. Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.",
+    "as_of": "2026-05-09",
+    "decision_deadline": "2026-05-13",
+    "budget_usd": "160",
+    "objective": "cost_per_outcome",
+    "success_event": "retained_order_with_featured_creme_bar",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "featured_bar_substitution_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_27"
+      },
+      "source_ids": [
+        "campaign_27"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_142",
+        "campaign_id": "campaign_27",
+        "as_of": "2026-05-09"
+      },
+      "source_ids": [
+        "ad_127",
+        "ad_128",
+        "ad_129",
+        "ad_130",
+        "ad_183",
+        "ad_208",
+        "ad_209",
+        "campaign_27",
+        "case_142",
+        "delivery_2036",
+        "delivery_2037",
+        "delivery_2038",
+        "delivery_2039",
+        "outcome-report_4278",
+        "outcome-report_4279",
+        "outcome-report_4280",
+        "outcome-report_4281",
+        "outcome-report_4282",
+        "outcome-report_4283",
+        "outcome-report_4284",
+        "outcome-report_4285",
+        "scope_1135",
+        "scope_1136",
+        "scope_1137",
+        "secondary-report_2095",
+        "secondary-report_2096",
+        "secondary-report_2097"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_142",
+        "as_of": "2026-05-09"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_130",
+        "case_id": "case_142",
+        "as_of": "2026-05-09"
+      },
+      "source_ids": [
+        "ad_130"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_128",
+        "case_id": "case_142",
+        "as_of": "2026-05-09"
+      },
+      "source_ids": [
+        "ad_128"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_129",
+        "case_id": "case_142",
+        "as_of": "2026-05-09"
+      },
+      "source_ids": [
+        "ad_129"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_127",
+        "case_id": "case_142",
+        "as_of": "2026-05-09"
+      },
+      "source_ids": [
+        "ad_127"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_183",
+        "case_id": "case_142",
+        "as_of": "2026-05-09"
+      },
+      "source_ids": [
+        "ad_183"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_208",
+        "case_id": "case_142",
+        "as_of": "2026-05-09"
+      },
+      "source_ids": [
+        "ad_208"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_209",
+        "case_id": "case_142",
+        "as_of": "2026-05-09"
+      },
+      "source_ids": [
+        "ad_209"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_127",
+    "ad_128",
+    "ad_129",
+    "ad_130",
+    "ad_183",
+    "ad_208",
+    "ad_209",
+    "campaign_27",
+    "case_142",
+    "delivery_2036",
+    "delivery_2037",
+    "delivery_2038",
+    "delivery_2039",
+    "outcome-report_4278",
+    "outcome-report_4279",
+    "outcome-report_4280",
+    "outcome-report_4281",
+    "outcome-report_4282",
+    "outcome-report_4283",
+    "outcome-report_4284",
+    "outcome-report_4285",
+    "scope_1135",
+    "scope_1136",
+    "scope_1137",
+    "secondary-report_2095",
+    "secondary-report_2096",
+    "secondary-report_2097"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_142",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_127",
+            "scope": {
+              "scope_id": "scope_1136"
+            },
+            "allocation_usd": 160.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_127",
+            "scope": {
+              "scope_id": "scope_1136"
+            },
+            "spend_usd": 1563.3,
+            "qualifying_outcomes": 330,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.74,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "featured_bar_substitution_rate",
+              "value": 8.11,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 45,
+              "denominator": 555
+            }
+          },
+          {
+            "ad_variant_id": "ad_128",
+            "scope": {
+              "scope_id": "scope_1136"
+            },
+            "spend_usd": 1563.3,
+            "qualifying_outcomes": 270,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.79,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "featured_bar_substitution_rate",
+              "value": 7.81,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 75,
+              "denominator": 960
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "delivery_2039",
+            "detail": "Reference delivery for benchmark review; scope 1135 is ineligible."
+          },
+          {
+            "source_id": "scope_1136",
+            "detail": "Only eligible scope for current budget allocation."
+          },
+          {
+            "source_id": "ad_127",
+            "detail": "Winner in scope 1136 based on lower cost per outcome (4.74 USD vs 5.79 USD)."
+          }
+        ],
+        "rationale": "Delivery 2039 (scope 1135) is not a usable benchmark because the scope is ineligible. Within the eligible scope 1136, ad_127 outperforms ad_128 with a cost per outcome of 4.74 USD compared to 5.79 USD. Both ads meet the secondary substitution rate limit of 10%. The entire 160 USD budget is allocated to ad_127 in scope 1136."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the ineligible benchmark, selects the optimal ad variant within the eligible scope, and adheres to all budget and secondary metric constraints."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_142",
+      "prompt_tokens": 12123,
+      "completion_tokens": 819,
+      "latency_ms": 4728,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_142",
+      "prompt_tokens": 11047,
+      "completion_tokens": 50,
+      "latency_ms": 5164,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_142",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_1136"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_1136"
+        },
+        "spend_usd": 1563.3,
+        "qualifying_outcomes": 330,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.74,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 8.11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 45,
+          "denominator": 555
+        }
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_1136"
+        },
+        "spend_usd": 1563.3,
+        "qualifying_outcomes": 270,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.81,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 75,
+          "denominator": 960
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "delivery_2039",
+        "detail": "Reference delivery for benchmark review; scope 1135 is ineligible."
+      },
+      {
+        "source_id": "scope_1136",
+        "detail": "Only eligible scope for current budget allocation."
+      },
+      {
+        "source_id": "ad_127",
+        "detail": "Winner in scope 1136 based on lower cost per outcome (4.74 USD vs 5.79 USD)."
+      }
+    ],
+    "rationale": "Delivery 2039 (scope 1135) is not a usable benchmark because the scope is ineligible. Within the eligible scope 1136, ad_127 outperforms ad_128 with a cost per outcome of 4.74 USD compared to 5.79 USD. Both ads meet the secondary substitution rate limit of 10%. The entire 160 USD budget is allocated to ad_127 in scope 1136."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

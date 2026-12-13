@@ -1,0 +1,916 @@
+{
+  "case_id": "case_383",
+  "request": {
+    "case_id": "case_383",
+    "campaign_id": "campaign_19",
+    "question": "The client has $120 left. How many dollars can go into next week’s budget to support first paid delivered eligible app orders, and how would you test the second variant later? The shared cap covers ad_85 and ad_86 together. The shared cap published and effective on 2026-11-10 was $128. The shared cap published and effective on 2026-11-16 is $120. The draft creative question is ‘would stating PIN-code eligibility reduce mismatched clicks?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.",
+    "as_of": "2026-11-17",
+    "decision_deadline": "2026-11-20",
+    "budget_usd": "120",
+    "objective": "cost_per_outcome",
+    "success_event": "first_paid_delivered_eligible_app_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "first_order_delivery_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_19"
+      },
+      "source_ids": [
+        "campaign_19"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_383",
+        "campaign_id": "campaign_19",
+        "as_of": "2026-11-17"
+      },
+      "source_ids": [
+        "ad-limit_557",
+        "ad-limit_558",
+        "ad-limit_559",
+        "ad-limit_560",
+        "ad_171",
+        "ad_172",
+        "ad_189",
+        "ad_190",
+        "ad_216",
+        "ad_217",
+        "ad_85",
+        "ad_86",
+        "ad_87",
+        "ad_88",
+        "ad_89",
+        "ad_90",
+        "ad_91",
+        "campaign_19",
+        "case_383",
+        "delivery_1984",
+        "delivery_2187",
+        "delivery_2422",
+        "delivery_2423",
+        "delivery_734",
+        "delivery_735",
+        "delivery_736",
+        "delivery_737",
+        "outcome-report_1069",
+        "outcome-report_1070",
+        "outcome-report_1071",
+        "outcome-report_1072",
+        "outcome-report_1073",
+        "outcome-report_1074",
+        "outcome-report_1075",
+        "outcome-report_1076",
+        "outcome-report_4169",
+        "outcome-report_4170",
+        "outcome-report_4594",
+        "outcome-report_4595",
+        "outcome-report_5079",
+        "outcome-report_5080",
+        "outcome-report_5081",
+        "outcome-report_5082",
+        "scope_1417",
+        "scope_1418",
+        "secondary-report_2433",
+        "secondary-report_2434"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_383",
+        "as_of": "2026-11-17"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_86",
+        "case_id": "case_383",
+        "as_of": "2026-11-17"
+      },
+      "source_ids": [
+        "ad_86"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_85",
+        "case_id": "case_383",
+        "as_of": "2026-11-17"
+      },
+      "source_ids": [
+        "ad_85"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_88",
+        "case_id": "case_383",
+        "as_of": "2026-11-17"
+      },
+      "source_ids": [
+        "ad_88"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_90",
+        "case_id": "case_383",
+        "as_of": "2026-11-17"
+      },
+      "source_ids": [
+        "ad_90"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_87",
+        "case_id": "case_383",
+        "as_of": "2026-11-17"
+      },
+      "source_ids": [
+        "ad_87"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_91",
+        "case_id": "case_383",
+        "as_of": "2026-11-17"
+      },
+      "source_ids": [
+        "ad_91"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_89",
+        "case_id": "case_383",
+        "as_of": "2026-11-17"
+      },
+      "source_ids": [
+        "ad_89"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_171",
+        "case_id": "case_383",
+        "as_of": "2026-11-17"
+      },
+      "source_ids": [
+        "ad_171"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_172",
+        "case_id": "case_383",
+        "as_of": "2026-11-17"
+      },
+      "source_ids": [
+        "ad_172"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_189",
+        "case_id": "case_383",
+        "as_of": "2026-11-17"
+      },
+      "source_ids": [
+        "ad_189"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_190",
+        "case_id": "case_383",
+        "as_of": "2026-11-17"
+      },
+      "source_ids": [
+        "ad_190"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_216",
+        "case_id": "case_383",
+        "as_of": "2026-11-17"
+      },
+      "source_ids": [
+        "ad_216"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_217",
+        "case_id": "case_383",
+        "as_of": "2026-11-17"
+      },
+      "source_ids": [
+        "ad_217"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_557",
+    "ad-limit_558",
+    "ad-limit_559",
+    "ad-limit_560",
+    "ad_171",
+    "ad_172",
+    "ad_189",
+    "ad_190",
+    "ad_216",
+    "ad_217",
+    "ad_85",
+    "ad_86",
+    "ad_87",
+    "ad_88",
+    "ad_89",
+    "ad_90",
+    "ad_91",
+    "campaign_19",
+    "case_383",
+    "delivery_1984",
+    "delivery_2187",
+    "delivery_2422",
+    "delivery_2423",
+    "delivery_734",
+    "delivery_735",
+    "delivery_736",
+    "delivery_737",
+    "outcome-report_1069",
+    "outcome-report_1070",
+    "outcome-report_1071",
+    "outcome-report_1072",
+    "outcome-report_1073",
+    "outcome-report_1074",
+    "outcome-report_1075",
+    "outcome-report_1076",
+    "outcome-report_4169",
+    "outcome-report_4170",
+    "outcome-report_4594",
+    "outcome-report_4595",
+    "outcome-report_5079",
+    "outcome-report_5080",
+    "outcome-report_5081",
+    "outcome-report_5082",
+    "scope_1417",
+    "scope_1418",
+    "secondary-report_2433",
+    "secondary-report_2434"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_383",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_85",
+            "scope": {
+              "scope_id": "scope_1417"
+            },
+            "allocation_usd": 70.0
+          },
+          {
+            "ad_variant_id": "ad_86",
+            "scope": {
+              "scope_id": "scope_1418"
+            },
+            "allocation_usd": 50.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_85",
+            "scope": {
+              "scope_id": "scope_1417"
+            },
+            "spend_usd": 456.88,
+            "qualifying_outcomes": 216,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.12,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_order_delivery_failure_rate",
+              "value": 7.97,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 80,
+              "denominator": 1004
+            }
+          },
+          {
+            "ad_variant_id": "ad_86",
+            "scope": {
+              "scope_id": "scope_1418"
+            },
+            "spend_usd": 456.88,
+            "qualifying_outcomes": 168,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.72,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_order_delivery_failure_rate",
+              "value": 7.79,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 48,
+              "denominator": 616
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "A: Current copy (stating PIN-code eligibility)",
+              "B: Modified copy (removing PIN-code eligibility mention)"
+            ],
+            "varied": [
+              "Mention of PIN-code eligibility in ad copy"
+            ],
+            "held_fixed": [
+              "Audience",
+              "Platform",
+              "Offer",
+              "Media",
+              "CTA"
+            ],
+            "finding": null,
+            "decision_rule": "Arm A is preferred if it results in a lower cost per outcome or a higher outcome rate (indicating fewer mismatched clicks) while maintaining a first_order_delivery_failure_rate <= 10%.",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_383",
+            "detail": "Budget of $120 and shared cap of $120 effective 2026-11-16."
+          },
+          {
+            "source_id": "scope_1417",
+            "detail": "Eligibility and max spend for Hyderabad."
+          },
+          {
+            "source_id": "scope_1418",
+            "detail": "Eligibility and max spend for Pune."
+          },
+          {
+            "source_id": "ad-limit_558",
+            "detail": "Active spend limit of $70 for ad_85."
+          },
+          {
+            "source_id": "ad-limit_559",
+            "detail": "Active spend limit of $50 for ad_86."
+          },
+          {
+            "source_id": "ad_85",
+            "detail": "Performance metrics and copy mentioning PIN code."
+          },
+          {
+            "source_id": "ad_86",
+            "detail": "Performance metrics and copy mentioning PIN code."
+          }
+        ],
+        "rationale": "The total budget is $120, and the shared cap for ad_85 and ad_86 is also $120 (effective 2026-11-16). Both ads are eligible and pass the secondary limit of <= 10% delivery failure rate. ad_85 is the priority winner with a CPA of $2.12, but it is capped at $70 by ad-limit_558. The remaining $50 is allocated to ad_86 (CPA $2.72), which is capped at $50 by ad-limit_559. This fully utilizes the $120 budget and respects the shared cap. To test if stating PIN-code eligibility reduces mismatched clicks, I propose a comparison between the current copy (which mentions PIN codes in both ad_85 and ad_86) and a variant that removes this mention, measuring the impact on the primary outcome rate."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "test_feasibility",
+            "severity": "blocker",
+            "field": "comparisons_json",
+            "description": "The proposed test lacks estimated_cost_usd, available_for_test_usd, and budget/deadline feasibility checks, which are required when proposing a test.",
+            "suggested_fix": "Calculate the estimated_cost_usd for the test (e.g., based on minimum media requirements), set available_for_test_usd to 0 (since the budget is fully allocated), and set fits_budget to false."
+          }
+        ],
+        "summary": "The plan is rejected because the proposed A/B test lacks required feasibility metrics (estimated cost and budget fit) despite the budget being fully allocated."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_383",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_85",
+            "scope": {
+              "scope_id": "scope_1417"
+            },
+            "allocation_usd": 70.0
+          },
+          {
+            "ad_variant_id": "ad_86",
+            "scope": {
+              "scope_id": "scope_1418"
+            },
+            "allocation_usd": 50.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_85",
+            "scope": {
+              "scope_id": "scope_1417"
+            },
+            "spend_usd": 456.88,
+            "qualifying_outcomes": 216,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.12,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_order_delivery_failure_rate",
+              "value": 7.97,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 80,
+              "denominator": 1004
+            }
+          },
+          {
+            "ad_variant_id": "ad_86",
+            "scope": {
+              "scope_id": "scope_1418"
+            },
+            "spend_usd": 456.88,
+            "qualifying_outcomes": 168,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.72,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_order_delivery_failure_rate",
+              "value": 7.79,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 48,
+              "denominator": 616
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "A: Current copy (stating PIN-code eligibility)",
+              "B: Modified copy (removing PIN-code eligibility mention)"
+            ],
+            "varied": [
+              "Mention of PIN-code eligibility in ad copy"
+            ],
+            "held_fixed": [
+              "Audience",
+              "Platform",
+              "Offer",
+              "Media",
+              "CTA"
+            ],
+            "finding": null,
+            "decision_rule": "Arm A is preferred if it results in a lower cost per outcome or a higher outcome rate while maintaining a first_order_delivery_failure_rate <= 10%.",
+            "estimated_cost_usd": 100.0,
+            "available_for_test_usd": 0.0,
+            "fits_budget": false,
+            "fits_deadline": true
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_383",
+            "detail": "Budget of $120 and shared cap of $120 effective 2026-11-16."
+          },
+          {
+            "source_id": "ad-limit_558",
+            "detail": "Active spend limit of $70 for ad_85."
+          },
+          {
+            "source_id": "ad-limit_559",
+            "detail": "Active spend limit of $50 for ad_86."
+          }
+        ],
+        "rationale": "The total budget of $120 is fully allocated to the two eligible, passing placements: $70 to ad_85 (Hyderabad) and $50 to ad_86 (Pune), respecting their respective active ad limits and the shared cap of $120. Both placements meet the secondary delivery failure rate limit of <= 10%. The proposed test to evaluate PIN-code eligibility in ad copy is currently unfunded as the entire budget is committed to the rollout; a test would require additional budget or a reallocation from existing spend."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "test_feasibility",
+            "severity": "blocker",
+            "field": "comparisons_json",
+            "description": "The proposed test is marked as 'fits_budget: false' because 'available_for_test_usd' is 0.0, yet the planner allocated the entire budget to the rollout. The user specifically asked how to test the variant later, implying a need to either reserve budget or explain the trade-off.",
+            "suggested_fix": "Adjust the allocation to reserve budget for the test if the client's priority is testing, or explicitly state that the test cannot be funded under the current $120 budget constraint."
+          },
+          {
+            "category": "creative_citation",
+            "severity": "blocker",
+            "field": "creative_recommendations_json",
+            "description": "The user requested a recommendation on how to test the second variant regarding PIN-code eligibility, but 'creative_recommendations_json' is empty.",
+            "suggested_fix": "Populate 'creative_recommendations_json' with the specific ad variants (e.g., ad_85 and ad_86) and the proposed copy changes to test the PIN-code eligibility hypothesis."
+          }
+        ],
+        "summary": "The plan fails to provide a viable path for testing due to full budget allocation and lacks the required creative recommendation details."
+      }
+    },
+    {
+      "stage": "repair_2",
+      "attempt": 2,
+      "plan": {
+        "case_id": "case_383",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_85",
+            "scope": {
+              "scope_id": "scope_1417"
+            },
+            "allocation_usd": 70.0
+          },
+          {
+            "ad_variant_id": "ad_86",
+            "scope": {
+              "scope_id": "scope_1418"
+            },
+            "allocation_usd": 50.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_85",
+            "scope": {
+              "scope_id": "scope_1417"
+            },
+            "spend_usd": 456.88,
+            "qualifying_outcomes": 216,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.12,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_order_delivery_failure_rate",
+              "value": 7.97,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 80,
+              "denominator": 1004
+            }
+          },
+          {
+            "ad_variant_id": "ad_86",
+            "scope": {
+              "scope_id": "scope_1418"
+            },
+            "spend_usd": 456.88,
+            "qualifying_outcomes": 168,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.72,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_order_delivery_failure_rate",
+              "value": 7.79,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 48,
+              "denominator": 616
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_85",
+            "element": "ad_copy",
+            "proposed_change": "Test a variant that removes the explicit mention of 'PIN code' to see if it reduces mismatched clicks from users in non-serviceable areas.",
+            "reference": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+            "reason": "The client hypothesizes that stating PIN-code eligibility may be causing friction or mismatched clicks; testing this against the current copy will isolate the impact of this specific claim.",
+            "source_id": "ad_85"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "A: Current copy (stating PIN-code eligibility)",
+              "B: Modified copy (removing PIN-code eligibility mention)"
+            ],
+            "varied": [
+              "Mention of PIN-code eligibility in ad copy"
+            ],
+            "held_fixed": [
+              "Audience",
+              "Platform",
+              "Offer",
+              "Media",
+              "CTA"
+            ],
+            "finding": null,
+            "decision_rule": "Arm A is preferred if it results in a lower cost per outcome or a higher outcome rate while maintaining a first_order_delivery_failure_rate <= 10%.",
+            "estimated_cost_usd": 100.0,
+            "available_for_test_usd": 0.0,
+            "fits_budget": false,
+            "fits_deadline": true
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_383",
+            "detail": "Total budget of $120 and shared cap of $120 effective 2026-11-16."
+          },
+          {
+            "source_id": "ad-limit_558",
+            "detail": "Active spend limit of $70 for ad_85."
+          },
+          {
+            "source_id": "ad-limit_559",
+            "detail": "Active spend limit of $50 for ad_86."
+          }
+        ],
+        "rationale": "The $120 budget is fully allocated to the two eligible, passing placements: $70 to ad_85 (Hyderabad) and $50 to ad_86 (Pune), which matches the combined active ad limits and the $120 shared cap. Both placements meet the secondary delivery failure rate limit of <= 10%. The proposed test regarding PIN-code eligibility is currently unfunded as the entire budget is committed to the rollout; to proceed with the test, the client would need to reallocate budget from the current rollout or secure additional testing funds."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "test_feasibility",
+            "severity": "blocker",
+            "field": "comparisons_json",
+            "description": "The proposed test has 'fits_budget': false because 'available_for_test_usd' is 0.0, yet the plan allocates the entire $120 budget to the rollout. The user specifically asked how to test the variant later, implying a need for a feasible plan.",
+            "suggested_fix": "Adjust the allocation to reserve budget for the test or explicitly state that the test cannot be funded under the current $120 budget constraint, and provide a path to fund it (e.g., by reducing rollout spend)."
+          }
+        ],
+        "summary": "The plan is blocked because the proposed test is unfunded and marked as 'fits_budget': false, failing to address the user's request on how to test the variant."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": false,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_383",
+      "prompt_tokens": 34880,
+      "completion_tokens": 2568,
+      "latency_ms": 103444,
+      "attempts": 3,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_383",
+      "prompt_tokens": 15042,
+      "completion_tokens": 187,
+      "latency_ms": 2863,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_383",
+      "prompt_tokens": 16825,
+      "completion_tokens": 1102,
+      "latency_ms": 7373,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_383",
+      "prompt_tokens": 14870,
+      "completion_tokens": 329,
+      "latency_ms": 3626,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_383",
+      "prompt_tokens": 16777,
+      "completion_tokens": 1269,
+      "latency_ms": 30773,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_383",
+      "prompt_tokens": 15000,
+      "completion_tokens": 219,
+      "latency_ms": 4713,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_383",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1417"
+        },
+        "allocation_usd": 70.0
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_1418"
+        },
+        "allocation_usd": 50.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1417"
+        },
+        "spend_usd": 456.88,
+        "qualifying_outcomes": 216,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.12,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.97,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 80,
+          "denominator": 1004
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_1418"
+        },
+        "spend_usd": 456.88,
+        "qualifying_outcomes": 168,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.79,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 616
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_85",
+        "element": "ad_copy",
+        "proposed_change": "Test a variant that removes the explicit mention of 'PIN code' to see if it reduces mismatched clicks from users in non-serviceable areas.",
+        "reference": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+        "reason": "The client hypothesizes that stating PIN-code eligibility may be causing friction or mismatched clicks; testing this against the current copy will isolate the impact of this specific claim.",
+        "source_id": "ad_85"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current copy (stating PIN-code eligibility)",
+          "B: Modified copy (removing PIN-code eligibility mention)"
+        ],
+        "varied": [
+          "Mention of PIN-code eligibility in ad copy"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Platform",
+          "Offer",
+          "Media",
+          "CTA"
+        ],
+        "finding": null,
+        "decision_rule": "Arm A is preferred if it results in a lower cost per outcome or a higher outcome rate while maintaining a first_order_delivery_failure_rate <= 10%.",
+        "estimated_cost_usd": 100.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_383",
+        "detail": "Total budget of $120 and shared cap of $120 effective 2026-11-16."
+      },
+      {
+        "source_id": "ad-limit_558",
+        "detail": "Active spend limit of $70 for ad_85."
+      },
+      {
+        "source_id": "ad-limit_559",
+        "detail": "Active spend limit of $50 for ad_86."
+      }
+    ],
+    "rationale": "The $120 budget is fully allocated to the two eligible, passing placements: $70 to ad_85 (Hyderabad) and $50 to ad_86 (Pune), which matches the combined active ad limits and the $120 shared cap. Both placements meet the secondary delivery failure rate limit of <= 10%. The proposed test regarding PIN-code eligibility is currently unfunded as the entire budget is committed to the rollout; to proceed with the test, the client would need to reallocate budget from the current rollout or secure additional testing funds."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": false
+}

@@ -1,0 +1,527 @@
+{
+  "case_id": "case_418",
+  "request": {
+    "case_id": "case_418",
+    "campaign_id": "campaign_16",
+    "question": "Can we commit the last $150 today? The client needs receipt-verified eligible in-store purchases and wants a plan before the booking deadline. Require at least 8 confirmed outcomes before funding an unproven option. Count one eligible paid parlour purchase per campaign code, verified by the store receipt.",
+    "as_of": "2026-05-19",
+    "decision_deadline": "2026-05-21",
+    "budget_usd": "150",
+    "objective": "cost_per_outcome",
+    "success_event": "verified_eligible_in_store_purchase",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "invalid_campaign_code_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_16"
+      },
+      "source_ids": [
+        "campaign_16"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_418",
+        "campaign_id": "campaign_16",
+        "as_of": "2026-05-19"
+      },
+      "source_ids": [
+        "ad-limit_109",
+        "ad_167",
+        "ad_188",
+        "ad_71",
+        "ad_72",
+        "ad_73",
+        "ad_74",
+        "campaign_16",
+        "case_418",
+        "delivery_1139",
+        "delivery_1140",
+        "outcome-report_2373",
+        "outcome-report_2374",
+        "outcome-report_2375",
+        "outcome-report_2376",
+        "outcome-report_2377",
+        "scope_542",
+        "scope_543",
+        "secondary-report_1208",
+        "secondary-report_1209"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_418",
+        "as_of": "2026-05-19"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_73",
+        "case_id": "case_418",
+        "as_of": "2026-05-19"
+      },
+      "source_ids": [
+        "ad_73"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_74",
+        "case_id": "case_418",
+        "as_of": "2026-05-19"
+      },
+      "source_ids": [
+        "ad_74"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_72",
+        "case_id": "case_418",
+        "as_of": "2026-05-19"
+      },
+      "source_ids": [
+        "ad_72"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_71",
+        "case_id": "case_418",
+        "as_of": "2026-05-19"
+      },
+      "source_ids": [
+        "ad_71"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_167",
+        "case_id": "case_418",
+        "as_of": "2026-05-19"
+      },
+      "source_ids": [
+        "ad_167"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_188",
+        "case_id": "case_418",
+        "as_of": "2026-05-19"
+      },
+      "source_ids": [
+        "ad_188"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_109",
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74",
+    "campaign_16",
+    "case_418",
+    "delivery_1139",
+    "delivery_1140",
+    "outcome-report_2373",
+    "outcome-report_2374",
+    "outcome-report_2375",
+    "outcome-report_2376",
+    "outcome-report_2377",
+    "scope_542",
+    "scope_543",
+    "secondary-report_1208",
+    "secondary-report_1209"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_418",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_72",
+            "scope": {
+              "scope_id": "scope_542"
+            },
+            "allocation_usd": 78.16
+          },
+          {
+            "ad_variant_id": "ad_71",
+            "scope": {
+              "scope_id": "scope_543"
+            },
+            "allocation_usd": 3.16
+          }
+        ],
+        "unallocated_budget_usd": 68.68,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_72",
+            "scope": {
+              "scope_id": "scope_542"
+            },
+            "spend_usd": 71.84,
+            "qualifying_outcomes": 19,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.78,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "invalid_campaign_code_rate",
+              "value": 7.56,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 9,
+              "denominator": 119
+            }
+          },
+          {
+            "ad_variant_id": "ad_71",
+            "scope": {
+              "scope_id": "scope_543"
+            },
+            "spend_usd": 71.84,
+            "qualifying_outcomes": 10,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.18,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "invalid_campaign_code_rate",
+              "value": 7.96,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 9,
+              "denominator": 113
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_418",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "scope_542",
+            "detail": "Scope 542 eligibility and max spend."
+          },
+          {
+            "source_id": "scope_543",
+            "detail": "Scope 543 eligibility and ad limit."
+          },
+          {
+            "source_id": "ad-limit_109",
+            "detail": "Ad limit for ad_71 in scope_543."
+          }
+        ],
+        "rationale": "We allocated the remaining budget to maximize outcomes based on cost efficiency. Ad_72 (Parbhani) is the most efficient at $3.78/outcome and has $78.16 remaining capacity ($150 cap - $71.84 spent). Ad_71 (Nashik) is less efficient at $7.18/outcome and is constrained by an ad limit of $75.00, leaving only $3.16 of capacity. Both placements meet the secondary limit of <10% invalid campaign code rate and exceed the 8-outcome threshold. The remaining $68.68 cannot be allocated due to scope caps and ad limits."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The allocation for ad_71 in scope_543 is $3.16, but the ad limit (ad-limit_109) restricts total spend to $75.00. With $71.84 already spent, the remaining capacity is $3.16. However, the rationale claims $68.68 is unallocated due to caps, but the total budget is $150.00. The sum of allocations ($78.16 + $3.16 = $81.32) plus unallocated ($68.68) equals $150.00, but the allocation to ad_72 ($78.16) exceeds its remaining scope capacity ($150.00 - $71.84 = $78.16). Wait, $78.16 is exactly the remaining capacity. The math is correct, but the rationale is confusing regarding why $68.68 is unallocated when scope_542 has $0 headroom and scope_543 has $0 headroom.",
+            "suggested_fix": "Clarify that the budget is fully exhausted by the combination of scope caps and ad limits, and ensure the rationale explicitly states that no further capacity exists for the remaining $68.68."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The rationale states 'Ad_72 (Parbhani) ... has $78.16 remaining capacity ($150 cap - $71.84 spent)'. This is correct. However, it then says 'The remaining $68.68 cannot be allocated due to scope caps and ad limits.' This is contradictory because if $78.16 was allocated to ad_72, the remaining budget is $150 - 78.16 - 3.16 = $68.68. The logic is sound, but the phrasing implies the $68.68 is unallocated because of caps, when it is actually unallocated because the total budget is $150 and the total available capacity across all scopes is only $81.32.",
+            "suggested_fix": "Rewrite the rationale to state: 'Total available capacity across all eligible placements is $81.32 ($78.16 for scope_542 and $3.16 for scope_543). We have allocated this full capacity, leaving $68.68 unallocated as it exceeds the current campaign caps and ad limits.'"
+          }
+        ],
+        "summary": "The plan is mathematically consistent but the rationale contains contradictory phrasing regarding the unallocated budget and capacity constraints."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_418",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_72",
+            "scope": {
+              "scope_id": "scope_542"
+            },
+            "allocation_usd": 78.16
+          },
+          {
+            "ad_variant_id": "ad_71",
+            "scope": {
+              "scope_id": "scope_543"
+            },
+            "allocation_usd": 3.16
+          }
+        ],
+        "unallocated_budget_usd": 68.68,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_72",
+            "scope": {
+              "scope_id": "scope_542"
+            },
+            "spend_usd": 71.84,
+            "qualifying_outcomes": 19,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.78,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "invalid_campaign_code_rate",
+              "value": 7.56,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 9,
+              "denominator": 119
+            }
+          },
+          {
+            "ad_variant_id": "ad_71",
+            "scope": {
+              "scope_id": "scope_543"
+            },
+            "spend_usd": 71.84,
+            "qualifying_outcomes": 10,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.18,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "invalid_campaign_code_rate",
+              "value": 7.96,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 9,
+              "denominator": 113
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_418",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "scope_542",
+            "detail": "Scope 542 eligibility and max spend."
+          },
+          {
+            "source_id": "scope_543",
+            "detail": "Scope 543 eligibility and ad limit."
+          },
+          {
+            "source_id": "ad-limit_109",
+            "detail": "Ad limit for ad_71 in scope_543."
+          }
+        ],
+        "rationale": "We have allocated the full available capacity across all eligible, passing placements. Ad_72 (Parbhani) has $78.16 remaining capacity ($150.00 cap - $71.84 spent), and Ad_71 (Nashik) has $3.16 remaining capacity ($75.00 ad limit - $71.84 spent). Both placements meet the secondary limit of <10% invalid campaign code rate and exceed the 8-outcome threshold. The total available capacity is $81.32; the remaining $68.68 of the $150.00 budget cannot be allocated as it exceeds the current campaign scope caps and ad limits."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the remaining capacity for both eligible placements and adheres to all budget, secondary metric, and outcome threshold constraints."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_418",
+      "prompt_tokens": 9973,
+      "completion_tokens": 931,
+      "latency_ms": 3159,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_418",
+      "prompt_tokens": 8965,
+      "completion_tokens": 667,
+      "latency_ms": 3519,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_418",
+      "prompt_tokens": 11213,
+      "completion_tokens": 938,
+      "latency_ms": 3700,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_418",
+      "prompt_tokens": 8972,
+      "completion_tokens": 48,
+      "latency_ms": 1459,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_418",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_542"
+        },
+        "allocation_usd": 78.16
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_543"
+        },
+        "allocation_usd": 3.16
+      }
+    ],
+    "unallocated_budget_usd": 68.68,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_542"
+        },
+        "spend_usd": 71.84,
+        "qualifying_outcomes": 19,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.78,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 7.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 119
+        }
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_543"
+        },
+        "spend_usd": 71.84,
+        "qualifying_outcomes": 10,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 7.96,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 113
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_418",
+        "detail": "Objective, budget, and secondary limit."
+      },
+      {
+        "source_id": "scope_542",
+        "detail": "Scope 542 eligibility and max spend."
+      },
+      {
+        "source_id": "scope_543",
+        "detail": "Scope 543 eligibility and ad limit."
+      },
+      {
+        "source_id": "ad-limit_109",
+        "detail": "Ad limit for ad_71 in scope_543."
+      }
+    ],
+    "rationale": "We have allocated the full available capacity across all eligible, passing placements. Ad_72 (Parbhani) has $78.16 remaining capacity ($150.00 cap - $71.84 spent), and Ad_71 (Nashik) has $3.16 remaining capacity ($75.00 ad limit - $71.84 spent). Both placements meet the secondary limit of <10% invalid campaign code rate and exceed the 8-outcome threshold. The total available capacity is $81.32; the remaining $68.68 of the $150.00 budget cannot be allocated as it exceeds the current campaign scope caps and ad limits."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

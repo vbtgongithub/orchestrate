@@ -1,0 +1,467 @@
+{
+  "case_id": "case_576",
+  "request": {
+    "case_id": "case_576",
+    "campaign_id": "campaign_13",
+    "question": "Which additional spend can we actually use for first verified two-channel cross-posts before the next operating cutoff? A workspace counts once its first announcement is confirmed live on both assigned channels.",
+    "as_of": "2026-04-08",
+    "decision_deadline": "2026-04-11",
+    "budget_usd": "135",
+    "objective": "cost_per_outcome",
+    "success_event": "first_confirmed_two_channel_cross_post",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "two_channel_publication_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "12"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_13"
+      },
+      "source_ids": [
+        "campaign_13"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_576",
+        "campaign_id": "campaign_13",
+        "as_of": "2026-04-08"
+      },
+      "source_ids": [
+        "ad-limit_452",
+        "ad-limit_453",
+        "ad-limit_454",
+        "ad-limit_455",
+        "ad_162",
+        "ad_163",
+        "ad_58",
+        "ad_59",
+        "ad_60",
+        "ad_61",
+        "ad_62",
+        "campaign_13",
+        "case_576",
+        "delivery_1880",
+        "delivery_1881",
+        "outcome-report_3952",
+        "outcome-report_3953",
+        "outcome-report_3954",
+        "outcome-report_3955",
+        "scope_1031",
+        "scope_1032",
+        "secondary-report_1949",
+        "secondary-report_1950"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_576",
+        "as_of": "2026-04-08"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_59",
+        "case_id": "case_576",
+        "as_of": "2026-04-08"
+      },
+      "source_ids": [
+        "ad_59"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_62",
+        "case_id": "case_576",
+        "as_of": "2026-04-08"
+      },
+      "source_ids": [
+        "ad_62"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_58",
+        "case_id": "case_576",
+        "as_of": "2026-04-08"
+      },
+      "source_ids": [
+        "ad_58"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_61",
+        "case_id": "case_576",
+        "as_of": "2026-04-08"
+      },
+      "source_ids": [
+        "ad_61"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_60",
+        "case_id": "case_576",
+        "as_of": "2026-04-08"
+      },
+      "source_ids": [
+        "ad_60"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_163",
+        "case_id": "case_576",
+        "as_of": "2026-04-08"
+      },
+      "source_ids": [
+        "ad_163"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_162",
+        "case_id": "case_576",
+        "as_of": "2026-04-08"
+      },
+      "source_ids": [
+        "ad_162"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_452",
+    "ad-limit_453",
+    "ad-limit_454",
+    "ad-limit_455",
+    "ad_162",
+    "ad_163",
+    "ad_58",
+    "ad_59",
+    "ad_60",
+    "ad_61",
+    "ad_62",
+    "campaign_13",
+    "case_576",
+    "delivery_1880",
+    "delivery_1881",
+    "outcome-report_3952",
+    "outcome-report_3953",
+    "outcome-report_3954",
+    "outcome-report_3955",
+    "scope_1031",
+    "scope_1032",
+    "secondary-report_1949",
+    "secondary-report_1950"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_576",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_61",
+            "scope": {
+              "scope_id": "scope_1032"
+            },
+            "allocation_usd": 67.0
+          }
+        ],
+        "unallocated_budget_usd": 68.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_58",
+            "scope": {
+              "scope_id": "scope_1031"
+            },
+            "spend_usd": 465.85,
+            "qualifying_outcomes": 95,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.9,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "two_channel_publication_failure_rate",
+              "value": 8.75,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 35,
+              "denominator": 400,
+              "max_numerator_within_limit": 48
+            }
+          },
+          {
+            "ad_variant_id": "ad_61",
+            "scope": {
+              "scope_id": "scope_1032"
+            },
+            "spend_usd": 465.85,
+            "qualifying_outcomes": 65,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.17,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "two_channel_publication_failure_rate",
+              "value": 9.21,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 35,
+              "denominator": 380,
+              "max_numerator_within_limit": 45
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_576",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "campaign_13",
+            "detail": "Campaign brief with budget USD 560 and testing allowance USD 280."
+          },
+          {
+            "source_id": "scope_1031",
+            "detail": "Scope US Eastern with max_spend_usd 135 and ad_limit ad-limit_453 remaining_capacity 0."
+          },
+          {
+            "source_id": "scope_1032",
+            "detail": "Scope US Pacific with max_spend_usd 135 and ad_limit ad-limit_455 max_spend_usd 67."
+          },
+          {
+            "source_id": "ad-limit_453",
+            "detail": "Active ad limit for ad_58 in scope_1031, remaining_capacity 0, max_fundable_usd 0."
+          },
+          {
+            "source_id": "ad-limit_454",
+            "detail": "Upcoming ad limit for ad_58 in scope_1031 effective 2026-04-12, not yet active."
+          },
+          {
+            "source_id": "ad-limit_455",
+            "detail": "Active ad limit for ad_61 in scope_1032, max_spend_usd 67, remaining_capacity null."
+          },
+          {
+            "source_id": "ad_58",
+            "detail": "Ad variant with cost_per_outcome 4.9 USD, qualifying_outcomes 95, secondary failure_rate 8.75%."
+          },
+          {
+            "source_id": "ad_61",
+            "detail": "Ad variant with cost_per_outcome 7.17 USD, qualifying_outcomes 65, secondary failure_rate 9.21%."
+          },
+          {
+            "source_id": "secondary-report_1949",
+            "detail": "Secondary report confirming two_channel_publication_failure_rate 8.75% for ad_58."
+          },
+          {
+            "source_id": "secondary-report_1950",
+            "detail": "Secondary report confirming two_channel_publication_failure_rate 9.21% for ad_61."
+          },
+          {
+            "source_id": "outcome-report_3953",
+            "detail": "Outcome report for ad_58 with 95 qualifying_outcomes."
+          },
+          {
+            "source_id": "outcome-report_3955",
+            "detail": "Outcome report for ad_61 with 65 qualifying_outcomes."
+          }
+        ],
+        "rationale": "The question asks which additional spend can be used for first verified two-channel cross-posts before the next operating cutoff (2026-04-11). We have a total budget of USD 560 but the request only concerns the additional spend available now. Scope scope_1031 (US Eastern) has an active ad limit ad-limit_453 with remaining_capacity 0, so ad_58 is blocked (max_fundable_usd 0, block_reasons ad limit caps spend at $0). Scope scope_1032 (US Pacific) has an active ad limit ad-limit_455 with max_spend_usd 67.0, and the row shows max_fundable_usd 67.0 and fundable true. Both secondary metrics are confirmed and meet the <= 12% limit (8.75% and 9.21%). The primary objective is cost_per_outcome, so we minimize spend per outcome. However, ad_61 is the only fundable placement, so we allocate its full remaining headroom of USD 67. This leaves unallocated_budget_usd of 135 - 67 = 68. The remaining 68 in unallocated_budget_usd cannot be spent because scope_1031 is blocked by its ad limit, and scope_1032 is capped at its ad limit of 67. The upcoming limit ad-limit_454 for ad_58 in scope_1031 becomes effective 2026-04-12, after the decision deadline 2026-04-11, so it cannot be used before the next operating cutoff. Creative recommendations and comparisons are empty because no creative recommendation or A/B test was requested."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies scope_1032 as the only fundable placement under current ad limits, allocates its full headroom of $67, leaves the remaining $68 unallocated because scope_1031 is blocked by a $0 active ad limit and scope_1032 is capped at $67, respects the as-of cutoff by excluding the upcoming ad-limit_454 effective 2026-04-12, and accurately reports both secondary metrics as confirmed and within the <= 12% limit."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "sarvam-105b",
+      "role": "planner",
+      "case_id": "case_576",
+      "prompt_tokens": 14124,
+      "completion_tokens": 3326,
+      "latency_ms": 5503,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_576",
+      "prompt_tokens": 6493,
+      "completion_tokens": 128,
+      "latency_ms": 527,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_576",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_1032"
+        },
+        "allocation_usd": 67.0
+      }
+    ],
+    "unallocated_budget_usd": 68.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_1031"
+        },
+        "spend_usd": 465.85,
+        "qualifying_outcomes": 95,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.9,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 8.75,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 400,
+          "max_numerator_within_limit": 48
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_1032"
+        },
+        "spend_usd": 465.85,
+        "qualifying_outcomes": 65,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.21,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 380,
+          "max_numerator_within_limit": 45
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_576",
+        "detail": "Objective, budget, and secondary limit."
+      },
+      {
+        "source_id": "campaign_13",
+        "detail": "Campaign brief with budget USD 560 and testing allowance USD 280."
+      },
+      {
+        "source_id": "scope_1031",
+        "detail": "Scope US Eastern with max_spend_usd 135 and ad_limit ad-limit_453 remaining_capacity 0."
+      },
+      {
+        "source_id": "scope_1032",
+        "detail": "Scope US Pacific with max_spend_usd 135 and ad_limit ad-limit_455 max_spend_usd 67."
+      },
+      {
+        "source_id": "ad-limit_453",
+        "detail": "Active ad limit for ad_58 in scope_1031, remaining_capacity 0, max_fundable_usd 0."
+      },
+      {
+        "source_id": "ad-limit_454",
+        "detail": "Upcoming ad limit for ad_58 in scope_1031 effective 2026-04-12, not yet active."
+      },
+      {
+        "source_id": "ad-limit_455",
+        "detail": "Active ad limit for ad_61 in scope_1032, max_spend_usd 67, remaining_capacity null."
+      },
+      {
+        "source_id": "ad_58",
+        "detail": "Ad variant with cost_per_outcome 4.9 USD, qualifying_outcomes 95, secondary failure_rate 8.75%."
+      },
+      {
+        "source_id": "ad_61",
+        "detail": "Ad variant with cost_per_outcome 7.17 USD, qualifying_outcomes 65, secondary failure_rate 9.21%."
+      },
+      {
+        "source_id": "secondary-report_1949",
+        "detail": "Secondary report confirming two_channel_publication_failure_rate 8.75% for ad_58."
+      },
+      {
+        "source_id": "secondary-report_1950",
+        "detail": "Secondary report confirming two_channel_publication_failure_rate 9.21% for ad_61."
+      },
+      {
+        "source_id": "outcome-report_3953",
+        "detail": "Outcome report for ad_58 with 95 qualifying_outcomes."
+      },
+      {
+        "source_id": "outcome-report_3955",
+        "detail": "Outcome report for ad_61 with 65 qualifying_outcomes."
+      }
+    ],
+    "rationale": "The question asks which additional spend can be used for first verified two-channel cross-posts before the next operating cutoff (2026-04-11). We have a total budget of USD 560 but the request only concerns the additional spend available now. Scope scope_1031 (US Eastern) has an active ad limit ad-limit_453 with remaining_capacity 0, so ad_58 is blocked (max_fundable_usd 0, block_reasons ad limit caps spend at $0). Scope scope_1032 (US Pacific) has an active ad limit ad-limit_455 with max_spend_usd 67.0, and the row shows max_fundable_usd 67.0 and fundable true. Both secondary metrics are confirmed and meet the <= 12% limit (8.75% and 9.21%). The primary objective is cost_per_outcome, so we minimize spend per outcome. However, ad_61 is the only fundable placement, so we allocate its full remaining headroom of USD 67. This leaves unallocated_budget_usd of 135 - 67 = 68. The remaining 68 in unallocated_budget_usd cannot be spent because scope_1031 is blocked by its ad limit, and scope_1032 is capped at its ad limit of 67. The upcoming limit ad-limit_454 for ad_58 in scope_1031 becomes effective 2026-04-12, after the decision deadline 2026-04-11, so it cannot be used before the next operating cutoff. Creative recommendations and comparisons are empty because no creative recommendation or A/B test was requested."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

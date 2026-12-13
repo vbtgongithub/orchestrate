@@ -1,0 +1,441 @@
+{
+  "case_id": "case_90",
+  "request": {
+    "case_id": "case_90",
+    "campaign_id": "campaign_02",
+    "question": "Where would the next spend be backed by the most efficient qualified delivery for net fulfilled featured Apple units? Explain which breakdown matters. Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+    "as_of": "2026-12-19",
+    "decision_deadline": "2026-12-22",
+    "budget_usd": "125",
+    "objective": "max_confirmed_outcomes",
+    "success_event": "net_fulfilled_featured_apple_unit",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "late_gift_fulfillment_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "6"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_02"
+      },
+      "source_ids": [
+        "campaign_02"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_90",
+        "campaign_id": "campaign_02",
+        "as_of": "2026-12-19"
+      },
+      "source_ids": [
+        "ad_06",
+        "ad_07",
+        "ad_08",
+        "ad_09",
+        "ad_10",
+        "ad_11",
+        "ad_145",
+        "campaign_02",
+        "case_90",
+        "delivery_1358",
+        "delivery_1359",
+        "delivery_1360",
+        "delivery_1361",
+        "delivery_1362",
+        "delivery_1363",
+        "delivery_2024",
+        "delivery_2290",
+        "delivery_722",
+        "delivery_723",
+        "outcome-report_1045",
+        "outcome-report_1046",
+        "outcome-report_1047",
+        "outcome-report_1048",
+        "outcome-report_2860",
+        "outcome-report_2861",
+        "outcome-report_2862",
+        "outcome-report_2863",
+        "outcome-report_2864",
+        "outcome-report_2865",
+        "outcome-report_2866",
+        "outcome-report_2867",
+        "outcome-report_2868",
+        "outcome-report_2869",
+        "outcome-report_2870",
+        "outcome-report_2871",
+        "outcome-report_4252",
+        "outcome-report_4253",
+        "outcome-report_4809",
+        "outcome-report_4810",
+        "scope_683",
+        "scope_684",
+        "scope_685",
+        "secondary-report_1427",
+        "secondary-report_1428",
+        "secondary-report_1429",
+        "secondary-report_1430",
+        "secondary-report_1431",
+        "secondary-report_1432"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_90",
+        "as_of": "2026-12-19"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_08",
+        "case_id": "case_90",
+        "as_of": "2026-12-19"
+      },
+      "source_ids": [
+        "ad_08"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_09",
+        "case_id": "case_90",
+        "as_of": "2026-12-19"
+      },
+      "source_ids": [
+        "ad_09"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_06",
+        "case_id": "case_90",
+        "as_of": "2026-12-19"
+      },
+      "source_ids": [
+        "ad_06"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_11",
+        "case_id": "case_90",
+        "as_of": "2026-12-19"
+      },
+      "source_ids": [
+        "ad_11"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_07",
+        "case_id": "case_90",
+        "as_of": "2026-12-19"
+      },
+      "source_ids": [
+        "ad_07"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_10",
+        "case_id": "case_90",
+        "as_of": "2026-12-19"
+      },
+      "source_ids": [
+        "ad_10"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_145",
+        "case_id": "case_90",
+        "as_of": "2026-12-19"
+      },
+      "source_ids": [
+        "ad_145"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_06",
+    "ad_07",
+    "ad_08",
+    "ad_09",
+    "ad_10",
+    "ad_11",
+    "ad_145",
+    "campaign_02",
+    "case_90",
+    "delivery_1358",
+    "delivery_1359",
+    "delivery_1360",
+    "delivery_1361",
+    "delivery_1362",
+    "delivery_1363",
+    "delivery_2024",
+    "delivery_2290",
+    "delivery_722",
+    "delivery_723",
+    "outcome-report_1045",
+    "outcome-report_1046",
+    "outcome-report_1047",
+    "outcome-report_1048",
+    "outcome-report_2860",
+    "outcome-report_2861",
+    "outcome-report_2862",
+    "outcome-report_2863",
+    "outcome-report_2864",
+    "outcome-report_2865",
+    "outcome-report_2866",
+    "outcome-report_2867",
+    "outcome-report_2868",
+    "outcome-report_2869",
+    "outcome-report_2870",
+    "outcome-report_2871",
+    "outcome-report_4252",
+    "outcome-report_4253",
+    "outcome-report_4809",
+    "outcome-report_4810",
+    "scope_683",
+    "scope_684",
+    "scope_685",
+    "secondary-report_1427",
+    "secondary-report_1428",
+    "secondary-report_1429",
+    "secondary-report_1430",
+    "secondary-report_1431",
+    "secondary-report_1432"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_90",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_09",
+            "scope": {
+              "scope_id": "scope_683"
+            },
+            "allocation_usd": 125.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_09",
+            "scope": {
+              "scope_id": "scope_683"
+            },
+            "spend_usd": 188.62,
+            "qualifying_outcomes": 38,
+            "primary": {
+              "name": "max_confirmed_outcomes",
+              "value": 38.0,
+              "unit": "count",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_fulfillment_rate",
+              "value": 3.28,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": true,
+              "numerator": 8,
+              "denominator": 244
+            }
+          },
+          {
+            "ad_variant_id": "ad_11",
+            "scope": {
+              "scope_id": "scope_683"
+            },
+            "spend_usd": 188.62,
+            "qualifying_outcomes": 22,
+            "primary": {
+              "name": "max_confirmed_outcomes",
+              "value": 22.0,
+              "unit": "count",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_fulfillment_rate",
+              "value": 3.36,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": true,
+              "numerator": 8,
+              "denominator": 238
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_90",
+            "detail": "Budget of $125 and secondary limit of <= 6% late_gift_fulfillment_rate."
+          },
+          {
+            "source_id": "scope_683",
+            "detail": "Only eligible scope with a max spend of $125."
+          },
+          {
+            "source_id": "ad_09",
+            "detail": "Performance data for ad_09 in scope_683: 38 outcomes, 3.28% late fulfillment rate."
+          },
+          {
+            "source_id": "ad_11",
+            "detail": "Performance data for ad_11 in scope_683: 22 outcomes, 3.36% late fulfillment rate."
+          }
+        ],
+        "rationale": "The only eligible scope is scope_683 (Twin Cities, Mobile, iOS). To maximize net fulfilled featured Apple units, the breakdown by ad_variant_id within this scope is critical to identify the most efficient delivery. Both ad_09 and ad_11 pass the secondary late_gift_fulfillment_rate limit of <= 6% (3.28% and 3.36% respectively). ad_09 is the most efficient, with a cost per outcome of $4.96 ($188.62 / 38 units) compared to ad_11's $8.57 ($188.62 / 22 units). Consequently, the full budget of $125 is allocated to ad_09, which aligns with the scope's max spend limit of $125."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the only eligible scope, verifies the secondary metric limit, and selects the most efficient ad variant based on cost-per-outcome."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_90",
+      "prompt_tokens": 31197,
+      "completion_tokens": 1895,
+      "latency_ms": 128562,
+      "attempts": 3,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_90",
+      "prompt_tokens": 13291,
+      "completion_tokens": 52,
+      "latency_ms": 2164,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_90",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_683"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_683"
+        },
+        "spend_usd": 188.62,
+        "qualifying_outcomes": 38,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 38.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.28,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 8,
+          "denominator": 244
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_683"
+        },
+        "spend_usd": 188.62,
+        "qualifying_outcomes": 22,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 22.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.36,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 8,
+          "denominator": 238
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_90",
+        "detail": "Budget of $125 and secondary limit of <= 6% late_gift_fulfillment_rate."
+      },
+      {
+        "source_id": "scope_683",
+        "detail": "Only eligible scope with a max spend of $125."
+      },
+      {
+        "source_id": "ad_09",
+        "detail": "Performance data for ad_09 in scope_683: 38 outcomes, 3.28% late fulfillment rate."
+      },
+      {
+        "source_id": "ad_11",
+        "detail": "Performance data for ad_11 in scope_683: 22 outcomes, 3.36% late fulfillment rate."
+      }
+    ],
+    "rationale": "The only eligible scope is scope_683 (Twin Cities, Mobile, iOS). To maximize net fulfilled featured Apple units, the breakdown by ad_variant_id within this scope is critical to identify the most efficient delivery. Both ad_09 and ad_11 pass the secondary late_gift_fulfillment_rate limit of <= 6% (3.28% and 3.36% respectively). ad_09 is the most efficient, with a cost per outcome of $4.96 ($188.62 / 38 units) compared to ad_11's $8.57 ($188.62 / 22 units). Consequently, the full budget of $125 is allocated to ad_09, which aligns with the scope's max spend limit of $125."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

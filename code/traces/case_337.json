@@ -1,0 +1,468 @@
+{
+  "case_id": "case_337",
+  "request": {
+    "case_id": "case_337",
+    "campaign_id": "campaign_05",
+    "question": "The account team credits a single creative edit for the improvement in unique intended PDF downloads. What can we claim and where could we repeat it? Credit one download per eligible person when delivery of the guide advertised to them is confirmed.",
+    "as_of": "2026-02-21",
+    "decision_deadline": "2026-02-24",
+    "budget_usd": "140",
+    "objective": "cost_per_outcome",
+    "success_event": "unique_confirmed_intended_guide_download",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "failed_guide_delivery_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_05"
+      },
+      "source_ids": [
+        "campaign_05"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_337",
+        "campaign_id": "campaign_05",
+        "as_of": "2026-02-21"
+      },
+      "source_ids": [
+        "ab-test_337",
+        "ad_149",
+        "ad_150",
+        "ad_210",
+        "ad_211",
+        "ad_24",
+        "ad_25",
+        "ad_26",
+        "ad_27",
+        "campaign_05",
+        "case_337",
+        "delivery_549",
+        "delivery_550",
+        "delivery_551",
+        "outcome-report_1153",
+        "outcome-report_1154",
+        "outcome-report_1155",
+        "outcome-report_1156",
+        "outcome-report_1157",
+        "outcome-report_1158",
+        "scope_144",
+        "scope_145",
+        "secondary-report_639",
+        "secondary-report_640",
+        "secondary-report_641"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_337",
+        "as_of": "2026-02-21"
+      },
+      "source_ids": [
+        "ab-test_337"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_25",
+        "case_id": "case_337",
+        "as_of": "2026-02-21"
+      },
+      "source_ids": [
+        "ad_25"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_27",
+        "case_id": "case_337",
+        "as_of": "2026-02-21"
+      },
+      "source_ids": [
+        "ad_27"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_24",
+        "case_id": "case_337",
+        "as_of": "2026-02-21"
+      },
+      "source_ids": [
+        "ad_24"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_26",
+        "case_id": "case_337",
+        "as_of": "2026-02-21"
+      },
+      "source_ids": [
+        "ad_26"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_150",
+        "case_id": "case_337",
+        "as_of": "2026-02-21"
+      },
+      "source_ids": [
+        "ad_150"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_149",
+        "case_id": "case_337",
+        "as_of": "2026-02-21"
+      },
+      "source_ids": [
+        "ad_149"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_211",
+        "case_id": "case_337",
+        "as_of": "2026-02-21"
+      },
+      "source_ids": [
+        "ad_211"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_210",
+        "case_id": "case_337",
+        "as_of": "2026-02-21"
+      },
+      "source_ids": [
+        "ad_210"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ab-test_337",
+    "ad_149",
+    "ad_150",
+    "ad_210",
+    "ad_211",
+    "ad_24",
+    "ad_25",
+    "ad_26",
+    "ad_27",
+    "campaign_05",
+    "case_337",
+    "delivery_549",
+    "delivery_550",
+    "delivery_551",
+    "outcome-report_1153",
+    "outcome-report_1154",
+    "outcome-report_1155",
+    "outcome-report_1156",
+    "outcome-report_1157",
+    "outcome-report_1158",
+    "scope_144",
+    "scope_145",
+    "secondary-report_639",
+    "secondary-report_640",
+    "secondary-report_641"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_337",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_149",
+            "scope": {
+              "scope_id": "scope_144"
+            },
+            "allocation_usd": 140.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_149",
+            "scope": {
+              "scope_id": "scope_144"
+            },
+            "spend_usd": 525.42,
+            "qualifying_outcomes": 156,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.37,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "failed_guide_delivery_rate",
+              "value": 7.26,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 45,
+              "denominator": 620
+            }
+          },
+          {
+            "ad_variant_id": "ad_24",
+            "scope": {
+              "scope_id": "scope_144"
+            },
+            "spend_usd": 525.42,
+            "qualifying_outcomes": 72,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.3,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "failed_guide_delivery_rate",
+              "value": 7.45,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 35,
+              "denominator": 470
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_149",
+            "element": "ad copy opening",
+            "proposed_change": "Retain this opening line in future creative iterations as it significantly outperformed the control.",
+            "reference": "Find out who owns each API before your next platform review.",
+            "reason": "A/B test ab-test_337 demonstrated that adding this specific opening line to the ad copy resulted in a 116.67% lift in qualifying outcomes compared to the control (ad_24).",
+            "source_id": "ab-test_337"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_337",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "ad copy opening line"
+            ],
+            "held_fixed": [
+              "audience",
+              "platform",
+              "placement",
+              "delivery dates",
+              "media asset",
+              "offer",
+              "original body copy",
+              "CTA label",
+              "total arm spend"
+            ],
+            "finding": "Arm B (ad_149) achieved 156 outcomes at a $3.37 CPA, while Arm A (ad_24) achieved 72 outcomes at a $7.30 CPA. Both arms met the secondary limit of <= 8% failed delivery rate. The edit in Arm B is the clear driver of performance.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "ab-test_337",
+            "detail": "Confirms the performance lift of 116.67% attributed to the new ad copy opening line."
+          },
+          {
+            "source_id": "scope_144",
+            "detail": "Confirms eligibility and remaining budget capacity of $140 for the US market."
+          }
+        ],
+        "rationale": "The A/B test (ab-test_337) confirms that the creative edit in ad_149 (adding the opening line 'Find out who owns each API before your next platform review.') is the primary driver for the 116.67% increase in unique intended guide downloads. Ad_149 is the superior performer with a $3.37 CPA compared to $7.30 for the control (ad_24), while both remain well within the 8% failed delivery rate limit. I have allocated the full remaining $140 budget to ad_149 in scope_144, as it is the only eligible and passing placement."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the winning creative based on the A/B test, adheres to budget constraints, and provides accurate performance metrics."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_337",
+      "prompt_tokens": 12739,
+      "completion_tokens": 1186,
+      "latency_ms": 4611,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_337",
+      "prompt_tokens": 11967,
+      "completion_tokens": 48,
+      "latency_ms": 5114,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_337",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_149",
+        "scope": {
+          "scope_id": "scope_144"
+        },
+        "allocation_usd": 140.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_149",
+        "scope": {
+          "scope_id": "scope_144"
+        },
+        "spend_usd": 525.42,
+        "qualifying_outcomes": 156,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.37,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 7.26,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 45,
+          "denominator": 620
+        }
+      },
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_144"
+        },
+        "spend_usd": 525.42,
+        "qualifying_outcomes": 72,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.3,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 7.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 470
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_149",
+        "element": "ad copy opening",
+        "proposed_change": "Retain this opening line in future creative iterations as it significantly outperformed the control.",
+        "reference": "Find out who owns each API before your next platform review.",
+        "reason": "A/B test ab-test_337 demonstrated that adding this specific opening line to the ad copy resulted in a 116.67% lift in qualifying outcomes compared to the control (ad_24).",
+        "source_id": "ab-test_337"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_337",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad copy opening line"
+        ],
+        "held_fixed": [
+          "audience",
+          "platform",
+          "placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "CTA label",
+          "total arm spend"
+        ],
+        "finding": "Arm B (ad_149) achieved 156 outcomes at a $3.37 CPA, while Arm A (ad_24) achieved 72 outcomes at a $7.30 CPA. Both arms met the secondary limit of <= 8% failed delivery rate. The edit in Arm B is the clear driver of performance.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_337",
+        "detail": "Confirms the performance lift of 116.67% attributed to the new ad copy opening line."
+      },
+      {
+        "source_id": "scope_144",
+        "detail": "Confirms eligibility and remaining budget capacity of $140 for the US market."
+      }
+    ],
+    "rationale": "The A/B test (ab-test_337) confirms that the creative edit in ad_149 (adding the opening line 'Find out who owns each API before your next platform review.') is the primary driver for the 116.67% increase in unique intended guide downloads. Ad_149 is the superior performer with a $3.37 CPA compared to $7.30 for the control (ad_24), while both remain well within the 8% failed delivery rate limit. I have allocated the full remaining $140 budget to ad_149 in scope_144, as it is the only eligible and passing placement."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

@@ -1,0 +1,522 @@
+{
+  "case_id": "case_601",
+  "request": {
+    "case_id": "case_601",
+    "campaign_id": "campaign_03",
+    "question": "Can we use Dunkin’ to set an engagement target for the next creative test? Which client spend still makes sense for first fulfilled orders? Use delivery_2348 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. Count one first paid app order per new customer after an ad-attributed install, once a participating store fulfills it.",
+    "as_of": "2026-06-06",
+    "decision_deadline": "2026-06-08",
+    "budget_usd": "130",
+    "objective": "cost_per_outcome",
+    "success_event": "first_fulfilled_attributed_app_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "seven_day_uninstall_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_03"
+      },
+      "source_ids": [
+        "campaign_03"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_601",
+        "campaign_id": "campaign_03",
+        "as_of": "2026-06-06"
+      },
+      "source_ids": [
+        "ad_12",
+        "ad_13",
+        "ad_14",
+        "ad_146",
+        "ad_15",
+        "ad_16",
+        "ad_17",
+        "ad_192",
+        "ad_193",
+        "campaign_03",
+        "case_601",
+        "delivery_2218",
+        "delivery_2345",
+        "delivery_2346",
+        "delivery_2347",
+        "delivery_2348",
+        "delivery_724",
+        "delivery_725",
+        "outcome-report_1049",
+        "outcome-report_1050",
+        "outcome-report_1051",
+        "outcome-report_1052",
+        "outcome-report_4661",
+        "outcome-report_4662",
+        "outcome-report_4923",
+        "outcome-report_4924",
+        "outcome-report_4925",
+        "outcome-report_4926",
+        "outcome-report_4927",
+        "outcome-report_4928",
+        "outcome-report_4929",
+        "outcome-report_4930",
+        "outcome-report_4931",
+        "scope_1361",
+        "scope_1362",
+        "secondary-report_2359",
+        "secondary-report_2360",
+        "secondary-report_2361",
+        "secondary-report_586",
+        "secondary-report_587"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_601",
+        "as_of": "2026-06-06"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_12",
+        "case_id": "case_601",
+        "as_of": "2026-06-06"
+      },
+      "source_ids": [
+        "ad_12"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_17",
+        "case_id": "case_601",
+        "as_of": "2026-06-06"
+      },
+      "source_ids": [
+        "ad_17"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_16",
+        "case_id": "case_601",
+        "as_of": "2026-06-06"
+      },
+      "source_ids": [
+        "ad_16"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_13",
+        "case_id": "case_601",
+        "as_of": "2026-06-06"
+      },
+      "source_ids": [
+        "ad_13"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_14",
+        "case_id": "case_601",
+        "as_of": "2026-06-06"
+      },
+      "source_ids": [
+        "ad_14"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_15",
+        "case_id": "case_601",
+        "as_of": "2026-06-06"
+      },
+      "source_ids": [
+        "ad_15"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_146",
+        "case_id": "case_601",
+        "as_of": "2026-06-06"
+      },
+      "source_ids": [
+        "ad_146"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_192",
+        "case_id": "case_601",
+        "as_of": "2026-06-06"
+      },
+      "source_ids": [
+        "ad_192"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_193",
+        "case_id": "case_601",
+        "as_of": "2026-06-06"
+      },
+      "source_ids": [
+        "ad_193"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_12",
+    "ad_13",
+    "ad_14",
+    "ad_146",
+    "ad_15",
+    "ad_16",
+    "ad_17",
+    "ad_192",
+    "ad_193",
+    "campaign_03",
+    "case_601",
+    "delivery_2218",
+    "delivery_2345",
+    "delivery_2346",
+    "delivery_2347",
+    "delivery_2348",
+    "delivery_724",
+    "delivery_725",
+    "outcome-report_1049",
+    "outcome-report_1050",
+    "outcome-report_1051",
+    "outcome-report_1052",
+    "outcome-report_4661",
+    "outcome-report_4662",
+    "outcome-report_4923",
+    "outcome-report_4924",
+    "outcome-report_4925",
+    "outcome-report_4926",
+    "outcome-report_4927",
+    "outcome-report_4928",
+    "outcome-report_4929",
+    "outcome-report_4930",
+    "outcome-report_4931",
+    "scope_1361",
+    "scope_1362",
+    "secondary-report_2359",
+    "secondary-report_2360",
+    "secondary-report_2361",
+    "secondary-report_586",
+    "secondary-report_587"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_601",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_13",
+            "scope": {
+              "scope_id": "scope_1361"
+            },
+            "allocation_usd": 130.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_12",
+            "scope": {
+              "scope_id": "scope_1361"
+            },
+            "spend_usd": 732.72,
+            "qualifying_outcomes": 128,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.72,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 7.69,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 31,
+              "denominator": 403
+            }
+          },
+          {
+            "ad_variant_id": "ad_13",
+            "scope": {
+              "scope_id": "scope_1361"
+            },
+            "spend_usd": 732.72,
+            "qualifying_outcomes": 160,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.58,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 6.52,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 24,
+              "denominator": 368
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_17",
+            "element": "on-screen text / bundle offer",
+            "proposed_change": "Test an equivalent bold, low-price anchor (e.g., '$6 breakfast bundle') in the opening frame of the next video or image creative to tighten the value proposition and drive faster install-to-order conversion.",
+            "reference": "on_screen_text: ['trying Dunkin's $6 Meal Deal']",
+            "reason": "The peer Dunkin' image shows a concrete $6 Meal Deal on screen, which can serve as an engagement and conversion benchmark; adapting the specific price anchor may improve relevance for first fulfilled orders.",
+            "source_id": "ad_17"
+          }
+        ],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "ad_12",
+            "detail": "Seattle campaign ad with seven_day_uninstall_rate 7.69% and cost_per_outcome $5.72, qualifying_outcomes 128."
+          },
+          {
+            "source_id": "ad_13",
+            "detail": "Seattle campaign ad with seven_day_uninstall_rate 6.52% and cost_per_outcome $4.58, qualifying_outcomes 160."
+          },
+          {
+            "source_id": "scope_1361",
+            "detail": "Eligible Seattle scope with max_spend_usd 130, eligible=1, platform Facebook feed mobile iOS."
+          },
+          {
+            "source_id": "delivery_2348",
+            "detail": "Peer Dunkin' delivery_2348 (Seattle) referenced for extract review; on-screen text includes trying Dunkin's $6 Meal Deal."
+          },
+          {
+            "source_id": "outcome-report_4923",
+            "detail": "Attributed new install count 368 for ad_13 outcome reporting."
+          },
+          {
+            "source_id": "secondary-report_2359",
+            "detail": "Seven-day uninstall secondary metric for ad_13 with numerator 24, denominator 368, value 6.52%."
+          }
+        ],
+        "rationale": "Objective is cost_per_outcome; among eligible, passing placements in scope_1361, ad_13 has the lowest cost_per_outcome at $4.58 versus ad_12 at $5.72, with both secondary metrics (seven_day_uninstall_rate) passed at 6.52% and 7.69% respectively, both <=10%. Boston scope_1362 is ineligible (eligible=0). The brief defines the qualifying outcome as a first paid in-app order fulfilled at a participating store within 48 hours of a first-time install within 24 hours of ad click, counting each new customer once. Peer Dunkin' delivery_2348 (scope_1360) references on-screen text 'trying Dunkin's $6 Meal Deal' and can inspire a low-price anchor test; however it is not bookable. The budget is $130; ad_13's scope cap is $130 and no ad limit restricts it, so the full $130 is allocated to ad_13. Unallocated budget is $0. No A/B tests or proposed tests are included."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json / unallocated_budget_usd / rationale",
+            "description": "The draft allocates $130 to ad_13 but deterministic spend_usd for ad_13 in scope_1361 is $732.72, which already exceeds the scope max_spend_usd of $130.0. The plan implies a fresh $130 allocation without reconciling that $732.72 was already spent under the same scope, making the budget accounting unclear and potentially double-counting or ignoring a cap breach.",
+            "suggested_fix": "Clarify that the $130 allocation is the remaining capacity within scope_1361's $130 max_spend_usd after prior confirmed spend of $732.72, or note that the cap appears exceeded and reallocate/flag accordingly. Ensure sum(allocation_usd)+unallocated_budget_usd equals budget_usd and total per scope does not exceed max_spend_usd."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json / scope_1361 / ad_13",
+            "description": "ad_13 is in scope_1361 with max_fundable_usd 130.0 and scope_cap_usd 130.0, yet deterministic spend_usd is $732.72. Allocating another $130 to ad_13 would violate the scope cap unless the prior spend is treated as sunk. The plan does not address the cap breach and leaves the allocation ambiguous; also, unallocated_budget_usd is 0 even though no other eligible passing placements are unconstrained, but the primary blocker is the cap mismatch.",
+            "suggested_fix": "Reconcile the allocation with the scope cap: either set allocation to $0 because the $732.72 spend already exceeds the $130 cap, or explicitly state that the $130 is new incremental spend within the remaining headroom after $732.72 and that total spend becomes $862.72, respecting the cap. Ensure max_fundable_usd headroom is computed correctly."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "decision_metrics_json / evidence_refs_json / rationale",
+            "description": "The decision_metrics_json includes ad_12 metrics but the plan allocates only to ad_13, making ad_12 an unnecessary inclusion that could mislead. More importantly, evidence_refs_json references delivery_2348 and states its on-screen text includes 'trying Dunkin's $6 Meal Deal', but the deterministic peer_rows show that ad_17 (delivery_2348) has secondary status 'unavailable' with value null. The rationale cites delivery_2348 as a peer benchmark without noting that its secondary metric is unavailable/pending, which matters for completeness. Additionally, the rationale claims ad_13 has cost_per_outcome $4.58 versus ad_12 at $5.72, which is correct, but the decision_metrics_json for ad_12 uses numerator 31 and denominator 403 matching the deterministic row, yet the row JSON includes meets_limit:true which the decision_metrics_json omits; this is minor but the pending secondary omission is the main issue.",
+            "suggested_fix": "Remove ad_12 from decision_metrics_json if it is not being allocated, or clearly label it as a comparison. In evidence_refs_json, correct the delivery_2348 reference to note that its secondary metric is unavailable/pending. Ensure all cited metrics match deterministic outputs exactly."
+          },
+          {
+            "category": "creative_citation",
+            "severity": "blocker",
+            "field": "creative_recommendations_json / rationale",
+            "description": "The creative_recommendations_json proposes testing '$6 breakfast bundle' based on the peer ad's on-screen text 'trying Dunkin's $6 Meal Deal'. The deterministic media_description for ad_17 lists on_screen_text as ['trying Dunkin's $6 Meal Deal'], but the proposed_change paraphrases this as '$6 breakfast bundle', which is not a verbatim match and slightly alters the specific offer. The question asks to cite the detail that inspired it; the draft should quote the exact on-screen text or visual detail from the deterministic output.",
+            "suggested_fix": "In creative_recommendations_json, use the exact on-screen text or visual detail from the deterministic media_description: e.g., 'trying Dunkin's $6 Meal Deal' or the full visual description. Ensure proposed_change references the exact referenced detail."
+          }
+        ],
+        "summary": "The draft contains multiple blockers: budget allocation does not reconcile with existing spend and scope caps, numeric grounding issues with peer delivery status and metric inclusions, and a creative citation that paraphrases rather than verbatim quotes the peer detail."
+      }
+    }
+  ],
+  "errors": [
+    "repair attempt 1 failed: repair output invalid for CampaignPlan: 2 validation errors for CampaignPlan\ndecision_metrics_json.0.ad_variant_id\n  Field required [type=missing, input_value={'ad_variant_s': 732.72, ...31, 'denominator': 403}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.10/v/missing\ndecision_metrics_json.0.scope\n  Field required [type=missing, input_value={'ad_variant_s': 732.72, ...31, 'denominator': 403}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.10/v/missing"
+  ],
+  "converged": false,
+  "usage": [
+    {
+      "model": "sarvam-105b",
+      "role": "planner",
+      "case_id": "case_601",
+      "prompt_tokens": 30766,
+      "completion_tokens": 1562,
+      "latency_ms": 4111,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_601",
+      "prompt_tokens": 30965,
+      "completion_tokens": 3113,
+      "latency_ms": 8793,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_601",
+      "prompt_tokens": 35397,
+      "completion_tokens": 2073,
+      "latency_ms": 5232,
+      "attempts": 2,
+      "ok": false
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_601",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_1361"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_1361"
+        },
+        "spend_usd": 732.72,
+        "qualifying_outcomes": 128,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 31,
+          "denominator": 403
+        }
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_1361"
+        },
+        "spend_usd": 732.72,
+        "qualifying_outcomes": 160,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 368
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_17",
+        "element": "on-screen text / bundle offer",
+        "proposed_change": "Test an equivalent bold, low-price anchor (e.g., '$6 breakfast bundle') in the opening frame of the next video or image creative to tighten the value proposition and drive faster install-to-order conversion.",
+        "reference": "on_screen_text: ['trying Dunkin's $6 Meal Deal']",
+        "reason": "The peer Dunkin' image shows a concrete $6 Meal Deal on screen, which can serve as an engagement and conversion benchmark; adapting the specific price anchor may improve relevance for first fulfilled orders.",
+        "source_id": "ad_17"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad_12",
+        "detail": "Seattle campaign ad with seven_day_uninstall_rate 7.69% and cost_per_outcome $5.72, qualifying_outcomes 128."
+      },
+      {
+        "source_id": "ad_13",
+        "detail": "Seattle campaign ad with seven_day_uninstall_rate 6.52% and cost_per_outcome $4.58, qualifying_outcomes 160."
+      },
+      {
+        "source_id": "scope_1361",
+        "detail": "Eligible Seattle scope with max_spend_usd 130, eligible=1, platform Facebook feed mobile iOS."
+      },
+      {
+        "source_id": "delivery_2348",
+        "detail": "Peer Dunkin' delivery_2348 (Seattle) referenced for extract review; on-screen text includes trying Dunkin's $6 Meal Deal."
+      },
+      {
+        "source_id": "outcome-report_4923",
+        "detail": "Attributed new install count 368 for ad_13 outcome reporting."
+      },
+      {
+        "source_id": "secondary-report_2359",
+        "detail": "Seven-day uninstall secondary metric for ad_13 with numerator 24, denominator 368, value 6.52%."
+      }
+    ],
+    "rationale": "Objective is cost_per_outcome; among eligible, passing placements in scope_1361, ad_13 has the lowest cost_per_outcome at $4.58 versus ad_12 at $5.72, with both secondary metrics (seven_day_uninstall_rate) passed at 6.52% and 7.69% respectively, both <=10%. Boston scope_1362 is ineligible (eligible=0). The brief defines the qualifying outcome as a first paid in-app order fulfilled at a participating store within 48 hours of a first-time install within 24 hours of ad click, counting each new customer once. Peer Dunkin' delivery_2348 (scope_1360) references on-screen text 'trying Dunkin's $6 Meal Deal' and can inspire a low-price anchor test; however it is not bookable. The budget is $130; ad_13's scope cap is $130 and no ad limit restricts it, so the full $130 is allocated to ad_13. Unallocated budget is $0. No A/B tests or proposed tests are included."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": false
+}

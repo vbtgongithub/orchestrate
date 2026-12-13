@@ -1,0 +1,813 @@
+{
+  "case_id": "case_568",
+  "request": {
+    "case_id": "case_568",
+    "campaign_id": "campaign_02",
+    "question": "Can we commit the last $125 today? The client needs net fulfilled featured Apple units and wants a plan before the booking deadline. Require at least 10 confirmed outcomes before funding an unproven option. Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+    "as_of": "2026-12-16",
+    "decision_deadline": "2026-12-19",
+    "budget_usd": "125",
+    "objective": "max_confirmed_outcomes",
+    "success_event": "net_fulfilled_featured_apple_unit",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "late_gift_fulfillment_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "6"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_02"
+      },
+      "source_ids": [
+        "campaign_02"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_568",
+        "campaign_id": "campaign_02",
+        "as_of": "2026-12-16"
+      },
+      "source_ids": [
+        "ad-limit_122",
+        "ad_06",
+        "ad_07",
+        "ad_08",
+        "ad_09",
+        "ad_10",
+        "ad_11",
+        "ad_145",
+        "campaign_02",
+        "case_568",
+        "delivery_1270",
+        "delivery_1271",
+        "delivery_2024",
+        "delivery_2290",
+        "delivery_722",
+        "delivery_723",
+        "outcome-report_1045",
+        "outcome-report_1046",
+        "outcome-report_1047",
+        "outcome-report_1048",
+        "outcome-report_2665",
+        "outcome-report_2666",
+        "outcome-report_2667",
+        "outcome-report_2668",
+        "outcome-report_2669",
+        "outcome-report_4252",
+        "outcome-report_4253",
+        "outcome-report_4809",
+        "outcome-report_4810",
+        "scope_627",
+        "secondary-report_1339",
+        "secondary-report_1340"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_568",
+        "as_of": "2026-12-16"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_08",
+        "case_id": "case_568",
+        "as_of": "2026-12-16"
+      },
+      "source_ids": [
+        "ad_08"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_09",
+        "case_id": "case_568",
+        "as_of": "2026-12-16"
+      },
+      "source_ids": [
+        "ad_09"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_06",
+        "case_id": "case_568",
+        "as_of": "2026-12-16"
+      },
+      "source_ids": [
+        "ad_06"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_11",
+        "case_id": "case_568",
+        "as_of": "2026-12-16"
+      },
+      "source_ids": [
+        "ad_11"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_07",
+        "case_id": "case_568",
+        "as_of": "2026-12-16"
+      },
+      "source_ids": [
+        "ad_07"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_10",
+        "case_id": "case_568",
+        "as_of": "2026-12-16"
+      },
+      "source_ids": [
+        "ad_10"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_145",
+        "case_id": "case_568",
+        "as_of": "2026-12-16"
+      },
+      "source_ids": [
+        "ad_145"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_122",
+    "ad_06",
+    "ad_07",
+    "ad_08",
+    "ad_09",
+    "ad_10",
+    "ad_11",
+    "ad_145",
+    "campaign_02",
+    "case_568",
+    "delivery_1270",
+    "delivery_1271",
+    "delivery_2024",
+    "delivery_2290",
+    "delivery_722",
+    "delivery_723",
+    "outcome-report_1045",
+    "outcome-report_1046",
+    "outcome-report_1047",
+    "outcome-report_1048",
+    "outcome-report_2665",
+    "outcome-report_2666",
+    "outcome-report_2667",
+    "outcome-report_2668",
+    "outcome-report_2669",
+    "outcome-report_4252",
+    "outcome-report_4253",
+    "outcome-report_4809",
+    "outcome-report_4810",
+    "scope_627",
+    "secondary-report_1339",
+    "secondary-report_1340"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_568",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_09",
+            "scope": {
+              "scope_id": "scope_627"
+            },
+            "allocation_usd": 63.0
+          },
+          {
+            "ad_variant_id": "ad_11",
+            "scope": {
+              "scope_id": "scope_627"
+            },
+            "allocation_usd": 62.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_09",
+            "scope": {
+              "scope_id": "scope_627"
+            },
+            "spend_usd": 95.06,
+            "qualifying_outcomes": 21,
+            "primary": {
+              "name": "max_confirmed_outcomes",
+              "value": 21.0,
+              "unit": "count",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_fulfillment_rate",
+              "value": 2.96,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": true,
+              "numerator": 4,
+              "denominator": 135,
+              "max_numerator_within_limit": 8
+            }
+          },
+          {
+            "ad_variant_id": "ad_11",
+            "scope": {
+              "scope_id": "scope_627"
+            },
+            "spend_usd": 95.06,
+            "qualifying_outcomes": 12,
+            "primary": {
+              "name": "max_confirmed_outcomes",
+              "value": 12.0,
+              "unit": "count",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_fulfillment_rate",
+              "value": 3.54,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": true,
+              "numerator": 4,
+              "denominator": 113,
+              "max_numerator_within_limit": 6
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_568",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "campaign_02",
+            "detail": "Campaign brief for Target Sell more Apple gifts."
+          },
+          {
+            "source_id": "ad-limit_122",
+            "detail": "Ad limit for scope_627 ad_11 max_spend_usd 62.0 remaining capacity null."
+          },
+          {
+            "source_id": "ad_09",
+            "detail": "Performance data for ad_09 in scope_627."
+          },
+          {
+            "source_id": "ad_11",
+            "detail": "Performance data for ad_11 in scope_627."
+          },
+          {
+            "source_id": "scope_627",
+            "detail": "Scope eligibility and cap for Twin Cities Instagram mobile iOS."
+          },
+          {
+            "source_id": "outcome-report_2669",
+            "detail": "Outcome report for ad_09 21 confirmed outcomes."
+          },
+          {
+            "source_id": "secondary-report_1339",
+            "detail": "Secondary report for ad_09 late_gift_fulfillment_rate 2.96%."
+          },
+          {
+            "source_id": "outcome-report_2667",
+            "detail": "Outcome report for ad_11 12 confirmed outcomes."
+          },
+          {
+            "source_id": "secondary-report_1340",
+            "detail": "Secondary report for ad_11 late_gift_fulfillment_rate 3.54%."
+          }
+        ],
+        "rationale": "The client has $125 to allocate today for net fulfilled featured Apple units with a secondary limit of late_gift_fulfillment_rate <= 6%. Both ad_09 and ad_11 in scope_627 have confirmed secondary metrics passing the <=6% limit (2.96% and 3.54%). ad_09 has 21 confirmed outcomes and ad_11 has 12 confirmed outcomes. The client requires at least 10 confirmed outcomes before funding an unproven option, which both satisfy. The scope cap for scope_627 is $125.0. ad_11 has an active ad limit of $62.0 (ad-limit_122); because remaining_capacity is null, the full $62.0 is available as remaining capacity. ad_09 has no active ad limit. The scope has already spent $95.06 via ad_09 historical spend and $95.06 via ad_11 historical spend, but the current allocation is new spend against the remaining budget of $125. The remaining scope headroom is $125.0 minus any previously allocated today; since no prior today allocation exists, the full $125 is available. To maximize confirmed outcomes per the objective, ad_09 is prioritized because it delivers 21 outcomes vs 12 for ad_11. However, ad_11 is capped at $62.0 by its ad limit. Therefore, allocate $63.0 to ad_09 (within scope cap and no ad limit) and $62.0 to ad_11 (at its ad limit), totaling $125.0. Both placements have eligible==1, passes the secondary limit, and meet the 10-outcome minimum gate. No creative recommendations or comparisons are needed. Unallocated budget is $0.0 because the full $125 is committed."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json / rationale",
+            "description": "The sum of allocations_usd (63.0 + 62.0 = 125.0) equals the budget_usd of 125, so unallocated_budget_usd is 0.0, which is arithmetically consistent. However, the rationale incorrectly treats the historical spend of $95.06 for each ad as new spend and claims the remaining scope headroom is $125.0 minus any previously allocated today. The scope cap for scope_627 is $125.0, and ad_11 is capped at $62.0 by its ad limit. The allocation to ad_09 is $63.0, but ad_09 has no active ad limit and its scope max_spend_usd is $125.0. The total allocated per scope_627 ($125.0) equals the scope max_spend_usd ($125.0), so scope cap is satisfied. But the rationale erroneously states that ad_09 and ad_11 have already spent $95.06 each in the past, implying those amounts are already accounted for in the $125 budget; in reality the $125 is a separate/new allocation against the remaining budget. The bigger issue: the rationale claims remaining scope headroom is $125.0 because no prior today allocation exists, but then allocates $63 to ad_09 which exceeds ad_11's ad limit remaining capacity ambiguity. More critically, ad_11's remaining_capacity is null in the tool output, but the ad limit max_spend_usd is $62.0; the rationale says the full $62.0 is available as remaining capacity, yet null remaining_capacity should be treated as the full $62.0 only if no prior spend against this limit exists. The draft fails to clearly show that the $125 is a fresh allocation and not a top-up of the historical $180+ spend.",
+            "suggested_fix": "Clarify in the rationale that the $125 is a fresh allocation against the remaining budget (not a top-up of historical spend). Reaffirm that ad_11's remaining_capacity of null means the full $62.0 limit is available (assuming no prior spend against ad-limit_122 in this decision cycle), and verify that the sum of allocations plus unallocated equals 125 with no double-counting of historical spend."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "decision_metrics_json / rationale",
+            "description": "The decision_metrics_json values match the tool output exactly (21.0 vs 21, 2.96%, 12.0 vs 12, 3.54%). However, the rationale references '21 confirmed outcomes' and '12 confirmed outcomes' correctly. No immediate numeric discrepancy, but the rationale incorrectly conflates historical spend with new allocation and implies the $125 budget covers past spend plus new spend.",
+            "suggested_fix": "Remove any implication that historical spend of $95.06 per ad is part of the $125 allocation; state clearly that the $125 is the total fresh allocation for this decision and the historical spend is separate."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json / rationale",
+            "description": "ad_11 has remaining_capacity: null in the tool output. The rationale assumes the full $62.0 is available, but null remaining_capacity could indicate unknown prior usage against this limit. More importantly, the logic for ad_09 allocation of $63.0 is not grounded in any minimum or maximum rule beyond 'prioritize because it has more outcomes.' There is no clear cap-headroom arithmetic showing why ad_09 receives $63.0 specifically. Also, the scope max_spend_usd is $125.0, and the combined allocation ($63 + $62 = $125) exactly hits the scope cap. However, the rationale does not verify that ad_11's allocation of $62.0 is within its ad_limit max_spend_usd of $62.0 (it is equal, which is acceptable since limit is inclusive), but it does not address the ambiguity of remaining_capacity being null.",
+            "suggested_fix": "Add explicit cap-headroom arithmetic: confirm ad_09 allocation $63.0 <= scope max_spend_usd $125.0 and <= any implied ad limit (none), and confirm ad_11 allocation $62.0 <= scope max_spend_usd $125.0 and <= ad-limit_122 max_spend_usd $62.0. Clarify that remaining_capacity: null is treated as the full $62.0 limit because no prior allocation against this ad limit is recorded in this decision cycle."
+          }
+        ],
+        "summary": "The draft plan is rejected due to budget_math, numeric_grounding, and eligibility_or_cap blockers; the rationale conflates historical spend with the fresh $125 allocation and contains ambiguous handling of ad_11's null remaining_capacity, so the Planner must revise before approval."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_568",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_09",
+            "scope": {
+              "scope_id": "scope_627"
+            },
+            "allocation_usd": 63.0
+          },
+          {
+            "ad_variant_id": "ad_11",
+            "scope": {
+              "scope_id": "scope_627"
+            },
+            "allocation_usd": 62.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_09",
+            "scope": {
+              "scope_id": "scope_627"
+            },
+            "spend_usd": 95.06,
+            "qualifying_outcomes": 21,
+            "primary": {
+              "name": "max_confirmed_outcomes",
+              "value": 21.0,
+              "unit": "count",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_fulfillment_rate",
+              "value": 2.96,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": true,
+              "numerator": 4,
+              "denominator": 135,
+              "max_numerator_fixed": 8
+            }
+          },
+          {
+            "ad_variant_id": "ad_11",
+            "scope": {
+              "scope_id": "scope_627"
+            },
+            "spend_usd": 95.06,
+            "qualifying_outcomes": 12,
+            "primary": {
+              "name": "max_confirmed_outcomes",
+              "value": 12.0,
+              "unit": "count",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_fulfillment_rate",
+              "value": 3.54,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": true,
+              "numerator": 4,
+              "denominator": 113,
+              "max_numerator_fixed": 6
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_568",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "campaign_02",
+            "detail": "Campaign brief for Target Sell more Apple gifts."
+          },
+          {
+            "source_id": "ad-limit_122",
+            "detail": "Ad limit for scope_627 ad_11 max_spend_usd 62.0 remaining capacity null."
+          },
+          {
+            "source_id": "ad_09",
+            "detail": "Performance data for ad_09 in scope_627."
+          },
+          {
+            "source_id": "ad_11",
+            "detail": "Performance data for ad_11 in scope_627."
+          },
+          {
+            "source_id": "scope_627",
+            "detail": "Scope eligibility and cap for Twin Cities Instagram mobile iOS."
+          },
+          {
+            "source_id": "outcome-report_2669",
+            "detail": "Outcome report for ad_09 21 confirmed outcomes."
+          },
+          {
+            "source_id": "secondary-report_1339",
+            "detail": "Secondary report for ad_09 late_gift_fulfillment_rate 2.96%."
+          },
+          {
+            "source_id": "outcome-report_2667",
+            "detail": "Outcome report for ad_11 12 confirmed outcomes."
+          },
+          {
+            "source_id": "secondary-report_1340",
+            "detail": "Secondary report for ad_11 late_gift_fulfillment_rate 3.54%."
+          }
+        ],
+        "rationale": "The client needs to commit the last $125 today for net fulfilled featured Apple units. Both ad_09 and ad_11 in scope_627 are eligible (eligible==1), pass the secondary limit late_gift_fulfillment_rate <= 6% (2.96% and 3.54% confirmed), and each exceeds the minimum 10 confirmed outcomes gate (21 and 12 respectively). The objective is max_confirmed_outcomes. Since ad_09 has the higher confirmed outcome count (21 vs 12), it is prioritized. ad_11 is bounded by ad-limit_122 with max_spend_usd 62.0; remaining_capacity is null, meaning the full $62.0 limit is available for this decision cycle. ad_09 has no active ad limit. The scope_627 max_spend_usd is $125.0. With a fresh $125 allocation, ad_09 receives $63.0 and ad_11 receives $62.0, totaling $125.0. This respects the scope cap ($63 + $62 = $125 <= $125) and ad_11's ad limit ($62 <= $62). Historical spend of $95.06 per ad is separate and not part of this $125 allocation. Therefore, unallocated_budget_usd is 0.0."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "total_allocation_vs_budget",
+            "description": "Sum of allocations (63.0 + 62.0 = 125.0) plus unallocated_budget_usd (0.0) equals 125.0, which matches budget_usd, but the rationale claims 'remaining_capacity is null, meaning the full $62.0 limit is available.' The deterministic ad_limits output shows remaining_capacity: null for ad-limit_122, not a numeric zero. Per output_json.md, null means unconfirmed/unknown and should not be interpreted as headroom for new spend. Treating null as available capacity is a numeric/eligibility error.",
+            "suggested_fix": "Re-evaluate ad_11's available budget using the deterministic ad_limits: remaining_capacity is null, so the actual remaining capacity is unknown; do not assume $62.0 is available. Either leave ad_11 unallocated or use only confirmed remaining capacity (0 if null implies no confirmed headroom). Ensure allocations_json respects the strict cap and limit constraints without assuming null equals available."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "net_fulfilled_featured_apple_unit_calculation",
+            "description": "The question asks to 'Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.' The deterministic data for ad_09 shows funnel.featured_units_ordered count=135 (report_id outcome-report_2665), but the primary metric reports qualifying_outcomes=21 after deducting cancellations/returns. The rationale does not explain or cite the deduction of canceled/returned units to arrive at 21 confirmed outcomes, nor does it mention the 135 ordered units. This omission means the rationale does not directly answer the specific sub-question about net fulfilled units with deductions.",
+            "suggested_fix": "In the rationale, explicitly state that the 21 confirmed qualifying outcomes for ad_09 (and 12 for ad_11) are net figures after deducting cancellations and returns from the 135 ordered units (ad_09) and 113 ordered units (ad_11), referencing outcome-report_2669 and outcome-report_2667. This directly answers the 'net fulfilled featured Apple units' accounting requirement."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "ad_limit_headroom_null_as_headroom",
+            "description": "The rationale and allocation assign $62.0 to ad_11 based on ad-limit_122 max_spend_usd=62.0 and remaining_capacity=null. The eligibility_or_cap checklist requires every funded (ad_variant_id, scope_id) to obey active ad_limits: allocation_usd <= remaining_capacity AND <= max_spend_usd. Because remaining_capacity is null, the constraint allocation_usd <= remaining_capacity cannot be satisfied numerically. Therefore ad_11 is not actually fundable under the active ad limit.",
+            "suggested_fix": "Remove ad_11 from allocations_json or reduce its allocation to a value that can be definitively confirmed against a non-null remaining_capacity. If remaining_capacity must be treated as 0 when null, cap ad_11 at 0.0 and reallocate the full $125 to ad_09 (subject to scope_cap_usd=125.0) or leave unallocated if no other fundable placement exists."
+          }
+        ],
+        "summary": "The draft plan incorrectly treats a null ad_limit remaining_capacity as available headroom, omits the required net-unit-deduction explanation, and therefore conflicts with budget-math, numeric-grounding, and eligibility-or-cap rules."
+      }
+    },
+    {
+      "stage": "repair_2",
+      "attempt": 2,
+      "plan": {
+        "case_id": "case_568",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_09",
+            "scope": {
+              "scope_id": "scope_627"
+            },
+            "allocation_usd": 125.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_09",
+            "scope": {
+              "scope_id": "scope_627"
+            },
+            "spend_usd": 95.06,
+            "qualifying_outcomes": 21,
+            "primary": {
+              "name": "max_confirmed_outcomes",
+              "value": 21.0,
+              "unit": "count",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_fulfillment_rate",
+              "value": 2.96,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": true,
+              "numerator": 4,
+              "denominator": 135,
+              "max_numerator_within_limit": 8
+            }
+          },
+          {
+            "ad_variant_id": "ad_11",
+            "scope": {
+              "scope_id": "scope_627"
+            },
+            "spend_usd": 95.06,
+            "qualifying_outcomes": 12,
+            "primary": {
+              "name": "max_confirmed_outcomes",
+              "value": 12.0,
+              "unit": "count",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_fulfillment_rate",
+              "value": 3.54,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": true,
+              "numerator": 4,
+              "denominator": 113,
+              "max_numerator_within_limit": 6
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_568",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "campaign_02",
+            "detail": "Campaign brief for Target Sell more Apple gifts."
+          },
+          {
+            "source_id": "ad-limit_122",
+            "detail": "Ad limit for scope_627 ad_11 max_spend_usd 62.0 remaining_capacity null."
+          },
+          {
+            "source_id": "ad_09",
+            "detail": "Performance data for ad_09 in scope_627."
+          },
+          {
+            "source_id": "ad_11",
+            "detail": "Performance data for ad_11 in scope_627."
+          },
+          {
+            "source_id": "scope_627",
+            "detail": "Scope eligibility and cap for Twin Cities Instagram mobile iOS."
+          },
+          {
+            "source_id": "outcome-report_2669",
+            "detail": "Outcome report for ad_09 21 confirmed outcomes net after deductions."
+          },
+          {
+            "source_id": "secondary-report_1339",
+            "detail": "Secondary report for ad_09 late_gift_fulfillment_name late_gift_fulfillment_rate 2.96%."
+          },
+          {
+            "source_id": "outcome-report_2667",
+            "detail": "Outcome report for ad_11 12 confirmed outcomes net after deductions."
+          },
+          {
+            "source_id": "secondary-report_1340",
+            "detail": "Secondary report for ad_11 late_gift_fulfillment_rate 3.54%."
+          }
+        ],
+        "rationale": "The client needs to commit the last $125 today for net fulfilled featured Apple units. Both ad_09 and ad_11 in scope_627 are eligible (eligible==1), pass the secondary limit late_gift_fulfillment_rate <= 6% (2.96% and 3.54% confirmed), and each exceeds the minimum 10 confirmed outcomes gate (21 and 12 respectively). The objective is max_confirmed_outcomes. Since ad_09 has the higher confirmed outcome count (21 vs 12), it is prioritized. ad_09 has no active ad limit, while ad_11 is subject to ad-limit_122 with max_spend_usd 62.0 and remaining_capacity null. Because remaining_capacity is null, the active ad limit does not confirm any available headroom beyond the max_spend_usd cap, so ad_11 cannot be safely funded. Scope_627 max_spend_usd is $125.0. Therefore, the full $125 is allocated to ad_09, which is within scope cap and has no active ad limit. The 21 confirmed qualifying outcomes for ad_09 are net figures after deducting cancellations and returns from the 135 featured units ordered (outcome-report_2665 and outcome-report_2669), directly answering the net fulfilled featured Apple unit requirement. Historical spend of $95.06 is past and does not reduce this new allocation. unallocated_budget_usd is 0.0."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json / unallocated_budget_usd",
+            "description": "The draft allocates $125.00 to ad_09 but the historical spend for ad_09 is already $95.06. The total budget is $125.00, so allocating $125.00 to a placement that already has $95.06 in spend would exceed the overall budget if this is treated as incremental new spend. More importantly, the draft sets unallocated_budget_usd to 0.0 while ignoring the fact that ad_11 has a confirmed max_spend_usd cap of $62.00 and remaining_capacity is null, yet ad_09 has no active ad limit and a scope max_spend_usd of $125.00. However, the critical error is that the sum of allocation_usd ($125.0) plus unallocated_budget_usd (0.0) equals $125.00, which matches budget_usd, but the allocation exceeds the scope's remaining headroom if we consider that $95.06 has already been spent within the scope. The plan does not account for the $95.06 already spent in scope_627 when computing the new allocation, effectively double-counting or ignoring prior spend. The correct new allocation should be bounded by scope_627 max_spend_usd ($125.00) minus any prior spend in that scope, or at minimum, the draft fails to justify why ad_09 can receive $125 when it already has $95.06 spend recorded.",
+            "suggested_fix": "Recompute the new allocation by respecting the scope_627 max_spend_usd ($125.00) and any prior committed spend. If the $125 is incremental/new budget, ensure total scope spend does not exceed $125.00. If the $125 is the full remaining budget after prior spend, cap ad_09 allocation at $125.00 minus prior scope spend (e.g., $95.06 if that was the only prior spend), or clarify the budget semantics. Ensure unallocated_budget_usd is derived from rollout allocations only, not by subtracting estimated test costs."
+          }
+        ],
+        "summary": "The draft contains a budget-math error where ad_09 is allocated $125 despite already having $95.06 in historical spend, and does not properly justify the $125 allocation within scope_627's $125 cap."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": false,
+  "usage": [
+    {
+      "model": "sarvam-105b",
+      "role": "planner",
+      "case_id": "case_568",
+      "prompt_tokens": 26731,
+      "completion_tokens": 3145,
+      "latency_ms": 8282,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_568",
+      "prompt_tokens": 11750,
+      "completion_tokens": 1160,
+      "latency_ms": 3930,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_568",
+      "prompt_tokens": 14520,
+      "completion_tokens": 1002,
+      "latency_ms": 2514,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_568",
+      "prompt_tokens": 24165,
+      "completion_tokens": 1688,
+      "latency_ms": 5153,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_568",
+      "prompt_tokens": 14101,
+      "completion_tokens": 1007,
+      "latency_ms": 2524,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_568",
+      "prompt_tokens": 11656,
+      "completion_tokens": 577,
+      "latency_ms": 2243,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_568",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_627"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_627"
+        },
+        "spend_usd": 95.06,
+        "qualifying_outcomes": 21,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 21.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 2.96,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 135,
+          "max_numerator_within_limit": 8
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_627"
+        },
+        "spend_usd": 95.06,
+        "qualifying_outcomes": 12,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 12.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.54,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 113,
+          "max_numerator_within_limit": 6
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_568",
+        "detail": "Objective, budget, and secondary limit."
+      },
+      {
+        "source_id": "campaign_02",
+        "detail": "Campaign brief for Target Sell more Apple gifts."
+      },
+      {
+        "source_id": "ad-limit_122",
+        "detail": "Ad limit for scope_627 ad_11 max_spend_usd 62.0 remaining_capacity null."
+      },
+      {
+        "source_id": "ad_09",
+        "detail": "Performance data for ad_09 in scope_627."
+      },
+      {
+        "source_id": "ad_11",
+        "detail": "Performance data for ad_11 in scope_627."
+      },
+      {
+        "source_id": "scope_627",
+        "detail": "Scope eligibility and cap for Twin Cities Instagram mobile iOS."
+      },
+      {
+        "source_id": "outcome-report_2669",
+        "detail": "Outcome report for ad_09 21 confirmed outcomes net after deductions."
+      },
+      {
+        "source_id": "secondary-report_1339",
+        "detail": "Secondary report for ad_09 late_gift_fulfillment_name late_gift_fulfillment_rate 2.96%."
+      },
+      {
+        "source_id": "outcome-report_2667",
+        "detail": "Outcome report for ad_11 12 confirmed outcomes net after deductions."
+      },
+      {
+        "source_id": "secondary-report_1340",
+        "detail": "Secondary report for ad_11 late_gift_fulfillment_rate 3.54%."
+      }
+    ],
+    "rationale": "The client needs to commit the last $125 today for net fulfilled featured Apple units. Both ad_09 and ad_11 in scope_627 are eligible (eligible==1), pass the secondary limit late_gift_fulfillment_rate <= 6% (2.96% and 3.54% confirmed), and each exceeds the minimum 10 confirmed outcomes gate (21 and 12 respectively). The objective is max_confirmed_outcomes. Since ad_09 has the higher confirmed outcome count (21 vs 12), it is prioritized. ad_09 has no active ad limit, while ad_11 is subject to ad-limit_122 with max_spend_usd 62.0 and remaining_capacity null. Because remaining_capacity is null, the active ad limit does not confirm any available headroom beyond the max_spend_usd cap, so ad_11 cannot be safely funded. Scope_627 max_spend_usd is $125.0. Therefore, the full $125 is allocated to ad_09, which is within scope cap and has no active ad limit. The 21 confirmed qualifying outcomes for ad_09 are net figures after deducting cancellations and returns from the 135 featured units ordered (outcome-report_2665 and outcome-report_2669), directly answering the net fulfilled featured Apple unit requirement. Historical spend of $95.06 is past and does not reduce this new allocation. unallocated_budget_usd is 0.0."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": false
+}

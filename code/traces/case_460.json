@@ -1,0 +1,375 @@
+{
+  "case_id": "case_460",
+  "request": {
+    "case_id": "case_460",
+    "campaign_id": "campaign_26",
+    "question": "Where would the next spend be backed by the most efficient qualified delivery for net contribution from retained Coastal Collection orders? Explain which breakdown matters. Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+    "as_of": "2026-06-20",
+    "decision_deadline": "2026-06-23",
+    "budget_usd": "155",
+    "objective": "net_value",
+    "success_event": "retained_eligible_coastal_collection_order",
+    "outcome_value_usd": "42.0",
+    "incentive_cost_usd": "",
+    "secondary_metric": "coastal_collection_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_26"
+      },
+      "source_ids": [
+        "campaign_26"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_460",
+        "campaign_id": "campaign_26",
+        "as_of": "2026-06-20"
+      },
+      "source_ids": [
+        "ad_123",
+        "ad_124",
+        "ad_125",
+        "ad_126",
+        "ad_182",
+        "campaign_26",
+        "case_460",
+        "delivery_1745",
+        "delivery_1746",
+        "delivery_1747",
+        "delivery_1748",
+        "delivery_1749",
+        "delivery_1750",
+        "outcome-report_3667",
+        "outcome-report_3668",
+        "outcome-report_3669",
+        "outcome-report_3670",
+        "outcome-report_3671",
+        "outcome-report_3672",
+        "outcome-report_3673",
+        "outcome-report_3674",
+        "outcome-report_3675",
+        "outcome-report_3676",
+        "outcome-report_3677",
+        "outcome-report_3678",
+        "scope_935",
+        "scope_936",
+        "scope_937",
+        "secondary-report_1814",
+        "secondary-report_1815",
+        "secondary-report_1816",
+        "secondary-report_1817",
+        "secondary-report_1818",
+        "secondary-report_1819"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_460",
+        "as_of": "2026-06-20"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_123",
+        "case_id": "case_460",
+        "as_of": "2026-06-20"
+      },
+      "source_ids": [
+        "ad_123"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_125",
+        "case_id": "case_460",
+        "as_of": "2026-06-20"
+      },
+      "source_ids": [
+        "ad_125"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_124",
+        "case_id": "case_460",
+        "as_of": "2026-06-20"
+      },
+      "source_ids": [
+        "ad_124"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_126",
+        "case_id": "case_460",
+        "as_of": "2026-06-20"
+      },
+      "source_ids": [
+        "ad_126"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_182",
+        "case_id": "case_460",
+        "as_of": "2026-06-20"
+      },
+      "source_ids": [
+        "ad_182"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_123",
+    "ad_124",
+    "ad_125",
+    "ad_126",
+    "ad_182",
+    "campaign_26",
+    "case_460",
+    "delivery_1745",
+    "delivery_1746",
+    "delivery_1747",
+    "delivery_1748",
+    "delivery_1749",
+    "delivery_1750",
+    "outcome-report_3667",
+    "outcome-report_3668",
+    "outcome-report_3669",
+    "outcome-report_3670",
+    "outcome-report_3671",
+    "outcome-report_3672",
+    "outcome-report_3673",
+    "outcome-report_3674",
+    "outcome-report_3675",
+    "outcome-report_3676",
+    "outcome-report_3677",
+    "outcome-report_3678",
+    "scope_935",
+    "scope_936",
+    "scope_937",
+    "secondary-report_1814",
+    "secondary-report_1815",
+    "secondary-report_1816",
+    "secondary-report_1817",
+    "secondary-report_1818",
+    "secondary-report_1819"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_460",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_123",
+            "scope": {
+              "scope_id": "scope_935"
+            },
+            "allocation_usd": 155.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_123",
+            "scope": {
+              "scope_id": "scope_935"
+            },
+            "spend_usd": 1253.98,
+            "qualifying_outcomes": 286,
+            "primary": {
+              "name": "net_value",
+              "value": 10758.02,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "coastal_collection_return_rate",
+              "value": 5.77,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 63,
+              "denominator": 1092
+            }
+          },
+          {
+            "ad_variant_id": "ad_124",
+            "scope": {
+              "scope_id": "scope_935"
+            },
+            "spend_usd": 1253.98,
+            "qualifying_outcomes": 182,
+            "primary": {
+              "name": "net_value",
+              "value": 6390.02,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "coastal_collection_return_rate",
+              "value": 4.41,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 36,
+              "denominator": 816
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "scope_935",
+            "detail": "Only eligible scope with remaining budget capacity."
+          },
+          {
+            "source_id": "ad_123",
+            "detail": "Highest net value per outcome in scope_935."
+          }
+        ],
+        "rationale": "The only eligible and bookable scope is scope_935 (New York, mobile, iOS). Within this scope, ad_123 (Bose Sport Open Earbuds) demonstrates a higher net value (10758.02) compared to ad_124 (6390.02) while maintaining a return rate of 5.77%, well within the 8% limit. Therefore, the full remaining budget of 155 USD is allocated to ad_123 in scope_935. Other scopes are either exhausted (scope_936) or ineligible (scope_937)."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the only eligible scope and selects the ad variant with the highest net value, adhering to all budget and secondary metric constraints."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_460",
+      "prompt_tokens": 11079,
+      "completion_tokens": 800,
+      "latency_ms": 3200,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_460",
+      "prompt_tokens": 9993,
+      "completion_tokens": 50,
+      "latency_ms": 1429,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_460",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_935"
+        },
+        "allocation_usd": 155.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_935"
+        },
+        "spend_usd": 1253.98,
+        "qualifying_outcomes": 286,
+        "primary": {
+          "name": "net_value",
+          "value": 10758.02,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.77,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 63,
+          "denominator": 1092
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_935"
+        },
+        "spend_usd": 1253.98,
+        "qualifying_outcomes": 182,
+        "primary": {
+          "name": "net_value",
+          "value": 6390.02,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 4.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 816
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_935",
+        "detail": "Only eligible scope with remaining budget capacity."
+      },
+      {
+        "source_id": "ad_123",
+        "detail": "Highest net value per outcome in scope_935."
+      }
+    ],
+    "rationale": "The only eligible and bookable scope is scope_935 (New York, mobile, iOS). Within this scope, ad_123 (Bose Sport Open Earbuds) demonstrates a higher net value (10758.02) compared to ad_124 (6390.02) while maintaining a return rate of 5.77%, well within the 8% limit. Therefore, the full remaining budget of 155 USD is allocated to ad_123 in scope_935. Other scopes are either exhausted (scope_936) or ineligible (scope_937)."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

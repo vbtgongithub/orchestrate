@@ -1,0 +1,540 @@
+{
+  "case_id": "case_435",
+  "request": {
+    "case_id": "case_435",
+    "campaign_id": "campaign_18",
+    "question": "The Atlanta grocery account needs one approved first-basket creative. The archive includes masters with shared footage. Inspect the served playback windows and the latest handoff. Explain what ran, what the trial measured, and a clean next test for the placement. Count the first paid and fulfilled grocery order once per eligible customer. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
+    "as_of": "2026-07-03",
+    "decision_deadline": "2026-07-07",
+    "budget_usd": "160",
+    "objective": "cost_per_outcome",
+    "success_event": "fulfilled_eligible_first_grocery_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "substitution_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_18"
+      },
+      "source_ids": [
+        "campaign_18"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_435",
+        "campaign_id": "campaign_18",
+        "as_of": "2026-07-03"
+      },
+      "source_ids": [
+        "ab-test_435",
+        "ad-limit_941",
+        "ad-limit_943",
+        "ad-limit_945",
+        "ad-limit_946",
+        "ad_170",
+        "ad_220",
+        "ad_221",
+        "ad_81",
+        "ad_82",
+        "ad_83",
+        "ad_84",
+        "campaign_18",
+        "case_435",
+        "delivery_2249",
+        "delivery_2250",
+        "delivery_2251",
+        "outcome-report_4726",
+        "outcome-report_4727",
+        "outcome-report_4728",
+        "outcome-report_4729",
+        "outcome-report_4730",
+        "outcome-report_4731",
+        "outcome-report_5276",
+        "outcome-report_5277",
+        "scope_1289",
+        "scope_1290",
+        "secondary-report_2275",
+        "secondary-report_2276",
+        "secondary-report_2277",
+        "video-segment_621",
+        "video-segment_622",
+        "video-segment_623",
+        "video-segment_624",
+        "video-segment_625",
+        "video-segment_626"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_435",
+        "as_of": "2026-07-03"
+      },
+      "source_ids": [
+        "ab-test_435"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_81",
+        "case_id": "case_435",
+        "as_of": "2026-07-03"
+      },
+      "source_ids": [
+        "ad_81"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_82",
+        "case_id": "case_435",
+        "as_of": "2026-07-03"
+      },
+      "source_ids": [
+        "ad_82"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_84",
+        "case_id": "case_435",
+        "as_of": "2026-07-03"
+      },
+      "source_ids": [
+        "ad_84"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_83",
+        "case_id": "case_435",
+        "as_of": "2026-07-03"
+      },
+      "source_ids": [
+        "ad_83"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_170",
+        "case_id": "case_435",
+        "as_of": "2026-07-03"
+      },
+      "source_ids": [
+        "ad_170"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_221",
+        "case_id": "case_435",
+        "as_of": "2026-07-03"
+      },
+      "source_ids": [
+        "ad_221"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_220",
+        "case_id": "case_435",
+        "as_of": "2026-07-03"
+      },
+      "source_ids": [
+        "ad_220"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ab-test_435",
+    "ad-limit_941",
+    "ad-limit_943",
+    "ad-limit_945",
+    "ad-limit_946",
+    "ad_170",
+    "ad_220",
+    "ad_221",
+    "ad_81",
+    "ad_82",
+    "ad_83",
+    "ad_84",
+    "campaign_18",
+    "case_435",
+    "delivery_2249",
+    "delivery_2250",
+    "delivery_2251",
+    "outcome-report_4726",
+    "outcome-report_4727",
+    "outcome-report_4728",
+    "outcome-report_4729",
+    "outcome-report_4730",
+    "outcome-report_4731",
+    "outcome-report_5276",
+    "outcome-report_5277",
+    "scope_1289",
+    "scope_1290",
+    "secondary-report_2275",
+    "secondary-report_2276",
+    "secondary-report_2277",
+    "video-segment_621",
+    "video-segment_622",
+    "video-segment_623",
+    "video-segment_624",
+    "video-segment_625",
+    "video-segment_626"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [
+      "ad-limit_942",
+      "ad-limit_944"
+    ],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_435",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_220",
+            "scope": {
+              "scope_id": "scope_1289"
+            },
+            "allocation_usd": 160.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_220",
+            "scope": {
+              "scope_id": "scope_1289"
+            },
+            "spend_usd": 664.08,
+            "qualifying_outcomes": 110,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.04,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "substitution_rate",
+              "value": 7.41,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 32,
+              "denominator": 432
+            }
+          },
+          {
+            "ad_variant_id": "ad_221",
+            "scope": {
+              "scope_id": "scope_1289"
+            },
+            "spend_usd": 664.08,
+            "qualifying_outcomes": 82,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.1,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "substitution_rate",
+              "value": 6.38,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 24,
+              "denominator": 376
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_435",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "Visual presentation: Family table sequence (ad_221) vs. Kitchen counter sequence (ad_220)"
+            ],
+            "held_fixed": [
+              "Audience",
+              "Placement",
+              "Delivery dates",
+              "Qualifying cohort",
+              "Offer",
+              "Destination"
+            ],
+            "finding": "Both arms passed the 10% substitution rate limit. Arm 02 (ad_220) outperformed Arm 01 (ad_221) with a lower CPA of $6.04 vs $8.10 and 110 vs 82 qualifying outcomes.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          },
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "A: Current 'Check delivery' copy",
+              "B: 'Restock the pantry' copy"
+            ],
+            "varied": [
+              "Ad copy"
+            ],
+            "held_fixed": [
+              "Video footage (ad_220)",
+              "Audience",
+              "Placement",
+              "Offer",
+              "Destination",
+              "CTA"
+            ],
+            "finding": null,
+            "decision_rule": "Lower cost_per_outcome while maintaining substitution_rate <= 10%.",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_435",
+            "detail": "Budget of $160 and secondary limit of 10% substitution rate."
+          },
+          {
+            "source_id": "ab-test_435",
+            "detail": "Comparison of ad_220 and ad_221 in Atlanta."
+          },
+          {
+            "source_id": "ad_220",
+            "detail": "Winning creative with copy 'Check delivery for your ZIP code before building your first Amazon Grocery basket.' and visual of kitchen counter with produce and coffee mug."
+          },
+          {
+            "source_id": "ad_82",
+            "detail": "Source for proposed 'Restock the pantry' copy."
+          },
+          {
+            "source_id": "scope_1289",
+            "detail": "Eligible Atlanta scope with $160 max spend."
+          },
+          {
+            "source_id": "ad-limit_946",
+            "detail": "Confirmed limit for ad_220 in scope_1289."
+          }
+        ],
+        "rationale": "The trial (ab-test_435) measured the impact of visual presentation, comparing a family table sequence (ad_221) against a kitchen counter sequence (ad_220). Both variants passed the secondary substitution rate limit (<= 10%), but ad_220 was the clear winner with a CPA of $6.04 compared to $8.10 for ad_221. Consequently, ad_220 is approved for rollout. It features the copy 'Check delivery for your ZIP code before building your first Amazon Grocery basket.' and visuals including a kitchen counter with fresh produce, a coffee mug, and smoothies, with on-screen text 'Low prices, every day.' at 00:03.8. The full budget of $160 is allocated to ad_220 in scope_1289, respecting both the scope cap and the ad limit (ad-limit_946). A follow-up A/B test is proposed to test the current 'Check delivery' copy against the 'Restock the pantry' copy from ad_82, while keeping the winning ad_220 video footage and all other parameters fixed."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the winning creative (ad_220) based on the A/B test results, adheres to all budget and scope constraints, and provides a valid follow-up test proposal."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_435",
+      "prompt_tokens": 34840,
+      "completion_tokens": 2892,
+      "latency_ms": 109134,
+      "attempts": 3,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_435",
+      "prompt_tokens": 15147,
+      "completion_tokens": 63,
+      "latency_ms": 1208,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_435",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_220",
+        "scope": {
+          "scope_id": "scope_1289"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_220",
+        "scope": {
+          "scope_id": "scope_1289"
+        },
+        "spend_usd": 664.08,
+        "qualifying_outcomes": 110,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 432
+        }
+      },
+      {
+        "ad_variant_id": "ad_221",
+        "scope": {
+          "scope_id": "scope_1289"
+        },
+        "spend_usd": 664.08,
+        "qualifying_outcomes": 82,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 6.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 376
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_435",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Visual presentation: Family table sequence (ad_221) vs. Kitchen counter sequence (ad_220)"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Placement",
+          "Delivery dates",
+          "Qualifying cohort",
+          "Offer",
+          "Destination"
+        ],
+        "finding": "Both arms passed the 10% substitution rate limit. Arm 02 (ad_220) outperformed Arm 01 (ad_221) with a lower CPA of $6.04 vs $8.10 and 110 vs 82 qualifying outcomes.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current 'Check delivery' copy",
+          "B: 'Restock the pantry' copy"
+        ],
+        "varied": [
+          "Ad copy"
+        ],
+        "held_fixed": [
+          "Video footage (ad_220)",
+          "Audience",
+          "Placement",
+          "Offer",
+          "Destination",
+          "CTA"
+        ],
+        "finding": null,
+        "decision_rule": "Lower cost_per_outcome while maintaining substitution_rate <= 10%.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_435",
+        "detail": "Budget of $160 and secondary limit of 10% substitution rate."
+      },
+      {
+        "source_id": "ab-test_435",
+        "detail": "Comparison of ad_220 and ad_221 in Atlanta."
+      },
+      {
+        "source_id": "ad_220",
+        "detail": "Winning creative with copy 'Check delivery for your ZIP code before building your first Amazon Grocery basket.' and visual of kitchen counter with produce and coffee mug."
+      },
+      {
+        "source_id": "ad_82",
+        "detail": "Source for proposed 'Restock the pantry' copy."
+      },
+      {
+        "source_id": "scope_1289",
+        "detail": "Eligible Atlanta scope with $160 max spend."
+      },
+      {
+        "source_id": "ad-limit_946",
+        "detail": "Confirmed limit for ad_220 in scope_1289."
+      }
+    ],
+    "rationale": "The trial (ab-test_435) measured the impact of visual presentation, comparing a family table sequence (ad_221) against a kitchen counter sequence (ad_220). Both variants passed the secondary substitution rate limit (<= 10%), but ad_220 was the clear winner with a CPA of $6.04 compared to $8.10 for ad_221. Consequently, ad_220 is approved for rollout. It features the copy 'Check delivery for your ZIP code before building your first Amazon Grocery basket.' and visuals including a kitchen counter with fresh produce, a coffee mug, and smoothies, with on-screen text 'Low prices, every day.' at 00:03.8. The full budget of $160 is allocated to ad_220 in scope_1289, respecting both the scope cap and the ad limit (ad-limit_946). A follow-up A/B test is proposed to test the current 'Check delivery' copy against the 'Restock the pantry' copy from ad_82, while keeping the winning ad_220 video footage and all other parameters fixed."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

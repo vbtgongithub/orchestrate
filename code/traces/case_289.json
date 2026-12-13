@@ -1,0 +1,430 @@
+{
+  "case_id": "case_289",
+  "request": {
+    "case_id": "case_289",
+    "campaign_id": "campaign_29",
+    "question": "Where would the next spend be backed by the most efficient qualified delivery for first submitted reviews of passing agent changes? Explain which breakdown matters. Credit one review per eligible developer once the assigned change passes the tests and they submit the review.",
+    "as_of": "2026-10-09",
+    "decision_deadline": "2026-10-12",
+    "budget_usd": "125",
+    "objective": "cost_per_outcome",
+    "success_event": "first_submitted_review_of_passing_agent_change",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "first_exercise_test_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "12"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_29"
+      },
+      "source_ids": [
+        "campaign_29"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_289",
+        "campaign_id": "campaign_29",
+        "as_of": "2026-10-09"
+      },
+      "source_ids": [
+        "ad_135",
+        "ad_136",
+        "ad_137",
+        "ad_138",
+        "ad_185",
+        "ad_186",
+        "ad_206",
+        "ad_207",
+        "campaign_29",
+        "case_289",
+        "delivery_1576",
+        "delivery_1577",
+        "delivery_1578",
+        "delivery_1579",
+        "delivery_1580",
+        "delivery_1581",
+        "outcome-report_3316",
+        "outcome-report_3317",
+        "outcome-report_3318",
+        "outcome-report_3319",
+        "outcome-report_3320",
+        "outcome-report_3321",
+        "outcome-report_3322",
+        "outcome-report_3323",
+        "outcome-report_3324",
+        "outcome-report_3325",
+        "outcome-report_3326",
+        "outcome-report_3327",
+        "scope_821",
+        "scope_822",
+        "scope_823",
+        "secondary-report_1645",
+        "secondary-report_1646",
+        "secondary-report_1647",
+        "secondary-report_1648",
+        "secondary-report_1649",
+        "secondary-report_1650"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_289",
+        "as_of": "2026-10-09"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_136",
+        "case_id": "case_289",
+        "as_of": "2026-10-09"
+      },
+      "source_ids": [
+        "ad_136"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_138",
+        "case_id": "case_289",
+        "as_of": "2026-10-09"
+      },
+      "source_ids": [
+        "ad_138"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_137",
+        "case_id": "case_289",
+        "as_of": "2026-10-09"
+      },
+      "source_ids": [
+        "ad_137"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_135",
+        "case_id": "case_289",
+        "as_of": "2026-10-09"
+      },
+      "source_ids": [
+        "ad_135"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_186",
+        "case_id": "case_289",
+        "as_of": "2026-10-09"
+      },
+      "source_ids": [
+        "ad_186"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_185",
+        "case_id": "case_289",
+        "as_of": "2026-10-09"
+      },
+      "source_ids": [
+        "ad_185"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_206",
+        "case_id": "case_289",
+        "as_of": "2026-10-09"
+      },
+      "source_ids": [
+        "ad_206"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_207",
+        "case_id": "case_289",
+        "as_of": "2026-10-09"
+      },
+      "source_ids": [
+        "ad_207"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_135",
+    "ad_136",
+    "ad_137",
+    "ad_138",
+    "ad_185",
+    "ad_186",
+    "ad_206",
+    "ad_207",
+    "campaign_29",
+    "case_289",
+    "delivery_1576",
+    "delivery_1577",
+    "delivery_1578",
+    "delivery_1579",
+    "delivery_1580",
+    "delivery_1581",
+    "outcome-report_3316",
+    "outcome-report_3317",
+    "outcome-report_3318",
+    "outcome-report_3319",
+    "outcome-report_3320",
+    "outcome-report_3321",
+    "outcome-report_3322",
+    "outcome-report_3323",
+    "outcome-report_3324",
+    "outcome-report_3325",
+    "outcome-report_3326",
+    "outcome-report_3327",
+    "scope_821",
+    "scope_822",
+    "scope_823",
+    "secondary-report_1645",
+    "secondary-report_1646",
+    "secondary-report_1647",
+    "secondary-report_1648",
+    "secondary-report_1649",
+    "secondary-report_1650"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_289",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_136",
+            "scope": {
+              "scope_id": "scope_822"
+            },
+            "allocation_usd": 125.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_136",
+            "scope": {
+              "scope_id": "scope_822"
+            },
+            "spend_usd": 298.44,
+            "qualifying_outcomes": 96,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.11,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_exercise_test_failure_rate",
+              "value": 9.41,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 32,
+              "denominator": 340
+            }
+          },
+          {
+            "ad_variant_id": "ad_135",
+            "scope": {
+              "scope_id": "scope_822"
+            },
+            "spend_usd": 298.44,
+            "qualifying_outcomes": 44,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.78,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_exercise_test_failure_rate",
+              "value": 9.84,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 24,
+              "denominator": 244
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_289",
+            "detail": "Budget of $125 and objective of minimizing cost per outcome."
+          },
+          {
+            "source_id": "scope_822",
+            "detail": "Eligible scope with a max spend cap of $125."
+          },
+          {
+            "source_id": "scope_821",
+            "detail": "Scope is eligible but exhausted (max_spend_usd: 0)."
+          },
+          {
+            "source_id": "scope_823",
+            "detail": "Scope is not eligible."
+          }
+        ],
+        "rationale": "The total budget of $125 is allocated to ad_136 in scope_822, as it is the most efficient eligible placement. The breakdown by scope is the critical factor here: scope_821 is exhausted (max_spend_usd: 0) and scope_823 is ineligible, leaving scope_822 as the only viable option. Within scope_822, ad_136 is the clear winner with a cost per outcome of $3.11, compared to $6.78 for ad_135. Both variants passed the secondary guardrail for first_exercise_test_failure_rate (<= 12%), with ad_136 at 9.41% and ad_135 at 9.84%. The full budget is allocated to ad_136 up to the scope's remaining capacity of $125."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the only eligible and bookable scope (scope_822) and allocates the full budget to the most efficient ad variant (ad_136) within that scope, adhering to all constraints."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_289",
+      "prompt_tokens": 26633,
+      "completion_tokens": 1870,
+      "latency_ms": 75717,
+      "attempts": 3,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_289",
+      "prompt_tokens": 11049,
+      "completion_tokens": 67,
+      "latency_ms": 2657,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_289",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_822"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_822"
+        },
+        "spend_usd": 298.44,
+        "qualifying_outcomes": 96,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.11,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 9.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 340
+        }
+      },
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_822"
+        },
+        "spend_usd": 298.44,
+        "qualifying_outcomes": 44,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.78,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 9.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 244
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_289",
+        "detail": "Budget of $125 and objective of minimizing cost per outcome."
+      },
+      {
+        "source_id": "scope_822",
+        "detail": "Eligible scope with a max spend cap of $125."
+      },
+      {
+        "source_id": "scope_821",
+        "detail": "Scope is eligible but exhausted (max_spend_usd: 0)."
+      },
+      {
+        "source_id": "scope_823",
+        "detail": "Scope is not eligible."
+      }
+    ],
+    "rationale": "The total budget of $125 is allocated to ad_136 in scope_822, as it is the most efficient eligible placement. The breakdown by scope is the critical factor here: scope_821 is exhausted (max_spend_usd: 0) and scope_823 is ineligible, leaving scope_822 as the only viable option. Within scope_822, ad_136 is the clear winner with a cost per outcome of $3.11, compared to $6.78 for ad_135. Both variants passed the secondary guardrail for first_exercise_test_failure_rate (<= 12%), with ad_136 at 9.41% and ad_135 at 9.84%. The full budget is allocated to ad_136 up to the scope's remaining capacity of $125."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

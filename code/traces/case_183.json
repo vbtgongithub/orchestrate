@@ -1,0 +1,375 @@
+{
+  "case_id": "case_183",
+  "request": {
+    "case_id": "case_183",
+    "campaign_id": "campaign_11",
+    "question": "Where would the next spend be backed by the most efficient qualified delivery for net contribution from retained eligible playsets? Explain which breakdown matters. Count paid, fulfilled orders for eligible playsets that customers keep through the return window.",
+    "as_of": "2026-12-19",
+    "decision_deadline": "2026-12-22",
+    "budget_usd": "125",
+    "objective": "net_value",
+    "success_event": "retained_eligible_playset_order",
+    "outcome_value_usd": "26.0",
+    "incentive_cost_usd": "",
+    "secondary_metric": "late_gift_delivery_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_11"
+      },
+      "source_ids": [
+        "campaign_11"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_183",
+        "campaign_id": "campaign_11",
+        "as_of": "2026-12-19"
+      },
+      "source_ids": [
+        "ad_159",
+        "ad_50",
+        "ad_51",
+        "ad_52",
+        "ad_53",
+        "campaign_11",
+        "case_183",
+        "delivery_1461",
+        "delivery_1462",
+        "delivery_1463",
+        "delivery_1464",
+        "delivery_1465",
+        "delivery_1466",
+        "outcome-report_3073",
+        "outcome-report_3074",
+        "outcome-report_3075",
+        "outcome-report_3076",
+        "outcome-report_3077",
+        "outcome-report_3078",
+        "outcome-report_3079",
+        "outcome-report_3080",
+        "outcome-report_3081",
+        "outcome-report_3082",
+        "outcome-report_3083",
+        "outcome-report_3084",
+        "scope_749",
+        "scope_750",
+        "scope_751",
+        "secondary-report_1530",
+        "secondary-report_1531",
+        "secondary-report_1532",
+        "secondary-report_1533",
+        "secondary-report_1534",
+        "secondary-report_1535"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_183",
+        "as_of": "2026-12-19"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_52",
+        "case_id": "case_183",
+        "as_of": "2026-12-19"
+      },
+      "source_ids": [
+        "ad_52"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_53",
+        "case_id": "case_183",
+        "as_of": "2026-12-19"
+      },
+      "source_ids": [
+        "ad_53"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_50",
+        "case_id": "case_183",
+        "as_of": "2026-12-19"
+      },
+      "source_ids": [
+        "ad_50"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_51",
+        "case_id": "case_183",
+        "as_of": "2026-12-19"
+      },
+      "source_ids": [
+        "ad_51"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_159",
+        "case_id": "case_183",
+        "as_of": "2026-12-19"
+      },
+      "source_ids": [
+        "ad_159"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "ad_52",
+    "ad_53",
+    "campaign_11",
+    "case_183",
+    "delivery_1461",
+    "delivery_1462",
+    "delivery_1463",
+    "delivery_1464",
+    "delivery_1465",
+    "delivery_1466",
+    "outcome-report_3073",
+    "outcome-report_3074",
+    "outcome-report_3075",
+    "outcome-report_3076",
+    "outcome-report_3077",
+    "outcome-report_3078",
+    "outcome-report_3079",
+    "outcome-report_3080",
+    "outcome-report_3081",
+    "outcome-report_3082",
+    "outcome-report_3083",
+    "outcome-report_3084",
+    "scope_749",
+    "scope_750",
+    "scope_751",
+    "secondary-report_1530",
+    "secondary-report_1531",
+    "secondary-report_1532",
+    "secondary-report_1533",
+    "secondary-report_1534",
+    "secondary-report_1535"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_183",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_50",
+            "scope": {
+              "scope_id": "scope_749"
+            },
+            "allocation_usd": 125.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_50",
+            "scope": {
+              "scope_id": "scope_749"
+            },
+            "spend_usd": 606.42,
+            "qualifying_outcomes": 132,
+            "primary": {
+              "name": "net_value",
+              "value": 2825.58,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_delivery_rate",
+              "value": 3.57,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 12,
+              "denominator": 336
+            }
+          },
+          {
+            "ad_variant_id": "ad_51",
+            "scope": {
+              "scope_id": "scope_749"
+            },
+            "spend_usd": 606.42,
+            "qualifying_outcomes": 84,
+            "primary": {
+              "name": "net_value",
+              "value": 1577.58,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_delivery_rate",
+              "value": 5.88,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 18,
+              "denominator": 306
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "scope_749",
+            "detail": "Only eligible scope with remaining budget headroom."
+          },
+          {
+            "source_id": "ad_50",
+            "detail": "Most efficient ad variant in scope_749 by net value and qualifying outcomes."
+          }
+        ],
+        "rationale": "Scope_749 is the only eligible scope with remaining budget capacity ($125). Within this scope, ad_50 outperforms ad_51 in both net value ($2825.58 vs $1577.58) and qualifying outcomes (132 vs 84), while maintaining a lower late gift delivery rate (3.57% vs 5.88%). The entire $125 budget is allocated to ad_50 in scope_749 to maximize net contribution from retained eligible playsets. Other scopes (750, 751) are either exhausted or ineligible."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the only eligible, fundable scope and selects the most efficient ad variant based on net value and qualifying outcomes, adhering to all budget and eligibility constraints."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_183",
+      "prompt_tokens": 11177,
+      "completion_tokens": 792,
+      "latency_ms": 14208,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_183",
+      "prompt_tokens": 10083,
+      "completion_tokens": 56,
+      "latency_ms": 2727,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_183",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_749"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_749"
+        },
+        "spend_usd": 606.42,
+        "qualifying_outcomes": 132,
+        "primary": {
+          "name": "net_value",
+          "value": 2825.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 3.57,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 336
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_749"
+        },
+        "spend_usd": 606.42,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "net_value",
+          "value": 1577.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 306
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_749",
+        "detail": "Only eligible scope with remaining budget headroom."
+      },
+      {
+        "source_id": "ad_50",
+        "detail": "Most efficient ad variant in scope_749 by net value and qualifying outcomes."
+      }
+    ],
+    "rationale": "Scope_749 is the only eligible scope with remaining budget capacity ($125). Within this scope, ad_50 outperforms ad_51 in both net value ($2825.58 vs $1577.58) and qualifying outcomes (132 vs 84), while maintaining a lower late gift delivery rate (3.57% vs 5.88%). The entire $125 budget is allocated to ad_50 in scope_749 to maximize net contribution from retained eligible playsets. Other scopes (750, 751) are either exhausted or ineligible."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

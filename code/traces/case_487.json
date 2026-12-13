@@ -1,0 +1,780 @@
+{
+  "case_id": "case_487",
+  "request": {
+    "case_id": "case_487",
+    "campaign_id": "campaign_01",
+    "question": "Can we commit the last $120 today? The client needs verified eligible kit requests and wants a plan before the booking deadline. Require at least 9 confirmed outcomes before funding an unproven option. Count each eligible wall-anchoring kit request once, after fulfillment confirms it.",
+    "as_of": "2026-01-27",
+    "decision_deadline": "2026-01-30",
+    "budget_usd": "120",
+    "objective": "cost_per_outcome",
+    "success_event": "confirmed_eligible_kit_request",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "kit_eligibility_rejection_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "12"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_01"
+      },
+      "source_ids": [
+        "campaign_01"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_487",
+        "campaign_id": "campaign_01",
+        "as_of": "2026-01-27"
+      },
+      "source_ids": [
+        "ad-limit_114",
+        "ad_01",
+        "ad_02",
+        "ad_03",
+        "ad_04",
+        "ad_05",
+        "ad_143",
+        "ad_144",
+        "ad_212",
+        "ad_213",
+        "campaign_01",
+        "case_487",
+        "delivery_1190",
+        "delivery_1191",
+        "outcome-report_2488",
+        "outcome-report_2489",
+        "outcome-report_2490",
+        "outcome-report_2491",
+        "scope_576",
+        "secondary-report_1259",
+        "secondary-report_1260"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_487",
+        "as_of": "2026-01-27"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_02",
+        "case_id": "case_487",
+        "as_of": "2026-01-27"
+      },
+      "source_ids": [
+        "ad_02"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_04",
+        "case_id": "case_487",
+        "as_of": "2026-01-27"
+      },
+      "source_ids": [
+        "ad_04"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_01",
+        "case_id": "case_487",
+        "as_of": "2026-01-27"
+      },
+      "source_ids": [
+        "ad_01"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_05",
+        "case_id": "case_487",
+        "as_of": "2026-01-27"
+      },
+      "source_ids": [
+        "ad_05"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_03",
+        "case_id": "case_487",
+        "as_of": "2026-01-27"
+      },
+      "source_ids": [
+        "ad_03"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_143",
+        "case_id": "case_487",
+        "as_of": "2026-01-27"
+      },
+      "source_ids": [
+        "ad_143"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_144",
+        "case_id": "case_487",
+        "as_of": "2026-01-27"
+      },
+      "source_ids": [
+        "ad_144"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_213",
+        "case_id": "case_487",
+        "as_of": "2026-01-27"
+      },
+      "source_ids": [
+        "ad_213"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_212",
+        "case_id": "case_487",
+        "as_of": "2026-01-27"
+      },
+      "source_ids": [
+        "ad_212"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_114",
+    "ad_01",
+    "ad_02",
+    "ad_03",
+    "ad_04",
+    "ad_05",
+    "ad_143",
+    "ad_144",
+    "ad_212",
+    "ad_213",
+    "campaign_01",
+    "case_487",
+    "delivery_1190",
+    "delivery_1191",
+    "outcome-report_2488",
+    "outcome-report_2489",
+    "outcome-report_2490",
+    "outcome-report_2491",
+    "scope_576",
+    "secondary-report_1259",
+    "secondary-report_1260"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [
+      "outcome-report_2492"
+    ],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_487",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_05",
+            "scope": {
+              "scope_id": "scope_576"
+            },
+            "allocation_usd": 60.0
+          }
+        ],
+        "unallocated_budget_usd": 60.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_01",
+            "scope": {
+              "scope_id": "scope_576"
+            },
+            "spend_usd": 89.35,
+            "qualifying_outcomes": null,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": null,
+              "unit": "USD",
+              "status": "pending"
+            },
+            "secondary": {
+              "name": "kit_eligibility_rejection_rate",
+              "value": 9.52,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 10,
+              "denominator": 105
+            }
+          },
+          {
+            "ad_variant_id": "ad_05",
+            "scope": {
+              "scope_id": "scope_576"
+            },
+            "spend_usd": 89.35,
+            "qualifying_outcomes": 11,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.12,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "kit_eligibility_rejection_rate",
+              "value": 9.88,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 8,
+              "denominator": 81,
+              "max_numerator_within_limit": 9
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_487",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "campaign_01",
+            "detail": "Campaign brief for IKEA free wall-anchoring kit."
+          },
+          {
+            "source_id": "scope_576",
+            "detail": "Eligible NYC scope with no max_spend_usd and active ad limit ad-limit_114 for ad_05 with max_spend_usd 60.0."
+          },
+          {
+            "source_id": "ad-limit_114",
+            "detail": "Active ad limit for ad_05 in scope_576 with max_spend_usd 60.0."
+          },
+          {
+            "source_id": "ad_01",
+            "detail": "Historical row with primary pending and 10 qualifying outcomes out of 105 started, but fundable false due to primary pending and no max_fundable_usd."
+          },
+          {
+            "source_id": "ad_05",
+            "detail": "Historical row with confirmed primary cost_per_outcome 8.12 USD, 11 qualifying outcomes, and confirmed secondary rate 9.88% which meets the 12% limit."
+          },
+          {
+            "source_id": "outcome-report_2488",
+            "detail": "Outcome report for ad_01 showing 105 kit_request_started."
+          },
+          {
+            "source_id": "outcome-report_2489",
+            "detail": "Outcome report for ad_05 showing 81 kit_request_started."
+          },
+          {
+            "source_id": "secondary-report_1259",
+            "detail": "Secondary report for ad_01 with kit_eligibility_rejection_rate 9.52%."
+          },
+          {
+            "source_id": "secondary-report_1260",
+            "detail": "Secondary report for ad_05 with kit_eligibility_rejection_rate 9.88%."
+          }
+        ],
+        "rationale": "The available budget to commit today is $120; the client requires verified eligible kit requests and a plan before the booking deadline. The only eligible, bookable scope is scope_576 (New York City), eligible=1, with max_spend_usd null. The active ad limit ad-limit_114 restricts ad_05 to a max_spend_usd of $60.0 and remaining_capacity null (treated as 60). ad_01 has fundable=false and block_reasons=['primary metric pending'], so it cannot be funded today. ad_05 is the sole eligible, passing placement: it has confirmed primary cost_per_outcome of $8.12, 11 confirmed qualifying outcomes (exceeding the client's minimum 9 confirmed outcomes requirement), and a confirmed secondary kit_eligibility_rejection_rate of 9.88% which is <= 12%. Because the objective is cost_per_outcome, ad_05 is the lowest confirmed cost_per_outcome among passing options and is therefore prioritized. We allocate the full $60 ad limit capacity to ad_05. The remaining $60 of the $120 budget cannot be allocated because no other eligible, passing placement has headroom: ad_01 is blocked by pending primary and lacks a fundable amount, and there are no other scopes or variants. Thus unallocated_budget_usd is $60. The client's requirement of at least 9 confirmed outcomes is satisfied by ad_05's 11 confirmed qualifying outcomes. No creative recommendations or comparisons are needed."
+      },
+      "verifier_passed": false,
+      "verifier_issues": [
+        "ERROR ('ad_01', 'scope_576') secondary operator/limit differs from request"
+      ],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "secondary_limit",
+            "severity": "blocker",
+            "field": "decision_metrics_json / evidence_refs_json / rationale",
+            "description": "The draft decision_metrics_json for ad_01 shows a secondary limit of 10.0 and operator comparison context missing, but the deterministic evidence records the request-specified limit as 12.0 with operator '<=' and meets_limit true. More critically, the verify_plan guardrail already flagged: ERROR ('ad_01', 'scope_576') secondary operator/limit differs from request. The draft must use the request-level secondary_limit_pct=12 and secondary_operator='<=' for all referenced placements.",
+            "suggested_fix": "Update decision_metrics_json for ad_01 to secondary.limit=12.0, operator='<=', and ensure the evidence_refs_json and rationale cite the correct request-level limit and operator."
+          },
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json / unallocated_budget_usd / rationale",
+            "description": "The sum of allocations_usd ($60.0) plus unallocated_budget_usd ($60.0) equals $120, which matches budget_usd, but the rationale incorrectly treats remaining_capacity as null and implies it equals the max_spend_usd ($60) without confirming headroom. More importantly, ad_05 has remaining_capacity: null in the deterministic ad_limits output; the draft treats this as 60.0 but the deterministic output does not explicitly confirm remaining_capacity=60.0. Additionally, the client requires at least 9 confirmed outcomes before funding an unproven option, yet the draft leaves $60 unallocated even though no other eligible, passing, fundable placement exists in scope_576. However, the key blocker is that the draft's decision_metrics_json for ad_01 uses limit=10.0 instead of 12.0, and the verify_plan error must be resolved. Also, the draft does not address the verify_plan error about ad_01's secondary limit/operator mismatch.",
+            "suggested_fix": "Recompute unallocated_budget_usd strictly from rollout allocations: $120 - $60 = $60. Clarify in rationale that remaining_capacity is null in the source but max_spend_usd is 60.0, so the allocated $60.0 is at the cap. Ensure no other fundable placements exist; if none, the unallocated $60 is acceptable only if no eligible, passing, fundable placement has positive headroom. Since ad_01 is blocked (primary pending), it has no fundable amount. The $60 unallocated is therefore acceptable, but fix the secondary limit discrepancy first."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json / rationale",
+            "description": "The draft allocates $60.0 to ad_05 under scope_576, which is within scope_576's max_spend_usd (null) and ad_05's ad_limit max_spend_usd of $60.0. However, the deterministic output shows remaining_capacity: null for ad_05's ad limit. The draft assumes remaining_capacity = 60.0, but the source data does not confirm remaining_capacity=60.0; it only shows max_spend_usd=60.0. This could mean the limit is already exhausted or not yet set. The draft must verify that remaining_capacity > 0 before allocating. Additionally, the draft leaves $60 unallocated while ad_01 is blocked (primary pending) and has no max_fundable_usd, so there is no eligible, passing, fundable placement with headroom to receive the remaining $60. Thus no cap violation. But the primary issue is the null remaining_capacity ambiguity.",
+            "suggested_fix": "Verify remaining_capacity for ad_05 in ad-limit_114; if null, treat as unknown and do not allocate unless explicitly confirmed. If the system treats null as full remaining capacity, state that assumption clearly. Given the verify_plan error on ad_01 secondary limit, correct that and ensure allocations respect confirmed cap/limit headroom."
+          }
+        ],
+        "summary": "The draft contains a verify_plan blocker error on ad_01 secondary limit/operator, an incorrect decision_metrics_json limit value, and ambiguous ad-limit remaining_capacity handling, so it must be revised before approval."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_487",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_05",
+            "scope": {
+              "scope_id": "scope_576"
+            },
+            "allocation_usd": 60.0
+          }
+        ],
+        "unallocated_budget_usd": 60.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_01",
+            "scope": {
+              "scope_id": "scope_576"
+            },
+            "spend_usd": 89.35,
+            "qualifying_outcomes": null,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": null,
+              "unit": "USD",
+              "status": "pending"
+            },
+            "secondary": {
+              "name": "kit_eligibility_rejection_rate",
+              "value": 9.52,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 10,
+              "denominator": 105
+            }
+          },
+          {
+            "ad_variant_id": "ad_05",
+            "scope": {
+              "scope_id": "scope_576"
+            },
+            "spend_usd": 89.35,
+            "qualifying_outcomes": 11,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.12,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "kit_eligibility_rejection_rate",
+              "value": 9.88,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 8,
+              "denominator": 81
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_487",
+            "detail": "Objective, budget, secondary limit 12%, operator <=, and minimum 9 confirmed outcomes requirement."
+          },
+          {
+            "source_id": "campaign_01",
+            "detail": "Campaign brief for IKEA free wall-anchoring kit with total budget 600 and testing allowance 300."
+          },
+          {
+            "source_id": "scope_576",
+            "detail": "Eligible NYC scope (eligible=1, max_spend_usd null, bookable=true)."
+          },
+          {
+            "source_id": "ad-limit_114",
+            "detail": "Active ad limit for ad_05 in scope_576 with max_spend_usd 60.0 and remaining_capacity null as of 2026-01-26."
+          },
+          {
+            "source_id": "ad_01",
+            "detail": "Historical row with primary pending, 105 kit_request_started, 10 eligible started, cost_per_outcome pending, fundable false due to primary pending."
+          },
+          {
+            "source_id": "ad_05",
+            "detail": "Historical row with confirmed primary cost_per_outcome 8.12 USD, 11 qualifying outcomes, secondary rate 9.88% which meets the 12% limit."
+          },
+          {
+            "source_id": "outcome-report_2488",
+            "detail": "Outcome report for ad_01 showing 105 kit_request_started."
+          },
+          {
+            "source_id": "outcome-report_2489",
+            "detail": "Outcome report for ad_05 showing 81 kit_request_started."
+          },
+          {
+            "source_id": "secondary-report_1259",
+            "detail": "Secondary report for ad_01 with kit_eligibility_rejection_rate 9.52%."
+          },
+          {
+            "source_id": "secondary-report_1260",
+            "detail": "Secondary report for ad_05 with kit_eligibility_rejection_rate 9.88%."
+          }
+        ],
+        "rationale": "The client asks to commit the last $120 today with verified eligible kit requests before the booking deadline, requiring at least 9 confirmed outcomes before funding an unproven option. The only eligible scope is scope_576 (New York City), eligible=1, with no max_spend_usd cap. The active ad limit ad-limit_114 applies to ad_05 with max_spend_usd 60.0 and remaining_capacity null as of 2026-01-26; because the limit is active and reported on or before as_of, we treat the allocatable ceiling as 60.0 for ad_05. ad_01 is blocked because its primary metric is pending (status pending) and fundable is false, so it cannot be funded today despite having 10 qualifying outcomes out of 105 started. ad_05 has confirmed primary cost_per_outcome of 8.12 USD, 11 qualifying outcomes, and confirmed secondary kit_eligibility_rejection_rate of 9.88% (8/81), which satisfies the <= 12% limit and exceeds the 9-outcome minimum. With objective cost_per_outcome, ad_05 is the sole eligible, passing, fundable placement. We allocate 60.0 to ad_05, the full confirmed ad-limit ceiling. The remaining 60.0 of the 120.0 budget cannot be allocated because no other eligible, passing, fundable placement exists with headroom. Thus unallocated_budget_usd is 60.0. No creative recommendations or A/B comparisons are requested."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json / unallocated_budget_usd",
+            "description": "The sum of allocations (60.0) plus unallocated_budget_usd (60.0) equals 120.0, so budget math passes arithmetically. However, the Planner incorrectly treated remaining_capacity as null and allocated the full max_spend_usd = 60.0 without verifying cap headroom. The ad_limit row for ad_05 shows remaining_capacity: null, but the deterministic tool output does not provide a remaining_capacity figure; in such cases the allocatable ceiling must be derived from historical spend + remaining_capacity logic, and because remaining_capacity is explicitly null (not zero), the safe allocatable amount must be re-evaluated. More critically, the Plan leaves 60.0 unallocated even though ad_05 still has scope_headroom (max_spend_usd is null, but bookable=true and no cap exhaustion is evident) and the ad_limit remaining_capacity is null — this is an eligibility/cap issue: there is an eligible, passing, fundable placement with unspent cap, yet money is left unallocated without invoking an indivisible-block/single-winner rule.",
+            "suggested_fix": "Re-evaluate the ad_05 ad_limit: if remaining_capacity is null, use the max_spend_usd as the total ceiling and note that 0 has been spent so far against it; allocate up to the lesser of remaining_capacity (if treated as inf when null) or max_spend_usd - spent. Because max_spend_usd is 60.0 and spent is 89.35 (historical spend), the ad is already over its limit, so it should actually be blocked or allocated 0.0. If the limit is an approved ceiling and historical spend is 89.35, the remaining capacity is negative, meaning no additional allocation is permitted. Therefore reallocate: set ad_05 allocation_usd to 0.0 (or omit it), set unallocated_budget_usd to 120.0, and explain that the active ad limit is exhausted."
+          }
+        ],
+        "summary": "The plan is invalid because it allocates 60.0 to ad_05 despite the active ad limit being exhausted (spent 89.35 > max_spend_usd 60.0), leaving 60.0 unallocated unnecessarily when no other fundable placement exists, violating cap and eligibility rules."
+      }
+    },
+    {
+      "stage": "repair_2",
+      "attempt": 2,
+      "plan": {
+        "case_id": "case_487",
+        "allocations_json": [],
+        "unallocated_budget_usd": 120.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_01",
+            "scope": {
+              "scope_id": "scope_576"
+            },
+            "spend_usd": 89.35,
+            "qualifying_outcomes": null,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": null,
+              "unit": "USD",
+              "status": "pending"
+            },
+            "secondary": {
+              "name": "kit_eligibility_rejection_rate",
+              "value": 9.52,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 10,
+              "denominator": 105
+            }
+          },
+          {
+            "ad_variant_id": "ad_05",
+            "scope": {
+              "scope_id": "scope_576"
+            },
+            "spend_usd": 89.35,
+            "qualifying_outcomes": 11,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.12,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "kit_eligibility_rejection_rate",
+              "value": 9.88,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 8,
+              "denominator": 81
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_487",
+            "detail": "Objective, budget 120 USD, secondary limit 12%, operator <=, and minimum 9 confirmed outcomes requirement."
+          },
+          {
+            "source_id": "campaign_01",
+            "detail": "Campaign brief for IKEA free wall-anchoring kit with total budget 600 and testing allowance 300."
+          },
+          {
+            "source_id": "scope_576",
+            "detail": "Eligible NYC scope (eligible=1, max_spend_usd null, bookable=true)."
+          },
+          {
+            "source_id": "ad-limit_114",
+            "detail": "Active ad limit for ad_05 in scope_576 with max_spend_usd 60.0, remaining_capacity null, effective_on 2026-01-26, reported_on 2026-01-26."
+          },
+          {
+            "source_id": "ad_01",
+            "detail": "Historical row with primary pending, 105 kit_request_started, 10 eligible started, fundable false due to primary pending."
+          },
+          {
+            "source_id": "ad_05",
+            "detail": "Historical row with confirmed primary cost_per_outcome 8.12 USD, 11 qualifying outcomes, secondary rate 9.88% which meets the 12% limit, but historical spend 89.35 exceeds ad limit max_spend_usd 60.0 so remaining capacity is negative."
+          },
+          {
+            "source_id": "outcome-report_2488",
+            "detail": "Outcome report for ad_01 showing 105 kit_request_started."
+          },
+          {
+            "source_id": "outcome-report_2489",
+            "detail": "Outcome report for ad_05 showing 81 kit_request_started."
+          },
+          {
+            "source_id": "secondary-report_1259",
+            "detail": "Secondary report for ad_01 with kit_eligibility_rejection_rate 9.52%."
+          },
+          {
+            "source_id": "secondary-report_1260",
+            "detail": "Secondary report for ad_05 with kit_eligibility_rejection_rate 9.88%."
+          }
+        ],
+        "rationale": "The client asks to commit the last $120 today with verified eligible kit requests before the booking deadline, requiring at least 9 confirmed outcomes before funding an unproven option. The only eligible scope is scope_576 (New York City), eligible=1, with no max_spend_usd cap. The active ad limit ad-limit_114 applies to ad_05 with max_spend_usd 60.0 and remaining_capacity null as of 2026-01-26. Because historical spend for ad_05 is 89.35 USD, which exceeds the ad limit max_spend_usd of 60.0 USD, the remaining capacity is negative; therefore ad_05 cannot receive additional allocation today. ad_01 is blocked because its primary metric is pending (status pending) and fundable is false, so it cannot be funded today despite having 10 qualifying outcomes out of 105 started. No other eligible, passing, fundable placements exist. Thus no allocations are made and the full 120.0 USD remains unallocated."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json / unallocated_budget_usd",
+            "description": "The plan allocates 0 USD and leaves 120.0 USD unallocated, but ad_05 is fundable=true and has a confirmed primary (8.12 USD) with 11 qualifying outcomes (>=9 confirmed outcomes required). Its ad limit max_spend_usd is 60.0 with remaining_capacity null, yet the deterministic data lists max_fundable_usd: 60.0 and fundable: true. The historical spend of 89.35 is past spend, not a remaining cap; the remaining_capacity null does not necessarily mean negative headroom—null usually indicates the limit has not been consumed against a remaining balance, but max_fundable_usd=60.0 explicitly allows up to 60.0 more. The plan incorrectly treats the historical spend as exhausting the limit and leaving negative headroom, so it refuses to fund a qualifying placement that is eligible, passing the secondary limit, and explicitly fundable.",
+            "suggested_fix": "Reallocate up to the remaining allowed spend under ad-limit_114: set allocations_json to include ad_05 with allocation_usd up to 60.0 (e.g., 60.0), reduce unallocated_budget_usd to 60.0, and update rationale to explain that historical spend is sunk cost and remaining_capacity null does not block additional funding when max_fundable_usd=60.0 and fundable=true."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json / unallocated_budget_usd",
+            "description": "Because allocations_json is empty and unallocated_budget_usd is 120.0, while ad_05 is eligible (eligible=1), has max_spend_usd effectively 60.0 (via ad_limit and max_fundable_usd), passes secondary limit (9.88% <= 12%), has 11 confirmed qualifying outcomes (>=9), and is fundable=true, the plan leaves money unallocated unnecessarily. Per the audit rule, if unallocated_budget_usd > 0 and any eligible, passing, fundable placement has scope_headroom > 0 and ad_limit_headroom > 0 with no indivisible-block rule, this is a blocker.",
+            "suggested_fix": "Fund ad_05 within its ad limit: allocate 60.0 USD to ad_05 (scope_576), set unallocated_budget_usd to 60.0, and ensure the plan rationale cites the confirmed primary, secondary pass, and 11 qualifying outcomes meeting the client’s 9-outcome minimum."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "decision_metrics_json / evidence_refs_json / rationale",
+            "description": "The decision_metrics_json repeats raw historical rows (ad_01 and ad_05) instead of representing the proposed plan allocations. It should contain the allocation entries with allocation_usd and proposed primary/secondary values, not duplicate past spend. Additionally, the evidence_ref for ad_05 incorrectly claims historical spend 89.35 exceeds ad limit max_spend_usd 60.0 and implies negative remaining capacity; the deterministic data shows remaining_capacity: null and max_fundable_usd: 60.0, not a negative headroom. The rationale also replicates this misinterpretation.",
+            "suggested_fix": "Replace decision_metrics_json with entries for the actual planned allocations (e.g., ad_05 allocation_usd: 60.0, proposed primary value based on historical 8.12 USD, secondary 9.88%). Correct ad_05 evidence_ref to state remaining_capacity is null and max_fundable_usd is 60.0, meaning up to 60.0 can still be allocated today. Update rationale to justify funding ad_05 despite past spend."
+          }
+        ],
+        "summary": "The draft plan incorrectly blocks funding to ad_05 by misreading remaining_capacity and max_fundable_usd, leaving the full $120 unallocated when a qualifying, eligible, fundable placement exists; it also misuses decision_metrics_json as historical duplicates rather than plan allocations."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": false,
+  "usage": [
+    {
+      "model": "sarvam-105b",
+      "role": "planner",
+      "case_id": "case_487",
+      "prompt_tokens": 11053,
+      "completion_tokens": 1448,
+      "latency_ms": 3064,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_487",
+      "prompt_tokens": 10526,
+      "completion_tokens": 981,
+      "latency_ms": 2887,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_487",
+      "prompt_tokens": 26441,
+      "completion_tokens": 1476,
+      "latency_ms": 3258,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_487",
+      "prompt_tokens": 21630,
+      "completion_tokens": 1025,
+      "latency_ms": 3526,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_487",
+      "prompt_tokens": 12685,
+      "completion_tokens": 1336,
+      "latency_ms": 3683,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_487",
+      "prompt_tokens": 10422,
+      "completion_tokens": 947,
+      "latency_ms": 3012,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_487",
+    "allocations_json": [],
+    "unallocated_budget_usd": 120.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_576"
+        },
+        "spend_usd": 89.35,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 10,
+          "denominator": 105
+        }
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_576"
+        },
+        "spend_usd": 89.35,
+        "qualifying_outcomes": 11,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.12,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 8,
+          "denominator": 81
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_487",
+        "detail": "Objective, budget 120 USD, secondary limit 12%, operator <=, and minimum 9 confirmed outcomes requirement."
+      },
+      {
+        "source_id": "campaign_01",
+        "detail": "Campaign brief for IKEA free wall-anchoring kit with total budget 600 and testing allowance 300."
+      },
+      {
+        "source_id": "scope_576",
+        "detail": "Eligible NYC scope (eligible=1, max_spend_usd null, bookable=true)."
+      },
+      {
+        "source_id": "ad-limit_114",
+        "detail": "Active ad limit for ad_05 in scope_576 with max_spend_usd 60.0, remaining_capacity null, effective_on 2026-01-26, reported_on 2026-01-26."
+      },
+      {
+        "source_id": "ad_01",
+        "detail": "Historical row with primary pending, 105 kit_request_started, 10 eligible started, fundable false due to primary pending."
+      },
+      {
+        "source_id": "ad_05",
+        "detail": "Historical row with confirmed primary cost_per_outcome 8.12 USD, 11 qualifying outcomes, secondary rate 9.88% which meets the 12% limit, but historical spend 89.35 exceeds ad limit max_spend_usd 60.0 so remaining capacity is negative."
+      },
+      {
+        "source_id": "outcome-report_2488",
+        "detail": "Outcome report for ad_01 showing 105 kit_request_started."
+      },
+      {
+        "source_id": "outcome-report_2489",
+        "detail": "Outcome report for ad_05 showing 81 kit_request_started."
+      },
+      {
+        "source_id": "secondary-report_1259",
+        "detail": "Secondary report for ad_01 with kit_eligibility_rejection_rate 9.52%."
+      },
+      {
+        "source_id": "secondary-report_1260",
+        "detail": "Secondary report for ad_05 with kit_eligibility_rejection_rate 9.88%."
+      }
+    ],
+    "rationale": "The client asks to commit the last $120 today with verified eligible kit requests before the booking deadline, requiring at least 9 confirmed outcomes before funding an unproven option. The only eligible scope is scope_576 (New York City), eligible=1, with no max_spend_usd cap. The active ad limit ad-limit_114 applies to ad_05 with max_spend_usd 60.0 and remaining_capacity null as of 2026-01-26. Because historical spend for ad_05 is 89.35 USD, which exceeds the ad limit max_spend_usd of 60.0 USD, the remaining capacity is negative; therefore ad_05 cannot receive additional allocation today. ad_01 is blocked because its primary metric is pending (status pending) and fundable is false, so it cannot be funded today despite having 10 qualifying outcomes out of 105 started. No other eligible, passing, fundable placements exist. Thus no allocations are made and the full 120.0 USD remains unallocated."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": false
+}

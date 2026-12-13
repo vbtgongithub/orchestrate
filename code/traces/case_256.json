@@ -1,0 +1,575 @@
+{
+  "case_id": "case_256",
+  "request": {
+    "case_id": "case_256",
+    "campaign_id": "campaign_19",
+    "question": "The latest performance deck credits one creative for first paid delivered eligible app orders. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.",
+    "as_of": "2026-11-18",
+    "decision_deadline": "2026-11-21",
+    "budget_usd": "120",
+    "objective": "cost_per_outcome",
+    "success_event": "first_paid_delivered_eligible_app_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "first_order_delivery_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_19"
+      },
+      "source_ids": [
+        "campaign_19"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_256",
+        "campaign_id": "campaign_19",
+        "as_of": "2026-11-18"
+      },
+      "source_ids": [
+        "ad-limit_230",
+        "ad-limit_231",
+        "ad_171",
+        "ad_172",
+        "ad_189",
+        "ad_190",
+        "ad_216",
+        "ad_217",
+        "ad_85",
+        "ad_86",
+        "ad_87",
+        "ad_88",
+        "ad_89",
+        "ad_90",
+        "ad_91",
+        "campaign_19",
+        "case_256",
+        "delivery_1545",
+        "delivery_1546",
+        "delivery_1547",
+        "delivery_1984",
+        "delivery_2187",
+        "delivery_734",
+        "delivery_735",
+        "delivery_736",
+        "delivery_737",
+        "outcome-report_1069",
+        "outcome-report_1070",
+        "outcome-report_1071",
+        "outcome-report_1072",
+        "outcome-report_1073",
+        "outcome-report_1074",
+        "outcome-report_1075",
+        "outcome-report_1076",
+        "outcome-report_3247",
+        "outcome-report_3248",
+        "outcome-report_3249",
+        "outcome-report_3250",
+        "outcome-report_3251",
+        "outcome-report_3252",
+        "outcome-report_3253",
+        "outcome-report_4169",
+        "outcome-report_4170",
+        "outcome-report_4594",
+        "outcome-report_4595",
+        "scope_800",
+        "scope_801",
+        "secondary-report_1614",
+        "secondary-report_1615",
+        "secondary-report_1616"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_256",
+        "as_of": "2026-11-18"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_86",
+        "case_id": "case_256",
+        "as_of": "2026-11-18"
+      },
+      "source_ids": [
+        "ad_86"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_85",
+        "case_id": "case_256",
+        "as_of": "2026-11-18"
+      },
+      "source_ids": [
+        "ad_85"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_88",
+        "case_id": "case_256",
+        "as_of": "2026-11-18"
+      },
+      "source_ids": [
+        "ad_88"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_90",
+        "case_id": "case_256",
+        "as_of": "2026-11-18"
+      },
+      "source_ids": [
+        "ad_90"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_87",
+        "case_id": "case_256",
+        "as_of": "2026-11-18"
+      },
+      "source_ids": [
+        "ad_87"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_91",
+        "case_id": "case_256",
+        "as_of": "2026-11-18"
+      },
+      "source_ids": [
+        "ad_91"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_89",
+        "case_id": "case_256",
+        "as_of": "2026-11-18"
+      },
+      "source_ids": [
+        "ad_89"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_171",
+        "case_id": "case_256",
+        "as_of": "2026-11-18"
+      },
+      "source_ids": [
+        "ad_171"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_172",
+        "case_id": "case_256",
+        "as_of": "2026-11-18"
+      },
+      "source_ids": [
+        "ad_172"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_189",
+        "case_id": "case_256",
+        "as_of": "2026-11-18"
+      },
+      "source_ids": [
+        "ad_189"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_190",
+        "case_id": "case_256",
+        "as_of": "2026-11-18"
+      },
+      "source_ids": [
+        "ad_190"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_216",
+        "case_id": "case_256",
+        "as_of": "2026-11-18"
+      },
+      "source_ids": [
+        "ad_216"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_217",
+        "case_id": "case_256",
+        "as_of": "2026-11-18"
+      },
+      "source_ids": [
+        "ad_217"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_230",
+    "ad-limit_231",
+    "ad_171",
+    "ad_172",
+    "ad_189",
+    "ad_190",
+    "ad_216",
+    "ad_217",
+    "ad_85",
+    "ad_86",
+    "ad_87",
+    "ad_88",
+    "ad_89",
+    "ad_90",
+    "ad_91",
+    "campaign_19",
+    "case_256",
+    "delivery_1545",
+    "delivery_1546",
+    "delivery_1547",
+    "delivery_1984",
+    "delivery_2187",
+    "delivery_734",
+    "delivery_735",
+    "delivery_736",
+    "delivery_737",
+    "outcome-report_1069",
+    "outcome-report_1070",
+    "outcome-report_1071",
+    "outcome-report_1072",
+    "outcome-report_1073",
+    "outcome-report_1074",
+    "outcome-report_1075",
+    "outcome-report_1076",
+    "outcome-report_3247",
+    "outcome-report_3248",
+    "outcome-report_3249",
+    "outcome-report_3250",
+    "outcome-report_3251",
+    "outcome-report_3252",
+    "outcome-report_3253",
+    "outcome-report_4169",
+    "outcome-report_4170",
+    "outcome-report_4594",
+    "outcome-report_4595",
+    "scope_800",
+    "scope_801",
+    "secondary-report_1614",
+    "secondary-report_1615",
+    "secondary-report_1616"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_256",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_86",
+            "scope": {
+              "scope_id": "scope_800"
+            },
+            "allocation_usd": 60.0
+          },
+          {
+            "ad_variant_id": "ad_86",
+            "scope": {
+              "scope_id": "scope_801"
+            },
+            "allocation_usd": 35.0
+          }
+        ],
+        "unallocated_budget_usd": 25.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_86",
+            "scope": {
+              "scope_id": "scope_800"
+            },
+            "spend_usd": 1027.56,
+            "qualifying_outcomes": 252,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.08,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_order_delivery_failure_rate",
+              "value": 7.14,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 120,
+              "denominator": 1680
+            }
+          },
+          {
+            "ad_variant_id": "ad_85",
+            "scope": {
+              "scope_id": "scope_800"
+            },
+            "spend_usd": 1027.56,
+            "qualifying_outcomes": 180,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.71,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_order_delivery_failure_rate",
+              "value": 7.65,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 156,
+              "denominator": 2040
+            }
+          },
+          {
+            "ad_variant_id": "ad_86",
+            "scope": {
+              "scope_id": "scope_801"
+            },
+            "spend_usd": 1091.88,
+            "qualifying_outcomes": 144,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.58,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_order_delivery_failure_rate",
+              "value": 7.41,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 72,
+              "denominator": 972
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "campaign_19",
+            "detail": "Campaign objective and success criteria."
+          },
+          {
+            "source_id": "ad_86",
+            "detail": "Creative variant with the lowest cost per outcome in Hyderabad."
+          },
+          {
+            "source_id": "scope_800",
+            "detail": "Scope cap of 60 USD for Hyderabad."
+          },
+          {
+            "source_id": "scope_801",
+            "detail": "Scope cap of 35 USD for Pune."
+          }
+        ],
+        "rationale": "Ad variant ad_86 is the clear performance leader, achieving a cost per outcome of 4.08 USD in Hyderabad (vs 5.71 USD for ad_85) and 7.58 USD in Pune. Both scopes are eligible and meet the secondary failure rate limit of 10%. We have allocated the full remaining capacity for both scopes (60 USD for scope_800 and 35 USD for scope_801) to ad_86. The remaining 25 USD of the 120 USD budget is unallocated as all eligible, passing scopes have reached their maximum spend caps."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the top-performing creative (ad_86) and allocates the full available budget within the defined scope caps for all eligible, passing placements."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_256",
+      "prompt_tokens": 16059,
+      "completion_tokens": 1138,
+      "latency_ms": 3445,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_256",
+      "prompt_tokens": 15176,
+      "completion_tokens": 55,
+      "latency_ms": 1878,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_256",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_800"
+        },
+        "allocation_usd": 60.0
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_801"
+        },
+        "allocation_usd": 35.0
+      }
+    ],
+    "unallocated_budget_usd": 25.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_800"
+        },
+        "spend_usd": 1027.56,
+        "qualifying_outcomes": 252,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.08,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 120,
+          "denominator": 1680
+        }
+      },
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_800"
+        },
+        "spend_usd": 1027.56,
+        "qualifying_outcomes": 180,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.71,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.65,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 156,
+          "denominator": 2040
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_801"
+        },
+        "spend_usd": 1091.88,
+        "qualifying_outcomes": 144,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 72,
+          "denominator": 972
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "campaign_19",
+        "detail": "Campaign objective and success criteria."
+      },
+      {
+        "source_id": "ad_86",
+        "detail": "Creative variant with the lowest cost per outcome in Hyderabad."
+      },
+      {
+        "source_id": "scope_800",
+        "detail": "Scope cap of 60 USD for Hyderabad."
+      },
+      {
+        "source_id": "scope_801",
+        "detail": "Scope cap of 35 USD for Pune."
+      }
+    ],
+    "rationale": "Ad variant ad_86 is the clear performance leader, achieving a cost per outcome of 4.08 USD in Hyderabad (vs 5.71 USD for ad_85) and 7.58 USD in Pune. Both scopes are eligible and meet the secondary failure rate limit of 10%. We have allocated the full remaining capacity for both scopes (60 USD for scope_800 and 35 USD for scope_801) to ad_86. The remaining 25 USD of the 120 USD budget is unallocated as all eligible, passing scopes have reached their maximum spend caps."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

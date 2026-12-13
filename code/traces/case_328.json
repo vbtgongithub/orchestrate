@@ -1,0 +1,599 @@
+{
+  "case_id": "case_328",
+  "request": {
+    "case_id": "case_328",
+    "campaign_id": "campaign_25",
+    "question": "How should we split $150 across the two approved markets for retained Soundgear Clips orders? Say whether the proposed creative comparison should affect today’s spend. The draft creative question is ‘can the first shot show the ear fit while holding the use case fixed?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count paid, fulfilled Soundgear Clips orders that customers keep through the return window.",
+    "as_of": "2026-07-14",
+    "decision_deadline": "2026-07-17",
+    "budget_usd": "150",
+    "objective": "cost_per_outcome",
+    "success_event": "retained_eligible_soundgear_clips_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "eligible_soundgear_clips_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_25"
+      },
+      "source_ids": [
+        "campaign_25"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_328",
+        "campaign_id": "campaign_25",
+        "as_of": "2026-07-14"
+      },
+      "source_ids": [
+        "ad-limit_541",
+        "ad-limit_542",
+        "ad-limit_543",
+        "ad-limit_544",
+        "ad_117",
+        "ad_118",
+        "ad_119",
+        "ad_120",
+        "ad_121",
+        "ad_122",
+        "ad_181",
+        "ad_200",
+        "ad_201",
+        "campaign_25",
+        "case_328",
+        "delivery_2014",
+        "delivery_2203",
+        "delivery_2413",
+        "delivery_2414",
+        "delivery_2415",
+        "delivery_746",
+        "delivery_747",
+        "delivery_748",
+        "delivery_749",
+        "outcome-report_1093",
+        "outcome-report_1094",
+        "outcome-report_1095",
+        "outcome-report_1096",
+        "outcome-report_1097",
+        "outcome-report_1098",
+        "outcome-report_1099",
+        "outcome-report_1100",
+        "outcome-report_4231",
+        "outcome-report_4232",
+        "outcome-report_4628",
+        "outcome-report_4629",
+        "outcome-report_5061",
+        "outcome-report_5062",
+        "outcome-report_5063",
+        "outcome-report_5064",
+        "outcome-report_5065",
+        "outcome-report_5066",
+        "scope_1409",
+        "scope_1410",
+        "secondary-report_2424",
+        "secondary-report_2425",
+        "secondary-report_2426"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_328",
+        "as_of": "2026-07-14"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_121",
+        "case_id": "case_328",
+        "as_of": "2026-07-14"
+      },
+      "source_ids": [
+        "ad_121"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_118",
+        "case_id": "case_328",
+        "as_of": "2026-07-14"
+      },
+      "source_ids": [
+        "ad_118"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_120",
+        "case_id": "case_328",
+        "as_of": "2026-07-14"
+      },
+      "source_ids": [
+        "ad_120"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_122",
+        "case_id": "case_328",
+        "as_of": "2026-07-14"
+      },
+      "source_ids": [
+        "ad_122"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_117",
+        "case_id": "case_328",
+        "as_of": "2026-07-14"
+      },
+      "source_ids": [
+        "ad_117"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_119",
+        "case_id": "case_328",
+        "as_of": "2026-07-14"
+      },
+      "source_ids": [
+        "ad_119"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_181",
+        "case_id": "case_328",
+        "as_of": "2026-07-14"
+      },
+      "source_ids": [
+        "ad_181"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_200",
+        "case_id": "case_328",
+        "as_of": "2026-07-14"
+      },
+      "source_ids": [
+        "ad_200"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_201",
+        "case_id": "case_328",
+        "as_of": "2026-07-14"
+      },
+      "source_ids": [
+        "ad_201"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_541",
+    "ad-limit_542",
+    "ad-limit_543",
+    "ad-limit_544",
+    "ad_117",
+    "ad_118",
+    "ad_119",
+    "ad_120",
+    "ad_121",
+    "ad_122",
+    "ad_181",
+    "ad_200",
+    "ad_201",
+    "campaign_25",
+    "case_328",
+    "delivery_2014",
+    "delivery_2203",
+    "delivery_2413",
+    "delivery_2414",
+    "delivery_2415",
+    "delivery_746",
+    "delivery_747",
+    "delivery_748",
+    "delivery_749",
+    "outcome-report_1093",
+    "outcome-report_1094",
+    "outcome-report_1095",
+    "outcome-report_1096",
+    "outcome-report_1097",
+    "outcome-report_1098",
+    "outcome-report_1099",
+    "outcome-report_1100",
+    "outcome-report_4231",
+    "outcome-report_4232",
+    "outcome-report_4628",
+    "outcome-report_4629",
+    "outcome-report_5061",
+    "outcome-report_5062",
+    "outcome-report_5063",
+    "outcome-report_5064",
+    "outcome-report_5065",
+    "outcome-report_5066",
+    "scope_1409",
+    "scope_1410",
+    "secondary-report_2424",
+    "secondary-report_2425",
+    "secondary-report_2426"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_328",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_117",
+            "scope": {
+              "scope_id": "scope_1409"
+            },
+            "allocation_usd": 90.0
+          },
+          {
+            "ad_variant_id": "ad_118",
+            "scope": {
+              "scope_id": "scope_1410"
+            },
+            "allocation_usd": 60.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_117",
+            "scope": {
+              "scope_id": "scope_1409"
+            },
+            "spend_usd": 751.77,
+            "qualifying_outcomes": 198,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.8,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_soundgear_clips_return_rate",
+              "value": 6.45,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 18,
+              "denominator": 279
+            }
+          },
+          {
+            "ad_variant_id": "ad_118",
+            "scope": {
+              "scope_id": "scope_1410"
+            },
+            "spend_usd": 751.77,
+            "qualifying_outcomes": 135,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.57,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_soundgear_clips_return_rate",
+              "value": 6.67,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 27,
+              "denominator": 405
+            }
+          },
+          {
+            "ad_variant_id": "ad_121",
+            "scope": {
+              "scope_id": "scope_1409"
+            },
+            "spend_usd": 751.77,
+            "qualifying_outcomes": 270,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.78,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_soundgear_clips_return_rate",
+              "value": 14.94,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": false,
+              "numerator": 91,
+              "denominator": 609
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_117",
+            "element": "first shot",
+            "proposed_change": "Test a version where the opening shot explicitly shows the ear fit of the Soundgear Clips while maintaining the current use case (sister getaway).",
+            "reference": "00:00–00:01.2",
+            "reason": "The current ad (ad_117) has a strong return rate (6.45%) but the product close-up is delayed until 00:32.3. Testing an earlier fit demonstration may improve conversion without sacrificing the secondary metric.",
+            "source_id": "ad_117"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "A: Current ad_117 (delayed fit)",
+              "B: Proposed ad (ear fit first)"
+            ],
+            "varied": [
+              "Opening shot visual"
+            ],
+            "held_fixed": [
+              "Use case (sister getaway)",
+              "Audience",
+              "Platform",
+              "CTA"
+            ],
+            "finding": null,
+            "decision_rule": "Improve primary metric (cost_per_outcome) while maintaining secondary metric (return rate <= 10%).",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "ad-limit_542",
+            "detail": "Limits ad_117 spend to $90."
+          },
+          {
+            "source_id": "ad-limit_543",
+            "detail": "Limits ad_118 spend to $85."
+          },
+          {
+            "source_id": "ad_117",
+            "detail": "Confirmed passing secondary metric (6.45%)."
+          },
+          {
+            "source_id": "ad_118",
+            "detail": "Confirmed passing secondary metric (6.67%)."
+          },
+          {
+            "source_id": "ad_121",
+            "detail": "Failed secondary metric (14.94%)."
+          }
+        ],
+        "rationale": "Allocated $90 to ad_117 (California) and $60 to ad_118 (Florida) to exhaust the $150 budget. ad_117 is prioritized due to lower cost per outcome ($3.80 vs $5.57). ad_121 was excluded due to failing the secondary return rate limit (14.94% > 10%). The proposed creative test is recommended to address the delayed product visibility in ad_117; it should not affect today's spend as it is currently awaiting approval and requires a controlled test setup."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly allocates the $150 budget to eligible, passing placements, adheres to all ad limits, and provides a sound rationale for the proposed creative test."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_328",
+      "prompt_tokens": 18049,
+      "completion_tokens": 1498,
+      "latency_ms": 20030,
+      "attempts": 6,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_328",
+      "prompt_tokens": 17453,
+      "completion_tokens": 55,
+      "latency_ms": 1794,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_328",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_1409"
+        },
+        "allocation_usd": 90.0
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_1410"
+        },
+        "allocation_usd": 60.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_1409"
+        },
+        "spend_usd": 751.77,
+        "qualifying_outcomes": 198,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 6.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 279
+        }
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_1410"
+        },
+        "spend_usd": 751.77,
+        "qualifying_outcomes": 135,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 27,
+          "denominator": 405
+        }
+      },
+      {
+        "ad_variant_id": "ad_121",
+        "scope": {
+          "scope_id": "scope_1409"
+        },
+        "spend_usd": 751.77,
+        "qualifying_outcomes": 270,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.78,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 14.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false,
+          "numerator": 91,
+          "denominator": 609
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_117",
+        "element": "first shot",
+        "proposed_change": "Test a version where the opening shot explicitly shows the ear fit of the Soundgear Clips while maintaining the current use case (sister getaway).",
+        "reference": "00:00–00:01.2",
+        "reason": "The current ad (ad_117) has a strong return rate (6.45%) but the product close-up is delayed until 00:32.3. Testing an earlier fit demonstration may improve conversion without sacrificing the secondary metric.",
+        "source_id": "ad_117"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current ad_117 (delayed fit)",
+          "B: Proposed ad (ear fit first)"
+        ],
+        "varied": [
+          "Opening shot visual"
+        ],
+        "held_fixed": [
+          "Use case (sister getaway)",
+          "Audience",
+          "Platform",
+          "CTA"
+        ],
+        "finding": null,
+        "decision_rule": "Improve primary metric (cost_per_outcome) while maintaining secondary metric (return rate <= 10%).",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_542",
+        "detail": "Limits ad_117 spend to $90."
+      },
+      {
+        "source_id": "ad-limit_543",
+        "detail": "Limits ad_118 spend to $85."
+      },
+      {
+        "source_id": "ad_117",
+        "detail": "Confirmed passing secondary metric (6.45%)."
+      },
+      {
+        "source_id": "ad_118",
+        "detail": "Confirmed passing secondary metric (6.67%)."
+      },
+      {
+        "source_id": "ad_121",
+        "detail": "Failed secondary metric (14.94%)."
+      }
+    ],
+    "rationale": "Allocated $90 to ad_117 (California) and $60 to ad_118 (Florida) to exhaust the $150 budget. ad_117 is prioritized due to lower cost per outcome ($3.80 vs $5.57). ad_121 was excluded due to failing the secondary return rate limit (14.94% > 10%). The proposed creative test is recommended to address the delayed product visibility in ad_117; it should not affect today's spend as it is currently awaiting approval and requires a controlled test setup."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

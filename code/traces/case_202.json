@@ -1,0 +1,417 @@
+{
+  "case_id": "case_202",
+  "request": {
+    "case_id": "case_202",
+    "campaign_id": "campaign_02",
+    "question": "The client asks why checkout starts and gross orders and the final result disagree. Where should the next $125 go? Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+    "as_of": "2026-12-18",
+    "decision_deadline": "2026-12-21",
+    "budget_usd": "125",
+    "objective": "max_confirmed_outcomes",
+    "success_event": "net_fulfilled_featured_apple_unit",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "late_gift_fulfillment_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "6"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_02"
+      },
+      "source_ids": [
+        "campaign_02"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_202",
+        "campaign_id": "campaign_02",
+        "as_of": "2026-12-18"
+      },
+      "source_ids": [
+        "ad_06",
+        "ad_07",
+        "ad_08",
+        "ad_09",
+        "ad_10",
+        "ad_11",
+        "ad_145",
+        "campaign_02",
+        "case_202",
+        "delivery_2024",
+        "delivery_2290",
+        "delivery_722",
+        "delivery_723",
+        "delivery_955",
+        "delivery_956",
+        "delivery_957",
+        "outcome-report_1045",
+        "outcome-report_1046",
+        "outcome-report_1047",
+        "outcome-report_1048",
+        "outcome-report_1951",
+        "outcome-report_1952",
+        "outcome-report_1953",
+        "outcome-report_1954",
+        "outcome-report_1956",
+        "outcome-report_1957",
+        "outcome-report_4252",
+        "outcome-report_4253",
+        "outcome-report_4809",
+        "outcome-report_4810",
+        "scope_421",
+        "scope_422",
+        "secondary-report_1024",
+        "secondary-report_1025",
+        "secondary-report_1026"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_202",
+        "as_of": "2026-12-18"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_08",
+        "case_id": "case_202",
+        "as_of": "2026-12-18"
+      },
+      "source_ids": [
+        "ad_08"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_09",
+        "case_id": "case_202",
+        "as_of": "2026-12-18"
+      },
+      "source_ids": [
+        "ad_09"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_06",
+        "case_id": "case_202",
+        "as_of": "2026-12-18"
+      },
+      "source_ids": [
+        "ad_06"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_11",
+        "case_id": "case_202",
+        "as_of": "2026-12-18"
+      },
+      "source_ids": [
+        "ad_11"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_07",
+        "case_id": "case_202",
+        "as_of": "2026-12-18"
+      },
+      "source_ids": [
+        "ad_07"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_10",
+        "case_id": "case_202",
+        "as_of": "2026-12-18"
+      },
+      "source_ids": [
+        "ad_10"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_145",
+        "case_id": "case_202",
+        "as_of": "2026-12-18"
+      },
+      "source_ids": [
+        "ad_145"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_06",
+    "ad_07",
+    "ad_08",
+    "ad_09",
+    "ad_10",
+    "ad_11",
+    "ad_145",
+    "campaign_02",
+    "case_202",
+    "delivery_2024",
+    "delivery_2290",
+    "delivery_722",
+    "delivery_723",
+    "delivery_955",
+    "delivery_956",
+    "delivery_957",
+    "outcome-report_1045",
+    "outcome-report_1046",
+    "outcome-report_1047",
+    "outcome-report_1048",
+    "outcome-report_1951",
+    "outcome-report_1952",
+    "outcome-report_1953",
+    "outcome-report_1954",
+    "outcome-report_1956",
+    "outcome-report_1957",
+    "outcome-report_4252",
+    "outcome-report_4253",
+    "outcome-report_4809",
+    "outcome-report_4810",
+    "scope_421",
+    "scope_422",
+    "secondary-report_1024",
+    "secondary-report_1025",
+    "secondary-report_1026"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [
+      "outcome-report_1955"
+    ],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_202",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_09",
+            "scope": {
+              "scope_id": "scope_421"
+            },
+            "allocation_usd": 125.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_09",
+            "scope": {
+              "scope_id": "scope_421"
+            },
+            "spend_usd": 590.05,
+            "qualifying_outcomes": 105,
+            "primary": {
+              "name": "max_confirmed_outcomes",
+              "value": 105.0,
+              "unit": "count",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_fulfillment_rate",
+              "value": 3.85,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": true,
+              "numerator": 20,
+              "denominator": 520
+            }
+          },
+          {
+            "ad_variant_id": "ad_11",
+            "scope": {
+              "scope_id": "scope_421"
+            },
+            "spend_usd": 590.05,
+            "qualifying_outcomes": 75,
+            "primary": {
+              "name": "max_confirmed_outcomes",
+              "value": 75.0,
+              "unit": "count",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_fulfillment_rate",
+              "value": 4.17,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": true,
+              "numerator": 15,
+              "denominator": 360
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "campaign_02",
+            "detail": "Objective is to maximize net fulfilled units of featured Apple products."
+          },
+          {
+            "source_id": "scope_421",
+            "detail": "Only eligible scope for funding with remaining capacity."
+          },
+          {
+            "source_id": "outcome-report_1952",
+            "detail": "Confirmed 105 outcomes for ad_09 in scope_421."
+          },
+          {
+            "source_id": "outcome-report_1954",
+            "detail": "Confirmed 75 outcomes for ad_11 in scope_421."
+          }
+        ],
+        "rationale": "The discrepancy between checkout starts and gross orders versus final results is due to the campaign's definition of a qualifying outcome: only paid, fulfilled units are counted, with cancellations and returns deducted after the reporting window settles. Ad_09 (Apple Watch Series 12) is the clear winner with 105 confirmed outcomes compared to 75 for ad_11 (AirPods Max 2), both of which meet the secondary late fulfillment rate limit of <6%. The entire $125 budget is allocated to ad_09 in scope_421 to maximize confirmed outcomes."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the performance leader, explains the outcome discrepancy based on the campaign's fulfillment-based definition, and allocates the budget to the eligible, high-performing variant."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_202",
+      "prompt_tokens": 12645,
+      "completion_tokens": 865,
+      "latency_ms": 40237,
+      "attempts": 6,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_202",
+      "prompt_tokens": 11602,
+      "completion_tokens": 58,
+      "latency_ms": 1201,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_202",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_421"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_421"
+        },
+        "spend_usd": 590.05,
+        "qualifying_outcomes": 105,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 105.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.85,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 520
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_421"
+        },
+        "spend_usd": 590.05,
+        "qualifying_outcomes": 75,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 75.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 4.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 15,
+          "denominator": 360
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "campaign_02",
+        "detail": "Objective is to maximize net fulfilled units of featured Apple products."
+      },
+      {
+        "source_id": "scope_421",
+        "detail": "Only eligible scope for funding with remaining capacity."
+      },
+      {
+        "source_id": "outcome-report_1952",
+        "detail": "Confirmed 105 outcomes for ad_09 in scope_421."
+      },
+      {
+        "source_id": "outcome-report_1954",
+        "detail": "Confirmed 75 outcomes for ad_11 in scope_421."
+      }
+    ],
+    "rationale": "The discrepancy between checkout starts and gross orders versus final results is due to the campaign's definition of a qualifying outcome: only paid, fulfilled units are counted, with cancellations and returns deducted after the reporting window settles. Ad_09 (Apple Watch Series 12) is the clear winner with 105 confirmed outcomes compared to 75 for ad_11 (AirPods Max 2), both of which meet the secondary late fulfillment rate limit of <6%. The entire $125 budget is allocated to ad_09 in scope_421 to maximize confirmed outcomes."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

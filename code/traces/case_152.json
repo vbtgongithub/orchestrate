@@ -1,0 +1,378 @@
+{
+  "case_id": "case_152",
+  "request": {
+    "case_id": "case_152",
+    "campaign_id": "campaign_07",
+    "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for retained eligible case orders? Use delivery_2043 as the reference extract for this review. Count eligible Stack Leatherette orders that were paid for, fulfilled, and kept after the return window.",
+    "as_of": "2026-05-17",
+    "decision_deadline": "2026-05-19",
+    "budget_usd": "150",
+    "objective": "cost_per_outcome",
+    "success_event": "retained_eligible_stack_case_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "eligible_case_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_07"
+      },
+      "source_ids": [
+        "campaign_07"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_152",
+        "campaign_id": "campaign_07",
+        "as_of": "2026-05-17"
+      },
+      "source_ids": [
+        "ad_153",
+        "ad_32",
+        "ad_33",
+        "ad_34",
+        "ad_35",
+        "ad_36",
+        "campaign_07",
+        "case_152",
+        "delivery_2040",
+        "delivery_2041",
+        "delivery_2042",
+        "delivery_2043",
+        "outcome-report_4286",
+        "outcome-report_4287",
+        "outcome-report_4288",
+        "outcome-report_4289",
+        "outcome-report_4290",
+        "outcome-report_4291",
+        "outcome-report_4292",
+        "outcome-report_4293",
+        "scope_1138",
+        "scope_1139",
+        "scope_1140",
+        "secondary-report_2098",
+        "secondary-report_2099",
+        "secondary-report_2100"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_152",
+        "as_of": "2026-05-17"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_36",
+        "case_id": "case_152",
+        "as_of": "2026-05-17"
+      },
+      "source_ids": [
+        "ad_36"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_32",
+        "case_id": "case_152",
+        "as_of": "2026-05-17"
+      },
+      "source_ids": [
+        "ad_32"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_35",
+        "case_id": "case_152",
+        "as_of": "2026-05-17"
+      },
+      "source_ids": [
+        "ad_35"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_34",
+        "case_id": "case_152",
+        "as_of": "2026-05-17"
+      },
+      "source_ids": [
+        "ad_34"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_33",
+        "case_id": "case_152",
+        "as_of": "2026-05-17"
+      },
+      "source_ids": [
+        "ad_33"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_153",
+        "case_id": "case_152",
+        "as_of": "2026-05-17"
+      },
+      "source_ids": [
+        "ad_153"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_153",
+    "ad_32",
+    "ad_33",
+    "ad_34",
+    "ad_35",
+    "ad_36",
+    "campaign_07",
+    "case_152",
+    "delivery_2040",
+    "delivery_2041",
+    "delivery_2042",
+    "delivery_2043",
+    "outcome-report_4286",
+    "outcome-report_4287",
+    "outcome-report_4288",
+    "outcome-report_4289",
+    "outcome-report_4290",
+    "outcome-report_4291",
+    "outcome-report_4292",
+    "outcome-report_4293",
+    "scope_1138",
+    "scope_1139",
+    "scope_1140",
+    "secondary-report_2098",
+    "secondary-report_2099",
+    "secondary-report_2100"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_152",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_33",
+            "scope": {
+              "scope_id": "scope_1139"
+            },
+            "allocation_usd": 150.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_33",
+            "scope": {
+              "scope_id": "scope_1139"
+            },
+            "spend_usd": 328.55,
+            "qualifying_outcomes": 100,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.29,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_case_return_rate",
+              "value": 6.06,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 10,
+              "denominator": 165
+            }
+          },
+          {
+            "ad_variant_id": "ad_34",
+            "scope": {
+              "scope_id": "scope_1139"
+            },
+            "spend_usd": 328.55,
+            "qualifying_outcomes": 80,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.11,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_case_return_rate",
+              "value": 6.82,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 15,
+              "denominator": 220
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "delivery_2043",
+            "detail": "Reference delivery for Mumbai scope performance review."
+          },
+          {
+            "source_id": "scope_1139",
+            "detail": "Only eligible scope for Mumbai with remaining budget capacity."
+          },
+          {
+            "source_id": "outcome-report_4286",
+            "detail": "Confirmed 100 retained eligible orders for ad_33 in scope_1139."
+          }
+        ],
+        "rationale": "The campaign objective is to minimize cost per retained eligible case order. Within the eligible Mumbai scope (scope_1139), ad_33 (CPA $3.29) outperforms ad_34 (CPA $4.11). Both variants meet the secondary return rate limit of <=10%. Ad_33 is the clear winner for the remaining $150 budget allocation. Delivery_2043 (ad_33 in scope_1138) is not a usable benchmark as that scope is ineligible. The budget is fully allocated to the most efficient variant in the only eligible, bookable scope."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the most efficient eligible variant (ad_33) and allocates the full budget to it within the only eligible scope, while correctly noting the ineligibility of the reference delivery scope."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_152",
+      "prompt_tokens": 20759,
+      "completion_tokens": 840,
+      "latency_ms": 8360,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_152",
+      "prompt_tokens": 19699,
+      "completion_tokens": 63,
+      "latency_ms": 5040,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_152",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_1139"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_1139"
+        },
+        "spend_usd": 328.55,
+        "qualifying_outcomes": 100,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.29,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 6.06,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 10,
+          "denominator": 165
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_1139"
+        },
+        "spend_usd": 328.55,
+        "qualifying_outcomes": 80,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.11,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 6.82,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 15,
+          "denominator": 220
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "delivery_2043",
+        "detail": "Reference delivery for Mumbai scope performance review."
+      },
+      {
+        "source_id": "scope_1139",
+        "detail": "Only eligible scope for Mumbai with remaining budget capacity."
+      },
+      {
+        "source_id": "outcome-report_4286",
+        "detail": "Confirmed 100 retained eligible orders for ad_33 in scope_1139."
+      }
+    ],
+    "rationale": "The campaign objective is to minimize cost per retained eligible case order. Within the eligible Mumbai scope (scope_1139), ad_33 (CPA $3.29) outperforms ad_34 (CPA $4.11). Both variants meet the secondary return rate limit of <=10%. Ad_33 is the clear winner for the remaining $150 budget allocation. Delivery_2043 (ad_33 in scope_1138) is not a usable benchmark as that scope is ineligible. The budget is fully allocated to the most efficient variant in the only eligible, bookable scope."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

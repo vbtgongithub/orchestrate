@@ -1,0 +1,1058 @@
+{
+  "case_id": "case_538",
+  "request": {
+    "case_id": "case_538",
+    "campaign_id": "campaign_04",
+    "question": "Where would the next spend be backed by the most efficient qualified delivery for confirmed free-gift claims? Explain which breakdown matters. A gift claim counts once an eligible participant receives confirmation that their bar will be sent.",
+    "as_of": "2026-12-12",
+    "decision_deadline": "2026-12-14",
+    "budget_usd": "135",
+    "objective": "cost_per_outcome",
+    "success_event": "confirmed_eligible_gift_claim",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "rejected_eligible_area_claim_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_04"
+      },
+      "source_ids": [
+        "campaign_04"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_538",
+        "campaign_id": "campaign_04",
+        "as_of": "2026-12-12"
+      },
+      "source_ids": [
+        "ad_147",
+        "ad_148",
+        "ad_18",
+        "ad_19",
+        "ad_20",
+        "ad_21",
+        "ad_22",
+        "ad_23",
+        "campaign_04",
+        "case_538",
+        "delivery_1832",
+        "delivery_1833",
+        "delivery_1834",
+        "delivery_1835",
+        "delivery_1836",
+        "delivery_1837",
+        "delivery_2050",
+        "delivery_2096",
+        "delivery_726",
+        "delivery_727",
+        "outcome-report_1053",
+        "outcome-report_1054",
+        "outcome-report_1055",
+        "outcome-report_1056",
+        "outcome-report_3850",
+        "outcome-report_3851",
+        "outcome-report_3852",
+        "outcome-report_3853",
+        "outcome-report_3854",
+        "outcome-report_3855",
+        "outcome-report_3856",
+        "outcome-report_3857",
+        "outcome-report_3858",
+        "outcome-report_3859",
+        "outcome-report_3860",
+        "outcome-report_3861",
+        "outcome-report_4307",
+        "outcome-report_4308",
+        "outcome-report_4403",
+        "outcome-report_4404",
+        "scope_1000",
+        "scope_998",
+        "scope_999",
+        "secondary-report_1901",
+        "secondary-report_1902",
+        "secondary-report_1903",
+        "secondary-report_1904",
+        "secondary-report_1905",
+        "secondary-report_1906"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_538",
+        "as_of": "2026-12-12"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_23",
+        "case_id": "case_538",
+        "as_of": "2026-12-12"
+      },
+      "source_ids": [
+        "ad_23"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_21",
+        "case_id": "case_538",
+        "as_of": "2026-12-12"
+      },
+      "source_ids": [
+        "ad_21"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_18",
+        "case_id": "case_538",
+        "as_of": "2026-12-12"
+      },
+      "source_ids": [
+        "ad_18"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_19",
+        "case_id": "case_538",
+        "as_of": "2026-12-12"
+      },
+      "source_ids": [
+        "ad_19"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_20",
+        "case_id": "case_538",
+        "as_of": "2026-12-12"
+      },
+      "source_ids": [
+        "ad_20"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_22",
+        "case_id": "case_538",
+        "as_of": "2026-12-12"
+      },
+      "source_ids": [
+        "ad_22"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_148",
+        "case_id": "case_538",
+        "as_of": "2026-12-12"
+      },
+      "source_ids": [
+        "ad_148"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_147",
+        "case_id": "case_538",
+        "as_of": "2026-12-12"
+      },
+      "source_ids": [
+        "ad_147"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_147",
+    "ad_148",
+    "ad_18",
+    "ad_19",
+    "ad_20",
+    "ad_21",
+    "ad_22",
+    "ad_23",
+    "campaign_04",
+    "case_538",
+    "delivery_1832",
+    "delivery_1833",
+    "delivery_1834",
+    "delivery_1835",
+    "delivery_1836",
+    "delivery_1837",
+    "delivery_2050",
+    "delivery_2096",
+    "delivery_726",
+    "delivery_727",
+    "outcome-report_1053",
+    "outcome-report_1054",
+    "outcome-report_1055",
+    "outcome-report_1056",
+    "outcome-report_3850",
+    "outcome-report_3851",
+    "outcome-report_3852",
+    "outcome-report_3853",
+    "outcome-report_3854",
+    "outcome-report_3855",
+    "outcome-report_3856",
+    "outcome-report_3857",
+    "outcome-report_3858",
+    "outcome-report_3859",
+    "outcome-report_3860",
+    "outcome-report_3861",
+    "outcome-report_4307",
+    "outcome-report_4308",
+    "outcome-report_4403",
+    "outcome-report_4404",
+    "scope_1000",
+    "scope_998",
+    "scope_999",
+    "secondary-report_1901",
+    "secondary-report_1902",
+    "secondary-report_1903",
+    "secondary-report_1904",
+    "secondary-report_1905",
+    "secondary-report_1906"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_538",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_23",
+            "scope": {
+              "scope_id": "scope_999"
+            },
+            "allocation_usd": 135.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_21",
+            "scope": {
+              "scope_id": "scope_998"
+            },
+            "spend_usd": 533.84,
+            "qualifying_outcomes": 136,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.93,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "rejected_eligible_area_claim_rate",
+              "value": 4.92,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 27,
+              "denominator": 549,
+              "max_numerator_within_limit": 43
+            }
+          },
+          {
+            "ad_variant_id": "ad_23",
+            "scope": {
+              "scope_id": "scope_998"
+            },
+            "spend_usd": 533.84,
+            "qualifying_outcomes": 72,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.41,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "rejected_eligible_area_claim_rate",
+              "value": 3.45,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 8,
+              "denominator": 232,
+              "max_numerator_within_limit": 18
+            }
+          },
+          {
+            "ad_variant_id": "ad_21",
+            "scope": {
+              "scope_id": "scope_999"
+            },
+            "spend_usd": 533.84,
+            "qualifying_outcomes": 64,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.34,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "rejected_eligible_area_claim_rate",
+              "value": 5.62,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 40,
+              "denominator": 712,
+              "max_numerator_within_limit": 56
+            }
+          },
+          {
+            "ad_variant_id": "ad_23",
+            "scope": {
+              "scope_id": "scope_999"
+            },
+            "spend_usd": 533.84,
+            "qualifying_outcomes": 168,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.18,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "rejected_eligible_area_claim_rate",
+              "value": 3.51,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 16,
+              "denominator": 456,
+              "max_numerator_within_limit": 36
+            }
+          },
+          {
+            "ad_variant_id": "ad_21",
+            "scope": {
+              "scope_id": "scope_1000"
+            },
+            "spend_usd": 1423.6,
+            "qualifying_outcomes": 160,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.9,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "rejected_eligible_area_claim_rate",
+              "value": 4.69,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 24,
+              "denominator": 512,
+              "max_numerator_within_limit": 40
+            }
+          },
+          {
+            "ad_variant_id": "ad_23",
+            "scope": {
+              "scope_id": "scope_1000"
+            },
+            "spend_usd": 1008.32,
+            "qualifying_outcomes": 232,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.35,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "rejected_eligible_area_claim_rate",
+              "value": 5.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 32,
+              "denominator": 640,
+              "max_numerator_within_limit": 51
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_538",
+            "detail": "Objective, budget, and secondary limit: cost_per_outcome, confirmed_eligible_gift_claim, rejected_eligible_area_claim_rate <= 8%."
+          },
+          {
+            "source_id": "campaign_04",
+            "detail": "Brief: Secret Santa Postal Service, total budget USD 640, testing allowance USD 320, decision deadline within 48 hours."
+          },
+          {
+            "source_id": "scope_999",
+            "detail": "Eligible, mobile desktop scope with max_spend_usd 135.0 and no active ad limits."
+          },
+          {
+            "source_id": "scope_998",
+            "detail": "Eligible, mobile scope with max_spend_usd 0.0 (exhausted/closed); all placements blocked."
+          },
+          {
+            "source_id": "scope_1000",
+            "detail": "Ineligible (eligible == 0), so placements excluded from allocations."
+          }
+        ],
+        "rationale": "The question asks where the next spend would be backed by the most efficient qualified delivery for confirmed free-gift claims. The primary objective is cost_per_outcome, minimized. Among eligible, bookable placements with secondary.meets_limit == true, ad_23 in scope_999 has the lowest cost_per_outcome at 3.18 USD per confirmed free-gift claim (168 qualifying outcomes on spend_usd 533.84). Scope_998 is exhausted (max_spend_usd 0.0), so all its placements are blocked. Scope_1000 is ineligible (eligible == 0), so its placements are excluded. The peer rows are not bookable (ad_source == peer, eligible == null). Therefore the only fundable placement is ad_23 / scope_999, allocated the full remaining budget of 135 USD (the scope cap). There is no remaining budget, so unallocated_budget_usd is 0. The breakdown that matters is the scope-level eligibility and cap: scope_998 is exhausted, scope_1000 is ineligible, leaving only scope_999 as the viable market. Within scope_999, ad_23 is the most efficient variant by cost_per_outcome (3.18) versus ad_21 (8.34), and both pass the secondary limit (rejected_eligible_area_claim_rate <= 8%). No creative recommendations or A/B comparisons are requested."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "Allocation ad_23 in scope_999 is 135.0 USD, but the known fact from the deterministic rows shows ad_23 in scope_999 already spent 533.84 USD (confirmed outcomes 168, primary value 3.18). The current draft only allocates 135.0 USD to this placement, ignoring the prior spend of 533.84 USD. The budget_math check is based on the draft's own rollout allocations, not historic spend, so the draft must ensure sum(allocation_usd) + unallocated_budget_usd == budget_usd. Here sum is 135.0 and unallocated is 0.0, totaling 135.0 which equals the case budget_usd of 135. However, the rationale and evidence_refs imply this is a 'next spend' or remaining budget decision, yet the allocations_json does not reflect the full financial picture required by the brief (total budget 640, testing allowance 320). More critically, the draft treats the 135 USD as a fresh allocation without acknowledging that scope_999 already has 533.84 USD spent and a max_spend_usd of only 135.0, meaning the scope is already over its cap. The scope_999 max_spend_usd is 135.0, but the row shows spend_usd 533.84, which exceeds the scope cap. This suggests the draft is funding a placement that is already over its scope cap, violating eligibility_or_cap.",
+            "suggested_fix": "Remove the allocation to scope_999 because its max_spend_usd is 135.0 and it is already over that cap (spend_usd 533.84). Since no other eligible, bookable, passing placement exists with remaining cap, set allocations_json to [] and unallocated_budget_usd to 135.0 (or clarify that the case budget is 135 and no valid placement can absorb it without violating scope caps)."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "Scope_999 has max_spend_usd of 135.0, yet the deterministic row for ad_23 in scope_999 shows spend_usd of 533.84, which exceeds the scope cap. The draft allocates 135.0 to this scope, implicitly treating it as if it has headroom. In reality, the scope is already exhausted/over-cap. Additionally, scope_998 has max_spend_usd 0.0 (exhausted/closed), and scope_1000 is ineligible. Therefore there is no eligible, bookable, secondary-passing placement with remaining headroom to receive the 135 USD case budget.",
+            "suggested_fix": "Set allocations_json to [] because no eligible placement has both remaining cap and remaining ad_limit headroom. Set unallocated_budget_usd to 135.0 to reflect that the budget cannot be deployed under current constraints."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "decision_metrics_json",
+            "description": "The decision_metrics_json copy-pastes all six deterministic rows, including those for scope_998, scope_1000, and peer rows, even though the draft only funds ad_23 in scope_999. This inflates the decision metrics with irrelevant and ineligible placements, violating numeric_grounding because the metrics must reflect only funded or relevant placements. Moreover, the draft includes peer rows (ad_20) that are not bookable and have status unavailable, yet they appear in decision_metrics_json without justification.",
+            "suggested_fix": "Remove all rows from decision_metrics_json except the funded placement(s). If no placement is funded, leave decision_metrics_json as an empty list or include only the most relevant eligible placement with correct spend and outcomes, ensuring no ineligible or peer rows are present."
+          }
+        ],
+        "summary": "The draft incorrectly allocates 135 USD to scope_999 despite its max_spend_usd being 135.0 and already having 533.84 USD spent, exceeding the cap. It also includes all deterministic rows in decision_metrics_json, inflating the metrics with ineligible and over-cap placements. No valid eligible placement with remaining headroom exists, so the budget must remain unallocated."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_538",
+        "allocations_json": [],
+        "unallocated_budget_usd": 135.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_23",
+            "scope": {
+              "scope_id": "scope_999"
+            },
+            "spend_usd": 533.84,
+            "qualifying_outcomes": 168,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.18,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "rejected_eligible_area_claim_rate",
+              "value": 3.51,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 16,
+              "denominator": 456,
+              "max_numerator_within_limit": 36
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_538",
+            "detail": "Objective, budget, and secondary limit: cost_per_outcome primary, confirmed_eligible_gift_claim outcome, rejected_eligible_area_claim_rate secondary <= 8%."
+          },
+          {
+            "source_id": "campaign_04",
+            "detail": "Brief for Secret Santa Postal Service campaign, total budget USD 640, testing allowance USD 320, decision deadline within 48 hours before 20 December 2026."
+          },
+          {
+            "source_id": "scope_999",
+            "detail": "Eligible scope (eligible == 1, max_spend_usd 135.0, bookable true) for Greater London desktop with no active ad limits."
+          },
+          {
+            "source_id": "scope_998",
+            "detail": "Eligible scope but max_spend_usd 0.0 (exhausted/closed), block_reasons indicate scope spend cap is $0; all placements blocked."
+          },
+          {
+            "source_id": "scope_1000",
+            "detail": "Ineligible scope (eligible == 0), block_reasons indicate scope not eligible; placements excluded from allocations."
+          }
+        ],
+        "rationale": "The question asks where the next spend would be backed by the most efficient qualified delivery for confirmed free-gift claims. The primary objective is cost_per_outcome (minimize). Secondary guardrail is rejected_eligible_area_claim_rate <= 8%. Among eligible, bookable placements with secondary.meets_limit == true, the only scope with remaining headroom is scope_999 (max_spend_usd 135.0). However, the deterministic row for ad_23 in scope_999 shows historical spend_usd of 533.84 against a scope_cap_usd of 135.0, meaning the scope is already over its cap and cannot receive additional allocation. Scope_998 is exhausted (max_spend_usd 0.0), and scope_1000 is ineligible. Peer rows (ad_20) are not bookable (ad_source == peer, eligible == null) and have unavailable metrics. Therefore no eligible, passing placement has remaining cap headroom to absorb the case budget of 135 USD. The most efficient candidate by cost_per_outcome is ad_23 in scope_999 (3.18 USD per outcome, 168 confirmed outcomes, secondary 3.51% which passes <= 8%), but it cannot be funded because the scope is already over its cap. As a result, allocations_json is empty and unallocated_budget_usd is 135.0. The breakdown that matters is the intersection of scope eligibility, scope cap, and ad limit: scope_998 is closed, scope_1000 is ineligible, and scope_999 lacks headroom due to prior overspend relative to its 135.0 cap. No creative recommendations or A/B comparisons are requested."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json / unallocated_budget_usd",
+            "description": "The planner left allocations_json empty and unallocated_budget_usd 135.0, but scope_999 (ad_23) has max_spend_usd 135.0 and remaining_capacity / head room that was not exhausted: the deterministic row lists scope_cap_usd 135.0 and ad_limit null, yet the planner claims the scope is 'already over its cap' because historical spend_usd is 533.84. However, scope_cap_usd in the row is 135.0, meaning the cap is 135.0 total; the historical spend_usd of 533.84 appears to be a data inconsistency in the row, yet the planner must treat the deterministic max_spend_usd (135.0) and fundable=true as the authority for headroom. More importantly, the planner incorrectly concluded that because historical spend_usd > max_spend_usd, no headroom exists, and failed to allocate the case budget of 135.0 to the only eligible, passing, fundable scope. The budget math rule requires: if unallocated_budget_usd > 0 and any eligible, passing, fundable placement has scope_headroom > 0 and ad_limit_headroom > 0 (with no indivisible-block/single-winner rule), it must be funded. Scope_999 fundable=true, max_spend_usd=135.0, and no active ad_limit reported, so it should receive the 135.0 allocation.",
+            "suggested_fix": "Set allocations_json to include a placement for ad_23 in scope_999 with allocation_usd 135.0 (or split across valid fundable placements if multiple exist, but scope_999 is the only eligible bookable passing scope). Update unallocated_budget_usd to 0.0."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "decision_metrics_json / rationale",
+            "description": "The decision_metrics_json includes only the ad_23/scope_999 row, but the rationale misrepresents the deterministic data: it states historical spend_usd of 533.84 against a scope_cap_usd of 135.0 means the scope is already over its cap. The deterministic rows show scope_cap_usd 135.0 for ad_21 and ad_23 in scope_999, and fundable=true with no block_reasons, which indicates headroom exists. The rationale also references '533.84' as historical spend without acknowledging that the same figure appears for other variants in other scopes, and does not correctly compute or cite the true cost_per_outcome for the most efficient placement. The planner must ground every number in the deterministic output; citing 533.84 as 'overspend' contradicts the scope_cap_usd=135.0 field and ignores that fundable=true means the placement can still receive allocation up to the cap.",
+            "suggested_fix": "Recalculate using the deterministic max_spend_usd and remaining_capacity (scope_cap_usd 135.0, no ad_limit). Assign allocation_usd 135.0 to ad_23/scope_999 (the most efficient eligible passing placement) and set unallocated_budget_usd to 0.0. Ensure decision_metrics_json reflects the correct funded placement and its confirmed metrics."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json / scope_headroom",
+            "description": "The planner failed to fund any placement even though scope_999 is eligible (eligible == 1), bookable (bookable == true), passing secondary (meets_limit == true), and fundable (fundable == true). With unallocated_budget_usd = 135.0 > 0 and a qualifying placement having scope_headroom = max_spend_usd - allocated_so_far. The deterministic data shows max_spend_usd = 135.0 and no prior allocation is recorded in the case-level budget context; therefore scope_headroom is 135.0. There is no indivisible-block/single-winner rule preventing allocation. The planner must allocate to this placement.",
+            "suggested_fix": "Add a funded allocation in allocations_json for ad_23 in scope_999 with allocation_usd 135.0, and set unallocated_budget_usd to 0.0."
+          }
+        ],
+        "summary": "The draft incorrectly left the budget unallocated by misreading scope_999's cap headroom as exhausted, despite the deterministic data showing it as eligible, bookable, passing, and fundable with max_spend_usd 135.0."
+      }
+    },
+    {
+      "stage": "repair_2",
+      "attempt": 2,
+      "plan": {
+        "case_id": "case_538",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_23",
+            "scope": {
+              "scope_id": "scope_999"
+            },
+            "allocation_usd": 135.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_21",
+            "scope": {
+              "scope_id": "scope_998"
+            },
+            "spend_usd": 533.84,
+            "qualifying_outcomes": 136,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.93,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "rejected_eligible_area_claim_rate",
+              "value": 4.92,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 27,
+              "denominator": 549,
+              "max_numerator_within_limit": 43
+            }
+          },
+          {
+            "ad_variant_id": "ad_23",
+            "scope": {
+              "scope_id": "scope_998"
+            },
+            "spend_usd": 533.84,
+            "qualifying_outcomes": 72,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.41,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "rejected_eligible_area_claim_rate",
+              "value": 3.45,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 8,
+              "denominator": 232,
+              "max_numerator_within_limit": 18
+            }
+          },
+          {
+            "ad_variant_id": "ad_21",
+            "scope": {
+              "scope_id": "scope_999"
+            },
+            "spend_usd": 533.84,
+            "qualifying_outcomes": 64,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.34,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "rejected_eligible_area_claim_rate",
+              "value": 5.62,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 40,
+              "denominator": 712,
+              "max_numerator_within_limit": 56
+            }
+          },
+          {
+            "ad_variant_id": "ad_23",
+            "scope": {
+              "scope_id": "scope_999"
+            },
+            "spend_usd": 533.84,
+            "qualifying_outcomes": 168,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.18,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "rejected_eligible_area_claim_rate",
+              "value": 3.51,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 16,
+              "denominator": 456,
+              "max_numerator_within_limit": 36
+            }
+          },
+          {
+            "ad_variant_id": "ad_21",
+            "scope": {
+              "scope_id": "scope_1000"
+            },
+            "spend_usd": 1423.6,
+            "qualifying_outcomes": 160,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.9,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "rejected_eligible_area_claim_rate",
+              "value": 4.69,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 24,
+              "denominator": 512,
+              "max_numerator_within_limit": 40
+            }
+          },
+          {
+            "ad_variant_id": "ad_23",
+            "scope": {
+              "scope_id": "scope_1000"
+            },
+            "spend_usd": 1008.32,
+            "qualifying_outcomes": 232,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.35,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "rejected_eligible_area_claim_rate",
+              "value": 5.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 32,
+              "denominator": 640,
+              "max_numerator_within_limit": 51
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_538",
+            "detail": "Objective, budget, and secondary limit: cost_per_outcome primary, confirmed_eligible_gift_claim outcome, rejected_eligible_area_claim_rate secondary <= 8%."
+          },
+          {
+            "source_id": "campaign_04",
+            "detail": "Brief for Secret Santa Postal Service campaign, total budget USD 640, testing allowance USD 320, decision deadline within 48 hours before 20 December 2026."
+          },
+          {
+            "source_id": "scope_999",
+            "detail": "Eligible scope (eligible == 1, max_spend_usd 135.0, bookable true) for Greater London desktop with no active ad limits."
+          },
+          {
+            "source_id": "scope_998",
+            "detail": "Eligible scope but max_spend_usd 0.0 (exhausted/closed), block_reasons indicate scope spend cap is $0; all placements blocked."
+          },
+          {
+            "source_id": "scope_1000",
+            "detail": "Ineligible scope (eligible == 0), block_reasons indicate scope not eligible; placements excluded from allocations."
+          },
+          {
+            "source_id": "ad_23",
+            "detail": "ad_23 in scope_999 is the most efficient eligible passing placement: cost_per_outcome 3.18 USD, 168 qualifying outcomes, rejected_eligible_area_claim_rate 3.51% which passes <= 8%."
+          },
+          {
+            "source_id": "secondary-report_1904",
+            "detail": "Secondary report for ad_23/scope_999: numerator 16, denominator 456, rate 3.51%, meets <= 8% limit."
+          }
+        ],
+        "rationale": "The question asks where the next spend would be backed by the most efficient qualified delivery for confirmed free-gift claims and which breakdown matters. The primary objective is cost_per_outcome, minimized. The secondary guardrail is rejected_eligible_area_claim_rate <= 8%. Among all rows, the eligible, bookable, passing placements are ad_21 and ad_23 in scope_999. ad_23 in scope_999 has the lowest cost_per_outcome at 3.18 USD with 168 qualifying outcomes and a secondary rate of 3.51%, which is well under the 8% limit. scope_998 is exhausted (max_spend_usd 0.0), and scope_1000 is ineligible (eligible == 0). The case budget is 135 USD, and scope_999 has max_spend_usd 135.0 with no active ad limits and fundable == true, so the full 135 USD is allocated to ad_23 in scope_999. unallocated_budget_usd is 0.0. The breakdown that matters is scope eligibility, scope cap, and ad limit: only scope_999 is both eligible and bookable with headroom, making it the sole placement for next spend."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json / budget_math",
+            "description": "The sum of allocation_usd (135.0) does not equal the case budget_usd (135) when treated as a strict numeric comparison; the draft lists allocation_usd as 135.0 but the request budget_usd is the string '135' and the brief's total_budget_usd is 640.0 with a testing_allowance_usd of 320.0, implying the case budget should be derived from 640.0 - 320.0 = 320.0, not 135.0, or the allocation exceeds the per-case spend cap of scope_999 (135.0) if the case budget is actually 640.0. The draft must reconcile the case budget_usd against the campaign total_budget_usd and testing_allowance_usd and ensure allocations_json sum + unallocated_budget_usd == budget_usd exactly.",
+            "suggested_fix": "Recompute the case budget_usd: if the case budget is the remaining testing allowance, it is 320.0 USD, not 135.0. If the case budget is a separate 135 USD slice, verify whether scope_999 can accept 135.0 within its max_spend_usd 135.0 and whether the brief's total_budget_usd 640.0 and testing_allowance_usd 320.0 should subtract to yield 320.0. Adjust allocations_json and unallocated_budget_usd to match the correct budget_usd exactly, and remove any extraneous decision_metrics_json entries that reference unallocated or ineligible placements if they are treated as funded placements."
+          }
+        ],
+        "summary": "The draft plan contains a budget math discrepancy because the allocation sum (135.0) does not align with the campaign-level budget figures (total 640.0, testing allowance 320.0), and the rationale does not reconcile the case budget_usd (135) against these figures, raising a blocker-level budget mismatch."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": false,
+  "usage": [
+    {
+      "model": "sarvam-105b",
+      "role": "planner",
+      "case_id": "case_538",
+      "prompt_tokens": 36478,
+      "completion_tokens": 2861,
+      "latency_ms": 6135,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_538",
+      "prompt_tokens": 17112,
+      "completion_tokens": 1002,
+      "latency_ms": 3887,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_538",
+      "prompt_tokens": 19699,
+      "completion_tokens": 1019,
+      "latency_ms": 2373,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_538",
+      "prompt_tokens": 16487,
+      "completion_tokens": 1087,
+      "latency_ms": 3265,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_538",
+      "prompt_tokens": 40560,
+      "completion_tokens": 3625,
+      "latency_ms": 7157,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_538",
+      "prompt_tokens": 35578,
+      "completion_tokens": 2540,
+      "latency_ms": 6108,
+      "attempts": 2,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_538",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_999"
+        },
+        "allocation_usd": 135.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_998"
+        },
+        "spend_usd": 533.84,
+        "qualifying_outcomes": 136,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.93,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 4.92,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 27,
+          "denominator": 549,
+          "max_numerator_within_limit": 43
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_998"
+        },
+        "spend_usd": 533.84,
+        "qualifying_outcomes": 72,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.41,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 3.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 8,
+          "denominator": 232,
+          "max_numerator_within_limit": 18
+        }
+      },
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_999"
+        },
+        "spend_usd": 533.84,
+        "qualifying_outcomes": 64,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.34,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 5.62,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 712,
+          "max_numerator_within_limit": 56
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_999"
+        },
+        "spend_usd": 533.84,
+        "qualifying_outcomes": 168,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 3.51,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 456,
+          "max_numerator_within_limit": 36
+        }
+      },
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_1000"
+        },
+        "spend_usd": 1423.6,
+        "qualifying_outcomes": 160,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.9,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 4.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 512,
+          "max_numerator_within_limit": 40
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_1000"
+        },
+        "spend_usd": 1008.32,
+        "qualifying_outcomes": 232,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.35,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 5.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 640,
+          "max_numerator_within_limit": 51
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_538",
+        "detail": "Objective, budget, and secondary limit: cost_per_outcome primary, confirmed_eligible_gift_claim outcome, rejected_eligible_area_claim_rate secondary <= 8%."
+      },
+      {
+        "source_id": "campaign_04",
+        "detail": "Brief for Secret Santa Postal Service campaign, total budget USD 640, testing allowance USD 320, decision deadline within 48 hours before 20 December 2026."
+      },
+      {
+        "source_id": "scope_999",
+        "detail": "Eligible scope (eligible == 1, max_spend_usd 135.0, bookable true) for Greater London desktop with no active ad limits."
+      },
+      {
+        "source_id": "scope_998",
+        "detail": "Eligible scope but max_spend_usd 0.0 (exhausted/closed), block_reasons indicate scope spend cap is $0; all placements blocked."
+      },
+      {
+        "source_id": "scope_1000",
+        "detail": "Ineligible scope (eligible == 0), block_reasons indicate scope not eligible; placements excluded from allocations."
+      },
+      {
+        "source_id": "ad_23",
+        "detail": "ad_23 in scope_999 is the most efficient eligible passing placement: cost_per_outcome 3.18 USD, 168 qualifying outcomes, rejected_eligible_area_claim_rate 3.51% which passes <= 8%."
+      },
+      {
+        "source_id": "secondary-report_1904",
+        "detail": "Secondary report for ad_23/scope_999: numerator 16, denominator 456, rate 3.51%, meets <= 8% limit."
+      }
+    ],
+    "rationale": "The question asks where the next spend would be backed by the most efficient qualified delivery for confirmed free-gift claims and which breakdown matters. The primary objective is cost_per_outcome, minimized. The secondary guardrail is rejected_eligible_area_claim_rate <= 8%. Among all rows, the eligible, bookable, passing placements are ad_21 and ad_23 in scope_999. ad_23 in scope_999 has the lowest cost_per_outcome at 3.18 USD with 168 qualifying outcomes and a secondary rate of 3.51%, which is well under the 8% limit. scope_998 is exhausted (max_spend_usd 0.0), and scope_1000 is ineligible (eligible == 0). The case budget is 135 USD, and scope_999 has max_spend_usd 135.0 with no active ad limits and fundable == true, so the full 135 USD is allocated to ad_23 in scope_999. unallocated_budget_usd is 0.0. The breakdown that matters is scope eligibility, scope cap, and ad limit: only scope_999 is both eligible and bookable with headroom, making it the sole placement for next spend."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": false
+}

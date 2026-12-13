@@ -1,0 +1,437 @@
+{
+  "case_id": "case_561",
+  "request": {
+    "case_id": "case_561",
+    "campaign_id": "campaign_15",
+    "question": "Review the A/B report for fulfilled featured multipack orders. Can the team apply the proposed creative edit in Greater London before the next flight? Count each paid order for the featured multipack once it is fulfilled.",
+    "as_of": "2026-12-19",
+    "decision_deadline": "2026-12-22",
+    "budget_usd": "145",
+    "objective": "cost_per_outcome",
+    "success_event": "fulfilled_featured_multipack_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "stock_related_cancellation_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_15"
+      },
+      "source_ids": [
+        "campaign_15"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_561",
+        "campaign_id": "campaign_15",
+        "as_of": "2026-12-19"
+      },
+      "source_ids": [
+        "ab-test_561",
+        "ad_166",
+        "ad_67",
+        "ad_68",
+        "ad_69",
+        "ad_70",
+        "campaign_15",
+        "case_561",
+        "delivery_614",
+        "delivery_615",
+        "delivery_616",
+        "outcome-report_1283",
+        "outcome-report_1284",
+        "outcome-report_1285",
+        "outcome-report_1286",
+        "outcome-report_1287",
+        "outcome-report_1288",
+        "scope_187",
+        "scope_188",
+        "secondary-report_706",
+        "secondary-report_707",
+        "secondary-report_709"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_561",
+        "as_of": "2026-12-19"
+      },
+      "source_ids": [
+        "ab-test_561"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_67",
+        "case_id": "case_561",
+        "as_of": "2026-12-19"
+      },
+      "source_ids": [
+        "ad_67"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_70",
+        "case_id": "case_561",
+        "as_of": "2026-12-19"
+      },
+      "source_ids": [
+        "ad_70"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_68",
+        "case_id": "case_561",
+        "as_of": "2026-12-19"
+      },
+      "source_ids": [
+        "ad_68"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_69",
+        "case_id": "case_561",
+        "as_of": "2026-12-19"
+      },
+      "source_ids": [
+        "ad_69"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_166",
+        "case_id": "case_561",
+        "as_of": "2026-12-19"
+      },
+      "source_ids": [
+        "ad_166"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ab-test_561",
+    "ad_166",
+    "ad_67",
+    "ad_68",
+    "ad_69",
+    "ad_70",
+    "campaign_15",
+    "case_561",
+    "delivery_614",
+    "delivery_615",
+    "delivery_616",
+    "outcome-report_1283",
+    "outcome-report_1284",
+    "outcome-report_1285",
+    "outcome-report_1286",
+    "outcome-report_1287",
+    "outcome-report_1288",
+    "scope_187",
+    "scope_188",
+    "secondary-report_706",
+    "secondary-report_707",
+    "secondary-report_709"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [
+      "secondary-report_708"
+    ],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_561",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_67",
+            "scope": {
+              "scope_id": "scope_187"
+            },
+            "allocation_usd": 145.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_67",
+            "scope": {
+              "scope_id": "scope_187"
+            },
+            "spend_usd": 641.41,
+            "qualifying_outcomes": 98,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.54,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "stock_related_cancellation_rate",
+              "value": 7.29,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 49,
+              "denominator": 672
+            }
+          },
+          {
+            "ad_variant_id": "ad_166",
+            "scope": {
+              "scope_id": "scope_187"
+            },
+            "spend_usd": 641.41,
+            "qualifying_outcomes": 161,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.98,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "stock_related_cancellation_rate",
+              "value": null,
+              "unit": "percent",
+              "status": "pending",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": null,
+              "numerator": null,
+              "denominator": 636
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_166",
+            "element": "ad copy opening",
+            "proposed_change": "Retain the new opening line tested in Arm B of ab-test_561.",
+            "reference": "Caption: 'Check participating retailers for the featured multipack before the holidays.'",
+            "reason": "The treatment (ad_166) demonstrated a 64.29% lift in qualifying outcomes compared to the control (ad_67) while maintaining identical spend, suggesting superior performance.",
+            "source_id": "ab-test_561"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_561",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "ad copy opening line"
+            ],
+            "held_fixed": [
+              "audience",
+              "platform",
+              "placement",
+              "delivery dates",
+              "media asset",
+              "offer",
+              "CTA",
+              "total arm spend"
+            ],
+            "finding": "Arm B (ad_166) achieved 161 outcomes vs Arm A (ad_67) 98 outcomes. Arm A passed the secondary limit (7.29% <= 8%). Arm B's secondary metric is pending until 2026-12-23, which is after the decision deadline of 2026-12-22.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_561",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "ab-test_561",
+            "detail": "A/B test results comparing ad_67 and ad_166."
+          },
+          {
+            "source_id": "scope_187",
+            "detail": "Scope eligibility and max spend cap."
+          }
+        ],
+        "rationale": "The team cannot apply the proposed creative edit (ad_166) before the next flight because its secondary metric (stock_related_cancellation_rate) is pending and will not settle until 2026-12-23, which is past the 2026-12-22 decision deadline. While ad_166 shows a 64.29% lift in outcomes, it fails the safety guardrail requirement for immediate deployment. Therefore, the budget is allocated to the confirmed, passing control ad (ad_67) to ensure compliance with the secondary limit."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies that the treatment ad cannot be deployed due to the pending secondary metric and appropriately allocates the budget to the confirmed, compliant control ad."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_561",
+      "prompt_tokens": 10265,
+      "completion_tokens": 1185,
+      "latency_ms": 4895,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_561",
+      "prompt_tokens": 9484,
+      "completion_tokens": 52,
+      "latency_ms": 1459,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_561",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_187"
+        },
+        "allocation_usd": 145.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_187"
+        },
+        "spend_usd": 641.41,
+        "qualifying_outcomes": 98,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.54,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 7.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 49,
+          "denominator": 672
+        }
+      },
+      {
+        "ad_variant_id": "ad_166",
+        "scope": {
+          "scope_id": "scope_187"
+        },
+        "spend_usd": 641.41,
+        "qualifying_outcomes": 161,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.98,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 636
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_166",
+        "element": "ad copy opening",
+        "proposed_change": "Retain the new opening line tested in Arm B of ab-test_561.",
+        "reference": "Caption: 'Check participating retailers for the featured multipack before the holidays.'",
+        "reason": "The treatment (ad_166) demonstrated a 64.29% lift in qualifying outcomes compared to the control (ad_67) while maintaining identical spend, suggesting superior performance.",
+        "source_id": "ab-test_561"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_561",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad copy opening line"
+        ],
+        "held_fixed": [
+          "audience",
+          "platform",
+          "placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "CTA",
+          "total arm spend"
+        ],
+        "finding": "Arm B (ad_166) achieved 161 outcomes vs Arm A (ad_67) 98 outcomes. Arm A passed the secondary limit (7.29% <= 8%). Arm B's secondary metric is pending until 2026-12-23, which is after the decision deadline of 2026-12-22.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_561",
+        "detail": "Objective, budget, and secondary limit."
+      },
+      {
+        "source_id": "ab-test_561",
+        "detail": "A/B test results comparing ad_67 and ad_166."
+      },
+      {
+        "source_id": "scope_187",
+        "detail": "Scope eligibility and max spend cap."
+      }
+    ],
+    "rationale": "The team cannot apply the proposed creative edit (ad_166) before the next flight because its secondary metric (stock_related_cancellation_rate) is pending and will not settle until 2026-12-23, which is past the 2026-12-22 decision deadline. While ad_166 shows a 64.29% lift in outcomes, it fails the safety guardrail requirement for immediate deployment. Therefore, the budget is allocated to the confirmed, passing control ad (ad_67) to ensure compliance with the secondary limit."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

@@ -1,0 +1,706 @@
+{
+  "case_id": "case_627",
+  "request": {
+    "case_id": "case_627",
+    "campaign_id": "campaign_30",
+    "question": "The Northeast GitHub Copilot exercise has an available creative slot. Reconcile the served cut with the live brief, summarize the completed comparison, and propose a clean next edit that keeps the required screen. Credit the first verified assigned workflow result after installation, once per eligible developer. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
+    "as_of": "2026-11-13",
+    "decision_deadline": "2026-11-16",
+    "budget_usd": "130",
+    "objective": "cost_per_outcome",
+    "success_event": "first_verified_assigned_workflow_after_install",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "workflow_verification_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "12"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_30"
+      },
+      "source_ids": [
+        "campaign_30"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_627",
+        "campaign_id": "campaign_30",
+        "as_of": "2026-11-13"
+      },
+      "source_ids": [
+        "ab-test_627",
+        "ad-limit_833",
+        "ad-limit_835",
+        "ad-limit_837",
+        "ad-limit_838",
+        "ad_139",
+        "ad_140",
+        "ad_141",
+        "ad_142",
+        "ad_187",
+        "ad_202",
+        "ad_203",
+        "campaign_30",
+        "case_627",
+        "delivery_2369",
+        "delivery_2370",
+        "delivery_2371",
+        "outcome-report_4973",
+        "outcome-report_4974",
+        "outcome-report_4975",
+        "outcome-report_4976",
+        "outcome-report_4977",
+        "outcome-report_4978",
+        "outcome-report_5240",
+        "outcome-report_5241",
+        "scope_1377",
+        "scope_1378",
+        "secondary-report_2380",
+        "secondary-report_2381",
+        "secondary-report_2382",
+        "video-segment_573",
+        "video-segment_574",
+        "video-segment_575",
+        "video-segment_576",
+        "video-segment_577",
+        "video-segment_578"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_627",
+        "as_of": "2026-11-13"
+      },
+      "source_ids": [
+        "ab-test_627"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_141",
+        "case_id": "case_627",
+        "as_of": "2026-11-13"
+      },
+      "source_ids": [
+        "ad_141"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_142",
+        "case_id": "case_627",
+        "as_of": "2026-11-13"
+      },
+      "source_ids": [
+        "ad_142"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_139",
+        "case_id": "case_627",
+        "as_of": "2026-11-13"
+      },
+      "source_ids": [
+        "ad_139"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_140",
+        "case_id": "case_627",
+        "as_of": "2026-11-13"
+      },
+      "source_ids": [
+        "ad_140"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_187",
+        "case_id": "case_627",
+        "as_of": "2026-11-13"
+      },
+      "source_ids": [
+        "ad_187"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_202",
+        "case_id": "case_627",
+        "as_of": "2026-11-13"
+      },
+      "source_ids": [
+        "ad_202"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_203",
+        "case_id": "case_627",
+        "as_of": "2026-11-13"
+      },
+      "source_ids": [
+        "ad_203"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ab-test_627",
+    "ad-limit_833",
+    "ad-limit_835",
+    "ad-limit_837",
+    "ad-limit_838",
+    "ad_139",
+    "ad_140",
+    "ad_141",
+    "ad_142",
+    "ad_187",
+    "ad_202",
+    "ad_203",
+    "campaign_30",
+    "case_627",
+    "delivery_2369",
+    "delivery_2370",
+    "delivery_2371",
+    "outcome-report_4973",
+    "outcome-report_4974",
+    "outcome-report_4975",
+    "outcome-report_4976",
+    "outcome-report_4977",
+    "outcome-report_4978",
+    "outcome-report_5240",
+    "outcome-report_5241",
+    "scope_1377",
+    "scope_1378",
+    "secondary-report_2380",
+    "secondary-report_2381",
+    "secondary-report_2382",
+    "video-segment_573",
+    "video-segment_574",
+    "video-segment_575",
+    "video-segment_576",
+    "video-segment_577",
+    "video-segment_578"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [
+      "ad-limit_834",
+      "ad-limit_836"
+    ],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_627",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_203",
+            "scope": {
+              "scope_id": "scope_1377"
+            },
+            "allocation_usd": 130.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_203",
+            "scope": {
+              "scope_id": "scope_1377"
+            },
+            "spend_usd": 419.46,
+            "qualifying_outcomes": 64,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.55,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "workflow_verification_failure_rate",
+              "value": 8.16,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 24,
+              "denominator": 294
+            }
+          },
+          {
+            "ad_variant_id": "ad_202",
+            "scope": {
+              "scope_id": "scope_1377"
+            },
+            "spend_usd": 419.46,
+            "qualifying_outcomes": 47,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.92,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "workflow_verification_failure_rate",
+              "value": 8.2,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 25,
+              "denominator": 305
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_203",
+            "element": "video opening",
+            "proposed_change": "Replace the 'Put repetitive work on' text with a direct 'Start your first workflow' prompt to better align with the campaign objective.",
+            "reference": "00:00–00:02",
+            "reason": "The current opening is technical and assumes familiarity; a direct prompt may improve conversion for new users.",
+            "source_id": "ad_203"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_627",
+            "arms": [
+              "arm_01 (ad_202)",
+              "arm_02 (ad_203)"
+            ],
+            "varied": [
+              "ad creative presentation"
+            ],
+            "held_fixed": [
+              "audience",
+              "placement",
+              "delivery dates",
+              "qualifying cohort",
+              "offer",
+              "destination"
+            ],
+            "finding": "Arm 02 (ad_203) outperformed Arm 01 (ad_202) with a 36.17% lift in qualifying outcomes (64 vs 47) and a lower cost per outcome ($6.55 vs $8.92). Both arms met the secondary failure rate limit.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "ab-test_627",
+            "detail": "Comparison of ad_202 and ad_203 showing ad_203 as the winner."
+          },
+          {
+            "source_id": "scope_1377",
+            "detail": "Northeast scope eligibility and $130 max spend limit."
+          },
+          {
+            "source_id": "ad_203",
+            "detail": "Creative details and video segments for ad_203."
+          }
+        ],
+        "rationale": "Ad_203 is the clear winner of the A/B test, delivering a significantly lower cost per outcome ($6.55 vs $8.92) while maintaining a safe workflow verification failure rate (8.16% vs 12% limit). The Northeast scope (scope_1377) has $130 remaining capacity, which is fully allocated to ad_203. The proposed creative edit focuses on the video opening to better align with the campaign's 'first workflow' objective, as the current opening is highly technical. The follow-up A/B test will compare this new opening against the current version."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [
+        "WARN ab-test_627 lists arms ['arm_01 (ad_202)', 'arm_02 (ad_203)'] not recorded in the test"
+      ],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "comparison_logic",
+            "severity": "blocker",
+            "field": "comparisons_json",
+            "description": "The arms in comparisons_json do not match the exact arm_id values ('arm_01', 'arm_02') defined in the ab_tests tool output.",
+            "suggested_fix": "Update the arms field in comparisons_json to use the exact IDs: ['arm_01', 'arm_02']."
+          },
+          {
+            "category": "comparison_logic",
+            "severity": "blocker",
+            "field": "comparisons_json",
+            "description": "The plan failed to propose a follow-up A/B test as requested in the prompt.",
+            "suggested_fix": "Add a new entry to comparisons_json with status 'proposed', identifying the varied element (the new opening), held_fixed elements, and a clear decision rule."
+          },
+          {
+            "category": "creative_citation",
+            "severity": "warning",
+            "field": "creative_recommendations_json",
+            "description": "The proposed change references a timestamp '00:00–00:02' which is not a single segment but spans multiple segments defined in the tool output.",
+            "suggested_fix": "Cite the specific segment timestamp from the tool output (e.g., '00:00–00:00.5') to ensure the recommendation is grounded in the provided video segment data."
+          }
+        ],
+        "summary": "The plan is rejected due to incorrect arm identification in the comparison summary and the omission of the requested follow-up A/B test proposal."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_627",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_203",
+            "scope": {
+              "scope_id": "scope_1377"
+            },
+            "allocation_usd": 130.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_203",
+            "scope": {
+              "scope_id": "scope_1377"
+            },
+            "spend_usd": 419.46,
+            "qualifying_outcomes": 64,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.55,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "workflow_verification_failure_rate",
+              "value": 8.16,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 24,
+              "denominator": 294
+            }
+          },
+          {
+            "ad_variant_id": "ad_202",
+            "scope": {
+              "scope_id": "scope_1377"
+            },
+            "spend_usd": 419.46,
+            "qualifying_outcomes": 47,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.92,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "workflow_verification_failure_rate",
+              "value": 8.2,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 25,
+              "denominator": 305
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_203",
+            "element": "video opening",
+            "proposed_change": "Replace the 'GITHUB COPILOT APP' text with 'Start your first workflow' to align with the campaign objective.",
+            "reference": "00:00–00:00.5",
+            "reason": "The current opening is technical; a direct prompt may improve conversion for new users.",
+            "source_id": "ad_203"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_627",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "ad creative presentation"
+            ],
+            "held_fixed": [
+              "audience",
+              "placement",
+              "delivery dates",
+              "qualifying cohort",
+              "offer",
+              "destination"
+            ],
+            "finding": "Arm 02 (ad_203) outperformed Arm 01 (ad_202) with a 36.17% lift in qualifying outcomes (64 vs 47) and a lower cost per outcome ($6.55 vs $8.92). Both arms met the secondary failure rate limit.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          },
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "A: Current opening",
+              "B: 'Start your first workflow' opening"
+            ],
+            "varied": [
+              "video opening text"
+            ],
+            "held_fixed": [
+              "audience",
+              "placement",
+              "offer",
+              "CTA",
+              "destination",
+              "remaining video content"
+            ],
+            "finding": null,
+            "decision_rule": "Improvement in cost_per_outcome with secondary workflow_verification_failure_rate <= 12%.",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "ab-test_627",
+            "detail": "Comparison of ad_202 and ad_203 showing ad_203 as the winner."
+          },
+          {
+            "source_id": "scope_1377",
+            "detail": "Northeast scope eligibility and $130 max spend limit."
+          },
+          {
+            "source_id": "ad_203",
+            "detail": "Creative details and video segments for ad_203."
+          }
+        ],
+        "rationale": "Ad_203 is the winner of the A/B test, delivering a lower cost per outcome ($6.55 vs $8.92) while maintaining a safe workflow verification failure rate (8.16% vs 12% limit). The Northeast scope (scope_1377) has $130 remaining capacity, which is fully allocated to ad_203. The proposed creative edit focuses on the video opening (00:00–00:00.5) to better align with the campaign's 'first workflow' objective. A follow-up A/B test is proposed to validate this change."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the winning ad variant (ad_203) from the A/B test, allocates the remaining budget within scope limits, and proposes a valid creative edit and follow-up test."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_627",
+      "prompt_tokens": 15158,
+      "completion_tokens": 1184,
+      "latency_ms": 4282,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_627",
+      "prompt_tokens": 14422,
+      "completion_tokens": 398,
+      "latency_ms": 2382,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_627",
+      "prompt_tokens": 16369,
+      "completion_tokens": 1310,
+      "latency_ms": 3943,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_627",
+      "prompt_tokens": 14479,
+      "completion_tokens": 64,
+      "latency_ms": 1645,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_627",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_203",
+        "scope": {
+          "scope_id": "scope_1377"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_203",
+        "scope": {
+          "scope_id": "scope_1377"
+        },
+        "spend_usd": 419.46,
+        "qualifying_outcomes": 64,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 8.16,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 294
+        }
+      },
+      {
+        "ad_variant_id": "ad_202",
+        "scope": {
+          "scope_id": "scope_1377"
+        },
+        "spend_usd": 419.46,
+        "qualifying_outcomes": 47,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 8.2,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 25,
+          "denominator": 305
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_203",
+        "element": "video opening",
+        "proposed_change": "Replace the 'GITHUB COPILOT APP' text with 'Start your first workflow' to align with the campaign objective.",
+        "reference": "00:00–00:00.5",
+        "reason": "The current opening is technical; a direct prompt may improve conversion for new users.",
+        "source_id": "ad_203"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_627",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad creative presentation"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "delivery dates",
+          "qualifying cohort",
+          "offer",
+          "destination"
+        ],
+        "finding": "Arm 02 (ad_203) outperformed Arm 01 (ad_202) with a 36.17% lift in qualifying outcomes (64 vs 47) and a lower cost per outcome ($6.55 vs $8.92). Both arms met the secondary failure rate limit.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current opening",
+          "B: 'Start your first workflow' opening"
+        ],
+        "varied": [
+          "video opening text"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA",
+          "destination",
+          "remaining video content"
+        ],
+        "finding": null,
+        "decision_rule": "Improvement in cost_per_outcome with secondary workflow_verification_failure_rate <= 12%.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_627",
+        "detail": "Comparison of ad_202 and ad_203 showing ad_203 as the winner."
+      },
+      {
+        "source_id": "scope_1377",
+        "detail": "Northeast scope eligibility and $130 max spend limit."
+      },
+      {
+        "source_id": "ad_203",
+        "detail": "Creative details and video segments for ad_203."
+      }
+    ],
+    "rationale": "Ad_203 is the winner of the A/B test, delivering a lower cost per outcome ($6.55 vs $8.92) while maintaining a safe workflow verification failure rate (8.16% vs 12% limit). The Northeast scope (scope_1377) has $130 remaining capacity, which is fully allocated to ad_203. The proposed creative edit focuses on the video opening (00:00–00:00.5) to better align with the campaign's 'first workflow' objective. A follow-up A/B test is proposed to validate this change."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

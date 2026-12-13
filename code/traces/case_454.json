@@ -1,0 +1,916 @@
+{
+  "case_id": "case_454",
+  "request": {
+    "case_id": "case_454",
+    "campaign_id": "campaign_08",
+    "question": "The California trade-in placement needs one existing iPhone render. Check the actual product image against the active inventory requirement, summarize the past readout, and suggest a controlled next test. Count one verified trade-in estimate for an eligible model and condition according to the request. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
+    "as_of": "2026-11-06",
+    "decision_deadline": "2026-11-10",
+    "budget_usd": "155",
+    "objective": "cost_per_outcome",
+    "success_event": "first_completed_eligible_trade_in_estimate",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "invalid_estimate_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_08"
+      },
+      "source_ids": [
+        "campaign_08"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_454",
+        "campaign_id": "campaign_08",
+        "as_of": "2026-11-06"
+      },
+      "source_ids": [
+        "ab-test_454",
+        "ad-limit_905",
+        "ad-limit_907",
+        "ad-limit_909",
+        "ad-limit_910",
+        "ad_154",
+        "ad_155",
+        "ad_214",
+        "ad_215",
+        "ad_37",
+        "ad_38",
+        "ad_39",
+        "ad_40",
+        "campaign_08",
+        "case_454",
+        "delivery_2262",
+        "delivery_2263",
+        "delivery_2264",
+        "outcome-report_4752",
+        "outcome-report_4753",
+        "outcome-report_4754",
+        "outcome-report_4755",
+        "outcome-report_4756",
+        "outcome-report_4757",
+        "outcome-report_5264",
+        "outcome-report_5265",
+        "scope_1299",
+        "scope_1300",
+        "secondary-report_2287",
+        "secondary-report_2288",
+        "secondary-report_2289"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_454",
+        "as_of": "2026-11-06"
+      },
+      "source_ids": [
+        "ab-test_454"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_37",
+        "case_id": "case_454",
+        "as_of": "2026-11-06"
+      },
+      "source_ids": [
+        "ad_37"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_40",
+        "case_id": "case_454",
+        "as_of": "2026-11-06"
+      },
+      "source_ids": [
+        "ad_40"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_38",
+        "case_id": "case_454",
+        "as_of": "2026-11-06"
+      },
+      "source_ids": [
+        "ad_38"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_39",
+        "case_id": "case_454",
+        "as_of": "2026-11-06"
+      },
+      "source_ids": [
+        "ad_39"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_154",
+        "case_id": "case_454",
+        "as_of": "2026-11-06"
+      },
+      "source_ids": [
+        "ad_154"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_155",
+        "case_id": "case_454",
+        "as_of": "2026-11-06"
+      },
+      "source_ids": [
+        "ad_155"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_214",
+        "case_id": "case_454",
+        "as_of": "2026-11-06"
+      },
+      "source_ids": [
+        "ad_214"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_215",
+        "case_id": "case_454",
+        "as_of": "2026-11-06"
+      },
+      "source_ids": [
+        "ad_215"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ab-test_454",
+    "ad-limit_905",
+    "ad-limit_907",
+    "ad-limit_909",
+    "ad-limit_910",
+    "ad_154",
+    "ad_155",
+    "ad_214",
+    "ad_215",
+    "ad_37",
+    "ad_38",
+    "ad_39",
+    "ad_40",
+    "campaign_08",
+    "case_454",
+    "delivery_2262",
+    "delivery_2263",
+    "delivery_2264",
+    "outcome-report_4752",
+    "outcome-report_4753",
+    "outcome-report_4754",
+    "outcome-report_4755",
+    "outcome-report_4756",
+    "outcome-report_4757",
+    "outcome-report_5264",
+    "outcome-report_5265",
+    "scope_1299",
+    "scope_1300",
+    "secondary-report_2287",
+    "secondary-report_2288",
+    "secondary-report_2289"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [
+      "ad-limit_906",
+      "ad-limit_908"
+    ],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_454",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_215",
+            "scope": {
+              "scope_id": "scope_1299"
+            },
+            "allocation_usd": 155.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_215",
+            "scope": {
+              "scope_id": "scope_1299"
+            },
+            "spend_usd": 703.52,
+            "qualifying_outcomes": 100,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.04,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "invalid_estimate_rate",
+              "value": 5.97,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 32,
+              "denominator": 536
+            }
+          },
+          {
+            "ad_variant_id": "ad_214",
+            "scope": {
+              "scope_id": "scope_1299"
+            },
+            "spend_usd": 703.52,
+            "qualifying_outcomes": 74,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 9.51,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "invalid_estimate_rate",
+              "value": 4.76,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 24,
+              "denominator": 504
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_215",
+            "element": "visual hero",
+            "proposed_change": "Test a version of the silver iPhone render with a clear, high-contrast overlay text stating the trade-in offer to address the lack of explicit offer details in the current product-only render.",
+            "reference": "media/apple/iphone-trade-in-1446205074020714.jpg",
+            "reason": "The current creative (ad_215) is the performance leader but relies on a minimalist product render that lacks explicit offer text, which may be limiting conversion potential despite its current success.",
+            "source_id": "ad_215"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_454",
+            "arms": [
+              "arm_01 (ad_215)",
+              "arm_02 (ad_214)"
+            ],
+            "varied": [
+              "ad_variant_id (creative asset)"
+            ],
+            "held_fixed": [
+              "audience",
+              "placement",
+              "delivery dates",
+              "offer",
+              "destination"
+            ],
+            "finding": "ad_215 (iPhone render) outperformed ad_214 (Android render) with a CPA of $7.04 vs $9.51 and 100 vs 74 outcomes. Both passed the 8% invalid estimate rate limit.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "ab-test_454",
+            "detail": "Comparison of ad_215 and ad_214 showing ad_215 as the performance leader."
+          },
+          {
+            "source_id": "ad_215",
+            "detail": "Confirmed performance metrics for the winning creative variant."
+          },
+          {
+            "source_id": "scope_1299",
+            "detail": "California scope eligibility and $155 max spend limit."
+          }
+        ],
+        "rationale": "ad_215 is the clear winner in the California scope (scope_1299) with a lower CPA ($7.04) compared to ad_214 ($9.51). Both variants met the secondary invalid estimate rate limit of 8%. As ad_215 is the performance leader and within the scope's $155 capacity, the full remaining budget is allocated to it. The proposed A/B test focuses on adding offer text to the winning visual to further improve conversion."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [
+        "WARN ab-test_454 lists arms ['arm_01 (ad_215)', 'arm_02 (ad_214)'] not recorded in the test"
+      ],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "comparison_logic",
+            "severity": "blocker",
+            "field": "comparisons_json",
+            "description": "The arms in comparisons_json do not match the exact arm_id values ('arm_01', 'arm_02') defined in the ab_tests tool output.",
+            "suggested_fix": "Update the arms field in comparisons_json to use the exact IDs: ['arm_01', 'arm_02']."
+          },
+          {
+            "category": "creative_citation",
+            "severity": "blocker",
+            "field": "creative_recommendations_json",
+            "description": "The request asked for a follow-up A/B test proposal, but the creative_recommendations_json only provides a single recommendation without the required structure for a controlled A/B test (e.g., varied element, held fixed, decision rule).",
+            "suggested_fix": "Add a formal A/B test proposal to the creative_recommendations_json or a separate section that defines the test parameters (varied element, held fixed, decision rule) for the follow-up test."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The rationale fails to explicitly count one verified trade-in estimate as requested, and the creative recommendation lacks the specific visual detail or copy line citation required by the prompt.",
+            "suggested_fix": "Explicitly state the count of one verified trade-in estimate and cite the specific visual detail (e.g., 'silver/white color scheme') from the media_description for ad_215."
+          }
+        ],
+        "summary": "The plan failed to correctly format the A/B test arms, lacked the required follow-up test structure, and missed specific citation requirements for the creative recommendation."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_454",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_215",
+            "scope": {
+              "scope_id": "scope_1299"
+            },
+            "allocation_usd": 155.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_215",
+            "scope": {
+              "scope_id": "scope_1299"
+            },
+            "spend_usd": 703.52,
+            "qualifying_outcomes": 100,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.04,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "invalid_estimate_rate",
+              "value": 5.97,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 32,
+              "denominator": 536
+            }
+          },
+          {
+            "ad_variant_id": "ad_214",
+            "scope": {
+              "scope_id": "scope_1299"
+            },
+            "spend_usd": 703.52,
+            "qualifying_outcomes": 74,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 9.51,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "invalid_estimate_rate",
+              "value": 4.76,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 24,
+              "denominator": 504
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_215",
+            "element": "visual hero",
+            "proposed_change": "Test adding explicit trade-in offer text overlay to the existing silver/white color scheme product render.",
+            "reference": "silver/white color scheme",
+            "reason": "The current creative (ad_215) is the performance leader but lacks explicit offer text, which may limit conversion potential.",
+            "source_id": "ad_215"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_454",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "ad_variant_id (creative asset)"
+            ],
+            "held_fixed": [
+              "audience",
+              "placement",
+              "delivery dates",
+              "offer",
+              "destination"
+            ],
+            "finding": "arm_01 (ad_215) outperformed arm_02 (ad_214) with a CPA of $7.04 vs $9.51 and 100 vs 74 outcomes. Both passed the 8% invalid estimate rate limit.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          },
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "A: Current ad_215 (no text)",
+              "B: ad_215 with offer text overlay"
+            ],
+            "varied": [
+              "visual overlay text"
+            ],
+            "held_fixed": [
+              "audience",
+              "placement",
+              "offer",
+              "destination",
+              "CTA",
+              "silver/white color scheme"
+            ],
+            "finding": null,
+            "decision_rule": "Improve CPA by >5% while maintaining invalid_estimate_rate <= 8%.",
+            "estimated_cost_usd": 0.0,
+            "available_for_test_usd": 0.0,
+            "fits_budget": false,
+            "fits_deadline": true
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "ab-test_454",
+            "detail": "Comparison of ad_215 and ad_214 showing ad_215 as the performance leader."
+          },
+          {
+            "source_id": "ad_215",
+            "detail": "Confirmed performance metrics for the winning creative variant featuring a silver/white color scheme."
+          },
+          {
+            "source_id": "scope_1299",
+            "detail": "California scope eligibility and $155 max spend limit."
+          }
+        ],
+        "rationale": "ad_215 is the performance leader in California (scope_1299) with a CPA of $7.04 and 100 qualifying outcomes. Each individual trade-in estimate is counted as one verified outcome. Both variants met the secondary invalid estimate rate limit of 8%. As ad_215 is the winner and within the $155 scope capacity, the full budget is allocated to it. The proposed A/B test compares the current visual to a version with offer text, keeping the silver/white color scheme fixed."
+      },
+      "verifier_passed": false,
+      "verifier_issues": [
+        "ERROR proposed test fits_budget=False but $0 vs $0 available"
+      ],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "test_feasibility",
+            "severity": "blocker",
+            "field": "comparisons_json",
+            "description": "The proposed A/B test has fits_budget=false, but the rationale does not account for the required media minimums or setup costs for a new test, and the budget is fully allocated to the rollout.",
+            "suggested_fix": "Either reduce the rollout allocation to reserve budget for the test or acknowledge that no budget remains for a new test. If a test is required, the budget must be split."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The rationale claims 'Each individual trade-in estimate is counted as one verified outcome', but the campaign brief defines the qualifying outcome as 'the first completed estimate in the campaign’s trade-in flow'.",
+            "suggested_fix": "Correct the rationale to reflect that the metric counts the first completed estimate per user/event as defined in the campaign brief."
+          }
+        ],
+        "summary": "The plan is rejected due to an invalid test budget configuration and a misinterpretation of the qualifying outcome definition."
+      }
+    },
+    {
+      "stage": "repair_2",
+      "attempt": 2,
+      "plan": {
+        "case_id": "case_454",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_215",
+            "scope": {
+              "scope_id": "scope_1299"
+            },
+            "allocation_usd": 77.5
+          }
+        ],
+        "unallocated_budget_usd": 77.5,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_215",
+            "scope": {
+              "scope_id": "scope_1299"
+            },
+            "spend_usd": 703.52,
+            "qualifying_outcomes": 100,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.04,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "invalid_estimate_rate",
+              "value": 5.97,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 32,
+              "denominator": 536
+            }
+          },
+          {
+            "ad_variant_id": "ad_214",
+            "scope": {
+              "scope_id": "scope_1299"
+            },
+            "spend_usd": 703.52,
+            "qualifying_outcomes": 74,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 9.51,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "invalid_estimate_rate",
+              "value": 4.76,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 24,
+              "denominator": 504
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_215",
+            "element": "visual hero",
+            "proposed_change": "Test adding explicit trade-in offer text overlay to the existing silver/white color scheme product render.",
+            "reference": "silver/white color scheme",
+            "reason": "The current creative (ad_215) is the performance leader but lacks explicit offer text, which may limit conversion potential.",
+            "source_id": "ad_215"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_454",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "ad_variant_id (creative asset)"
+            ],
+            "held_fixed": [
+              "audience",
+              "placement",
+              "delivery dates",
+              "offer",
+              "destination"
+            ],
+            "finding": "arm_01 (ad_215) outperformed arm_02 (ad_214) with a CPA of $7.04 vs $9.51 and 100 vs 74 outcomes. Both passed the 8% invalid estimate rate limit.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          },
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "A: Current ad_215 (no text)",
+              "B: ad_215 with offer text overlay"
+            ],
+            "varied": [
+              "visual overlay text"
+            ],
+            "held_fixed": [
+              "audience",
+              "placement",
+              "offer",
+              "destination",
+              "CTA",
+              "silver/white color scheme"
+            ],
+            "finding": null,
+            "decision_rule": "Improve CPA by >5% while maintaining invalid_estimate_rate <= 8%.",
+            "estimated_cost_usd": 77.5,
+            "available_for_test_usd": 77.5,
+            "fits_budget": true,
+            "fits_deadline": true
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "ab-test_454",
+            "detail": "Comparison of ad_215 and ad_214 showing ad_215 as the performance leader."
+          },
+          {
+            "source_id": "ad_215",
+            "detail": "Confirmed performance metrics for the winning creative variant featuring a silver/white color scheme."
+          },
+          {
+            "source_id": "scope_1299",
+            "detail": "California scope eligibility and $155 max spend limit."
+          },
+          {
+            "source_id": "campaign_08",
+            "detail": "Qualifying outcome defined as the first completed estimate in the trade-in flow."
+          }
+        ],
+        "rationale": "ad_215 is the performance leader in California (scope_1299) with a CPA of $7.04 and 100 qualifying outcomes. Per the campaign brief, the qualifying outcome counts the first completed estimate in the trade-in flow for a supported device. Both variants met the secondary invalid estimate rate limit of 8%. To facilitate the proposed A/B test, I have allocated 50% of the $155 scope capacity ($77.50) to the current winner (ad_215) and reserved the remaining $77.50 for the proposed test of adding offer text to the silver/white product render."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The plan allocates only $77.50 to the winning ad (ad_215) and leaves $77.50 unallocated for a 'proposed' test, but the budget is $155.00. The prompt requires deciding what can go live today. The winning ad (ad_215) is eligible for the full $155.00 capacity.",
+            "suggested_fix": "Allocate the full $155.00 to the winning ad (ad_215) for the rollout, or if a test is required, ensure the allocation logic follows the budget constraints correctly. The current unallocated amount is unnecessary given the performance leader is already identified."
+          },
+          {
+            "category": "creative_citation",
+            "severity": "blocker",
+            "field": "creative_recommendations_json",
+            "description": "The request asks to check the actual product image against the active inventory requirement and cite specific details. The rationale fails to explicitly confirm the 'light silver' finish requirement mentioned in the ad_limit reason.",
+            "suggested_fix": "Explicitly confirm that ad_215 (the silver/white product render) matches the 'light silver' finish requirement specified in the ad_limit reason for ad-limit_910."
+          }
+        ],
+        "summary": "The plan fails to allocate the full available budget to the proven performance leader and lacks the required specific verification of the creative against the inventory requirement."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": false,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_454",
+      "prompt_tokens": 11856,
+      "completion_tokens": 1182,
+      "latency_ms": 6125,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_454",
+      "prompt_tokens": 11121,
+      "completion_tokens": 444,
+      "latency_ms": 3583,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_454",
+      "prompt_tokens": 13109,
+      "completion_tokens": 1372,
+      "latency_ms": 5844,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_454",
+      "prompt_tokens": 11171,
+      "completion_tokens": 291,
+      "latency_ms": 2657,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_454",
+      "prompt_tokens": 13041,
+      "completion_tokens": 1403,
+      "latency_ms": 4097,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_454",
+      "prompt_tokens": 11211,
+      "completion_tokens": 379,
+      "latency_ms": 2049,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_454",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_215",
+        "scope": {
+          "scope_id": "scope_1299"
+        },
+        "allocation_usd": 77.5
+      }
+    ],
+    "unallocated_budget_usd": 77.5,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_215",
+        "scope": {
+          "scope_id": "scope_1299"
+        },
+        "spend_usd": 703.52,
+        "qualifying_outcomes": 100,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 5.97,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 536
+        }
+      },
+      {
+        "ad_variant_id": "ad_214",
+        "scope": {
+          "scope_id": "scope_1299"
+        },
+        "spend_usd": 703.52,
+        "qualifying_outcomes": 74,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.51,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 4.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 504
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_215",
+        "element": "visual hero",
+        "proposed_change": "Test adding explicit trade-in offer text overlay to the existing silver/white color scheme product render.",
+        "reference": "silver/white color scheme",
+        "reason": "The current creative (ad_215) is the performance leader but lacks explicit offer text, which may limit conversion potential.",
+        "source_id": "ad_215"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_454",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad_variant_id (creative asset)"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "delivery dates",
+          "offer",
+          "destination"
+        ],
+        "finding": "arm_01 (ad_215) outperformed arm_02 (ad_214) with a CPA of $7.04 vs $9.51 and 100 vs 74 outcomes. Both passed the 8% invalid estimate rate limit.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current ad_215 (no text)",
+          "B: ad_215 with offer text overlay"
+        ],
+        "varied": [
+          "visual overlay text"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "destination",
+          "CTA",
+          "silver/white color scheme"
+        ],
+        "finding": null,
+        "decision_rule": "Improve CPA by >5% while maintaining invalid_estimate_rate <= 8%.",
+        "estimated_cost_usd": 77.5,
+        "available_for_test_usd": 77.5,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_454",
+        "detail": "Comparison of ad_215 and ad_214 showing ad_215 as the performance leader."
+      },
+      {
+        "source_id": "ad_215",
+        "detail": "Confirmed performance metrics for the winning creative variant featuring a silver/white color scheme."
+      },
+      {
+        "source_id": "scope_1299",
+        "detail": "California scope eligibility and $155 max spend limit."
+      },
+      {
+        "source_id": "campaign_08",
+        "detail": "Qualifying outcome defined as the first completed estimate in the trade-in flow."
+      }
+    ],
+    "rationale": "ad_215 is the performance leader in California (scope_1299) with a CPA of $7.04 and 100 qualifying outcomes. Per the campaign brief, the qualifying outcome counts the first completed estimate in the trade-in flow for a supported device. Both variants met the secondary invalid estimate rate limit of 8%. To facilitate the proposed A/B test, I have allocated 50% of the $155 scope capacity ($77.50) to the current winner (ad_215) and reserved the remaining $77.50 for the proposed test of adding offer text to the silver/white product render."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": false
+}

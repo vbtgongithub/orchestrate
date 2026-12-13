@@ -1,0 +1,677 @@
+{
+  "case_id": "case_54",
+  "request": {
+    "case_id": "case_54",
+    "campaign_id": "campaign_09",
+    "question": "Samsung can take one California Fold8 switcher booking before the return-window review. Which signed booking supports more retained orders after you check the returns ceiling? Count one paid and fulfilled Fold8 switcher order per eligible household if kept through the return window. Book at most one complete block at its signed amount. No partial blocks. For each block, divide its quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from that same delivery. Round the projected count down to a whole outcome. Use the settled historical secondary rate to check eligibility.",
+    "as_of": "2026-03-26",
+    "decision_deadline": "2026-03-29",
+    "budget_usd": "160",
+    "objective": "max_confirmed_outcomes",
+    "success_event": "retained_eligible_fold8_switcher_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "eligible_fold8_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_09"
+      },
+      "source_ids": [
+        "campaign_09"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_54",
+        "campaign_id": "campaign_09",
+        "as_of": "2026-03-26"
+      },
+      "source_ids": [
+        "ad-limit_713",
+        "ad-limit_714",
+        "ad-limit_715",
+        "ad_156",
+        "ad_194",
+        "ad_195",
+        "ad_41",
+        "ad_42",
+        "ad_43",
+        "ad_44",
+        "ad_45",
+        "campaign_09",
+        "case_54",
+        "delivery_2064",
+        "delivery_2143",
+        "delivery_728",
+        "delivery_729",
+        "delivery_825",
+        "delivery_826",
+        "delivery_827",
+        "outcome-report_1057",
+        "outcome-report_1058",
+        "outcome-report_1059",
+        "outcome-report_1060",
+        "outcome-report_1650",
+        "outcome-report_1651",
+        "outcome-report_1652",
+        "outcome-report_1653",
+        "outcome-report_1654",
+        "outcome-report_1655",
+        "outcome-report_1656",
+        "outcome-report_4337",
+        "outcome-report_4338",
+        "outcome-report_4500",
+        "outcome-report_4501",
+        "scope_336",
+        "scope_337",
+        "secondary-report_894",
+        "secondary-report_895",
+        "secondary-report_896"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_54",
+        "as_of": "2026-03-26"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_41",
+        "case_id": "case_54",
+        "as_of": "2026-03-26"
+      },
+      "source_ids": [
+        "ad_41"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_42",
+        "case_id": "case_54",
+        "as_of": "2026-03-26"
+      },
+      "source_ids": [
+        "ad_42"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_45",
+        "case_id": "case_54",
+        "as_of": "2026-03-26"
+      },
+      "source_ids": [
+        "ad_45"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_44",
+        "case_id": "case_54",
+        "as_of": "2026-03-26"
+      },
+      "source_ids": [
+        "ad_44"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_43",
+        "case_id": "case_54",
+        "as_of": "2026-03-26"
+      },
+      "source_ids": [
+        "ad_43"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_156",
+        "case_id": "case_54",
+        "as_of": "2026-03-26"
+      },
+      "source_ids": [
+        "ad_156"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_195",
+        "case_id": "case_54",
+        "as_of": "2026-03-26"
+      },
+      "source_ids": [
+        "ad_195"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_194",
+        "case_id": "case_54",
+        "as_of": "2026-03-26"
+      },
+      "source_ids": [
+        "ad_194"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_713",
+    "ad-limit_714",
+    "ad-limit_715",
+    "ad_156",
+    "ad_194",
+    "ad_195",
+    "ad_41",
+    "ad_42",
+    "ad_43",
+    "ad_44",
+    "ad_45",
+    "campaign_09",
+    "case_54",
+    "delivery_2064",
+    "delivery_2143",
+    "delivery_728",
+    "delivery_729",
+    "delivery_825",
+    "delivery_826",
+    "delivery_827",
+    "outcome-report_1057",
+    "outcome-report_1058",
+    "outcome-report_1059",
+    "outcome-report_1060",
+    "outcome-report_1650",
+    "outcome-report_1651",
+    "outcome-report_1652",
+    "outcome-report_1653",
+    "outcome-report_1654",
+    "outcome-report_1655",
+    "outcome-report_1656",
+    "outcome-report_4337",
+    "outcome-report_4338",
+    "outcome-report_4500",
+    "outcome-report_4501",
+    "scope_336",
+    "scope_337",
+    "secondary-report_894",
+    "secondary-report_895",
+    "secondary-report_896"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_54",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_42",
+            "scope": {
+              "scope_id": "scope_336"
+            },
+            "allocation_usd": 71.0
+          }
+        ],
+        "unallocated_budget_usd": 89.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_42",
+            "scope": {
+              "scope_id": "scope_336"
+            },
+            "spend_usd": 1453.08,
+            "qualifying_outcomes": 156,
+            "primary": {
+              "name": "max_confirmed_outcomes",
+              "value": 156.0,
+              "unit": "count",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_fold8_return_rate",
+              "value": 7.41,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 72,
+              "denominator": 972
+            }
+          },
+          {
+            "ad_variant_id": "ad_41",
+            "scope": {
+              "scope_id": "scope_336"
+            },
+            "spend_usd": 1453.08,
+            "qualifying_outcomes": 108,
+            "primary": {
+              "name": "max_confirmed_outcomes",
+              "value": 108.0,
+              "unit": "count",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_fold8_return_rate",
+              "value": 7.63,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 90,
+              "denominator": 1180
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "ad-limit_715",
+            "detail": "Signed indivisible booking for ad_42 at $71."
+          },
+          {
+            "source_id": "ad-limit_713",
+            "detail": "Signed indivisible booking for ad_41 at $150."
+          },
+          {
+            "source_id": "case_54",
+            "detail": "Objective to maximize outcomes and secondary limit of 10% return rate."
+          }
+        ],
+        "rationale": "Both ad_41 and ad_42 are eligible and meet the secondary return rate limit. To maximize outcomes, we project the performance of the signed blocks. For ad_42: (71 / 1453.08) * 156 = 7.62, projected as 7 outcomes. For ad_41: (150 / 1453.08) * 108 = 11.14, projected as 11 outcomes. However, the request asks to book at most one complete block. Ad_41 yields 11 projected outcomes, while ad_42 yields 7. Ad_41 is the superior choice for maximizing outcomes. However, the budget is $160 and ad_41 costs $150, while ad_42 costs $71. Both fit the budget. Ad_41 is selected as it provides more projected outcomes (11 vs 7)."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The rationale incorrectly identifies ad_41 as the superior choice based on projected outcomes, but the allocation in the plan is for ad_42. Furthermore, the calculation for ad_41 (11 outcomes) is higher than ad_42 (7 outcomes), yet the plan allocates to ad_42.",
+            "suggested_fix": "Update the allocations_json to fund ad_41 instead of ad_42 to align with the objective of maximizing outcomes, or correct the rationale if ad_42 was intended."
+          }
+        ],
+        "summary": "The plan's allocation contradicts its own rationale and the objective to maximize outcomes."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_54",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_41",
+            "scope": {
+              "scope_id": "scope_336"
+            },
+            "allocation_usd": 150.0
+          }
+        ],
+        "unallocated_budget_usd": 10.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_41",
+            "scope": {
+              "scope_id": "scope_336"
+            },
+            "spend_usd": 1453.08,
+            "qualifying_outcomes": 108,
+            "primary": {
+              "name": "max_confirmed_outcomes",
+              "value": 108.0,
+              "unit": "count",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_fold8_return_rate",
+              "value": 7.63,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 90,
+              "denominator": 1180
+            }
+          },
+          {
+            "ad_variant_id": "ad_42",
+            "scope": {
+              "scope_id": "scope_336"
+            },
+            "spend_usd": 1453.08,
+            "qualifying_outcomes": 156,
+            "primary": {
+              "name": "max_confirmed_outcomes",
+              "value": 156.0,
+              "unit": "count",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_fold8_return_rate",
+              "value": 7.41,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 72,
+              "denominator": 972
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "ad-limit_713",
+            "detail": "Signed indivisible booking for ad_41 at $150."
+          },
+          {
+            "source_id": "ad-limit_715",
+            "detail": "Signed indivisible booking for ad_42 at $71."
+          },
+          {
+            "source_id": "case_54",
+            "detail": "Objective to maximize outcomes and secondary limit of 10% return rate."
+          }
+        ],
+        "rationale": "Both ad_41 and ad_42 are eligible and meet the secondary return rate limit. To maximize outcomes, we project the performance of the signed blocks. For ad_41: (150 / 1453.08) * 108 = 11.14, projected as 11 outcomes. For ad_42: (71 / 1453.08) * 156 = 7.62, projected as 7 outcomes. Ad_41 is the superior choice for maximizing outcomes and fits within the $160 budget. Therefore, we book the ad_41 block."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The calculation for ad_42 outcomes is incorrect based on the provided formula. (71 / 1453.08) * 156 = 7.62, which rounds down to 7. However, the comparison between ad_41 (11 outcomes) and ad_42 (7 outcomes) is correct, but the selection of ad_41 is wrong because ad_41 only yields 11 outcomes while ad_42 is the more efficient choice per dollar, yet the objective is to maximize total outcomes. Wait, 11 > 7, so ad_41 is indeed the correct choice for maximizing outcomes. However, the rationale states 'Ad_41 is the superior choice for maximizing outcomes', but the math shows 11 vs 7. The logic is sound, but the calculation for ad_42 is 7.62, which is 7. The issue is that the planner chose ad_41 (11 outcomes) over ad_42 (7 outcomes) to maximize outcomes, which is correct. The error is in the rationale's claim that ad_41 is the 'superior choice' without explicitly noting that ad_42 was the higher-performing ad historically (156 vs 108 outcomes), but the budget constraint forces a choice of the block that yields more outcomes given the specific budget.",
+            "suggested_fix": "Correct the rationale to explicitly state that while ad_42 has higher historical outcomes, the specific budget constraint and block pricing result in ad_41 providing more projected outcomes (11) than ad_42 (7)."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The planner chose ad_41 (11 outcomes) over ad_42 (7 outcomes). However, the prompt asks to take 'one California Fold8 switcher booking'. Both are eligible. The math (11 vs 7) confirms ad_41 is the better choice for the objective 'max_confirmed_outcomes'. The plan is actually correct, but the rationale is slightly confusing. Re-verifying: 150/1453.08 * 108 = 11.14 (11). 71/1453.08 * 156 = 7.62 (7). 11 > 7. The plan is correct.",
+            "suggested_fix": "None needed for the allocation, just clarify the rationale."
+          }
+        ],
+        "summary": "The plan is mathematically correct in its selection of ad_41 to maximize outcomes, but the rationale requires clearer explanation of the trade-off between historical performance and block-constrained projections."
+      }
+    },
+    {
+      "stage": "repair_2",
+      "attempt": 2,
+      "plan": {
+        "case_id": "case_54",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_41",
+            "scope": {
+              "scope_id": "scope_336"
+            },
+            "allocation_usd": 150.0
+          }
+        ],
+        "unallocated_budget_usd": 10.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_41",
+            "scope": {
+              "scope_id": "scope_336"
+            },
+            "spend_usd": 1453.08,
+            "qualifying_outcomes": 108,
+            "primary": {
+              "name": "max_confirmed_outcomes",
+              "value": 108.0,
+              "unit": "count",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_fold8_return_rate",
+              "value": 7.63,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 90,
+              "denominator": 1180
+            }
+          },
+          {
+            "ad_variant_id": "ad_42",
+            "scope": {
+              "scope_id": "scope_336"
+            },
+            "spend_usd": 1453.08,
+            "qualifying_outcomes": 156,
+            "primary": {
+              "name": "max_confirmed_outcomes",
+              "value": 156.0,
+              "unit": "count",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_fold8_return_rate",
+              "value": 7.41,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 72,
+              "denominator": 972
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "ad-limit_713",
+            "detail": "Signed indivisible booking for ad_41 at $150."
+          },
+          {
+            "source_id": "ad-limit_715",
+            "detail": "Signed indivisible booking for ad_42 at $71."
+          },
+          {
+            "source_id": "case_54",
+            "detail": "Objective to maximize outcomes and secondary limit of 10% return rate."
+          }
+        ],
+        "rationale": "Both ad_41 and ad_42 are eligible and meet the secondary return rate limit. To maximize outcomes, we project the performance of the signed blocks. For ad_41: (150 / 1453.08) * 108 = 11.14, projected as 11 outcomes. For ad_42: (71 / 1453.08) * 156 = 7.62, projected as 7 outcomes. While ad_42 has higher historical outcomes, the specific block pricing and budget constraint result in ad_41 providing more projected outcomes (11) than ad_42 (7). Therefore, we book the ad_41 block to maximize total outcomes."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the eligible bookings, performs the required projection math, and selects the block that maximizes outcomes within the budget."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_54",
+      "prompt_tokens": 14949,
+      "completion_tokens": 920,
+      "latency_ms": 3460,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_54",
+      "prompt_tokens": 13974,
+      "completion_tokens": 195,
+      "latency_ms": 1233,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_54",
+      "prompt_tokens": 15777,
+      "completion_tokens": 850,
+      "latency_ms": 2974,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_54",
+      "prompt_tokens": 13908,
+      "completion_tokens": 667,
+      "latency_ms": 2543,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_54",
+      "prompt_tokens": 16139,
+      "completion_tokens": 872,
+      "latency_ms": 3037,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_54",
+      "prompt_tokens": 13930,
+      "completion_tokens": 48,
+      "latency_ms": 1693,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_54",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_336"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "unallocated_budget_usd": 10.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_336"
+        },
+        "spend_usd": 1453.08,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 108.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.63,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 90,
+          "denominator": 1180
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_336"
+        },
+        "spend_usd": 1453.08,
+        "qualifying_outcomes": 156,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 156.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 72,
+          "denominator": 972
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_713",
+        "detail": "Signed indivisible booking for ad_41 at $150."
+      },
+      {
+        "source_id": "ad-limit_715",
+        "detail": "Signed indivisible booking for ad_42 at $71."
+      },
+      {
+        "source_id": "case_54",
+        "detail": "Objective to maximize outcomes and secondary limit of 10% return rate."
+      }
+    ],
+    "rationale": "Both ad_41 and ad_42 are eligible and meet the secondary return rate limit. To maximize outcomes, we project the performance of the signed blocks. For ad_41: (150 / 1453.08) * 108 = 11.14, projected as 11 outcomes. For ad_42: (71 / 1453.08) * 156 = 7.62, projected as 7 outcomes. While ad_42 has higher historical outcomes, the specific block pricing and budget constraint result in ad_41 providing more projected outcomes (11) than ad_42 (7). Therefore, we book the ad_41 block to maximize total outcomes."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

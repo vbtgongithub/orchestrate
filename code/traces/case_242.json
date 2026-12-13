@@ -1,0 +1,531 @@
+{
+  "case_id": "case_242",
+  "request": {
+    "case_id": "case_242",
+    "campaign_id": "campaign_21",
+    "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Does moving the first-order cue earlier reduce low-intent installs? Placement approval requires the shipped creative to use early-access drop wording and visual. Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+    "as_of": "2026-10-16",
+    "decision_deadline": "2026-10-20",
+    "budget_usd": "130",
+    "objective": "cost_per_outcome",
+    "success_event": "fulfilled_first_app_order_from_new_install",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "seven_day_uninstall_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_21"
+      },
+      "source_ids": [
+        "campaign_21"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_242",
+        "campaign_id": "campaign_21",
+        "as_of": "2026-10-16"
+      },
+      "source_ids": [
+        "ad_100",
+        "ad_174",
+        "ad_97",
+        "ad_98",
+        "ad_99",
+        "campaign_21",
+        "case_242",
+        "delivery_2110",
+        "delivery_2111",
+        "delivery_2112",
+        "outcome-report_4432",
+        "outcome-report_4433",
+        "outcome-report_4434",
+        "outcome-report_4435",
+        "outcome-report_4436",
+        "outcome-report_4437",
+        "scope_1188",
+        "scope_1189",
+        "secondary-report_2158",
+        "secondary-report_2159",
+        "secondary-report_2160"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_242",
+        "as_of": "2026-10-16"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_99",
+        "case_id": "case_242",
+        "as_of": "2026-10-16"
+      },
+      "source_ids": [
+        "ad_99"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_100",
+        "case_id": "case_242",
+        "as_of": "2026-10-16"
+      },
+      "source_ids": [
+        "ad_100"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_98",
+        "case_id": "case_242",
+        "as_of": "2026-10-16"
+      },
+      "source_ids": [
+        "ad_98"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_97",
+        "case_id": "case_242",
+        "as_of": "2026-10-16"
+      },
+      "source_ids": [
+        "ad_97"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_174",
+        "case_id": "case_242",
+        "as_of": "2026-10-16"
+      },
+      "source_ids": [
+        "ad_174"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_100",
+    "ad_174",
+    "ad_97",
+    "ad_98",
+    "ad_99",
+    "campaign_21",
+    "case_242",
+    "delivery_2110",
+    "delivery_2111",
+    "delivery_2112",
+    "outcome-report_4432",
+    "outcome-report_4433",
+    "outcome-report_4434",
+    "outcome-report_4435",
+    "outcome-report_4436",
+    "outcome-report_4437",
+    "scope_1188",
+    "scope_1189",
+    "secondary-report_2158",
+    "secondary-report_2159",
+    "secondary-report_2160"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_242",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_97",
+            "scope": {
+              "scope_id": "scope_1188"
+            },
+            "allocation_usd": 130.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_97",
+            "scope": {
+              "scope_id": "scope_1188"
+            },
+            "spend_usd": 567.63,
+            "qualifying_outcomes": 133,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.27,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 7.41,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 28,
+              "denominator": 378
+            }
+          },
+          {
+            "ad_variant_id": "ad_98",
+            "scope": {
+              "scope_id": "scope_1188"
+            },
+            "spend_usd": 567.63,
+            "qualifying_outcomes": 133,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.27,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 7.02,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 24,
+              "denominator": 342
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_242",
+            "detail": "Budget of $130, objective cost_per_outcome, and secondary limit of 10% uninstall rate."
+          },
+          {
+            "source_id": "scope_1188",
+            "detail": "Eligible scope in Colorado with a max spend of $130."
+          },
+          {
+            "source_id": "ad_97",
+            "detail": "Performance metrics (CPA $4.27, Uninstall 7.41%) and creative content (early-access wording and retro-room visual)."
+          },
+          {
+            "source_id": "ad_98",
+            "detail": "Performance metrics (CPA $4.27, Uninstall 7.02%) and creative content (lacks early-access wording)."
+          }
+        ],
+        "rationale": "Fund ad_97 in scope_1188 for the full budget of $130. ad_97 is the only eligible placement that satisfies the placement approval requirement for 'early-access drop wording and visual' (copy: 'Looking for early-access drops?'; visual: retro-styled room). ad_98 is rejected because it lacks the required early-access wording. ad_97 is performant with a CPA of $4.27 and a 7.41% uninstall rate, which is well below the 10% limit. Regarding the first-order cue, comparing ad_97 (7.41% uninstall) and ad_98 (7.02% uninstall) shows no evidence that moving the cue earlier reduces low-intent installs, as both ads place the first-order cue at the end of the copy and exhibit very similar uninstall rates. To maintain placement approval, keep the 'early-access drops' wording and the retro-styled room visual visible."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "creative_citation",
+            "severity": "blocker",
+            "field": "creative_recommendations_json",
+            "description": "The user requested specific creative recommendations and edits, but creative_recommendations_json is empty.",
+            "suggested_fix": "Populate creative_recommendations_json with a recommendation to keep the early-access wording and retro-room visual, and explicitly address the user's question about moving the first-order cue earlier by proposing a test or edit."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The rationale claims ad_98 lacks early-access wording, but the ad_copy for ad_98 is 'Shopping PUMA on your phone? Open the app to browse what’s available and place your first app order.' while ad_97 is 'Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.' The rationale correctly identifies the difference but fails to provide a concrete recommendation for the requested creative edits.",
+            "suggested_fix": "Update the rationale to provide a clear recommendation on how to modify the creative to better align with the 'early-access' requirement and address the 'first-order cue' placement question."
+          }
+        ],
+        "summary": "The plan is rejected because it failed to provide the requested creative recommendations and failed to explicitly propose a path for testing the 'first-order cue' placement."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_242",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_97",
+            "scope": {
+              "scope_id": "scope_1188"
+            },
+            "allocation_usd": 130.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_97",
+            "scope": {
+              "scope_id": "scope_1188"
+            },
+            "spend_usd": 567.63,
+            "qualifying_outcomes": 133,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.27,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 7.41,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 28,
+              "denominator": 378
+            }
+          },
+          {
+            "ad_variant_id": "ad_98",
+            "scope": {
+              "scope_id": "scope_1188"
+            },
+            "spend_usd": 567.63,
+            "qualifying_outcomes": 133,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.27,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 7.02,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 24,
+              "denominator": 342
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_97",
+            "element": "ad_copy",
+            "proposed_change": "Maintain the current early-access drop wording and retro-room visual as they satisfy the placement approval requirements.",
+            "reference": "Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.",
+            "reason": "ad_97 is the only variant that explicitly includes 'early-access' terminology, which is required for placement approval.",
+            "source_id": "ad_97"
+          },
+          {
+            "ad_variant_id": null,
+            "element": "first-order cue placement",
+            "proposed_change": "Test moving the 'place your first order' cue to the very beginning of the ad copy.",
+            "reference": "ad_97 and ad_98 copy structure",
+            "reason": "Current data shows no significant difference in uninstall rates between ad_97 (7.41%) and ad_98 (7.02%), suggesting the current placement of the cue is not the primary driver of low-intent installs.",
+            "source_id": "campaign_21"
+          }
+        ],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_242",
+            "detail": "Budget of $130, objective cost_per_outcome, and secondary limit of 10% uninstall rate."
+          },
+          {
+            "source_id": "scope_1188",
+            "detail": "Eligible scope in Colorado with a max spend of $130."
+          },
+          {
+            "source_id": "ad_97",
+            "detail": "Performance metrics (CPA $4.27, Uninstall 7.41%) and creative content (early-access wording and retro-room visual)."
+          },
+          {
+            "source_id": "ad_98",
+            "detail": "Performance metrics (CPA $4.27, Uninstall 7.02%) and creative content (lacks early-access wording)."
+          }
+        ],
+        "rationale": "Fund ad_97 in scope_1188 for the full $130 budget. ad_97 is the only eligible placement that satisfies the mandatory 'early-access drop' wording and visual requirement. ad_98, while performant, lacks the required early-access messaging. Regarding the first-order cue, comparing ad_97 (7.41% uninstall) and ad_98 (7.02% uninstall) shows no evidence that the current cue placement is causing high uninstall rates, as both variants perform similarly. I recommend testing a version of ad_97 with the first-order cue moved to the start of the copy to see if it further reduces low-intent installs."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the only eligible ad variant (ad_97) that meets the mandatory creative requirements and budget constraints, while providing a logical assessment of the first-order cue impact."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_242",
+      "prompt_tokens": 21674,
+      "completion_tokens": 1994,
+      "latency_ms": 264010,
+      "attempts": 13,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_242",
+      "prompt_tokens": 8017,
+      "completion_tokens": 359,
+      "latency_ms": 2308,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_242",
+      "prompt_tokens": 9946,
+      "completion_tokens": 1212,
+      "latency_ms": 5186,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_242",
+      "prompt_tokens": 8175,
+      "completion_tokens": 60,
+      "latency_ms": 2201,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_242",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_1188"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_1188"
+        },
+        "spend_usd": 567.63,
+        "qualifying_outcomes": 133,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 378
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_1188"
+        },
+        "spend_usd": 567.63,
+        "qualifying_outcomes": 133,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.02,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 342
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "element": "ad_copy",
+        "proposed_change": "Maintain the current early-access drop wording and retro-room visual as they satisfy the placement approval requirements.",
+        "reference": "Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.",
+        "reason": "ad_97 is the only variant that explicitly includes 'early-access' terminology, which is required for placement approval.",
+        "source_id": "ad_97"
+      },
+      {
+        "ad_variant_id": null,
+        "element": "first-order cue placement",
+        "proposed_change": "Test moving the 'place your first order' cue to the very beginning of the ad copy.",
+        "reference": "ad_97 and ad_98 copy structure",
+        "reason": "Current data shows no significant difference in uninstall rates between ad_97 (7.41%) and ad_98 (7.02%), suggesting the current placement of the cue is not the primary driver of low-intent installs.",
+        "source_id": "campaign_21"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_242",
+        "detail": "Budget of $130, objective cost_per_outcome, and secondary limit of 10% uninstall rate."
+      },
+      {
+        "source_id": "scope_1188",
+        "detail": "Eligible scope in Colorado with a max spend of $130."
+      },
+      {
+        "source_id": "ad_97",
+        "detail": "Performance metrics (CPA $4.27, Uninstall 7.41%) and creative content (early-access wording and retro-room visual)."
+      },
+      {
+        "source_id": "ad_98",
+        "detail": "Performance metrics (CPA $4.27, Uninstall 7.02%) and creative content (lacks early-access wording)."
+      }
+    ],
+    "rationale": "Fund ad_97 in scope_1188 for the full $130 budget. ad_97 is the only eligible placement that satisfies the mandatory 'early-access drop' wording and visual requirement. ad_98, while performant, lacks the required early-access messaging. Regarding the first-order cue, comparing ad_97 (7.41% uninstall) and ad_98 (7.02% uninstall) shows no evidence that the current cue placement is causing high uninstall rates, as both variants perform similarly. I recommend testing a version of ad_97 with the first-order cue moved to the start of the copy to see if it further reduces low-intent installs."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

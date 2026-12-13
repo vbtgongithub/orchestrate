@@ -1,0 +1,700 @@
+{
+  "case_id": "case_102",
+  "request": {
+    "case_id": "case_102",
+    "campaign_id": "campaign_03",
+    "question": "Can we commit the last $130 today? The client needs first fulfilled orders and wants a plan before the booking deadline. Require at least 11 confirmed outcomes before funding an unproven option. Count one first paid app order per new customer after an ad-attributed install, once a participating store fulfills it.",
+    "as_of": "2026-06-02",
+    "decision_deadline": "2026-06-04",
+    "budget_usd": "130",
+    "objective": "cost_per_outcome",
+    "success_event": "first_fulfilled_attributed_app_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "seven_day_uninstall_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_03"
+      },
+      "source_ids": [
+        "campaign_03"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_102",
+        "campaign_id": "campaign_03",
+        "as_of": "2026-06-02"
+      },
+      "source_ids": [
+        "ad-limit_78",
+        "ad_12",
+        "ad_13",
+        "ad_14",
+        "ad_146",
+        "ad_15",
+        "ad_16",
+        "ad_17",
+        "ad_192",
+        "ad_193",
+        "campaign_03",
+        "case_102",
+        "delivery_2218",
+        "delivery_2348",
+        "delivery_724",
+        "delivery_725",
+        "delivery_863",
+        "delivery_864",
+        "outcome-report_1049",
+        "outcome-report_1050",
+        "outcome-report_1051",
+        "outcome-report_1052",
+        "outcome-report_1740",
+        "outcome-report_1741",
+        "outcome-report_1742",
+        "outcome-report_1743",
+        "outcome-report_1744",
+        "outcome-report_4661",
+        "outcome-report_4662",
+        "outcome-report_4930",
+        "outcome-report_4931",
+        "scope_361",
+        "secondary-report_587",
+        "secondary-report_932",
+        "secondary-report_933"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_102",
+        "as_of": "2026-06-02"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_12",
+        "case_id": "case_102",
+        "as_of": "2026-06-02"
+      },
+      "source_ids": [
+        "ad_12"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_17",
+        "case_id": "case_102",
+        "as_of": "2026-06-02"
+      },
+      "source_ids": [
+        "ad_17"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_16",
+        "case_id": "case_102",
+        "as_of": "2026-06-02"
+      },
+      "source_ids": [
+        "ad_16"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_13",
+        "case_id": "case_102",
+        "as_of": "2026-06-02"
+      },
+      "source_ids": [
+        "ad_13"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_14",
+        "case_id": "case_102",
+        "as_of": "2026-06-02"
+      },
+      "source_ids": [
+        "ad_14"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_15",
+        "case_id": "case_102",
+        "as_of": "2026-06-02"
+      },
+      "source_ids": [
+        "ad_15"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_146",
+        "case_id": "case_102",
+        "as_of": "2026-06-02"
+      },
+      "source_ids": [
+        "ad_146"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_192",
+        "case_id": "case_102",
+        "as_of": "2026-06-02"
+      },
+      "source_ids": [
+        "ad_192"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_193",
+        "case_id": "case_102",
+        "as_of": "2026-06-02"
+      },
+      "source_ids": [
+        "ad_193"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_78",
+    "ad_12",
+    "ad_13",
+    "ad_14",
+    "ad_146",
+    "ad_15",
+    "ad_16",
+    "ad_17",
+    "ad_192",
+    "ad_193",
+    "campaign_03",
+    "case_102",
+    "delivery_2218",
+    "delivery_2348",
+    "delivery_724",
+    "delivery_725",
+    "delivery_863",
+    "delivery_864",
+    "outcome-report_1049",
+    "outcome-report_1050",
+    "outcome-report_1051",
+    "outcome-report_1052",
+    "outcome-report_1740",
+    "outcome-report_1741",
+    "outcome-report_1742",
+    "outcome-report_1743",
+    "outcome-report_1744",
+    "outcome-report_4661",
+    "outcome-report_4662",
+    "outcome-report_4930",
+    "outcome-report_4931",
+    "scope_361",
+    "secondary-report_587",
+    "secondary-report_932",
+    "secondary-report_933"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_102",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_13",
+            "scope": {
+              "scope_id": "scope_361"
+            },
+            "allocation_usd": 56.01
+          }
+        ],
+        "unallocated_budget_usd": 73.99,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_13",
+            "scope": {
+              "scope_id": "scope_361"
+            },
+            "spend_usd": 73.99,
+            "qualifying_outcomes": 22,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.36,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 7.38,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 9,
+              "denominator": 122
+            }
+          },
+          {
+            "ad_variant_id": "ad_12",
+            "scope": {
+              "scope_id": "scope_361"
+            },
+            "spend_usd": 73.99,
+            "qualifying_outcomes": 13,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.69,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 7.84,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 4,
+              "denominator": 51
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_102",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "ad-limit_78",
+            "detail": "Ad limit for ad_12 in scope_361 restricts spend to 65.00 USD."
+          },
+          {
+            "source_id": "scope_361",
+            "detail": "Scope cap for scope_361 is 130.00 USD."
+          }
+        ],
+        "rationale": "We can commit a portion of the remaining $130. Ad_13 is the clear winner with a CPA of $3.36 (vs $5.69 for ad_12) and 22 confirmed outcomes, exceeding the 11-outcome threshold. Ad_12 is capped by ad-limit_78 at $65.00 total spend; having already spent $73.99, it is ineligible for further funding. Ad_13 has a scope cap of $130.00 and has spent $73.99, leaving $56.01 in headroom. We allocate the remaining $56.01 to ad_13. The remaining $73.99 of the $130 budget is unallocated because no other eligible, passing placements have remaining headroom."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "unallocated_budget_usd",
+            "description": "The unallocated_budget_usd is calculated incorrectly. The user requested to commit the last $130. The plan allocates $56.01, leaving $73.99 unallocated, but the total budget is $130. The math 56.01 + 73.99 = 130 is correct, but the logic implies the $130 is the *entire* budget to be allocated, not an additional amount.",
+            "suggested_fix": "The user asked to commit the last $130. If the total budget is $130, the allocation should be $56.01 and unallocated should be $73.99. However, if the user meant they have $130 *available* to spend, the allocation should be $56.01 and unallocated $73.99. Ensure the rationale clearly states that $56.01 is the maximum remaining headroom for the only eligible, passing ad (ad_13) within the scope cap."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The rationale states ad_12 has spent $73.99 and is ineligible, but the scope cap is $130.00. While ad_12 has an ad-limit of $65.00, the scope itself (scope_361) has a cap of $130.00. The plan correctly identifies ad_13 as the only fundable option, but the math for unallocated budget is confusingly presented.",
+            "suggested_fix": "Clarify that ad_13 is the only eligible placement with remaining capacity ($130.00 scope cap - $73.99 spent = $56.01 headroom) and that the remaining $73.99 of the $130.00 budget cannot be allocated because no other eligible placements exist."
+          }
+        ],
+        "summary": "The plan correctly identifies the only fundable ad but contains contradictory or confusing budget arithmetic regarding the total budget versus the remaining headroom."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_102",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_13",
+            "scope": {
+              "scope_id": "scope_361"
+            },
+            "allocation_usd": 56.01
+          }
+        ],
+        "unallocated_budget_usd": 73.99,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_13",
+            "scope": {
+              "scope_id": "scope_361"
+            },
+            "spend_usd": 73.99,
+            "qualifying_outcomes": 22,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.36,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 7.38,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 9,
+              "denominator": 122
+            }
+          },
+          {
+            "ad_variant_id": "ad_12",
+            "scope": {
+              "scope_id": "scope_361"
+            },
+            "spend_usd": 73.99,
+            "qualifying_outcomes": 13,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.69,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 7.84,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 4,
+              "denominator": 51
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_102",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "scope_361",
+            "detail": "Scope cap for scope_361 is 130.00 USD."
+          },
+          {
+            "source_id": "ad-limit_78",
+            "detail": "Ad limit for ad_12 in scope_361 is 65.00 USD; current spend of 73.99 USD exceeds this limit."
+          }
+        ],
+        "rationale": "The client has $130.00 available to commit. Ad_13 is the only eligible, passing placement with remaining headroom. It has 22 confirmed outcomes (exceeding the 11-outcome threshold) and a CPA of $3.36. With a scope cap of $130.00 and $73.99 already spent, $56.01 of headroom remains, which we have fully allocated. Ad_12 is ineligible for further funding because its current spend of $73.99 already exceeds its specific ad-limit of $65.00. The remaining $73.99 of the $130.00 budget cannot be allocated as no other eligible placements exist."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "unallocated_budget_usd",
+            "description": "The unallocated_budget_usd calculation is incorrect. The user requested to commit $130.00. The plan allocates $56.01, leaving $73.99 unallocated. However, the total budget is $130.00, not $130.00 + $73.99.",
+            "suggested_fix": "Set unallocated_budget_usd to 73.99 (130 - 56.01) and ensure the rationale clearly explains that the $130 budget is the total available for this specific request, not an additional amount."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The rationale states 'The remaining $73.99 of the $130.00 budget cannot be allocated as no other eligible placements exist', but the math is confusingly presented as if $130 was an additional amount.",
+            "suggested_fix": "Clarify that the total budget is $130, $73.99 is already spent, and the remaining $56.01 is the only available headroom for allocation."
+          }
+        ],
+        "summary": "The budget math is internally inconsistent regarding the total budget versus the remaining unallocated amount."
+      }
+    },
+    {
+      "stage": "repair_2",
+      "attempt": 2,
+      "plan": {
+        "case_id": "case_102",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_13",
+            "scope": {
+              "scope_id": "scope_361"
+            },
+            "allocation_usd": 56.01
+          }
+        ],
+        "unallocated_budget_usd": 73.99,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_13",
+            "scope": {
+              "scope_id": "scope_361"
+            },
+            "spend_usd": 73.99,
+            "qualifying_outcomes": 22,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.36,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 7.38,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 9,
+              "denominator": 122
+            }
+          },
+          {
+            "ad_variant_id": "ad_12",
+            "scope": {
+              "scope_id": "scope_361"
+            },
+            "spend_usd": 73.99,
+            "qualifying_outcomes": 13,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.69,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 7.84,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 4,
+              "denominator": 51
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_102",
+            "detail": "Objective, budget of 130 USD, and secondary limit of 10%."
+          },
+          {
+            "source_id": "scope_361",
+            "detail": "Scope cap for scope_361 is 130.00 USD."
+          },
+          {
+            "source_id": "ad-limit_78",
+            "detail": "Ad limit for ad_12 in scope_361 is 65.00 USD; current spend of 73.99 USD exceeds this limit, making it ineligible for further funding."
+          }
+        ],
+        "rationale": "The client has a total budget of $130.00 to commit. Ad_13 is the only eligible, passing placement with remaining headroom. It has 22 confirmed outcomes (exceeding the 11-outcome threshold) and a CPA of $3.36. With a scope cap of $130.00 and $73.99 already spent, $56.01 of headroom remains, which we have fully allocated. Ad_12 is ineligible for further funding because its current spend of $73.99 already exceeds its specific ad-limit of $65.00. The remaining $73.99 of the $130.00 budget cannot be allocated as no other eligible placements exist."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "unallocated_budget_usd",
+            "description": "The unallocated_budget_usd calculation is incorrect. The total budget is $130.00. The allocation is $56.01. Therefore, unallocated_budget_usd should be $73.99 ($130.00 - $56.01), but the rationale claims the remaining budget cannot be allocated because no other eligible placements exist, while the math implies $73.99 is left over.",
+            "suggested_fix": "Correct the unallocated_budget_usd to $73.99 and clarify in the rationale that while $73.99 remains, no further eligible placements exist to spend it on."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The rationale states that $56.01 of headroom remains for ad_13, but the scope cap is $130.00 and $73.99 has already been spent. $130.00 - $73.99 = $56.01. This is correct, but the total budget is $130.00. If you allocate $56.01, you have used $73.99 + $56.01 = $130.00. The unallocated budget should be $0.00, not $73.99.",
+            "suggested_fix": "Set unallocated_budget_usd to 0.00 and ensure the sum of allocations equals the total budget of $130.00."
+          }
+        ],
+        "summary": "The budget math is inconsistent; the plan fails to correctly account for the total budget of $130.00, resulting in an incorrect unallocated budget figure."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": false,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_102",
+      "prompt_tokens": 14481,
+      "completion_tokens": 890,
+      "latency_ms": 4607,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_102",
+      "prompt_tokens": 13468,
+      "completion_tokens": 544,
+      "latency_ms": 2644,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_102",
+      "prompt_tokens": 15588,
+      "completion_tokens": 881,
+      "latency_ms": 9122,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_102",
+      "prompt_tokens": 13459,
+      "completion_tokens": 365,
+      "latency_ms": 2306,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_102",
+      "prompt_tokens": 15408,
+      "completion_tokens": 902,
+      "latency_ms": 5685,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_102",
+      "prompt_tokens": 13480,
+      "completion_tokens": 470,
+      "latency_ms": 31245,
+      "attempts": 3,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_102",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_361"
+        },
+        "allocation_usd": 56.01
+      }
+    ],
+    "unallocated_budget_usd": 73.99,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_361"
+        },
+        "spend_usd": 73.99,
+        "qualifying_outcomes": 22,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.36,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 122
+        }
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_361"
+        },
+        "spend_usd": 73.99,
+        "qualifying_outcomes": 13,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.69,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 51
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_102",
+        "detail": "Objective, budget of 130 USD, and secondary limit of 10%."
+      },
+      {
+        "source_id": "scope_361",
+        "detail": "Scope cap for scope_361 is 130.00 USD."
+      },
+      {
+        "source_id": "ad-limit_78",
+        "detail": "Ad limit for ad_12 in scope_361 is 65.00 USD; current spend of 73.99 USD exceeds this limit, making it ineligible for further funding."
+      }
+    ],
+    "rationale": "The client has a total budget of $130.00 to commit. Ad_13 is the only eligible, passing placement with remaining headroom. It has 22 confirmed outcomes (exceeding the 11-outcome threshold) and a CPA of $3.36. With a scope cap of $130.00 and $73.99 already spent, $56.01 of headroom remains, which we have fully allocated. Ad_12 is ineligible for further funding because its current spend of $73.99 already exceeds its specific ad-limit of $65.00. The remaining $73.99 of the $130.00 budget cannot be allocated as no other eligible placements exist."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": false
+}

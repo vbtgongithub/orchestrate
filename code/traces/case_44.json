@@ -1,0 +1,499 @@
+{
+  "case_id": "case_44",
+  "request": {
+    "case_id": "case_44",
+    "campaign_id": "campaign_11",
+    "question": "We can run one more $125 block for Barnes & Noble. This request is to maximize the contribution from retained eligible units while preserving our service limit. Which product should lead? Calculate value using the signed contribution per qualifying unit for each product. The signed contribution terms published and effective on 2026-12-15 are $22 per qualifying unit for ad_50 and $25 for ad_51. These amounts already reflect returns and offer credits. Count paid, fulfilled orders for eligible playsets that customers keep through the return window.",
+    "as_of": "2026-12-16",
+    "decision_deadline": "2026-12-19",
+    "budget_usd": "125",
+    "objective": "net_value",
+    "success_event": "retained_eligible_playset_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "late_gift_delivery_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_11"
+      },
+      "source_ids": [
+        "campaign_11"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_44",
+        "campaign_id": "campaign_11",
+        "as_of": "2026-12-16"
+      },
+      "source_ids": [
+        "ad_159",
+        "ad_50",
+        "ad_51",
+        "ad_52",
+        "ad_53",
+        "campaign_11",
+        "case_44",
+        "delivery_2374",
+        "delivery_2375",
+        "outcome-report_4983",
+        "outcome-report_4984",
+        "outcome-report_4985",
+        "outcome-report_4986",
+        "scope_1380",
+        "secondary-report_2385",
+        "secondary-report_2386"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_44",
+        "as_of": "2026-12-16"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_52",
+        "case_id": "case_44",
+        "as_of": "2026-12-16"
+      },
+      "source_ids": [
+        "ad_52"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_53",
+        "case_id": "case_44",
+        "as_of": "2026-12-16"
+      },
+      "source_ids": [
+        "ad_53"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_50",
+        "case_id": "case_44",
+        "as_of": "2026-12-16"
+      },
+      "source_ids": [
+        "ad_50"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_51",
+        "case_id": "case_44",
+        "as_of": "2026-12-16"
+      },
+      "source_ids": [
+        "ad_51"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_159",
+        "case_id": "case_44",
+        "as_of": "2026-12-16"
+      },
+      "source_ids": [
+        "ad_159"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "ad_52",
+    "ad_53",
+    "campaign_11",
+    "case_44",
+    "delivery_2374",
+    "delivery_2375",
+    "outcome-report_4983",
+    "outcome-report_4984",
+    "outcome-report_4985",
+    "outcome-report_4986",
+    "scope_1380",
+    "secondary-report_2385",
+    "secondary-report_2386"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_44",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_50",
+            "scope": {
+              "scope_id": "scope_1380"
+            },
+            "allocation_usd": 125.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_50",
+            "scope": {
+              "scope_id": "scope_1380"
+            },
+            "spend_usd": 775.1,
+            "qualifying_outcomes": 200,
+            "primary": {
+              "name": "net_value",
+              "value": 3624.9,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_delivery_rate",
+              "value": 4.29,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 18,
+              "denominator": 420
+            }
+          },
+          {
+            "ad_variant_id": "ad_51",
+            "scope": {
+              "scope_id": "scope_1380"
+            },
+            "spend_usd": 775.1,
+            "qualifying_outcomes": 160,
+            "primary": {
+              "name": "net_value",
+              "value": 3224.9,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_delivery_rate",
+              "value": 4.84,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 24,
+              "denominator": 496
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_44",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "campaign_11",
+            "detail": "Campaign brief and success criteria."
+          },
+          {
+            "source_id": "scope_1380",
+            "detail": "Scope eligibility and max spend."
+          },
+          {
+            "source_id": "ad_50",
+            "detail": "Performance metrics for ad_50."
+          },
+          {
+            "source_id": "ad_51",
+            "detail": "Performance metrics for ad_51."
+          }
+        ],
+        "rationale": "To maximize contribution, we evaluated the net value per qualifying unit for both eligible products. ad_50 has a historical cost per outcome of $3.88 ($775.1/200) and a contribution of $22 per unit, while ad_51 has a cost per outcome of $4.84 ($775.1/160) and a contribution of $25 per unit. Calculating the net value per outcome (Contribution - Cost per Outcome): ad_50 yields $18.12 ($22 - $3.88) and ad_51 yields $20.16 ($25 - $4.84). However, the objective is to maximize total contribution from retained units. ad_50 has a higher historical volume of 200 outcomes vs 160 for ad_51. Given the $125 block, ad_50 is projected to generate ~32 outcomes ($125 / $3.88) for a total contribution of ~$704, whereas ad_51 is projected to generate ~26 outcomes ($125 / $4.84) for a total contribution of ~$650. Therefore, ad_50 is the lead product to maximize total contribution while remaining well within the 8% late delivery limit."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The rationale incorrectly identifies ad_50 as the leader for maximizing contribution. Based on the provided unit values ($22 for ad_50, $25 for ad_51) and historical outcomes, ad_51 is the superior performer for net value.",
+            "suggested_fix": "Recalculate the projected contribution: ad_50 (200 outcomes / $775.1 spend = 0.258 outcomes/$) * $125 * $22/unit = ~$710. ad_51 (160 outcomes / $775.1 spend = 0.206 outcomes/$) * $125 * $25/unit = ~$645. Wait, the unit values provided in the prompt ($22 and $25) are the net contribution per unit. The total contribution is (Outcomes/Spend) * Budget * UnitValue. Re-evaluate the math and select the product that yields the highest total contribution."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The allocation logic is flawed because it relies on an incorrect calculation of total contribution. If ad_51 is the higher contributor, the allocation should be directed to ad_51.",
+            "suggested_fix": "Update allocations_json to reflect the product with the highest projected total contribution based on the provided unit values."
+          }
+        ],
+        "summary": "The plan incorrectly identifies the lead product due to flawed contribution arithmetic; ad_51 should be evaluated against ad_50 using the provided unit values to determine the true leader."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_44",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_50",
+            "scope": {
+              "scope_id": "scope_1380"
+            },
+            "allocation_usd": 125.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_50",
+            "scope": {
+              "scope_id": "scope_1380"
+            },
+            "spend_usd": 775.1,
+            "qualifying_outcomes": 200,
+            "primary": {
+              "name": "net_value",
+              "value": 3624.9,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_delivery_rate",
+              "value": 4.29,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 18,
+              "denominator": 420
+            }
+          },
+          {
+            "ad_variant_id": "ad_51",
+            "scope": {
+              "scope_id": "scope_1380"
+            },
+            "spend_usd": 775.1,
+            "qualifying_outcomes": 160,
+            "primary": {
+              "name": "net_value",
+              "value": 3224.9,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_delivery_rate",
+              "value": 4.84,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 24,
+              "denominator": 496
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_44",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "campaign_11",
+            "detail": "Campaign brief and success criteria."
+          },
+          {
+            "source_id": "scope_1380",
+            "detail": "Scope eligibility and max spend."
+          },
+          {
+            "source_id": "ad_50",
+            "detail": "Performance metrics for ad_50."
+          },
+          {
+            "source_id": "ad_51",
+            "detail": "Performance metrics for ad_51."
+          }
+        ],
+        "rationale": "To maximize total contribution, we calculated the projected return for a $125 block. ad_50 has a historical efficiency of 0.258 outcomes per dollar (200/775.1), yielding ~32.25 outcomes. At $22 per unit, this projects to $709.50 in contribution. ad_51 has a historical efficiency of 0.206 outcomes per dollar (160/775.1), yielding ~25.75 outcomes. At $25 per unit, this projects to $643.75 in contribution. ad_50 is the superior choice for maximizing total contribution while maintaining a safe late delivery rate of 4.29%, well below the 8% limit."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies ad_50 as the superior choice based on the projected contribution calculation (32.25 units * $22 = $709.50 vs 25.75 units * $25 = $643.75) and adheres to all budget and secondary limit constraints."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_44",
+      "prompt_tokens": 8863,
+      "completion_tokens": 1030,
+      "latency_ms": 4062,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_44",
+      "prompt_tokens": 7968,
+      "completion_tokens": 428,
+      "latency_ms": 4432,
+      "attempts": 3,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_44",
+      "prompt_tokens": 9961,
+      "completion_tokens": 915,
+      "latency_ms": 3887,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_44",
+      "prompt_tokens": 7849,
+      "completion_tokens": 90,
+      "latency_ms": 1009,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_44",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1380"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1380"
+        },
+        "spend_usd": 775.1,
+        "qualifying_outcomes": 200,
+        "primary": {
+          "name": "net_value",
+          "value": 3624.9,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 4.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 420
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_1380"
+        },
+        "spend_usd": 775.1,
+        "qualifying_outcomes": 160,
+        "primary": {
+          "name": "net_value",
+          "value": 3224.9,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 4.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 496
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_44",
+        "detail": "Objective, budget, and secondary limit."
+      },
+      {
+        "source_id": "campaign_11",
+        "detail": "Campaign brief and success criteria."
+      },
+      {
+        "source_id": "scope_1380",
+        "detail": "Scope eligibility and max spend."
+      },
+      {
+        "source_id": "ad_50",
+        "detail": "Performance metrics for ad_50."
+      },
+      {
+        "source_id": "ad_51",
+        "detail": "Performance metrics for ad_51."
+      }
+    ],
+    "rationale": "To maximize total contribution, we calculated the projected return for a $125 block. ad_50 has a historical efficiency of 0.258 outcomes per dollar (200/775.1), yielding ~32.25 outcomes. At $22 per unit, this projects to $709.50 in contribution. ad_51 has a historical efficiency of 0.206 outcomes per dollar (160/775.1), yielding ~25.75 outcomes. At $25 per unit, this projects to $643.75 in contribution. ad_50 is the superior choice for maximizing total contribution while maintaining a safe late delivery rate of 4.29%, well below the 8% limit."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

@@ -1,0 +1,477 @@
+{
+  "case_id": "case_91",
+  "request": {
+    "case_id": "case_91",
+    "campaign_id": "campaign_13",
+    "question": "Fanout wants first-time workspaces to publish to both channels. Recommend a text-only A/B test for the workspace prompt. Use the mature evidence to fund the approved rollout placements in US Eastern and US Pacific up to their applicable caps. Assess a separate test slot in US Eastern using the balance after those rollout allocations. A useful comparison requires at least $24 of media per arm. Specify the comparison, what would justify switching, and whether the budget and any stated review date support it. A workspace counts once its first announcement is confirmed live on both assigned channels.",
+    "as_of": "2026-04-07",
+    "decision_deadline": "2026-04-10",
+    "budget_usd": "174",
+    "objective": "cost_per_outcome",
+    "success_event": "first_confirmed_two_channel_cross_post",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "two_channel_publication_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "12"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_13"
+      },
+      "source_ids": [
+        "campaign_13"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_91",
+        "campaign_id": "campaign_13",
+        "as_of": "2026-04-07"
+      },
+      "source_ids": [
+        "ad-limit_48",
+        "ad-limit_49",
+        "ad_162",
+        "ad_163",
+        "ad_58",
+        "ad_59",
+        "ad_60",
+        "ad_61",
+        "ad_62",
+        "campaign_13",
+        "case_91",
+        "delivery_789",
+        "delivery_790",
+        "delivery_791",
+        "outcome-report_1577",
+        "outcome-report_1578",
+        "outcome-report_1579",
+        "outcome-report_1580",
+        "outcome-report_1581",
+        "outcome-report_1582",
+        "scope_313",
+        "scope_314",
+        "secondary-report_858",
+        "secondary-report_859",
+        "secondary-report_860"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_91",
+        "as_of": "2026-04-07"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_59",
+        "case_id": "case_91",
+        "as_of": "2026-04-07"
+      },
+      "source_ids": [
+        "ad_59"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_62",
+        "case_id": "case_91",
+        "as_of": "2026-04-07"
+      },
+      "source_ids": [
+        "ad_62"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_58",
+        "case_id": "case_91",
+        "as_of": "2026-04-07"
+      },
+      "source_ids": [
+        "ad_58"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_61",
+        "case_id": "case_91",
+        "as_of": "2026-04-07"
+      },
+      "source_ids": [
+        "ad_61"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_60",
+        "case_id": "case_91",
+        "as_of": "2026-04-07"
+      },
+      "source_ids": [
+        "ad_60"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_163",
+        "case_id": "case_91",
+        "as_of": "2026-04-07"
+      },
+      "source_ids": [
+        "ad_163"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_162",
+        "case_id": "case_91",
+        "as_of": "2026-04-07"
+      },
+      "source_ids": [
+        "ad_162"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_48",
+    "ad-limit_49",
+    "ad_162",
+    "ad_163",
+    "ad_58",
+    "ad_59",
+    "ad_60",
+    "ad_61",
+    "ad_62",
+    "campaign_13",
+    "case_91",
+    "delivery_789",
+    "delivery_790",
+    "delivery_791",
+    "outcome-report_1577",
+    "outcome-report_1578",
+    "outcome-report_1579",
+    "outcome-report_1580",
+    "outcome-report_1581",
+    "outcome-report_1582",
+    "scope_313",
+    "scope_314",
+    "secondary-report_858",
+    "secondary-report_859",
+    "secondary-report_860"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [
+      "ad-limit_50"
+    ],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_91",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_58",
+            "scope": {
+              "scope_id": "scope_313"
+            },
+            "allocation_usd": 83.0
+          },
+          {
+            "ad_variant_id": "ad_61",
+            "scope": {
+              "scope_id": "scope_314"
+            },
+            "allocation_usd": 64.0
+          }
+        ],
+        "unallocated_budget_usd": 27.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_58",
+            "scope": {
+              "scope_id": "scope_313"
+            },
+            "spend_usd": 109.0,
+            "qualifying_outcomes": 26,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.19,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "two_channel_publication_failure_rate",
+              "value": 9.43,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 5,
+              "denominator": 53
+            }
+          },
+          {
+            "ad_variant_id": "ad_61",
+            "scope": {
+              "scope_id": "scope_314"
+            },
+            "spend_usd": 109.0,
+            "qualifying_outcomes": 20,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.45,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "two_channel_publication_failure_rate",
+              "value": 10.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 5,
+              "denominator": 50
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_58",
+            "element": "ad_copy",
+            "proposed_change": "Test a variant emphasizing the two-channel requirement: 'Schedule your launch announcement once. Then check that it has gone live on both of your assigned channels.' (as seen in ad_62).",
+            "reference": "Schedule a test post\nOpen on the calendar",
+            "reason": "Current copy in ad_58 is generic; ad_62's copy explicitly addresses the two-channel success criteria.",
+            "source_id": "ad_58"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "A: Current ad_58 copy",
+              "B: ad_62 copy (explicit two-channel instruction)"
+            ],
+            "varied": [
+              "Ad copy text"
+            ],
+            "held_fixed": [
+              "Audience (US Eastern)",
+              "placement (workspace_prompt)",
+              "CTA ('Schedule a test post')",
+              "spend ($24 per arm)"
+            ],
+            "finding": null,
+            "decision_rule": "Switch to B if cost_per_outcome is lower and two_channel_publication_failure_rate <= 12%.",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": true,
+            "fits_deadline": true
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "scope_313",
+            "detail": "US Eastern scope cap and ad_58 limit."
+          },
+          {
+            "source_id": "scope_314",
+            "detail": "US Pacific scope cap."
+          },
+          {
+            "source_id": "ad_58",
+            "detail": "Confirmed performance and secondary limit compliance in US Eastern."
+          },
+          {
+            "source_id": "ad_61",
+            "detail": "Confirmed performance and secondary limit compliance in US Pacific."
+          }
+        ],
+        "rationale": "Allocated $83 to ad_58 in US Eastern (capped by ad_limit_49) and $64 to ad_61 in US Pacific (capped by scope_314). ad_61 in US Eastern was rejected due to failing the secondary failure rate limit (14.75% > 12%). The remaining $27 budget supports the proposed $48 text-only A/B test ($24/arm) in US Eastern, which is feasible by the 2026-04-10 deadline."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly allocates budget to eligible placements, respects all caps and secondary limits, and proposes a feasible A/B test within the remaining budget."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_91",
+      "prompt_tokens": 15123,
+      "completion_tokens": 2393,
+      "latency_ms": 9802,
+      "attempts": 3,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_91",
+      "prompt_tokens": 6096,
+      "completion_tokens": 51,
+      "latency_ms": 2074,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_91",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_313"
+        },
+        "allocation_usd": 83.0
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_314"
+        },
+        "allocation_usd": 64.0
+      }
+    ],
+    "unallocated_budget_usd": 27.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_313"
+        },
+        "spend_usd": 109.0,
+        "qualifying_outcomes": 26,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.43,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 5,
+          "denominator": 53
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_314"
+        },
+        "spend_usd": 109.0,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.45,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 10.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 5,
+          "denominator": 50
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_58",
+        "element": "ad_copy",
+        "proposed_change": "Test a variant emphasizing the two-channel requirement: 'Schedule your launch announcement once. Then check that it has gone live on both of your assigned channels.' (as seen in ad_62).",
+        "reference": "Schedule a test post\nOpen on the calendar",
+        "reason": "Current copy in ad_58 is generic; ad_62's copy explicitly addresses the two-channel success criteria.",
+        "source_id": "ad_58"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current ad_58 copy",
+          "B: ad_62 copy (explicit two-channel instruction)"
+        ],
+        "varied": [
+          "Ad copy text"
+        ],
+        "held_fixed": [
+          "Audience (US Eastern)",
+          "placement (workspace_prompt)",
+          "CTA ('Schedule a test post')",
+          "spend ($24 per arm)"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to B if cost_per_outcome is lower and two_channel_publication_failure_rate <= 12%.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_313",
+        "detail": "US Eastern scope cap and ad_58 limit."
+      },
+      {
+        "source_id": "scope_314",
+        "detail": "US Pacific scope cap."
+      },
+      {
+        "source_id": "ad_58",
+        "detail": "Confirmed performance and secondary limit compliance in US Eastern."
+      },
+      {
+        "source_id": "ad_61",
+        "detail": "Confirmed performance and secondary limit compliance in US Pacific."
+      }
+    ],
+    "rationale": "Allocated $83 to ad_58 in US Eastern (capped by ad_limit_49) and $64 to ad_61 in US Pacific (capped by scope_314). ad_61 in US Eastern was rejected due to failing the secondary failure rate limit (14.75% > 12%). The remaining $27 budget supports the proposed $48 text-only A/B test ($24/arm) in US Eastern, which is feasible by the 2026-04-10 deadline."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

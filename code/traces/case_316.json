@@ -1,0 +1,408 @@
+{
+  "case_id": "case_316",
+  "request": {
+    "case_id": "case_316",
+    "campaign_id": "campaign_05",
+    "question": "Where would the next spend be backed by the most efficient qualified delivery for unique intended PDF downloads? Explain which breakdown matters. Credit one download per eligible person when delivery of the guide advertised to them is confirmed.",
+    "as_of": "2026-02-21",
+    "decision_deadline": "2026-02-24",
+    "budget_usd": "140",
+    "objective": "cost_per_outcome",
+    "success_event": "unique_confirmed_intended_guide_download",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "failed_guide_delivery_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_05"
+      },
+      "source_ids": [
+        "campaign_05"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_316",
+        "campaign_id": "campaign_05",
+        "as_of": "2026-02-21"
+      },
+      "source_ids": [
+        "ad_149",
+        "ad_150",
+        "ad_210",
+        "ad_211",
+        "ad_24",
+        "ad_25",
+        "ad_26",
+        "ad_27",
+        "campaign_05",
+        "case_316",
+        "delivery_1604",
+        "delivery_1605",
+        "delivery_1606",
+        "delivery_1607",
+        "outcome-report_3372",
+        "outcome-report_3373",
+        "outcome-report_3374",
+        "outcome-report_3375",
+        "outcome-report_3376",
+        "outcome-report_3377",
+        "outcome-report_3378",
+        "outcome-report_3379",
+        "scope_840",
+        "scope_841",
+        "scope_842",
+        "scope_843",
+        "secondary-report_1673",
+        "secondary-report_1674",
+        "secondary-report_1675",
+        "secondary-report_1676"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_316",
+        "as_of": "2026-02-21"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_25",
+        "case_id": "case_316",
+        "as_of": "2026-02-21"
+      },
+      "source_ids": [
+        "ad_25"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_27",
+        "case_id": "case_316",
+        "as_of": "2026-02-21"
+      },
+      "source_ids": [
+        "ad_27"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_24",
+        "case_id": "case_316",
+        "as_of": "2026-02-21"
+      },
+      "source_ids": [
+        "ad_24"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_26",
+        "case_id": "case_316",
+        "as_of": "2026-02-21"
+      },
+      "source_ids": [
+        "ad_26"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_150",
+        "case_id": "case_316",
+        "as_of": "2026-02-21"
+      },
+      "source_ids": [
+        "ad_150"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_149",
+        "case_id": "case_316",
+        "as_of": "2026-02-21"
+      },
+      "source_ids": [
+        "ad_149"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_211",
+        "case_id": "case_316",
+        "as_of": "2026-02-21"
+      },
+      "source_ids": [
+        "ad_211"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_210",
+        "case_id": "case_316",
+        "as_of": "2026-02-21"
+      },
+      "source_ids": [
+        "ad_210"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_149",
+    "ad_150",
+    "ad_210",
+    "ad_211",
+    "ad_24",
+    "ad_25",
+    "ad_26",
+    "ad_27",
+    "campaign_05",
+    "case_316",
+    "delivery_1604",
+    "delivery_1605",
+    "delivery_1606",
+    "delivery_1607",
+    "outcome-report_3372",
+    "outcome-report_3373",
+    "outcome-report_3374",
+    "outcome-report_3375",
+    "outcome-report_3376",
+    "outcome-report_3377",
+    "outcome-report_3378",
+    "outcome-report_3379",
+    "scope_840",
+    "scope_841",
+    "scope_842",
+    "scope_843",
+    "secondary-report_1673",
+    "secondary-report_1674",
+    "secondary-report_1675",
+    "secondary-report_1676"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_316",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_25",
+            "scope": {
+              "scope_id": "scope_843"
+            },
+            "allocation_usd": 140.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_25",
+            "scope": {
+              "scope_id": "scope_843"
+            },
+            "spend_usd": 269.55,
+            "qualifying_outcomes": 105,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.57,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "failed_guide_delivery_rate",
+              "value": 5.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 25,
+              "denominator": 500
+            }
+          },
+          {
+            "ad_variant_id": "ad_24",
+            "scope": {
+              "scope_id": "scope_841"
+            },
+            "spend_usd": 269.55,
+            "qualifying_outcomes": 75,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.59,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "failed_guide_delivery_rate",
+              "value": 5.56,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 25,
+              "denominator": 450
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "scope_843",
+            "detail": "Eligible scope in Canada with $140 remaining capacity and the most efficient cost per outcome ($2.57)."
+          },
+          {
+            "source_id": "scope_841",
+            "detail": "Eligible scope in US with $140 remaining capacity and a higher cost per outcome ($3.59)."
+          },
+          {
+            "source_id": "secondary-report_1676",
+            "detail": "Confirmed failed guide delivery rate of 5.0% for ad_25 in scope_843, meeting the <= 8% limit."
+          }
+        ],
+        "rationale": "The objective is to minimize cost per unique confirmed guide download. Comparing the two bookable, eligible scopes, ad_25 in scope_843 (Canada) yields a cost per outcome of $2.57, which is more efficient than ad_24 in scope_841 (US) at $3.59. Both placements meet the secondary guardrail of a failed guide delivery rate <= 8%. Therefore, the full remaining budget of $140 is allocated to ad_25 in scope_843. The breakdown by scope is the critical factor, as it isolates the performance of the specific guide edition (FinServ vs. general) and regional audience response."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the most efficient eligible placement (ad_25 in scope_843) and allocates the full budget while adhering to all constraints and secondary metrics."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_316",
+      "prompt_tokens": 12588,
+      "completion_tokens": 883,
+      "latency_ms": 3618,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_316",
+      "prompt_tokens": 11572,
+      "completion_tokens": 57,
+      "latency_ms": 2137,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_316",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_843"
+        },
+        "allocation_usd": 140.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_843"
+        },
+        "spend_usd": 269.55,
+        "qualifying_outcomes": 105,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 25,
+          "denominator": 500
+        }
+      },
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_841"
+        },
+        "spend_usd": 269.55,
+        "qualifying_outcomes": 75,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.59,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 25,
+          "denominator": 450
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_843",
+        "detail": "Eligible scope in Canada with $140 remaining capacity and the most efficient cost per outcome ($2.57)."
+      },
+      {
+        "source_id": "scope_841",
+        "detail": "Eligible scope in US with $140 remaining capacity and a higher cost per outcome ($3.59)."
+      },
+      {
+        "source_id": "secondary-report_1676",
+        "detail": "Confirmed failed guide delivery rate of 5.0% for ad_25 in scope_843, meeting the <= 8% limit."
+      }
+    ],
+    "rationale": "The objective is to minimize cost per unique confirmed guide download. Comparing the two bookable, eligible scopes, ad_25 in scope_843 (Canada) yields a cost per outcome of $2.57, which is more efficient than ad_24 in scope_841 (US) at $3.59. Both placements meet the secondary guardrail of a failed guide delivery rate <= 8%. Therefore, the full remaining budget of $140 is allocated to ad_25 in scope_843. The breakdown by scope is the critical factor, as it isolates the performance of the specific guide edition (FinServ vs. general) and regional audience response."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

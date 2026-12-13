@@ -1,0 +1,574 @@
+{
+  "case_id": "case_197",
+  "request": {
+    "case_id": "case_197",
+    "campaign_id": "campaign_17",
+    "question": "Greater London Renault dealers have room for one paid media reservation. Use the signed booking windows to estimate which one is likely to bring more eligible businesses in for an attended E-Tech drive. Count one attended drive in the featured Kangoo E-Tech electric trim per eligible business. Book at most one complete block at its signed amount. No partial blocks. For each block, divide its quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from that same delivery. Round the projected count down to a whole outcome. Use the settled historical secondary rate to check eligibility.",
+    "as_of": "2026-04-24",
+    "decision_deadline": "2026-04-28",
+    "budget_usd": "155",
+    "objective": "max_confirmed_outcomes",
+    "success_event": "attended_eligible_kangoo_e_tech_test_drive",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "dealer_no_show_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "18"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_17"
+      },
+      "source_ids": [
+        "campaign_17"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_197",
+        "campaign_id": "campaign_17",
+        "as_of": "2026-04-24"
+      },
+      "source_ids": [
+        "ad-limit_725",
+        "ad-limit_726",
+        "ad-limit_727",
+        "ad_168",
+        "ad_169",
+        "ad_75",
+        "ad_76",
+        "ad_77",
+        "ad_78",
+        "ad_79",
+        "ad_80",
+        "campaign_17",
+        "case_197",
+        "delivery_2211",
+        "delivery_730",
+        "delivery_731",
+        "delivery_732",
+        "delivery_733",
+        "delivery_949",
+        "delivery_950",
+        "delivery_951",
+        "outcome-report_1061",
+        "outcome-report_1062",
+        "outcome-report_1063",
+        "outcome-report_1064",
+        "outcome-report_1065",
+        "outcome-report_1066",
+        "outcome-report_1067",
+        "outcome-report_1068",
+        "outcome-report_1937",
+        "outcome-report_1938",
+        "outcome-report_1939",
+        "outcome-report_1940",
+        "outcome-report_1942",
+        "outcome-report_1943",
+        "outcome-report_4646",
+        "outcome-report_4647",
+        "scope_417",
+        "scope_418",
+        "secondary-report_1018",
+        "secondary-report_1019",
+        "secondary-report_1020"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_197",
+        "as_of": "2026-04-24"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_79",
+        "case_id": "case_197",
+        "as_of": "2026-04-24"
+      },
+      "source_ids": [
+        "ad_79"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_75",
+        "case_id": "case_197",
+        "as_of": "2026-04-24"
+      },
+      "source_ids": [
+        "ad_75"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_77",
+        "case_id": "case_197",
+        "as_of": "2026-04-24"
+      },
+      "source_ids": [
+        "ad_77"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_78",
+        "case_id": "case_197",
+        "as_of": "2026-04-24"
+      },
+      "source_ids": [
+        "ad_78"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_76",
+        "case_id": "case_197",
+        "as_of": "2026-04-24"
+      },
+      "source_ids": [
+        "ad_76"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_80",
+        "case_id": "case_197",
+        "as_of": "2026-04-24"
+      },
+      "source_ids": [
+        "ad_80"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_168",
+        "case_id": "case_197",
+        "as_of": "2026-04-24"
+      },
+      "source_ids": [
+        "ad_168"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_169",
+        "case_id": "case_197",
+        "as_of": "2026-04-24"
+      },
+      "source_ids": [
+        "ad_169"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_725",
+    "ad-limit_726",
+    "ad-limit_727",
+    "ad_168",
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "ad_77",
+    "ad_78",
+    "ad_79",
+    "ad_80",
+    "campaign_17",
+    "case_197",
+    "delivery_2211",
+    "delivery_730",
+    "delivery_731",
+    "delivery_732",
+    "delivery_733",
+    "delivery_949",
+    "delivery_950",
+    "delivery_951",
+    "outcome-report_1061",
+    "outcome-report_1062",
+    "outcome-report_1063",
+    "outcome-report_1064",
+    "outcome-report_1065",
+    "outcome-report_1066",
+    "outcome-report_1067",
+    "outcome-report_1068",
+    "outcome-report_1937",
+    "outcome-report_1938",
+    "outcome-report_1939",
+    "outcome-report_1940",
+    "outcome-report_1942",
+    "outcome-report_1943",
+    "outcome-report_4646",
+    "outcome-report_4647",
+    "scope_417",
+    "scope_418",
+    "secondary-report_1018",
+    "secondary-report_1019",
+    "secondary-report_1020"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [
+      "outcome-report_1941"
+    ],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_197",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_75",
+            "scope": {
+              "scope_id": "scope_417"
+            },
+            "allocation_usd": 69.0
+          }
+        ],
+        "unallocated_budget_usd": 86.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_75",
+            "scope": {
+              "scope_id": "scope_417"
+            },
+            "spend_usd": 432.6,
+            "qualifying_outcomes": 130,
+            "primary": {
+              "name": "max_confirmed_outcomes",
+              "value": 130.0,
+              "unit": "count",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "dealer_no_show_rate",
+              "value": 15.66,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 18.0,
+              "meets_limit": true,
+              "numerator": 39,
+              "denominator": 249
+            }
+          },
+          {
+            "ad_variant_id": "ad_76",
+            "scope": {
+              "scope_id": "scope_417"
+            },
+            "spend_usd": 432.6,
+            "qualifying_outcomes": 100,
+            "primary": {
+              "name": "max_confirmed_outcomes",
+              "value": 100.0,
+              "unit": "count",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "dealer_no_show_rate",
+              "value": 15.31,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 18.0,
+              "meets_limit": true,
+              "numerator": 30,
+              "denominator": 196
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "ad-limit_725",
+            "detail": "Indivisible booking for ad_75 in scope_417 ($69)."
+          },
+          {
+            "source_id": "ad-limit_727",
+            "detail": "Indivisible booking for ad_76 in scope_417 ($142)."
+          },
+          {
+            "source_id": "delivery_949",
+            "detail": "Historical performance for ad_75 (130 outcomes / $432.6 spend)."
+          },
+          {
+            "source_id": "delivery_950",
+            "detail": "Historical performance for ad_76 (100 outcomes / $432.6 spend)."
+          }
+        ],
+        "rationale": "Greater London (scope_417) has two available indivisible bookings. Ad_75 (quoted $69) projects 20 outcomes (floor(69 / 432.6 * 130) = 20). Ad_76 (quoted $142) projects 32 outcomes (floor(142 / 432.6 * 100) = 32). However, the budget is $155. Booking ad_76 ($142) leaves $13, while booking ad_75 ($69) leaves $86. Since the objective is to maximize outcomes and both are well within the $155 budget, ad_76 is the superior choice for outcome volume. However, the prompt specifies 'book at most one complete block'. Ad_76 is the higher-performing block. Wait, re-evaluating: 32 outcomes (ad_76) > 20 outcomes (ad_75). Ad_76 is the optimal choice. I will allocate the $142 to ad_76."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The Planner identified ad_76 as the superior choice (32 projected outcomes vs 20 for ad_75) but allocated the budget to ad_75 instead.",
+            "suggested_fix": "Update allocations_json to allocate $142 to ad_76 and set unallocated_budget_usd to $13."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The rationale incorrectly states 'I will allocate the $142 to ad_76' while the actual allocations_json contains ad_75.",
+            "suggested_fix": "Ensure the rationale matches the final allocation of ad_76."
+          }
+        ],
+        "summary": "The Planner correctly identified the higher-performing ad (ad_76) but failed to update the allocations_json to reflect this decision, resulting in a mismatch between the rationale and the actual budget allocation."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_197",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_76",
+            "scope": {
+              "scope_id": "scope_417"
+            },
+            "allocation_usd": 142.0
+          }
+        ],
+        "unallocated_budget_usd": 13.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_75",
+            "scope": {
+              "scope_id": "scope_417"
+            },
+            "spend_usd": 432.6,
+            "qualifying_outcomes": 130,
+            "primary": {
+              "name": "max_confirmed_outcomes",
+              "value": 130.0,
+              "unit": "count",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "dealer_no_show_rate",
+              "value": 15.66,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 18.0,
+              "meets_limit": true,
+              "numerator": 39,
+              "denominator": 249
+            }
+          },
+          {
+            "ad_variant_id": "ad_76",
+            "scope": {
+              "scope_id": "scope_417"
+            },
+            "spend_usd": 432.6,
+            "qualifying_outcomes": 100,
+            "primary": {
+              "name": "max_confirmed_outcomes",
+              "value": 100.0,
+              "unit": "count",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "dealer_no_show_rate",
+              "value": 15.31,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 18.0,
+              "meets_limit": true,
+              "numerator": 30,
+              "denominator": 196
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "ad-limit_725",
+            "detail": "Indivisible booking for ad_75 in scope_417 ($69)."
+          },
+          {
+            "source_id": "ad-limit_727",
+            "detail": "Indivisible booking for ad_76 in scope_417 ($142)."
+          },
+          {
+            "source_id": "delivery_949",
+            "detail": "Historical performance for ad_75 (130 outcomes / $432.6 spend)."
+          },
+          {
+            "source_id": "delivery_950",
+            "detail": "Historical performance for ad_76 (100 outcomes / $432.6 spend)."
+          }
+        ],
+        "rationale": "Greater London (scope_417) has two available indivisible bookings. Ad_75 (quoted $69) projects 20 outcomes (floor(69 / 432.6 * 130) = 20). Ad_76 (quoted $142) projects 32 outcomes (floor(142 / 432.6 * 100) = 32). Both options pass the secondary no-show rate limit of 18%. Since the objective is to maximize outcomes and the $142 block for ad_76 fits within the $155 budget, it is the superior choice, yielding 32 projected outcomes compared to 20 for ad_75. I have allocated the $142 to ad_76, leaving $13 unallocated."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the available indivisible blocks, performs the required projection math, and selects the option that maximizes outcomes within the budget."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_197",
+      "prompt_tokens": 13688,
+      "completion_tokens": 1012,
+      "latency_ms": 4026,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_197",
+      "prompt_tokens": 12791,
+      "completion_tokens": 276,
+      "latency_ms": 1635,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_197",
+      "prompt_tokens": 14627,
+      "completion_tokens": 953,
+      "latency_ms": 3299,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_197",
+      "prompt_tokens": 12733,
+      "completion_tokens": 49,
+      "latency_ms": 1123,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_197",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_417"
+        },
+        "allocation_usd": 142.0
+      }
+    ],
+    "unallocated_budget_usd": 13.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_417"
+        },
+        "spend_usd": 432.6,
+        "qualifying_outcomes": 130,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 130.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.66,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 39,
+          "denominator": 249
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_417"
+        },
+        "spend_usd": 432.6,
+        "qualifying_outcomes": 100,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 100.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.31,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 196
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_725",
+        "detail": "Indivisible booking for ad_75 in scope_417 ($69)."
+      },
+      {
+        "source_id": "ad-limit_727",
+        "detail": "Indivisible booking for ad_76 in scope_417 ($142)."
+      },
+      {
+        "source_id": "delivery_949",
+        "detail": "Historical performance for ad_75 (130 outcomes / $432.6 spend)."
+      },
+      {
+        "source_id": "delivery_950",
+        "detail": "Historical performance for ad_76 (100 outcomes / $432.6 spend)."
+      }
+    ],
+    "rationale": "Greater London (scope_417) has two available indivisible bookings. Ad_75 (quoted $69) projects 20 outcomes (floor(69 / 432.6 * 130) = 20). Ad_76 (quoted $142) projects 32 outcomes (floor(142 / 432.6 * 100) = 32). Both options pass the secondary no-show rate limit of 18%. Since the objective is to maximize outcomes and the $142 block for ad_76 fits within the $155 budget, it is the superior choice, yielding 32 projected outcomes compared to 20 for ad_75. I have allocated the $142 to ad_76, leaving $13 unallocated."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

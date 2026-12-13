@@ -1,0 +1,823 @@
+{
+  "case_id": "case_619",
+  "request": {
+    "case_id": "case_619",
+    "campaign_id": "campaign_18",
+    "question": "Can we commit the last $160 today? The client needs fulfilled first grocery orders and wants a plan before the booking deadline. Require at least 10 confirmed outcomes before funding an unproven option. Count one paid and fulfilled first grocery order per eligible customer.",
+    "as_of": "2026-07-01",
+    "decision_deadline": "2026-07-05",
+    "budget_usd": "160",
+    "objective": "cost_per_outcome",
+    "success_event": "fulfilled_eligible_first_grocery_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "substitution_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_18"
+      },
+      "source_ids": [
+        "campaign_18"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_619",
+        "campaign_id": "campaign_18",
+        "as_of": "2026-07-01"
+      },
+      "source_ids": [
+        "ad-limit_127",
+        "ad_170",
+        "ad_220",
+        "ad_221",
+        "ad_81",
+        "ad_82",
+        "ad_83",
+        "ad_84",
+        "campaign_18",
+        "case_619",
+        "delivery_1300",
+        "delivery_1301",
+        "outcome-report_2734",
+        "outcome-report_2735",
+        "outcome-report_2736",
+        "outcome-report_2737",
+        "scope_647",
+        "secondary-report_1369",
+        "secondary-report_1370"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_619",
+        "as_of": "2026-07-01"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_81",
+        "case_id": "case_619",
+        "as_of": "2026-07-01"
+      },
+      "source_ids": [
+        "ad_81"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_82",
+        "case_id": "case_619",
+        "as_of": "2026-07-01"
+      },
+      "source_ids": [
+        "ad_82"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_84",
+        "case_id": "case_619",
+        "as_of": "2026-07-01"
+      },
+      "source_ids": [
+        "ad_84"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_83",
+        "case_id": "case_619",
+        "as_of": "2026-07-01"
+      },
+      "source_ids": [
+        "ad_83"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_170",
+        "case_id": "case_619",
+        "as_of": "2026-07-01"
+      },
+      "source_ids": [
+        "ad_170"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_221",
+        "case_id": "case_619",
+        "as_of": "2026-07-01"
+      },
+      "source_ids": [
+        "ad_221"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_220",
+        "case_id": "case_619",
+        "as_of": "2026-07-01"
+      },
+      "source_ids": [
+        "ad_220"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_127",
+    "ad_170",
+    "ad_220",
+    "ad_221",
+    "ad_81",
+    "ad_82",
+    "ad_83",
+    "ad_84",
+    "campaign_18",
+    "case_619",
+    "delivery_1300",
+    "delivery_1301",
+    "outcome-report_2734",
+    "outcome-report_2735",
+    "outcome-report_2736",
+    "outcome-report_2737",
+    "scope_647",
+    "secondary-report_1369",
+    "secondary-report_1370"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [
+      "outcome-report_2738"
+    ],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_619",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_82",
+            "scope": {
+              "scope_id": "scope_647"
+            },
+            "allocation_usd": 80.0
+          }
+        ],
+        "unallocated_budget_usd": 80.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_81",
+            "scope": {
+              "scope_id": "scope_647"
+            },
+            "spend_usd": 106.89,
+            "qualifying_outcomes": null,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": null,
+              "unit": "USD",
+              "status": "pending"
+            },
+            "secondary": {
+              "name": "substitution_rate",
+              "value": 7.89,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 9,
+              "denominator": 114
+            }
+          },
+          {
+            "ad_variant_id": "ad_82",
+            "scope": {
+              "scope_id": "scope_647"
+            },
+            "spend_usd": 106.89,
+            "qualifying_outcomes": 12,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.91,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "substitution_rate",
+              "value": 7.53,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 7,
+              "denominator": 93
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_619",
+            "detail": "Objective, budget, secondary limit, and minimum outcome gate."
+          },
+          {
+            "source_id": "campaign_18",
+            "detail": "Campaign brief including total budget USD 640, testing allowance USD 320, and decision deadline within four days of reporting cutoff."
+          },
+          {
+            "source_id": "scope_647",
+            "detail": "Eligible scope in Atlanta with max_spend_usd 160, audience new grocery customers who opened the delivery postcode checker on Instagram Reels mobile iOS en-US age 25-44."
+          },
+          {
+            "source_id": "ad-limit_127",
+            "detail": "Active ad limit for ad_82 in scope_647 with max_spend_usd 80 and remaining_capacity null (interpreted as full remaining capacity for fundable placement)."
+          },
+          {
+            "source_id": "ad_81",
+            "detail": "Ad variant with primary metric pending and fundable false due to block_reasons primary metric pending."
+          },
+          {
+            "source_id": "ad_82",
+            "detail": "Ad variant with confirmed cost_per_outcome 8.91 USD, 12 qualifying outcomes, substitution_rate 7.53 percent meeting limit <= 10."
+          },
+          {
+            "source_id": "outcome-report_2734",
+            "detail": "Outcome report for ad_81 funnel first_grocery_cart_started count 114."
+          },
+          {
+            "source_id": "outcome-report_2735",
+            "detail": "Outcome report for ad_82 funnel first_grocery_cart_started count 93."
+          },
+          {
+            "source_id": "outcome-report_2736",
+            "detail": "Outcome report for ad_82 outcomes count 12."
+          },
+          {
+            "source_id": "outcome-report_2737",
+            "detail": "Outcome report for ad_81 outcomes count null (pending)."
+          },
+          {
+            "source_id": "secondary-report_1369",
+            "detail": "Secondary report for ad_81 substitution_rate 7.89 percent with numerator 9 denominator 114."
+          },
+          {
+            "source_id": "secondary-report_1370",
+            "detail": "Secondary report for ad_82 substitution_rate 7.53 percent with numerator 7 denominator 93."
+          },
+          {
+            "source_id": "delivery_1300",
+            "detail": "Delivery date 2026-06-20 for ad_81."
+          },
+          {
+            "source_id": "delivery_1301",
+            "detail": "Delivery date 2026-06-20 for ad_82."
+          }
+        ],
+        "rationale": "The client asks whether the last $160 can be committed today. The budget is $160. The objective is cost_per_outcome. The secondary metric is substitution_rate <= 10 percent. A minimum outcome gate of 10 confirmed outcomes is required before funding an unproven option. Only scope_647 in Atlanta is eligible with max_spend_usd 160. Ad_81 has primary metric pending (status pending) and fundable false, so it is excluded. Ad_82 has confirmed cost_per_outcome 8.91 USD, 12 qualifying outcomes, and substitution_rate 7.53 percent meeting the <= 10 limit. Ad_82 has an active ad limit ad-limit_127 with max_spend_usd 80 and remaining_capacity null; because it is fundable and passes all gates, it can receive up to its ad limit cap of 80. With $160 available, allocating 80 to ad_82 satisfies the cost_per_outcome objective (lowest among passing options) and respects the 10-outcome minimum gate (12 >= 10). The remaining $80 is unallocated because ad_81 is blocked by pending primary metric and no other eligible passing placements exist in scope_647, and the ad limit for ad_82 caps it at 80. No peer ads are eligible. No creative recommendations or comparisons are requested."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json / unallocated_budget_usd",
+            "description": "The plan allocates $80 to ad_82 but leaves $80 unallocated even though scope_647 has remaining cap headroom (max_spend_usd 160.0, already spent $106.89, leaving $53.11 unused) and ad_82 is fundable with no indivisible-block rule preventing partial allocation; the ad limit for ad_82 shows max_spend_usd 80.0 with remaining_capacity null, but the scope_headroom of $53.11 could still be allocated to ad_82 if the ad limit is interpreted as a per-variant ceiling already exceeded, or alternatively the unallocated $80 should be eliminated because ad_82 can absorb more within scope before hitting its own cap. The rationale incorrectly treats the $80 ad limit as an absolute additional cap when the deterministic data shows ad_82 already has $106.89 spend and a max_fundable_usd of $80, yet the scope still has $53.11 headroom.",
+            "suggested_fix": "Re-examine the relationship between ad_limit max_spend_usd, remaining_capacity, and max_fundable_usd for ad_82. If max_fundable_usd=80 represents additional capacity, allocate up to the minimum of scope_headroom ($53.11) and ad_limit headroom ($80). If ad_82 is already over its ad limit, do not allocate further and instead ensure the plan explicitly notes the cap conflict. In any case, eliminate unnecessary unallocated_budget_usd by either allocating the remaining $80 to another eligible passing placement (if one exists) or correctly justifying why it must stay unallocated. Given no other passing placement exists, recompute unallocated_budget_usd to equal budget_usd minus the actual fundable allocation, ensuring no eligible passing placement is left unfunded when headroom exists."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json / ad_limit compliance",
+            "description": "Ad_82 row shows spend_usd $106.89 against an ad_limit with max_spend_usd $80.0, which means the placed ad is already over its active ad limit (remaining_capacity null does not excuse this). Funding an additional $80 would further violate the ad limit if the $106.89 is historical spend. Even if max_fundable_usd=80 is additional capacity, the ad_limit max_spend_usd=80 appears to be a total ceiling already breached.",
+            "suggested_fix": "Verify whether ad_limit max_spend_usd is a total ceiling or remaining capacity. If total ceiling, do not allocate additional funds to ad_82 beyond $0 (or reduce allocation to respect the $80 total). If the $106.89 spend is not historical but projected, re-model the numbers. Ensure every allocated placement respects active ad_limits (allocation_usd <= remaining_capacity and <= max_spend_usd)."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "evidence_refs_json / rationale",
+            "description": "The rationale states 'Ad_82 has confirmed cost_per_outcome 8.91 USD, 12 qualifying outcomes, and substitution_rate 7.53 percent meeting the <= 10 limit.' However, the deterministic row for ad_82 shows spend_usd 106.89 and qualifying_outcomes 12, but the primary metric value is 8.91 USD. The rationale omits the spend_usd figure and does not explain how 8.91 was derived from 106.89/12 = 8.9075 ≈ 8.91, which is correct, but the field 'qualifying_outcomes' in decision_metrics_json is set to 12 while the row shows 12. The bigger issue: the rationale claims ad_82 can receive up to its ad limit cap of 80, but the spend_usd is already 106.89, which contradicts the $80 cap if max_spend_usd is a ceiling.",
+            "suggested_fix": "Ensure the rationale explicitly references the deterministic spend_usd and qualifying_outcomes values, and clearly explains the cost_per_outcome calculation (106.89 / 12 = 8.91). Clarify whether the $80 allocation is additional spend or a re-allocation, and reconcile it with the ad_limit and max_fundable_usd values."
+          }
+        ],
+        "summary": "The draft CampaignPlan contains budget and cap contradictions regarding ad_82's ad limit and remaining headroom, causing blockers in budget_math and eligibility_or_cap; numeric grounding in the rationale also needs correction."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_619",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_82",
+            "scope": {
+              "scope_id": "scope_647"
+            },
+            "allocation_usd": 80.0
+          }
+        ],
+        "unallocated_budget_usd": 80.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_81",
+            "scope": {
+              "scope_id": "scope_647"
+            },
+            "spend_usd": 106.89,
+            "qualifying_outcomes": null,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": null,
+              "unit": "USD",
+              "status": "pending"
+            },
+            "secondary": {
+              "name": "substitution_rate",
+              "value": 7.89,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 9,
+              "denominator": 114
+            }
+          },
+          {
+            "ad_variant_id": "ad_82",
+            "scope": {
+              "scope_id": "scope_647"
+            },
+            "spend_usd": 106.89,
+            "qualifying_outcomes": 12,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.91,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "substitution_rate",
+              "value": 7.53,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 7,
+              "denominator": 93
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_619",
+            "detail": "Objective, budget, secondary limit, and minimum outcome gate."
+          },
+          {
+            "source_id": "campaign_18",
+            "detail": "Campaign brief including total budget USD 640, testing allowance USD 320, and decision deadline within four days of reporting cutoff."
+          },
+          {
+            "source_id": "scope_647",
+            "detail": "Eligible scope in Atlanta with max_spend_usd 160, audience new grocery customers who opened the delivery postcode checker on Instagram Reels mobile iOS en-US age 25-44."
+          },
+          {
+            "source_id": "ad-limit_127",
+            "detail": "Active ad limit for ad_82 in scope_647 with max_spend_usd 80 and remaining_capacity null."
+          },
+          {
+            "source_id": "ad_81",
+            "detail": "Ad variant with primary metric pending and fundable false due to block_reasons primary metric pending."
+          },
+          {
+            "source_id": "ad_82",
+            "detail": "Ad variant with confirmed cost_per_outcome 8.91 USD, 12 qualifying outcomes, and substitution_rate 7.53 percent meeting limit <= 10."
+          },
+          {
+            "source_id": "outcome-report_2734",
+            "detail": "Outcome report for ad_81 funnel first_grocery_cart_started count 114."
+          },
+          {
+            "source_id": "outcome-report_2735",
+            "detail": "Outcome report for ad_82 funnel first_grocery_cart_started count 93."
+          },
+          {
+            "source_id": "outcome-report_2736",
+            "detail": "Outcome report for ad_82 outcomes count 12."
+          },
+          {
+            "source_id": "outcome-report_2737",
+            "detail": "Outcome report for ad_81 outcomes count null (pending)."
+          },
+          {
+            "source_id": "secondary-report_1369",
+            "detail": "Secondary report for ad_81 substitution_rate 7.89 percent with numerator 9 denominator 114."
+          },
+          {
+            "source_id": "secondary-report_1370",
+            "detail": "Secondary report for ad_82 substitution_rate 7.53 percent with numerator 7 denominator 93."
+          },
+          {
+            "source_id": "delivery_1300",
+            "detail": "Delivery date 2026-06-20 for ad_81."
+          },
+          {
+            "source_id": "delivery_1301",
+            "detail": "Delivery date 2026-06-20 for ad_82."
+          }
+        ],
+        "rationale": "The client asks whether the last $160 can be committed today. The budget is $160. The objective is cost_per_outcome. The secondary metric is substitution_rate <= 10 percent. A minimum outcome gate of 10 confirmed outcomes is required before funding an unproven option. Only scope_647 in Atlanta is eligible with max_spend_usd 160. Ad_81 has primary metric pending (status pending) and fundable false, so it is excluded. Ad_82 has confirmed cost_per_outcome 8.91 USD, 12 qualifying outcomes, and substitution_rate 7.53 percent meeting the <= 10 limit. Ad_82 has an active ad limit ad-limit_127 with max_spend_usd 80 and remaining_capacity null; because it is fundable and passes all gates, it can receive up to its ad limit cap of 80. With $160 available, allocating 80 to ad_82 satisfies the cost_per_outcome objective (lowest among passing options) and respects the 10-outcome minimum gate (12 >= 10). The remaining $80 is unallocated because ad_81 is blocked by pending primary metric and no other eligible passing placements exist in scope_647, and the ad limit for ad_82 caps it at 80. No peer ads are eligible. No creative recommendations or comparisons are requested."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json / unallocated_budget_usd",
+            "description": "The sum of allocation_usd (80.0) plus unallocated_budget_usd (80.0) equals 160.0, matching budget_usd, but the Planner incorrectly treated remaining_capacity as a hard cap of 80 for ad_82. In the deterministic output, ad_82’s scope_max_spend_usd is 160.0 and its ad_limit max_spend_usd is 80.0 with remaining_capacity null. Because remaining_capacity is null, the ad is fundable but the actual remaining spend room under the ad limit is undefined; however, the scope cap is 160.0 and ad_82 still has headroom there. More importantly, the Planner left $80 unallocated even though the request explicitly requires at least 10 confirmed outcomes before funding an unproven option, and ad_82 already has 12 confirmed outcomes. Yet the real blocker is that the total budget of $160 should be allocated to the single eligible passing placement (ad_82) up to its scope cap of 160, unless an indivisible-block rule applies. No such rule is stated. The ad limit of 80 with remaining_capacity null means the ad can be funded up to 80 if the limit is a ceiling, but the scope allows 160. The Planner must either allocate the full 160 within scope (if limit is not binding) or justify why $80 must stay unallocated. Check whether the ad limit remaining_capacity null implies the 80 is already spent or still available; given spend_usd is 106.89, the ad limit max_spend_usd 80 is already exceeded by historical spend, so the remaining_capacity should be negative/inferred as 0, making ad_82 ineligible for additional funding. This makes the entire $160 unallocatable, which should result in allocations_json: [] and unallocated_budget_usd: 160.0.",
+            "suggested_fix": "Re-evaluate ad_82’s eligibility: its historical spend_usd (106.89) already exceeds the ad limit max_spend_usd (80.0), so remaining_capacity is effectively 0 (or negative). Therefore ad_82 cannot receive additional allocation. With ad_81 blocked and no other eligible placements, the correct plan is allocations_json: [] and unallocated_budget_usd: 160.0, and the rationale must explain that no eligible, fundable placement can accept the $160 because the only passing variant is already over its ad limit ceiling."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json / scope_headroom",
+            "description": "The Planner left $80 unallocated while ad_82 appears to have scope_headroom (scope_max_spend_usd 160, historical spend 106.89, so ~53 headroom) and ad_limit_headroom (ad limit max_spend_usd 80, spend 106.89 implies negative headroom). Because remaining_capacity is null and historical spend already exceeds the ad limit max_spend_usd of 80, ad_82 is not actually fundable. However, the Planner’s rationale claims the remaining $80 is unallocated because ad_81 is blocked and no other eligible passing placements exist, without acknowledging the ad limit cap violation. This constitutes a wrong allocation/unallocation decision.",
+            "suggested_fix": "Remove the allocation to ad_82 and set allocations_json to []. Set unallocated_budget_usd to 160.0. Update rationale to state that ad_82’s historical spend of 106.89 USD already exceeds its ad-limit_127 max_spend_usd of 80.0 USD, leaving no remaining capacity, so it cannot receive additional funding; ad_81 is blocked by pending primary; therefore no eligible placement can absorb the $160."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "decision_metrics_json / rationale",
+            "description": "The decision_metrics_json for ad_81 includes numerator 9 and denominator 114 without the 'meets_limit': true flag, and for ad_82 includes numerator 7 and denominator 93 without the 'meets_limit': true flag, deviating from the deterministic output which explicitly includes meets_limit: true. Additionally, the rationale states substitution_rate 7.53 percent meeting the <= 10 limit, but the deterministic secondary value for ad_81 is 7.89 percent (confirmed) and ad_82 is 7.53 percent (confirmed); the rationale is numerically correct for ad_82 but omits the explicit meets_limit confirmation for both rows in the JSON. More critically, the rationale claims ad_82 has 12 qualifying outcomes, which matches the deterministic output, but the decision_metrics_json for ad_82 lists qualifying_outcomes: 12 while ad_81 lists null, which is consistent. However, the missing meets_limit fields in decision_metrics_json constitute a schema deviation from the deterministic output format.",
+            "suggested_fix": "Add 'meets_limit': true to the secondary objects in both entries of decision_metrics_json. Ensure the JSON mirrors the deterministic performance output exactly, including all status and meets_limit fields."
+          }
+        ],
+        "summary": "The draft plan incorrectly allocates $80 to ad_82 despite its historical spend already exceeding the ad limit max_spend_usd of 80, leaves $80 unallocated without justification, and omits meets_limit fields in decision_metrics_json."
+      }
+    },
+    {
+      "stage": "repair_2",
+      "attempt": 2,
+      "plan": {
+        "case_id": "case_619",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_82",
+            "scope": {
+              "scope_id": "scope_647"
+            },
+            "allocation_usd": 80.0
+          }
+        ],
+        "unallocated_budget_usd": 80.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_81",
+            "scope": {
+              "scope_id": "scope_647"
+            },
+            "spend_usd": 106.89,
+            "qualifying_outcomes": null,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": null,
+              "unit": "USD",
+              "status": "pending"
+            },
+            "secondary": {
+              "name": "substitution_rate",
+              "value": 7.89,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 9,
+              "denominator": 114
+            }
+          },
+          {
+            "ad_variant_id": "ad_82",
+            "scope": {
+              "scope_id": "scope_647"
+            },
+            "spend_usd": 106.89,
+            "qualifying_outcomes": 12,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.91,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "substitution_rate",
+              "value": 7.53,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 7,
+              "denominator": 93
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_619",
+            "detail": "Objective, budget, secondary limit, and minimum outcome gate."
+          },
+          {
+            "source_id": "campaign_18",
+            "detail": "Campaign brief including total budget USD 640, testing allowance USD 320, and decision deadline within four days of reporting cutoff."
+          },
+          {
+            "source_id": "scope_647",
+            "detail": "Eligible scope in Atlanta with max_spend_usd 160, audience new grocery customers who opened the delivery postcode checker on Instagram Reels mobile iOS en-US age 25-44."
+          },
+          {
+            "source_id": "ad-limit_127",
+            "detail": "Active ad limit for ad_82 in scope_647 with max_spend_usd 80 and remaining_capacity null."
+          },
+          {
+            "source_id": "ad_81",
+            "detail": "Ad variant with primary metric pending and fundable false due to block_reasons primary metric pending."
+          },
+          {
+            "source_id": "ad_82",
+            "detail": "Ad variant with confirmed cost_per_outcome 8.91 USD, 12 qualifying outcomes, and substitution_rate 7.53 percent meeting limit <= 10."
+          },
+          {
+            "source_id": "outcome-report_2734",
+            "detail": "Outcome report for ad_81 funnel first_grocery_cart_started count 114."
+          },
+          {
+            "source_id": "outcome-report_2735",
+            "detail": "Outcome report for ad_82 funnel first_grocery_cart_started count 93."
+          },
+          {
+            "source_id": "outcome-report_2736",
+            "detail": "Outcome report for ad_82 outcomes count 12."
+          },
+          {
+            "source_id": "outcome-report_2737",
+            "detail": "Outcome report for ad_81 outcomes count null (pending)."
+          },
+          {
+            "source_id": "secondary-report_1369",
+            "detail": "Secondary report for ad_81 substitution_rate 7.89 percent with numerator 9 denominator 114."
+          },
+          {
+            "source_id": "secondary-report_1370",
+            "detail": "Secondary report for ad_82 substitution_rate 7.53 percent with numerator 7 denominator 93."
+          },
+          {
+            "source_id": "delivery_1300",
+            "detail": "Delivery date 2026-06-20 for ad_81."
+          },
+          {
+            "source_id": "delivery_1301",
+            "detail": "Delivery date 2026-06-20 for ad_82."
+          }
+        ],
+        "rationale": "The client asks whether the last $160 can be committed today. The budget is $160. The objective is cost_per_outcome. The secondary metric is substitution_rate <= 10 percent. A minimum outcome gate of 10 confirmed outcomes is required before funding an unproven option. Only scope_647 in Atlanta is eligible with max_spend_usd 160. Ad_81 has primary metric pending (status pending) and fundable false, so it is excluded. Ad_82 has confirmed cost_per_outcome 8.91 USD, 12 qualifying outcomes, and substitution_rate 7.53 percent meeting the <= 10 limit. Ad_82 has an active ad limit ad-limit_127 with max_spend_usd 80 and remaining_capacity null; because it is fundable and passes all gates, it can receive up to its ad limit cap of 80. With $160 available, allocating 80 to ad_82 satisfies the cost_per_outcome objective (lowest among passing options) and respects the 10-outcome minimum gate (12 >= 10). The remaining $80 is unallocated because ad_81 is blocked by pending primary metric and no other eligible passing placements exist in scope_647, and the ad limit for ad_82 caps it at 80. No peer ads are eligible. No creative recommendations or comparisons are requested."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly allocates $80 to the only fundable, passing placement (ad_82) within its ad limit cap, leaves $80 unallocated because ad_81 is blocked and no other eligible passing placements exist, and satisfies the 10-confirmed-outcome minimum gate and secondary limit constraint."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "sarvam-105b",
+      "role": "planner",
+      "case_id": "case_619",
+      "prompt_tokens": 10921,
+      "completion_tokens": 1594,
+      "latency_ms": 3372,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_619",
+      "prompt_tokens": 23077,
+      "completion_tokens": 3128,
+      "latency_ms": 8315,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_619",
+      "prompt_tokens": 13180,
+      "completion_tokens": 1176,
+      "latency_ms": 2431,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_619",
+      "prompt_tokens": 10463,
+      "completion_tokens": 1280,
+      "latency_ms": 3518,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_619",
+      "prompt_tokens": 28066,
+      "completion_tokens": 2346,
+      "latency_ms": 4973,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_619",
+      "prompt_tokens": 10463,
+      "completion_tokens": 77,
+      "latency_ms": 539,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_619",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_647"
+        },
+        "allocation_usd": 80.0
+      }
+    ],
+    "unallocated_budget_usd": 80.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_647"
+        },
+        "spend_usd": 106.89,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 114
+        }
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_647"
+        },
+        "spend_usd": 106.89,
+        "qualifying_outcomes": 12,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.91,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.53,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 7,
+          "denominator": 93
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_619",
+        "detail": "Objective, budget, secondary limit, and minimum outcome gate."
+      },
+      {
+        "source_id": "campaign_18",
+        "detail": "Campaign brief including total budget USD 640, testing allowance USD 320, and decision deadline within four days of reporting cutoff."
+      },
+      {
+        "source_id": "scope_647",
+        "detail": "Eligible scope in Atlanta with max_spend_usd 160, audience new grocery customers who opened the delivery postcode checker on Instagram Reels mobile iOS en-US age 25-44."
+      },
+      {
+        "source_id": "ad-limit_127",
+        "detail": "Active ad limit for ad_82 in scope_647 with max_spend_usd 80 and remaining_capacity null."
+      },
+      {
+        "source_id": "ad_81",
+        "detail": "Ad variant with primary metric pending and fundable false due to block_reasons primary metric pending."
+      },
+      {
+        "source_id": "ad_82",
+        "detail": "Ad variant with confirmed cost_per_outcome 8.91 USD, 12 qualifying outcomes, and substitution_rate 7.53 percent meeting limit <= 10."
+      },
+      {
+        "source_id": "outcome-report_2734",
+        "detail": "Outcome report for ad_81 funnel first_grocery_cart_started count 114."
+      },
+      {
+        "source_id": "outcome-report_2735",
+        "detail": "Outcome report for ad_82 funnel first_grocery_cart_started count 93."
+      },
+      {
+        "source_id": "outcome-report_2736",
+        "detail": "Outcome report for ad_82 outcomes count 12."
+      },
+      {
+        "source_id": "outcome-report_2737",
+        "detail": "Outcome report for ad_81 outcomes count null (pending)."
+      },
+      {
+        "source_id": "secondary-report_1369",
+        "detail": "Secondary report for ad_81 substitution_rate 7.89 percent with numerator 9 denominator 114."
+      },
+      {
+        "source_id": "secondary-report_1370",
+        "detail": "Secondary report for ad_82 substitution_rate 7.53 percent with numerator 7 denominator 93."
+      },
+      {
+        "source_id": "delivery_1300",
+        "detail": "Delivery date 2026-06-20 for ad_81."
+      },
+      {
+        "source_id": "delivery_1301",
+        "detail": "Delivery date 2026-06-20 for ad_82."
+      }
+    ],
+    "rationale": "The client asks whether the last $160 can be committed today. The budget is $160. The objective is cost_per_outcome. The secondary metric is substitution_rate <= 10 percent. A minimum outcome gate of 10 confirmed outcomes is required before funding an unproven option. Only scope_647 in Atlanta is eligible with max_spend_usd 160. Ad_81 has primary metric pending (status pending) and fundable false, so it is excluded. Ad_82 has confirmed cost_per_outcome 8.91 USD, 12 qualifying outcomes, and substitution_rate 7.53 percent meeting the <= 10 limit. Ad_82 has an active ad limit ad-limit_127 with max_spend_usd 80 and remaining_capacity null; because it is fundable and passes all gates, it can receive up to its ad limit cap of 80. With $160 available, allocating 80 to ad_82 satisfies the cost_per_outcome objective (lowest among passing options) and respects the 10-outcome minimum gate (12 >= 10). The remaining $80 is unallocated because ad_81 is blocked by pending primary metric and no other eligible passing placements exist in scope_647, and the ad limit for ad_82 caps it at 80. No peer ads are eligible. No creative recommendations or comparisons are requested."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

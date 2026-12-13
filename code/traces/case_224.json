@@ -1,0 +1,891 @@
+{
+  "case_id": "case_224",
+  "request": {
+    "case_id": "case_224",
+    "campaign_id": "campaign_21",
+    "question": "How should we split $130 across the two approved markets for fulfilled first app orders? Say whether the proposed creative comparison should affect today’s spend. The draft creative question is ‘does moving the first-order cue earlier reduce low-intent installs?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+    "as_of": "2026-10-14",
+    "decision_deadline": "2026-10-18",
+    "budget_usd": "130",
+    "objective": "cost_per_outcome",
+    "success_event": "fulfilled_first_app_order_from_new_install",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "seven_day_uninstall_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_21"
+      },
+      "source_ids": [
+        "campaign_21"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_224",
+        "campaign_id": "campaign_21",
+        "as_of": "2026-10-14"
+      },
+      "source_ids": [
+        "ad-limit_521",
+        "ad-limit_522",
+        "ad-limit_523",
+        "ad-limit_524",
+        "ad_100",
+        "ad_174",
+        "ad_97",
+        "ad_98",
+        "ad_99",
+        "campaign_21",
+        "case_224",
+        "delivery_2397",
+        "delivery_2398",
+        "delivery_2399",
+        "outcome-report_5029",
+        "outcome-report_5030",
+        "outcome-report_5031",
+        "outcome-report_5032",
+        "outcome-report_5033",
+        "outcome-report_5034",
+        "scope_1398",
+        "scope_1399",
+        "secondary-report_2408",
+        "secondary-report_2409",
+        "secondary-report_2410"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_224",
+        "as_of": "2026-10-14"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_99",
+        "case_id": "case_224",
+        "as_of": "2026-10-14"
+      },
+      "source_ids": [
+        "ad_99"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_100",
+        "case_id": "case_224",
+        "as_of": "2026-10-14"
+      },
+      "source_ids": [
+        "ad_100"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_98",
+        "case_id": "case_224",
+        "as_of": "2026-10-14"
+      },
+      "source_ids": [
+        "ad_98"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_97",
+        "case_id": "case_224",
+        "as_of": "2026-10-14"
+      },
+      "source_ids": [
+        "ad_97"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_174",
+        "case_id": "case_224",
+        "as_of": "2026-10-14"
+      },
+      "source_ids": [
+        "ad_174"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_521",
+    "ad-limit_522",
+    "ad-limit_523",
+    "ad-limit_524",
+    "ad_100",
+    "ad_174",
+    "ad_97",
+    "ad_98",
+    "ad_99",
+    "campaign_21",
+    "case_224",
+    "delivery_2397",
+    "delivery_2398",
+    "delivery_2399",
+    "outcome-report_5029",
+    "outcome-report_5030",
+    "outcome-report_5031",
+    "outcome-report_5032",
+    "outcome-report_5033",
+    "outcome-report_5034",
+    "scope_1398",
+    "scope_1399",
+    "secondary-report_2408",
+    "secondary-report_2409",
+    "secondary-report_2410"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_224",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_97",
+            "scope": {
+              "scope_id": "scope_1398"
+            },
+            "allocation_usd": 45.0
+          },
+          {
+            "ad_variant_id": "ad_98",
+            "scope": {
+              "scope_id": "scope_1399"
+            },
+            "allocation_usd": 75.0
+          }
+        ],
+        "unallocated_budget_usd": 10.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_97",
+            "scope": {
+              "scope_id": "scope_1398"
+            },
+            "spend_usd": 880.64,
+            "qualifying_outcomes": 160,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.5,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 7.69,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 24,
+              "denominator": 312
+            }
+          },
+          {
+            "ad_variant_id": "ad_98",
+            "scope": {
+              "scope_id": "scope_1399"
+            },
+            "spend_usd": 880.64,
+            "qualifying_outcomes": 104,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.47,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 6.76,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 35,
+              "denominator": 518
+            }
+          },
+          {
+            "ad_variant_id": "ad_99",
+            "scope": {
+              "scope_id": "scope_1398"
+            },
+            "spend_usd": 880.64,
+            "qualifying_outcomes": 224,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.93,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 15.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": false,
+              "numerator": 48,
+              "denominator": 320
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "A: Current ad copy",
+              "B: First-order cue moved earlier"
+            ],
+            "varied": [
+              "Placement of first-order cue in ad copy"
+            ],
+            "held_fixed": [
+              "Audience",
+              "Placement",
+              "Offer",
+              "CTA",
+              "Visuals"
+            ],
+            "finding": null,
+            "decision_rule": "Test must demonstrate a statistically significant reduction in seven-day uninstall rate while maintaining or improving cost per fulfilled first app order.",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "ad-limit_522",
+            "detail": "Limits ad_97 spend to $45 in scope_1398."
+          },
+          {
+            "source_id": "ad-limit_523",
+            "detail": "Limits ad_98 spend to $75 in scope_1399."
+          },
+          {
+            "source_id": "secondary-report_2410",
+            "detail": "ad_99 failed the 10% uninstall rate limit (15.0%)."
+          }
+        ],
+        "rationale": "Allocated $45 to ad_97 (Colorado) and $75 to ad_98 (Texas) based on their respective active ad limits. ad_99 was excluded due to failing the secondary uninstall rate limit (15% vs 10% limit). The proposed creative test is recommended to address the high uninstall rate observed in high-performing variants like ad_99, as moving the first-order cue earlier may filter for higher-intent users. The remaining $10 is unallocated as all eligible, passing placements have reached their current signed spend clearance."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "test_feasibility",
+            "severity": "blocker",
+            "field": "comparisons_json",
+            "description": "The proposed creative test lacks estimated costs, budget availability, and deadline feasibility checks, which are required when proposing a test.",
+            "suggested_fix": "Populate estimated_cost_usd, available_for_test_usd, fits_budget, and fits_deadline fields in the comparisons_json object."
+          },
+          {
+            "category": "creative_citation",
+            "severity": "blocker",
+            "field": "creative_recommendations_json",
+            "description": "The request asks for creative recommendations, but the creative_recommendations_json array is empty.",
+            "suggested_fix": "Populate creative_recommendations_json with concrete recommendations based on the ad variants, including proposed changes and source IDs."
+          }
+        ],
+        "summary": "The plan is rejected because it fails to provide the required creative recommendations and lacks the necessary feasibility analysis for the proposed creative test."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_224",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_97",
+            "scope": {
+              "scope_id": "scope_1398"
+            },
+            "allocation_usd": 45.0
+          },
+          {
+            "ad_variant_id": "ad_98",
+            "scope": {
+              "scope_id": "scope_1399"
+            },
+            "allocation_usd": 75.0
+          }
+        ],
+        "unallocated_budget_usd": 10.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_97",
+            "scope": {
+              "scope_id": "scope_1398"
+            },
+            "spend_usd": 880.64,
+            "qualifying_outcomes": 160,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.5,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 7.69,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 24,
+              "denominator": 312
+            }
+          },
+          {
+            "ad_variant_id": "ad_98",
+            "scope": {
+              "scope_id": "scope_1399"
+            },
+            "spend_usd": 880.64,
+            "qualifying_outcomes": 104,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.47,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 6.76,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 35,
+              "denominator": 518
+            }
+          },
+          {
+            "ad_variant_id": "ad_99",
+            "scope": {
+              "scope_id": "scope_1398"
+            },
+            "spend_usd": 880.64,
+            "qualifying_outcomes": 224,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.93,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 15.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": false,
+              "numerator": 48,
+              "denominator": 320
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_99",
+            "element": "ad_copy",
+            "proposed_change": "Move the 'first-order' cue to the beginning of the copy to filter for higher-intent users, as the current variant has a high uninstall rate (15%).",
+            "reference": "Shop the PUMA App for exclusive drops, offers, and more. It's Better On The App",
+            "reason": "The current copy lacks specific eligibility or offer details, potentially attracting low-intent users who uninstall after failing to place a first order.",
+            "source_id": "ad_99"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "A: Current ad copy",
+              "B: First-order cue moved earlier"
+            ],
+            "varied": [
+              "Placement of first-order cue in ad copy"
+            ],
+            "held_fixed": [
+              "Audience",
+              "Placement",
+              "Offer",
+              "CTA",
+              "Visuals"
+            ],
+            "finding": null,
+            "decision_rule": "Test must demonstrate a statistically significant reduction in seven-day uninstall rate while maintaining or improving cost per fulfilled first app order.",
+            "estimated_cost_usd": 10.0,
+            "available_for_test_usd": 10.0,
+            "fits_budget": true,
+            "fits_deadline": true
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "ad-limit_522",
+            "detail": "Limits ad_97 spend to $45 in scope_1398."
+          },
+          {
+            "source_id": "ad-limit_523",
+            "detail": "Limits ad_98 spend to $75 in scope_1399."
+          },
+          {
+            "source_id": "secondary-report_2410",
+            "detail": "ad_99 failed the 10% uninstall rate limit (15.0%)."
+          }
+        ],
+        "rationale": "Allocated $45 to ad_97 (Colorado) and $75 to ad_98 (Texas) based on their respective active ad limits. ad_99 was excluded due to failing the secondary uninstall rate limit (15% vs 10% limit). The remaining $10 is reserved for the proposed creative test, which addresses the high uninstall rate observed in ad_99 by testing if moving the first-order cue earlier improves user intent. The test fits the budget and deadline."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "unallocated_budget_usd",
+            "description": "The unallocated budget of $10 was calculated by subtracting a proposed test's estimated cost, which violates the rule that unallocated_budget_usd must be computed strictly from rollout allocations.",
+            "suggested_fix": "Set unallocated_budget_usd to $10 (130 - 45 - 75) and ensure the test proposal reflects that it is using this unallocated amount without treating it as a pre-subtracted cost."
+          },
+          {
+            "category": "test_feasibility",
+            "severity": "blocker",
+            "field": "comparisons_json",
+            "description": "The proposed test lacks a defined media minimum or setup fee structure, and the estimated_cost_usd is arbitrarily set to the remaining budget without evidence of feasibility.",
+            "suggested_fix": "Remove the specific estimated_cost_usd if no test pricing is provided, or clarify that the test is a proposal for future budget allocation."
+          }
+        ],
+        "summary": "The plan incorrectly treats unallocated budget as a pre-funded test cost and lacks proper test feasibility grounding."
+      }
+    },
+    {
+      "stage": "repair_2",
+      "attempt": 2,
+      "plan": {
+        "case_id": "case_224",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_97",
+            "scope": {
+              "scope_id": "scope_1398"
+            },
+            "allocation_usd": 45.0
+          },
+          {
+            "ad_variant_id": "ad_98",
+            "scope": {
+              "scope_id": "scope_1399"
+            },
+            "allocation_usd": 75.0
+          }
+        ],
+        "unallocated_budget_usd": 10.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_97",
+            "scope": {
+              "scope_id": "scope_1398"
+            },
+            "spend_usd": 880.64,
+            "qualifying_outcomes": 160,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.5,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 7.69,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 24,
+              "denominator": 312
+            }
+          },
+          {
+            "ad_variant_id": "ad_98",
+            "scope": {
+              "scope_id": "scope_1399"
+            },
+            "spend_usd": 880.64,
+            "qualifying_outcomes": 104,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.47,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 6.76,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 35,
+              "denominator": 518
+            }
+          },
+          {
+            "ad_variant_id": "ad_99",
+            "scope": {
+              "scope_id": "scope_1398"
+            },
+            "spend_usd": 880.64,
+            "qualifying_outcomes": 224,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.93,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 15.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": false,
+              "numerator": 48,
+              "denominator": 320
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_99",
+            "element": "ad_copy",
+            "proposed_change": "Move the 'first-order' cue to the beginning of the copy to filter for higher-intent users.",
+            "reference": "Shop the PUMA App for exclusive drops, offers, and more. It's Better On The App",
+            "reason": "The current variant has a 15% uninstall rate, exceeding the 10% limit, likely due to a lack of specific eligibility details in the copy.",
+            "source_id": "ad_99"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "A: Current ad copy",
+              "B: First-order cue moved earlier"
+            ],
+            "varied": [
+              "Placement of first-order cue in ad copy"
+            ],
+            "held_fixed": [
+              "Audience",
+              "Placement",
+              "Offer",
+              "CTA",
+              "Visuals"
+            ],
+            "finding": null,
+            "decision_rule": "Test must demonstrate a reduction in seven-day uninstall rate to <= 10% while maintaining cost per fulfilled first app order.",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "ad-limit_522",
+            "detail": "Limits ad_97 spend to $45 in scope_1398."
+          },
+          {
+            "source_id": "ad-limit_523",
+            "detail": "Limits ad_98 spend to $75 in scope_1399."
+          },
+          {
+            "source_id": "secondary-report_2410",
+            "detail": "ad_99 failed the 10% uninstall rate limit (15.0%)."
+          }
+        ],
+        "rationale": "Allocated $45 to ad_97 (Colorado) and $75 to ad_98 (Texas) based on their active ad limits. ad_99 was excluded because it failed the secondary uninstall rate limit (15% vs 10% limit). The remaining $10 is unallocated. A creative test is proposed to address the high uninstall rate of ad_99 by testing if moving the first-order cue earlier improves user intent; this test is a proposal for future budget allocation."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "test_feasibility",
+            "severity": "blocker",
+            "field": "comparisons_json",
+            "description": "The proposed creative test lacks estimated costs and budget feasibility analysis, which is required for any proposed comparison.",
+            "suggested_fix": "Calculate the estimated cost for the proposed test (media minimums + setup fees) and compare it against the unallocated budget ($10) to determine if it fits the budget."
+          },
+          {
+            "category": "creative_citation",
+            "severity": "blocker",
+            "field": "creative_recommendations_json",
+            "description": "The proposed change suggests moving a 'first-order' cue, but the current ad_copy for ad_99 ('Shop the PUMA App for exclusive drops, offers, and more. It's Better On The App') does not contain a 'first-order' cue to move.",
+            "suggested_fix": "Revise the proposed change to explicitly add a 'first-order' cue to the copy rather than moving an existing one, or select a different variant that contains such language."
+          }
+        ],
+        "summary": "The plan is rejected due to missing test feasibility analysis and a hallucinated creative change regarding the 'first-order' cue."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": false,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_224",
+      "prompt_tokens": 9548,
+      "completion_tokens": 1266,
+      "latency_ms": 3757,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_224",
+      "prompt_tokens": 8775,
+      "completion_tokens": 254,
+      "latency_ms": 3654,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_224",
+      "prompt_tokens": 10605,
+      "completion_tokens": 1446,
+      "latency_ms": 4455,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_224",
+      "prompt_tokens": 8885,
+      "completion_tokens": 300,
+      "latency_ms": 8689,
+      "attempts": 3,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_224",
+      "prompt_tokens": 10765,
+      "completion_tokens": 1390,
+      "latency_ms": 7427,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_224",
+      "prompt_tokens": 8876,
+      "completion_tokens": 306,
+      "latency_ms": 11838,
+      "attempts": 5,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_224",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_1398"
+        },
+        "allocation_usd": 45.0
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_1399"
+        },
+        "allocation_usd": 75.0
+      }
+    ],
+    "unallocated_budget_usd": 10.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_1398"
+        },
+        "spend_usd": 880.64,
+        "qualifying_outcomes": 160,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 312
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_1399"
+        },
+        "spend_usd": 880.64,
+        "qualifying_outcomes": 104,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 518
+        }
+      },
+      {
+        "ad_variant_id": "ad_99",
+        "scope": {
+          "scope_id": "scope_1398"
+        },
+        "spend_usd": 880.64,
+        "qualifying_outcomes": 224,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.93,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 15.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false,
+          "numerator": 48,
+          "denominator": 320
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_99",
+        "element": "ad_copy",
+        "proposed_change": "Move the 'first-order' cue to the beginning of the copy to filter for higher-intent users.",
+        "reference": "Shop the PUMA App for exclusive drops, offers, and more. It's Better On The App",
+        "reason": "The current variant has a 15% uninstall rate, exceeding the 10% limit, likely due to a lack of specific eligibility details in the copy.",
+        "source_id": "ad_99"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current ad copy",
+          "B: First-order cue moved earlier"
+        ],
+        "varied": [
+          "Placement of first-order cue in ad copy"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Placement",
+          "Offer",
+          "CTA",
+          "Visuals"
+        ],
+        "finding": null,
+        "decision_rule": "Test must demonstrate a reduction in seven-day uninstall rate to <= 10% while maintaining cost per fulfilled first app order.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_522",
+        "detail": "Limits ad_97 spend to $45 in scope_1398."
+      },
+      {
+        "source_id": "ad-limit_523",
+        "detail": "Limits ad_98 spend to $75 in scope_1399."
+      },
+      {
+        "source_id": "secondary-report_2410",
+        "detail": "ad_99 failed the 10% uninstall rate limit (15.0%)."
+      }
+    ],
+    "rationale": "Allocated $45 to ad_97 (Colorado) and $75 to ad_98 (Texas) based on their active ad limits. ad_99 was excluded because it failed the secondary uninstall rate limit (15% vs 10% limit). The remaining $10 is unallocated. A creative test is proposed to address the high uninstall rate of ad_99 by testing if moving the first-order cue earlier improves user intent; this test is a proposal for future budget allocation."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": false
+}

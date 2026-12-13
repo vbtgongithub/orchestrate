@@ -1,0 +1,897 @@
+{
+  "case_id": "case_374",
+  "request": {
+    "case_id": "case_374",
+    "campaign_id": "campaign_07",
+    "question": "DailyObjects wants buyers to check their phone model before picking a colour. What A/B test would show whether leading with compatibility helps? Use the mature evidence to fund the approved rollout placements in Mumbai and Delhi NCR up to their applicable caps. Assess a separate test slot in Mumbai using the balance after those rollout allocations. A useful comparison requires at least $20 of media per arm plus a one-time $16 setup fee. Specify the comparison, what would justify switching, and whether the budget and any stated review date support it. Count eligible Stack Leatherette orders that were paid for, fulfilled, and kept after the return window.",
+    "as_of": "2026-05-13",
+    "decision_deadline": "2026-05-15",
+    "budget_usd": "207",
+    "objective": "cost_per_outcome",
+    "success_event": "retained_eligible_stack_case_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "eligible_case_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_07"
+      },
+      "source_ids": [
+        "campaign_07"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_374",
+        "campaign_id": "campaign_07",
+        "as_of": "2026-05-13"
+      },
+      "source_ids": [
+        "ad-limit_36",
+        "ad-limit_37",
+        "ad_153",
+        "ad_32",
+        "ad_33",
+        "ad_34",
+        "ad_35",
+        "ad_36",
+        "campaign_07",
+        "case_374",
+        "delivery_777",
+        "delivery_778",
+        "delivery_779",
+        "outcome-report_1553",
+        "outcome-report_1554",
+        "outcome-report_1555",
+        "outcome-report_1556",
+        "outcome-report_1557",
+        "outcome-report_1558",
+        "scope_305",
+        "scope_306",
+        "secondary-report_846",
+        "secondary-report_847",
+        "secondary-report_848"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_374",
+        "as_of": "2026-05-13"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_36",
+        "case_id": "case_374",
+        "as_of": "2026-05-13"
+      },
+      "source_ids": [
+        "ad_36"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_32",
+        "case_id": "case_374",
+        "as_of": "2026-05-13"
+      },
+      "source_ids": [
+        "ad_32"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_35",
+        "case_id": "case_374",
+        "as_of": "2026-05-13"
+      },
+      "source_ids": [
+        "ad_35"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_34",
+        "case_id": "case_374",
+        "as_of": "2026-05-13"
+      },
+      "source_ids": [
+        "ad_34"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_33",
+        "case_id": "case_374",
+        "as_of": "2026-05-13"
+      },
+      "source_ids": [
+        "ad_33"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_153",
+        "case_id": "case_374",
+        "as_of": "2026-05-13"
+      },
+      "source_ids": [
+        "ad_153"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_36",
+    "ad-limit_37",
+    "ad_153",
+    "ad_32",
+    "ad_33",
+    "ad_34",
+    "ad_35",
+    "ad_36",
+    "campaign_07",
+    "case_374",
+    "delivery_777",
+    "delivery_778",
+    "delivery_779",
+    "outcome-report_1553",
+    "outcome-report_1554",
+    "outcome-report_1555",
+    "outcome-report_1556",
+    "outcome-report_1557",
+    "outcome-report_1558",
+    "scope_305",
+    "scope_306",
+    "secondary-report_846",
+    "secondary-report_847",
+    "secondary-report_848"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [
+      "ad-limit_38"
+    ],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_374",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_33",
+            "scope": {
+              "scope_id": "scope_305"
+            },
+            "allocation_usd": 88.0
+          },
+          {
+            "ad_variant_id": "ad_34",
+            "scope": {
+              "scope_id": "scope_306"
+            },
+            "allocation_usd": 82.0
+          }
+        ],
+        "unallocated_budget_usd": 37.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_33",
+            "scope": {
+              "scope_id": "scope_305"
+            },
+            "spend_usd": 100.0,
+            "qualifying_outcomes": 20,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.0,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_case_return_rate",
+              "value": 6.38,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 3,
+              "denominator": 47
+            }
+          },
+          {
+            "ad_variant_id": "ad_34",
+            "scope": {
+              "scope_id": "scope_305"
+            },
+            "spend_usd": 100.0,
+            "qualifying_outcomes": 27,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.7,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_case_return_rate",
+              "value": 12.73,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": false,
+              "numerator": 7,
+              "denominator": 55
+            }
+          },
+          {
+            "ad_variant_id": "ad_34",
+            "scope": {
+              "scope_id": "scope_306"
+            },
+            "spend_usd": 100.0,
+            "qualifying_outcomes": 14,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.14,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_case_return_rate",
+              "value": 6.82,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 3,
+              "denominator": 44
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_153",
+            "element": "ad copy",
+            "proposed_change": "Test this copy against the standard product-focused copy in an A/B test to determine if leading with compatibility instructions reduces return rates or improves conversion quality.",
+            "reference": "Check your iPhone model before choosing a Stack Leatherette color.",
+            "reason": "The brief highlights the need for buyers to check phone models; ad_153 already incorporates this, making it a strong candidate for a controlled test.",
+            "source_id": "ad_153"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "A: Standard product copy (ad_34)",
+              "B: Compatibility-first copy (ad_153)"
+            ],
+            "varied": [
+              "ad copy"
+            ],
+            "held_fixed": [
+              "audience",
+              "placement",
+              "offer",
+              "CTA",
+              "visuals",
+              "spend per arm"
+            ],
+            "finding": null,
+            "decision_rule": "Switch to B if cost_per_outcome is comparable or better and eligible_case_return_rate is significantly lower (closer to the 10% limit).",
+            "estimated_cost_usd": 56.0,
+            "available_for_test_usd": 37.0,
+            "fits_budget": false,
+            "fits_deadline": true
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "scope_305",
+            "detail": "Mumbai scope cap is 106 USD; ad_33 limit is 88 USD."
+          },
+          {
+            "source_id": "scope_306",
+            "detail": "Delhi NCR scope cap is 82 USD."
+          },
+          {
+            "source_id": "ad_34",
+            "detail": "Failed secondary limit in Mumbai (12.73% > 10%)."
+          }
+        ],
+        "rationale": "Rollout allocations prioritize passing placements: ad_33 in Mumbai (88 USD cap) and ad_34 in Delhi NCR (82 USD cap). ad_34 in Mumbai is excluded due to failing the return rate limit (12.73%). The remaining 37 USD is insufficient for the proposed A/B test, which requires 56 USD (40 USD media + 16 USD setup). The test is proposed but currently unfunded."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "test_feasibility",
+            "severity": "blocker",
+            "field": "comparisons_json",
+            "description": "The proposed A/B test requires 56 USD (2 arms * 20 USD + 16 USD setup), but the available budget is only 37 USD. The plan incorrectly marks 'fits_budget' as false while still proposing the test, and fails to adjust the test parameters to fit the available budget or acknowledge that the test is infeasible under current constraints.",
+            "suggested_fix": "Either reduce the media spend per arm to fit the 37 USD budget (e.g., 10.50 USD per arm + 16 USD setup = 37 USD) or state that the test is not feasible and cannot be proposed with the current remaining budget."
+          },
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "unallocated_budget_usd",
+            "description": "The unallocated budget calculation is inconsistent. Total budget is 207 USD. Allocations are 88 USD (ad_33, Mumbai) + 82 USD (ad_34, Delhi) = 170 USD. 207 - 170 = 37 USD. The math is correct, but the plan fails to address the requirement to assess a test slot using the balance.",
+            "suggested_fix": "Ensure the test proposal explicitly uses the 37 USD balance or clearly states why it cannot be funded."
+          }
+        ],
+        "summary": "The plan is rejected because the proposed A/B test exceeds the available unallocated budget, and the plan fails to reconcile the test requirements with the actual remaining funds."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_374",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_33",
+            "scope": {
+              "scope_id": "scope_305"
+            },
+            "allocation_usd": 88.0
+          },
+          {
+            "ad_variant_id": "ad_34",
+            "scope": {
+              "scope_id": "scope_306"
+            },
+            "allocation_usd": 82.0
+          }
+        ],
+        "unallocated_budget_usd": 37.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_33",
+            "scope": {
+              "scope_id": "scope_305"
+            },
+            "spend_usd": 100.0,
+            "qualifying_outcomes": 20,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.0,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_case_return_rate",
+              "value": 6.38,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 3,
+              "denominator": 47
+            }
+          },
+          {
+            "ad_variant_id": "ad_34",
+            "scope": {
+              "scope_id": "scope_305"
+            },
+            "spend_usd": 100.0,
+            "qualifying_outcomes": 27,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.7,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_case_return_rate",
+              "value": 12.73,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": false,
+              "numerator": 7,
+              "denominator": 55
+            }
+          },
+          {
+            "ad_variant_id": "ad_34",
+            "scope": {
+              "scope_id": "scope_306"
+            },
+            "spend_usd": 100.0,
+            "qualifying_outcomes": 14,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.14,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_case_return_rate",
+              "value": 6.82,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 3,
+              "denominator": 44
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_153",
+            "element": "ad copy",
+            "proposed_change": "Test compatibility-first copy (ad_153) against standard product copy (ad_34) to determine if explicit instructions reduce return rates.",
+            "reference": "Check your iPhone model before choosing a Stack Leatherette color.",
+            "reason": "The brief identifies model compatibility as a key friction point; ad_153 directly addresses this.",
+            "source_id": "ad_153"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "A: Standard product copy (ad_34)",
+              "B: Compatibility-first copy (ad_153)"
+            ],
+            "varied": [
+              "ad copy"
+            ],
+            "held_fixed": [
+              "audience",
+              "placement",
+              "offer",
+              "CTA",
+              "visuals"
+            ],
+            "finding": null,
+            "decision_rule": "Switch to B if eligible_case_return_rate is lower than A while maintaining cost_per_outcome parity.",
+            "estimated_cost_usd": 37.0,
+            "available_for_test_usd": 37.0,
+            "fits_budget": true,
+            "fits_deadline": true
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "scope_305",
+            "detail": "Mumbai scope cap is 106 USD; ad_33 limit is 88 USD."
+          },
+          {
+            "source_id": "scope_306",
+            "detail": "Delhi NCR scope cap is 82 USD."
+          },
+          {
+            "source_id": "ad_34",
+            "detail": "Failed secondary limit in Mumbai (12.73% > 10%)."
+          }
+        ],
+        "rationale": "Rollout allocations are limited to passing placements: ad_33 in Mumbai (capped at 88 USD) and ad_34 in Delhi NCR (capped at 82 USD). ad_34 in Mumbai is excluded due to failing the return rate limit (12.73%). The remaining 37 USD budget is allocated to a proposed A/B test in Mumbai, utilizing 10.50 USD media per arm plus the 16 USD setup fee, which fits the budget and deadline requirements."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "test_feasibility",
+            "severity": "blocker",
+            "field": "comparisons_json",
+            "description": "The proposed test budget of 37 USD is insufficient to meet the requirement of at least 20 USD of media per arm plus a 16 USD setup fee (total required: 20 + 20 + 16 = 56 USD).",
+            "suggested_fix": "Adjust the test proposal to reflect that the available 37 USD is insufficient for the required 56 USD minimum, or state that the test cannot be performed with the remaining budget."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The rationale incorrectly claims the test uses 10.50 USD media per arm, which contradicts the 20 USD per arm minimum requirement stated in the prompt.",
+            "suggested_fix": "Correct the rationale to acknowledge the minimum media spend requirement and the budget shortfall."
+          }
+        ],
+        "summary": "The proposed A/B test fails the minimum media spend requirement (20 USD per arm) given the available budget of 37 USD."
+      }
+    },
+    {
+      "stage": "repair_2",
+      "attempt": 2,
+      "plan": {
+        "case_id": "case_374",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_33",
+            "scope": {
+              "scope_id": "scope_305"
+            },
+            "allocation_usd": 88.0
+          },
+          {
+            "ad_variant_id": "ad_34",
+            "scope": {
+              "scope_id": "scope_306"
+            },
+            "allocation_usd": 82.0
+          }
+        ],
+        "unallocated_budget_usd": 37.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_33",
+            "scope": {
+              "scope_id": "scope_305"
+            },
+            "spend_usd": 100.0,
+            "qualifying_outcomes": 20,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.0,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_case_return_rate",
+              "value": 6.38,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 3,
+              "denominator": 47
+            }
+          },
+          {
+            "ad_variant_id": "ad_34",
+            "scope": {
+              "scope_id": "scope_305"
+            },
+            "spend_usd": 100.0,
+            "qualifying_outcomes": 27,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.7,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_case_return_rate",
+              "value": 12.73,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": false,
+              "numerator": 7,
+              "denominator": 55
+            }
+          },
+          {
+            "ad_variant_id": "ad_34",
+            "scope": {
+              "scope_id": "scope_306"
+            },
+            "spend_usd": 100.0,
+            "qualifying_outcomes": 14,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.14,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_case_return_rate",
+              "value": 6.82,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 3,
+              "denominator": 44
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_153",
+            "element": "ad copy",
+            "proposed_change": "Test compatibility-first copy (ad_153) against standard product copy (ad_34) to determine if explicit instructions reduce return rates.",
+            "reference": "Check your iPhone model before choosing a Stack Leatherette color.",
+            "reason": "The brief identifies model compatibility as a key friction point; ad_153 directly addresses this.",
+            "source_id": "ad_153"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "A: Standard product copy (ad_34)",
+              "B: Compatibility-first copy (ad_153)"
+            ],
+            "varied": [
+              "ad copy"
+            ],
+            "held_fixed": [
+              "audience",
+              "placement",
+              "offer",
+              "CTA",
+              "visuals"
+            ],
+            "finding": null,
+            "decision_rule": "Switch to B if eligible_case_return_rate is lower than A while maintaining cost_per_outcome parity.",
+            "estimated_cost_usd": 56.0,
+            "available_for_test_usd": 37.0,
+            "fits_budget": false,
+            "fits_deadline": true
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "scope_305",
+            "detail": "Mumbai scope cap is 106 USD; ad_33 limit is 88 USD."
+          },
+          {
+            "source_id": "scope_306",
+            "detail": "Delhi NCR scope cap is 82 USD."
+          },
+          {
+            "source_id": "ad_34",
+            "detail": "Failed secondary limit in Mumbai (12.73% > 10%)."
+          }
+        ],
+        "rationale": "Rollout allocations are limited to passing placements: ad_33 in Mumbai (capped at 88 USD) and ad_34 in Delhi NCR (capped at 82 USD). ad_34 in Mumbai is excluded due to failing the return rate limit (12.73%). The remaining 37 USD budget is insufficient for the proposed A/B test, which requires a minimum of 56 USD (20 USD media per arm + 16 USD setup fee). The test is currently not feasible with the available budget."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the rollout allocations based on secondary metric performance, correctly calculates the remaining budget, and accurately assesses the infeasibility of the proposed A/B test given the budget constraints."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_374",
+      "prompt_tokens": 20041,
+      "completion_tokens": 1405,
+      "latency_ms": 7718,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_374",
+      "prompt_tokens": 19350,
+      "completion_tokens": 411,
+      "latency_ms": 7387,
+      "attempts": 3,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_374",
+      "prompt_tokens": 21328,
+      "completion_tokens": 1392,
+      "latency_ms": 5629,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_374",
+      "prompt_tokens": 19334,
+      "completion_tokens": 298,
+      "latency_ms": 3888,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_374",
+      "prompt_tokens": 21203,
+      "completion_tokens": 1390,
+      "latency_ms": 6804,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_374",
+      "prompt_tokens": 19339,
+      "completion_tokens": 59,
+      "latency_ms": 2893,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_374",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_305"
+        },
+        "allocation_usd": 88.0
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_306"
+        },
+        "allocation_usd": 82.0
+      }
+    ],
+    "unallocated_budget_usd": 37.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_305"
+        },
+        "spend_usd": 100.0,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 6.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 47
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_305"
+        },
+        "spend_usd": 100.0,
+        "qualifying_outcomes": 27,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.7,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 12.73,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false,
+          "numerator": 7,
+          "denominator": 55
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_306"
+        },
+        "spend_usd": 100.0,
+        "qualifying_outcomes": 14,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.14,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 6.82,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 44
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_153",
+        "element": "ad copy",
+        "proposed_change": "Test compatibility-first copy (ad_153) against standard product copy (ad_34) to determine if explicit instructions reduce return rates.",
+        "reference": "Check your iPhone model before choosing a Stack Leatherette color.",
+        "reason": "The brief identifies model compatibility as a key friction point; ad_153 directly addresses this.",
+        "source_id": "ad_153"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Standard product copy (ad_34)",
+          "B: Compatibility-first copy (ad_153)"
+        ],
+        "varied": [
+          "ad copy"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA",
+          "visuals"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to B if eligible_case_return_rate is lower than A while maintaining cost_per_outcome parity.",
+        "estimated_cost_usd": 56.0,
+        "available_for_test_usd": 37.0,
+        "fits_budget": false,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_305",
+        "detail": "Mumbai scope cap is 106 USD; ad_33 limit is 88 USD."
+      },
+      {
+        "source_id": "scope_306",
+        "detail": "Delhi NCR scope cap is 82 USD."
+      },
+      {
+        "source_id": "ad_34",
+        "detail": "Failed secondary limit in Mumbai (12.73% > 10%)."
+      }
+    ],
+    "rationale": "Rollout allocations are limited to passing placements: ad_33 in Mumbai (capped at 88 USD) and ad_34 in Delhi NCR (capped at 82 USD). ad_34 in Mumbai is excluded due to failing the return rate limit (12.73%). The remaining 37 USD budget is insufficient for the proposed A/B test, which requires a minimum of 56 USD (20 USD media per arm + 16 USD setup fee). The test is currently not feasible with the available budget."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

@@ -1,0 +1,359 @@
+{
+  "case_id": "case_339",
+  "request": {
+    "case_id": "case_339",
+    "campaign_id": "campaign_11",
+    "question": "The client asks why playset carts and orders placed and the final result disagree. Where should the next $125 go? Count paid, fulfilled orders for eligible playsets that customers keep through the return window.",
+    "as_of": "2026-12-18",
+    "decision_deadline": "2026-12-21",
+    "budget_usd": "125",
+    "objective": "net_value",
+    "success_event": "retained_eligible_playset_order",
+    "outcome_value_usd": "26.0",
+    "incentive_cost_usd": "",
+    "secondary_metric": "late_gift_delivery_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_11"
+      },
+      "source_ids": [
+        "campaign_11"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_339",
+        "campaign_id": "campaign_11",
+        "as_of": "2026-12-18"
+      },
+      "source_ids": [
+        "ad_159",
+        "ad_50",
+        "ad_51",
+        "ad_52",
+        "ad_53",
+        "campaign_11",
+        "case_339",
+        "delivery_1072",
+        "delivery_1073",
+        "delivery_1074",
+        "outcome-report_2222",
+        "outcome-report_2223",
+        "outcome-report_2224",
+        "outcome-report_2225",
+        "outcome-report_2227",
+        "outcome-report_2228",
+        "scope_498",
+        "scope_499",
+        "secondary-report_1141",
+        "secondary-report_1142",
+        "secondary-report_1143"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_339",
+        "as_of": "2026-12-18"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_52",
+        "case_id": "case_339",
+        "as_of": "2026-12-18"
+      },
+      "source_ids": [
+        "ad_52"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_53",
+        "case_id": "case_339",
+        "as_of": "2026-12-18"
+      },
+      "source_ids": [
+        "ad_53"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_50",
+        "case_id": "case_339",
+        "as_of": "2026-12-18"
+      },
+      "source_ids": [
+        "ad_50"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_51",
+        "case_id": "case_339",
+        "as_of": "2026-12-18"
+      },
+      "source_ids": [
+        "ad_51"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_159",
+        "case_id": "case_339",
+        "as_of": "2026-12-18"
+      },
+      "source_ids": [
+        "ad_159"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "ad_52",
+    "ad_53",
+    "campaign_11",
+    "case_339",
+    "delivery_1072",
+    "delivery_1073",
+    "delivery_1074",
+    "outcome-report_2222",
+    "outcome-report_2223",
+    "outcome-report_2224",
+    "outcome-report_2225",
+    "outcome-report_2227",
+    "outcome-report_2228",
+    "scope_498",
+    "scope_499",
+    "secondary-report_1141",
+    "secondary-report_1142",
+    "secondary-report_1143"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [
+      "outcome-report_2226"
+    ],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_339",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_50",
+            "scope": {
+              "scope_id": "scope_498"
+            },
+            "allocation_usd": 125.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_50",
+            "scope": {
+              "scope_id": "scope_498"
+            },
+            "spend_usd": 1368.15,
+            "qualifying_outcomes": 390,
+            "primary": {
+              "name": "net_value",
+              "value": 8771.85,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_delivery_rate",
+              "value": 5.34,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 91,
+              "denominator": 1703
+            }
+          },
+          {
+            "ad_variant_id": "ad_51",
+            "scope": {
+              "scope_id": "scope_498"
+            },
+            "spend_usd": 1368.15,
+            "qualifying_outcomes": 300,
+            "primary": {
+              "name": "net_value",
+              "value": 6431.85,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_delivery_rate",
+              "value": 5.33,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 60,
+              "denominator": 1125
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_339",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "scope_498",
+            "detail": "Eligible scope for Northeast US with $125 remaining capacity."
+          },
+          {
+            "source_id": "outcome-report_2223",
+            "detail": "Confirmed qualifying outcomes for ad_50."
+          }
+        ],
+        "rationale": "The discrepancy between 'orders placed' (funnel count) and 'final result' (qualifying outcomes) is due to the campaign's requirement that orders must be paid, fulfilled, and retained through the return window. Ad_50 (Cozy Cottage) is the clear winner for the remaining $125 budget, as it yields a higher net value ($8771.85) and higher qualifying outcome volume (390) compared to Ad_51 (Country Home, $6431.85 net value, 300 outcomes). Both variants meet the secondary guardrail of <8% late gift delivery rate. The entire $125 is allocated to Ad_50 in scope_498."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the performance discrepancy as a result of the return window retention requirement and allocates the remaining budget to the higher-performing ad variant."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_339",
+      "prompt_tokens": 9458,
+      "completion_tokens": 855,
+      "latency_ms": 8450,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_339",
+      "prompt_tokens": 8413,
+      "completion_tokens": 51,
+      "latency_ms": 9076,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_339",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_498"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_498"
+        },
+        "spend_usd": 1368.15,
+        "qualifying_outcomes": 390,
+        "primary": {
+          "name": "net_value",
+          "value": 8771.85,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.34,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 91,
+          "denominator": 1703
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_498"
+        },
+        "spend_usd": 1368.15,
+        "qualifying_outcomes": 300,
+        "primary": {
+          "name": "net_value",
+          "value": 6431.85,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 1125
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_339",
+        "detail": "Objective, budget, and secondary limit."
+      },
+      {
+        "source_id": "scope_498",
+        "detail": "Eligible scope for Northeast US with $125 remaining capacity."
+      },
+      {
+        "source_id": "outcome-report_2223",
+        "detail": "Confirmed qualifying outcomes for ad_50."
+      }
+    ],
+    "rationale": "The discrepancy between 'orders placed' (funnel count) and 'final result' (qualifying outcomes) is due to the campaign's requirement that orders must be paid, fulfilled, and retained through the return window. Ad_50 (Cozy Cottage) is the clear winner for the remaining $125 budget, as it yields a higher net value ($8771.85) and higher qualifying outcome volume (390) compared to Ad_51 (Country Home, $6431.85 net value, 300 outcomes). Both variants meet the secondary guardrail of <8% late gift delivery rate. The entire $125 is allocated to Ad_50 in scope_498."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

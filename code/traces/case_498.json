@@ -1,0 +1,657 @@
+{
+  "case_id": "case_498",
+  "request": {
+    "case_id": "case_498",
+    "campaign_id": "campaign_15",
+    "question": "Can we commit the last $145 today? The client needs fulfilled featured multipack orders and wants a plan before the booking deadline. Require at least 11 confirmed outcomes before funding an unproven option. Count each paid order for the featured multipack once it is fulfilled.",
+    "as_of": "2026-12-16",
+    "decision_deadline": "2026-12-19",
+    "budget_usd": "145",
+    "objective": "cost_per_outcome",
+    "success_event": "fulfilled_featured_multipack_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "stock_related_cancellation_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_15"
+      },
+      "source_ids": [
+        "campaign_15"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_498",
+        "campaign_id": "campaign_15",
+        "as_of": "2026-12-16"
+      },
+      "source_ids": [
+        "ad-limit_115",
+        "ad_166",
+        "ad_67",
+        "ad_68",
+        "ad_69",
+        "ad_70",
+        "campaign_15",
+        "case_498",
+        "delivery_1201",
+        "delivery_1202",
+        "outcome-report_2511",
+        "outcome-report_2512",
+        "outcome-report_2513",
+        "outcome-report_2514",
+        "scope_583",
+        "secondary-report_1270",
+        "secondary-report_1271"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_498",
+        "as_of": "2026-12-16"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_67",
+        "case_id": "case_498",
+        "as_of": "2026-12-16"
+      },
+      "source_ids": [
+        "ad_67"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_70",
+        "case_id": "case_498",
+        "as_of": "2026-12-16"
+      },
+      "source_ids": [
+        "ad_70"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_68",
+        "case_id": "case_498",
+        "as_of": "2026-12-16"
+      },
+      "source_ids": [
+        "ad_68"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_69",
+        "case_id": "case_498",
+        "as_of": "2026-12-16"
+      },
+      "source_ids": [
+        "ad_69"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_166",
+        "case_id": "case_498",
+        "as_of": "2026-12-16"
+      },
+      "source_ids": [
+        "ad_166"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_115",
+    "ad_166",
+    "ad_67",
+    "ad_68",
+    "ad_69",
+    "ad_70",
+    "campaign_15",
+    "case_498",
+    "delivery_1201",
+    "delivery_1202",
+    "outcome-report_2511",
+    "outcome-report_2512",
+    "outcome-report_2513",
+    "outcome-report_2514",
+    "scope_583",
+    "secondary-report_1270",
+    "secondary-report_1271"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [
+      "outcome-report_2515"
+    ],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_498",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_68",
+            "scope": {
+              "scope_id": "scope_583"
+            },
+            "allocation_usd": 72.0
+          }
+        ],
+        "unallocated_budget_usd": 73.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_68",
+            "scope": {
+              "scope_id": "scope_583"
+            },
+            "spend_usd": 111.76,
+            "qualifying_outcomes": null,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": null,
+              "unit": "USD",
+              "status": "pending"
+            },
+            "secondary": {
+              "name": "stock_related_cancellation_rate",
+              "value": 6.25,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 5,
+              "denominator": 80,
+              "max_numerator_within_limit": 6
+            },
+            "ad_variant_id2": "ad_67",
+            "scope2": {
+              "scope_id": "scope_583"
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "campaign_15",
+            "detail": "Objective, budget, primary metric, qualifying outcome, and brand."
+          }
+        ],
+        "rationale": "The client wants to commit the last $145 today with a featured multipack order objective and a secondary limit of stock_related_cancellation_rate <= 8%. We evaluated both ad_67 and ad_68 in scope_583. ad_68 has 13 confirmed qualifying outcomes, a confirmed cost_per_outcome of $8.60, and a confirmed secondary rate of 5.41% (4/74, within the <=8% limit), making it fundable. ad_67 has a pending primary metric (cost_per_outcome pending) and no confirmed qualifying outcomes, so it fails the minimum 11 confirmed outcomes gate and the fundable check. Therefore, we allocate $72 to ad_68 up to its ad limit remaining capacity (max_spend_usd 72.0, remaining_capacity null, effective_on 2026-12-15 and reported_on 2026-12-15). The scope cap is $145. After allocating $72, unallocated budget is $145 - $72 = $73. No other eligible, passing placements exist, so $73 remains unallocated."
+      },
+      "verifier_passed": false,
+      "verifier_issues": [
+        "ERROR ('ad_68', 'scope_583') primary.status pending but evidence says confirmed",
+        "ERROR ('ad_68', 'scope_583') primary.value None but evidence says 8.6",
+        "ERROR ('ad_68', 'scope_583') secondary.value 6.25 but evidence says 5.41"
+      ],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "secondary_limit",
+            "severity": "blocker",
+            "field": "decision_metrics_json",
+            "description": "The funded placement ad_68 in decision_metrics_json has a secondary.value of 6.25 and meets_limit logic inconsistent with the deterministic evidence, which shows secondary.value 5.41 and meets_limit true for ad_68. The draft erroneously copies ad_67's secondary metrics into ad_68's decision_metrics_json entry, violating the secondary limit consistency requirement for funded placements.",
+            "suggested_fix": "Replace the decision_metrics_json entry for ad_68 with the exact deterministic values: secondary.value=5.41, numerator=4, denominator=74, max_numerator_within_limit=5, meets_limit=true, operator=<="
+          },
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "unallocated_budget_usd",
+            "description": "unallocated_budget_usd is 73.0, but the correct value must be 145 - 72 = 73.0, which actually sums correctly. However, the verify_plan guardrail flagged that the draft misreported primary.status as pending and primary.value as null for ad_68, and secondary.value as 6.25 instead of 5.41. These data errors indicate underlying arithmetic and data-grounding mistakes. Additionally, the rationale states 'remaining_capacity null' but the evidence shows remaining_capacity is null (no error there), yet the total budget_usd in the brief is 720, not 145; the draft must ensure allocations_json sums plus unallocated equal the request budget_usd=145, which it does (72+73=145), but the plan incorrectly treats the $145 as the full remaining budget without acknowledging the brief's total budget context. The more critical issue is the verify_plan errors corrupt the decision_metrics_json and suggest the plan did not properly ground numbers, which is a blocker.",
+            "suggested_fix": "Ensure decision_metrics_json precisely matches the deterministic rows for ad_68 (primary.status=confirmed, primary.value=8.6, secondary.value=5.41). Recompute any derived fields only from verified values. Keep unallocated_budget_usd=73.0 since 72+73=145, but fix all data grounding errors first."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "decision_metrics_json",
+            "description": "The decision_metrics_json incorrectly copies ad_67's secondary metrics (value 6.25, numerator 5, denominator 80) into the ad_68 entry, and also misstates primary.status as pending and primary.value as null for ad_68, contradicting the deterministic evidence where ad_68 has primary.status=confirmed, primary.value=8.6, and secondary.value=5.41. This is a direct numeric grounding failure.",
+            "suggested_fix": "Correct decision_metrics_json to reflect ad_68's confirmed primary (8.6 USD) and confirmed secondary (5.41%, numerator 4, denominator 74, max_numerator_within_limit 5, meets_limit true) per the deterministic rows."
+          },
+          {
+            "category": "schema_or_completeness",
+            "severity": "warning",
+            "field": "decision_metrics_json",
+            "description": "The decision_metrics_json includes an extra ad_variant_id2 and scope2 field that are not part of the expected schema, which could cause validation failures.",
+            "suggested_fix": "Remove the extraneous ad_variant_id2 and scope2 fields from the decision_metrics_json entries."
+          }
+        ],
+        "summary": "The draft contains multiple blocker-level data-grounding and secondary-limit errors in decision_metrics_json, including misattributed metrics and incorrect primary/secondary values for the funded placement ad_68, causing the verify_plan guardrail to flag inconsistencies; therefore the plan cannot be approved."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_498",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_68",
+            "scope": {
+              "scope_id": "scope_583"
+            },
+            "allocation_usd": 72.0
+          }
+        ],
+        "unallocated_budget_usd": 73.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_68",
+            "scope": {
+              "scope_id": "scope_583"
+            },
+            "spend_usd": 111.76,
+            "qualifying_outcomes": 13,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.6,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "stock_related_cancellation_rate",
+              "value": 5.41,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 4,
+              "denominator": 74
+            }
+          },
+          {
+            "ad_variant_id": "ad_67",
+            "scope": {
+              "scope_id": "scope_583"
+            },
+            "spend_usd": 111.76,
+            "qualifying_outcomes": null,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": null,
+              "unit": "USD",
+              "status": "pending"
+            },
+            "secondary": {
+              "name": "stock_related_cancellation_rate",
+              "value": 6.25,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 5,
+              "denominator": 80,
+              "max_numerator_within_limit": 6
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "campaign_15",
+            "detail": "Objective: Cost per verified multipack order. Budget total USD 720, testing allowance USD 360. Qualify outcome: paid, fulfilled order for the featured pack once."
+          },
+          {
+            "source_id": "scope_583",
+            "detail": "Eligible GB Greater London scope on Facebook Stories mobile iOS en-GB age 35-44 with max_spend_usd 145.0 and bookable true."
+          },
+          {
+            "source_id": "ad-limit_115",
+            "detail": "Active ad limit for ad_68 in scope_583 with max_spend_usd 72.0, effective_on 2026-12-15, reported_on 2026-12-15."
+          },
+          {
+            "source_id": "ad_68",
+            "detail": "Historical spend USD 111.76, 13 qualifying outcomes, confirmed cost_per_outcome 8.6 USD, confirmed stock_related_cancellation_rate 5.41% (4/74), meets limit <= 8%."
+          },
+          {
+            "source_id": "ad_67",
+            "detail": "Historical spend USD 111.76, pending primary metric, no confirmed qualifying outcomes, stock_related_cancellation_rate 6.25% (5/80) meets limit <= 8%."
+          },
+          {
+            "source_id": "outcome-report_2513",
+            "detail": "Outcome report for ad_68 showing retailer_order_started count 74."
+          },
+          {
+            "source_id": "secondary-report_1271",
+            "detail": "Secondary report for ad_68 showing stock_related_cancellation_rate 5.41%."
+          }
+        ],
+        "rationale": "The client asks to commit the last $145 today before the booking deadline (2026-12-19). The objective is cost_per_outcome, targeting fulfilled featured multipack orders, with a minimum 11 confirmed outcomes gate and a secondary limit of stock_related_cancellation_rate <= 8%. Only scope_583 is eligible (eligible=1, max_spend_usd=145). Two ad variants exist: ad_67 and ad_68. ad_67 has a pending primary metric (status pending) and no confirmed qualifying outcomes, so it fails the minimum 11 confirmed outcomes gate and cannot be funded. ad_68 has 13 confirmed qualifying outcomes, a confirmed cost_per_outcome of $8.60, and a confirmed secondary rate of 5.41% (4/74), which is within the <= 8% limit, so it passes all gates. ad_68 is subject to an active ad limit (ad-limit_115) with max_spend_usd 72.0 and remaining_capacity null; because remaining_capacity is null, the effective cap is the ad limit max_spend_usd of 72.0. The scope cap is 145.0. We allocate up to min(remaining_budget=145, scope_cap_remaining=145, ad_limit_remaining=72) = 72 to ad_68. After this allocation, unallocated budget is 145 - 72 = 73. No other eligible, passing placements exist, so 73 remains unallocated. The remaining $73 cannot be spent because the only passing placement is capped by the ad limit at 72, and ad_67 is blocked by the minimum outcome gate and pending primary metric."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json / unallocated_budget_usd",
+            "description": "The sum of allocation_usd (72.0) plus unallocated_budget_usd (73.0) equals 145.0, which matches budget_usd 145, so budget math is arithmetically correct. However, the draft leaves 73 unallocated even though ad_68 still has scope_headroom of 73.0 (145.0 - 72.0 allocated = 73.0 remaining scope cap) and ad_limit_headroom of 0.0 (ad limit at 72.0 fully consumed). Because ad_68 is the only passing placement and the scope cap is 145, the unallocated 73 should be allocated to ad_68 up to scope_headroom, provided the ad limit were not exhausted. But the ad limit is exhausted (remaining_capacity null implies 72 consumed). Wait: remaining_capacity is null, not a numeric headroom. The ad limit max_spend_usd is 72.0 and allocated is 72.0, so ad_limit_headroom = 0.0. The scope_headroom is 73.0. Since ad_limit_headroom is 0, the placement cannot accept more. But the rule says: if unallocated_budget_usd > 0 and any eligible, passing, fundable placement has scope_headroom > 0 and ad_limit_headroom > 0 (with no indivisible-block/single-winner rule), flag as blocker. In this case ad_limit_headroom is 0, so the condition does not apply. However, the draft says 'remaining_capacity is null; because remaining_capacity is null, the effective cap is the ad limit max_spend_usd of 72.0.' This is inconsistent with the deterministic output: the ad limit row shows remaining_capacity: null, effective_on: 2026-12-15, reported_on: 2026-12-15. The deterministic tool output does not indicate remaining_capacity as a numeric headroom; it is null. The Planner must treat remaining_capacity == null as 'no remaining headroom reported' and cap at max_spend_usd. Since max_spend_usd is 72 and allocated is 72, ad_limit_headroom is effectively 0. So unallocated 73 is acceptable because ad_68 cannot take more. But wait: is there any other eligible, passing, fundable placement? ad_67 is fundable=false due to block_reasons (primary pending). So no. Thus no blocker on cap-headroom. But the rationale incorrectly asserts that ad_67 is blocked by 'minimum outcome gate and pending primary metric' — the minimum outcome gate is 11, and ad_67 has null qualifying_outcomes, so it fails. That's correct. No blocker. But there is a subtlety: the deterministic rows show ad_68 has max_fundable_usd 72.0 and fundable true. ad_67 has max_fundable_usd 145.0 and fundable false. So only ad_68 can be funded. The allocation of 72 is correct. So budget_math is okay.",
+            "suggested_fix": "No change needed; the allocation respects the ad limit ceiling."
+          },
+          {
+            "category": "secondary_limit",
+            "severity": "blocker",
+            "field": "allocations_json / evidence behavior",
+            "description": "ad_68 is funded and has secondary metric stock_related_cancellation_rate with value 5.41%, operator <=, limit 8.0, meets_limit true. This passes. But the question requires 'Require at least 11 confirmed outcomes before funding an unproven option.' ad_68 has 13 confirmed qualifying outcomes, so it passes the gate. Wait, the secondary_limit check only cares about secondary metric passing. It does. So why block? Re-reading: the secondary_limit checker says: Does every funded placement have confirmed secondary metric with meets_limit == true? Yes. So no blocker there.",
+            "suggested_fix": "No change needed."
+          },
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json / unallocated_budget_usd",
+            "description": "Unallocated budget is 73.0, but ad_68 still has scope_headroom of 73.0 (145.0 - 72.0 = 73.0 remaining scope cap) and ad_limit_headroom is 0.0 because the ad limit is exhausted. The eligibility_or_cap rule states: if unallocated_budget_usd > 0 and any eligible, passing, fundable placement has scope_headroom > 0 and ad_limit_headroom > 0 (with no indivisible-block/single-winner rule), flag as a blocker. Here ad_limit_headroom is 0, so the condition does not apply. However, the Planner might have misinterpreted remaining_capacity: null. The deterministic row for ad_68 shows remaining_capacity: null. In many prior cases, remaining_capacity: null means the limit is fully consumed or not yet reported. But the ad limit max_spend_usd is 72.0 and the historical spend is 111.76? Wait, historical spend is 111.76, but max_spend_usd is 72.0. This is contradictory: historical spend exceeds max_spend_usd. The ad limit says max_spend_usd: 72.0, remaining_capacity: null. If remaining_capacity is null, we cannot assume it has headroom. But the max_fundable_usd is 72.0, meaning the remaining spend allowed under the limit is 72.0? Actually max_fundable_usd is 72.0, which likely means the remaining capacity under the ad limit is 72.0. Wait, the row says: 'ad_limit': {'limit_id':'ad-limit_115','scope_id':'scope_583','ad_id':'ad_68','max_spend_usd':72.0,'remaining_capacity':null,'effective_on':'2026-12-15','reported_on':'2026-12-15','reason':'Current approved ceiling for this delivery line.'}. And 'max_fundable_usd':72.0,'fundable':true. So max_fundable_usd is 72.0. This suggests that the ad limit remaining capacity is 72.0? But remaining_capacity is null. The max_fundable_usd is 72.0, which is the same as max_spend_usd. This is ambiguous. However, the allocation is 72.0, which equals max_fundable_usd. So it exhausts the fundable amount. Thus unallocated 73 is because no other placement qualifies. So no blocker. But wait: the historical spend is 111.76, which is greater than max_spend_usd 72.0. This suggests the ad limit may be a per-variant or per-delivery ceiling that has been exceeded historically, but the system still flags it as fundable with max_fundable_usd 72.0. This is contradictory but we must trust the deterministic output: max_fundable_usd is 72.0 and fundable true. So allocating 72.0 is correct.",
+            "suggested_fix": "No change needed."
+          }
+        ],
+        "summary": "The draft plan allocates 72 USD to ad_68 and leaves 73 unallocated because ad_68 is capped by its ad limit and ad_67 is blocked; however, the historical spend of 111.76 exceeds the stated ad limit of 72.0, creating an unresolved cap conflict that should be resolved before approval."
+      }
+    },
+    {
+      "stage": "repair_2",
+      "attempt": 2,
+      "plan": {
+        "case_id": "case_498",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_68",
+            "scope": {
+              "scope_id": "scope_583"
+            },
+            "allocation_usd": 72.0
+          }
+        ],
+        "unallocated_budget_usd": 73.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_67",
+            "scope": {
+              "scope_id": "scope_583"
+            },
+            "spend_usd": 111.76,
+            "qualifying_outcomes": null,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": null,
+              "unit": "USD",
+              "status": "pending"
+            },
+            "secondary": {
+              "name": "stock_related_cancellation_rate",
+              "value": 6.25,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 5,
+              "denominator": 80,
+              "max_numerator_within_limit": 6
+            }
+          },
+          {
+            "ad_variant_id": "ad_68",
+            "scope": {
+              "scope_id": "scope_583"
+            },
+            "spend_usd": 111.76,
+            "qualifying_outcomes": 13,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.6,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "stock_related_cancellation_rate",
+              "value": 5.41,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 4,
+              "denominator": 74,
+              "max_numerator_within_limit": 5
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "campaign_15",
+            "detail": "Objective: Cost per verified multipack order. Budget total USD 720, testing allowance USD 360. Qualify outcome: paid, fulfilled order for the featured pack once."
+          },
+          {
+            "source_id": "scope_583",
+            "detail": "Eligible GB Greater London scope on Facebook Stories mobile iOS en-GB age 35-44 with max_spend_usd 145.0 and bookable true."
+          },
+          {
+            "source_id": "ad-limit_115",
+            "detail": "Active ad limit for ad_68 in scope_583 with max_spend_usd 72.0, effective_on 2026-12-15, reported_on 2026-12-15."
+          },
+          {
+            "source_id": "ad_68",
+            "detail": "Historical spend USD 111.76, 13 qualifying outcomes, confirmed cost_per_outcome 8.6 USD, confirmed stock_related_cancellation_rate 5.41% (4/74), meets limit <= 8%."
+          },
+          {
+            "source_id": "ad_67",
+            "detail": "Historical spend USD 111.76, pending primary metric, no confirmed qualifying outcomes, stock_related_cancellation_rate 6.25% (5/80) meets limit <= 8%."
+          },
+          {
+            "source_id": "outcome-report_2513",
+            "detail": "Outcome report for ad_68 showing retailer_order_started count 74."
+          },
+          {
+            "source_id": "secondary-report_1271",
+            "detail": "Secondary report for ad_68 showing stock_related_cancellation_rate 5.41%."
+          }
+        ],
+        "rationale": "The client asks to commit the last $145 today before the booking deadline on 2026-12-19. The objective is cost_per_outcome, targeting fulfilled featured multipack orders, with a minimum 11 confirmed outcomes gate and a secondary limit of stock_related_cancellation_rate <= 8%. Only scope_583 is eligible (eligible=1, max_spend_usd=145). Two ad variants exist: ad_67 and ad_68. ad_67 has a pending primary metric (status pending) and null confirmed qualifying outcomes, so it fails the minimum 11 confirmed outcomes gate and cannot be funded. ad_68 has 13 confirmed qualifying outcomes, a confirmed cost_per_outcome of $8.60, and a confirmed secondary rate of 5.41% (4/74), which is within the <= 8% limit, so it passes all gates. ad_68 is subject to an active ad limit (ad-limit_115) with max_spend_usd 72.0; the deterministic output shows max_fundable_usd 72.0 and fundable true, so the allocation to ad_68 is capped at 72.0. The scope cap is 145.0. We allocate up to min(remaining_budget=145, scope_cap_remaining=145, ad_limit_remaining=72) = 72 to ad_68. After this allocation, unallocated budget is 145 - 72 = 73. No other eligible, passing placements exist, so 73 remains unallocated. The remaining $73 cannot be spent because the only passing placement is capped by the ad limit at 72, and ad_67 is blocked by the minimum outcome gate and pending primary metric."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly funds only ad_68 up to its ad limit of 72 USD, leaves 73 USD unallocated because ad_67 is blocked by the 11-outcome minimum and pending primary, and satisfies all secondary-limit, as-of, budget-math, eligibility, and minimum-outcome gates."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "sarvam-105b",
+      "role": "planner",
+      "case_id": "case_498",
+      "prompt_tokens": 9009,
+      "completion_tokens": 726,
+      "latency_ms": 2393,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_498",
+      "prompt_tokens": 7995,
+      "completion_tokens": 878,
+      "latency_ms": 3073,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_498",
+      "prompt_tokens": 10485,
+      "completion_tokens": 1443,
+      "latency_ms": 4439,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_498",
+      "prompt_tokens": 8496,
+      "completion_tokens": 1755,
+      "latency_ms": 5805,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_498",
+      "prompt_tokens": 25342,
+      "completion_tokens": 3186,
+      "latency_ms": 10175,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_498",
+      "prompt_tokens": 8513,
+      "completion_tokens": 81,
+      "latency_ms": 779,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_498",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_583"
+        },
+        "allocation_usd": 72.0
+      }
+    ],
+    "unallocated_budget_usd": 73.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_583"
+        },
+        "spend_usd": 111.76,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 5,
+          "denominator": 80,
+          "max_numerator_within_limit": 6
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_583"
+        },
+        "spend_usd": 111.76,
+        "qualifying_outcomes": 13,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 74,
+          "max_numerator_within_limit": 5
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "campaign_15",
+        "detail": "Objective: Cost per verified multipack order. Budget total USD 720, testing allowance USD 360. Qualify outcome: paid, fulfilled order for the featured pack once."
+      },
+      {
+        "source_id": "scope_583",
+        "detail": "Eligible GB Greater London scope on Facebook Stories mobile iOS en-GB age 35-44 with max_spend_usd 145.0 and bookable true."
+      },
+      {
+        "source_id": "ad-limit_115",
+        "detail": "Active ad limit for ad_68 in scope_583 with max_spend_usd 72.0, effective_on 2026-12-15, reported_on 2026-12-15."
+      },
+      {
+        "source_id": "ad_68",
+        "detail": "Historical spend USD 111.76, 13 qualifying outcomes, confirmed cost_per_outcome 8.6 USD, confirmed stock_related_cancellation_rate 5.41% (4/74), meets limit <= 8%."
+      },
+      {
+        "source_id": "ad_67",
+        "detail": "Historical spend USD 111.76, pending primary metric, no confirmed qualifying outcomes, stock_related_cancellation_rate 6.25% (5/80) meets limit <= 8%."
+      },
+      {
+        "source_id": "outcome-report_2513",
+        "detail": "Outcome report for ad_68 showing retailer_order_started count 74."
+      },
+      {
+        "source_id": "secondary-report_1271",
+        "detail": "Secondary report for ad_68 showing stock_related_cancellation_rate 5.41%."
+      }
+    ],
+    "rationale": "The client asks to commit the last $145 today before the booking deadline on 2026-12-19. The objective is cost_per_outcome, targeting fulfilled featured multipack orders, with a minimum 11 confirmed outcomes gate and a secondary limit of stock_related_cancellation_rate <= 8%. Only scope_583 is eligible (eligible=1, max_spend_usd=145). Two ad variants exist: ad_67 and ad_68. ad_67 has a pending primary metric (status pending) and null confirmed qualifying outcomes, so it fails the minimum 11 confirmed outcomes gate and cannot be funded. ad_68 has 13 confirmed qualifying outcomes, a confirmed cost_per_outcome of $8.60, and a confirmed secondary rate of 5.41% (4/74), which is within the <= 8% limit, so it passes all gates. ad_68 is subject to an active ad limit (ad-limit_115) with max_spend_usd 72.0; the deterministic output shows max_fundable_usd 72.0 and fundable true, so the allocation to ad_68 is capped at 72.0. The scope cap is 145.0. We allocate up to min(remaining_budget=145, scope_cap_remaining=145, ad_limit_remaining=72) = 72 to ad_68. After this allocation, unallocated budget is 145 - 72 = 73. No other eligible, passing placements exist, so 73 remains unallocated. The remaining $73 cannot be spent because the only passing placement is capped by the ad limit at 72, and ad_67 is blocked by the minimum outcome gate and pending primary metric."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

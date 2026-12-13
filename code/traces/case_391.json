@@ -1,0 +1,906 @@
+{
+  "case_id": "case_391",
+  "request": {
+    "case_id": "case_391",
+    "campaign_id": "campaign_18",
+    "question": "The Atlanta grocery account needs one approved first-basket creative. The archive includes masters with shared footage. Inspect the served playback windows and the latest handoff. Explain what ran, what the trial measured, and a clean next test for the placement. Count the first paid and fulfilled grocery order once per eligible customer. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
+    "as_of": "2026-07-03",
+    "decision_deadline": "2026-07-07",
+    "budget_usd": "160",
+    "objective": "cost_per_outcome",
+    "success_event": "fulfilled_eligible_first_grocery_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "substitution_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_18"
+      },
+      "source_ids": [
+        "campaign_18"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_391",
+        "campaign_id": "campaign_18",
+        "as_of": "2026-07-03"
+      },
+      "source_ids": [
+        "ab-test_391",
+        "ad-limit_935",
+        "ad-limit_937",
+        "ad-limit_939",
+        "ad-limit_940",
+        "ad_170",
+        "ad_220",
+        "ad_221",
+        "ad_81",
+        "ad_82",
+        "ad_83",
+        "ad_84",
+        "campaign_18",
+        "case_391",
+        "delivery_2229",
+        "delivery_2230",
+        "delivery_2231",
+        "outcome-report_4684",
+        "outcome-report_4685",
+        "outcome-report_4686",
+        "outcome-report_4687",
+        "outcome-report_4688",
+        "outcome-report_4689",
+        "outcome-report_5274",
+        "outcome-report_5275",
+        "scope_1275",
+        "scope_1276",
+        "secondary-report_2257",
+        "secondary-report_2258",
+        "secondary-report_2259",
+        "video-segment_615",
+        "video-segment_616",
+        "video-segment_617",
+        "video-segment_618",
+        "video-segment_619",
+        "video-segment_620"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_391",
+        "as_of": "2026-07-03"
+      },
+      "source_ids": [
+        "ab-test_391"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_81",
+        "case_id": "case_391",
+        "as_of": "2026-07-03"
+      },
+      "source_ids": [
+        "ad_81"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_82",
+        "case_id": "case_391",
+        "as_of": "2026-07-03"
+      },
+      "source_ids": [
+        "ad_82"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_84",
+        "case_id": "case_391",
+        "as_of": "2026-07-03"
+      },
+      "source_ids": [
+        "ad_84"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_83",
+        "case_id": "case_391",
+        "as_of": "2026-07-03"
+      },
+      "source_ids": [
+        "ad_83"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_170",
+        "case_id": "case_391",
+        "as_of": "2026-07-03"
+      },
+      "source_ids": [
+        "ad_170"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_221",
+        "case_id": "case_391",
+        "as_of": "2026-07-03"
+      },
+      "source_ids": [
+        "ad_221"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_220",
+        "case_id": "case_391",
+        "as_of": "2026-07-03"
+      },
+      "source_ids": [
+        "ad_220"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ab-test_391",
+    "ad-limit_935",
+    "ad-limit_937",
+    "ad-limit_939",
+    "ad-limit_940",
+    "ad_170",
+    "ad_220",
+    "ad_221",
+    "ad_81",
+    "ad_82",
+    "ad_83",
+    "ad_84",
+    "campaign_18",
+    "case_391",
+    "delivery_2229",
+    "delivery_2230",
+    "delivery_2231",
+    "outcome-report_4684",
+    "outcome-report_4685",
+    "outcome-report_4686",
+    "outcome-report_4687",
+    "outcome-report_4688",
+    "outcome-report_4689",
+    "outcome-report_5274",
+    "outcome-report_5275",
+    "scope_1275",
+    "scope_1276",
+    "secondary-report_2257",
+    "secondary-report_2258",
+    "secondary-report_2259",
+    "video-segment_615",
+    "video-segment_616",
+    "video-segment_617",
+    "video-segment_618",
+    "video-segment_619",
+    "video-segment_620"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [
+      "ad-limit_936",
+      "ad-limit_938"
+    ],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_391",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_220",
+            "scope": {
+              "scope_id": "scope_1275"
+            },
+            "allocation_usd": 160.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_220",
+            "scope": {
+              "scope_id": "scope_1275"
+            },
+            "spend_usd": 664.08,
+            "qualifying_outcomes": 110,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.04,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "substitution_rate",
+              "value": 7.41,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 32,
+              "denominator": 432
+            }
+          },
+          {
+            "ad_variant_id": "ad_221",
+            "scope": {
+              "scope_id": "scope_1275"
+            },
+            "spend_usd": 664.08,
+            "qualifying_outcomes": 82,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.1,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "substitution_rate",
+              "value": 6.38,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 24,
+              "denominator": 376
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_220",
+            "element": "video opening",
+            "proposed_change": "Test a direct-to-camera opening by Kathryn Hahn instead of the current porch-delivery sequence to see if it improves early retention.",
+            "reference": "00:00–00:01.3",
+            "reason": "The current opening has a 21.01% drop-off rate; a more personal hook may improve engagement.",
+            "source_id": "video-segment_618"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_391",
+            "arms": [
+              "arm_01 (ad_221)",
+              "arm_02 (ad_220)"
+            ],
+            "varied": [
+              "video creative presentation"
+            ],
+            "held_fixed": [
+              "audience",
+              "placement",
+              "delivery dates",
+              "offer",
+              "destination"
+            ],
+            "finding": "Ad 220 (arm_02) outperformed Ad 221 (arm_01) with a lower cost per outcome ($6.04 vs $8.10) and 34.15% higher outcome volume, while both remained well within the 10% substitution rate limit.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_391",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "ab-test_391",
+            "detail": "Comparison of ad_220 and ad_221 performance."
+          },
+          {
+            "source_id": "ad_220",
+            "detail": "Creative details for the winning variant."
+          }
+        ],
+        "rationale": "Ad 220 is the clear winner for the Atlanta grocery account, delivering a lower cost per outcome ($6.04) compared to Ad 221 ($8.10) while maintaining a safe substitution rate of 7.41% (well below the 10% limit). Both variants were tested in the same scope (scope_1275) with identical spend. Ad 220 is approved for the full $160 budget. A follow-up test is proposed to optimize the opening segment (00:00–00:01.3) of Ad 220, which currently sees a 21.01% drop-off."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [
+        "WARN ab-test_391 lists arms ['arm_01 (ad_221)', 'arm_02 (ad_220)'] not recorded in the test"
+      ],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "comparison_logic",
+            "severity": "blocker",
+            "field": "comparisons_json",
+            "description": "The arms in comparisons_json are incorrectly formatted as 'arm_01 (ad_221)' instead of the exact arm IDs 'arm_01' and 'arm_02' as defined in the tool output.",
+            "suggested_fix": "Update the arms array in comparisons_json to [\"arm_01\", \"arm_02\"]."
+          },
+          {
+            "category": "comparison_logic",
+            "severity": "blocker",
+            "field": "comparisons_json",
+            "description": "The proposed follow-up A/B test is missing from the comparisons_json array.",
+            "suggested_fix": "Add a new entry to comparisons_json with status 'proposed', comparison_id: null, and details for the proposed test on ad_220."
+          }
+        ],
+        "summary": "The plan is rejected due to incorrect arm formatting in the comparison and the omission of the required proposed follow-up test in the comparisons_json schema."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_391",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_220",
+            "scope": {
+              "scope_id": "scope_1275"
+            },
+            "allocation_usd": 160.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_220",
+            "scope": {
+              "scope_id": "scope_1275"
+            },
+            "spend_usd": 664.08,
+            "qualifying_outcomes": 110,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.04,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "substitution_rate",
+              "value": 7.41,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 32,
+              "denominator": 432
+            }
+          },
+          {
+            "ad_variant_id": "ad_221",
+            "scope": {
+              "scope_id": "scope_1275"
+            },
+            "spend_usd": 664.08,
+            "qualifying_outcomes": 82,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.1,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "substitution_rate",
+              "value": 6.38,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 24,
+              "denominator": 376
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_220",
+            "element": "video opening",
+            "proposed_change": "Test a direct-to-camera opening by Kathryn Hahn instead of the current porch-delivery sequence to see if it improves early retention.",
+            "reference": "00:00–00:01.3",
+            "reason": "The current opening has a 21.01% drop-off rate; a more personal hook may improve engagement.",
+            "source_id": "video-segment_618"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_391",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "video creative presentation"
+            ],
+            "held_fixed": [
+              "audience",
+              "placement",
+              "delivery dates",
+              "offer",
+              "destination"
+            ],
+            "finding": "Ad 220 (arm_02) outperformed Ad 221 (arm_01) with a lower cost per outcome ($6.04 vs $8.10) and 34.15% higher outcome volume, while both remained well within the 10% substitution rate limit.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          },
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "A: Current porch-delivery opening",
+              "B: Direct-to-camera opening"
+            ],
+            "varied": [
+              "video opening segment"
+            ],
+            "held_fixed": [
+              "audience",
+              "placement",
+              "offer",
+              "destination",
+              "CTA",
+              "remaining video footage"
+            ],
+            "finding": null,
+            "decision_rule": "Improvement in cost per outcome and retention rate while maintaining substitution rate <= 10%.",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_391",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "ab-test_391",
+            "detail": "Comparison of ad_220 and ad_221 performance."
+          },
+          {
+            "source_id": "ad_220",
+            "detail": "Creative details for the winning variant."
+          }
+        ],
+        "rationale": "Ad 220 is the winner for the Atlanta grocery account, delivering a lower cost per outcome ($6.04) compared to Ad 221 ($8.10) while maintaining a safe substitution rate of 7.41% (well below the 10% limit). Both variants were tested in the same scope (scope_1275) with identical spend. Ad 220 is approved for the full $160 budget. A follow-up test is proposed to optimize the opening segment (00:00–00:01.3) of Ad 220, which currently sees a 21.01% drop-off."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "test_feasibility",
+            "severity": "blocker",
+            "field": "comparisons_json",
+            "description": "The proposed follow-up A/B test lacks the required cost and feasibility analysis (estimated_cost_usd, available_for_test_usd, fits_budget, fits_deadline).",
+            "suggested_fix": "Calculate the estimated cost for the proposed test (using the testing allowance or remaining budget), verify if it fits the budget, and confirm if it meets the decision deadline."
+          },
+          {
+            "category": "creative_citation",
+            "severity": "blocker",
+            "field": "creative_recommendations_json",
+            "description": "The proposed change to the 'video opening' is not a concrete edit to an existing element but a vague suggestion, and the reference timestamp '00:00–00:01.3' is not a single segment but a range covering multiple segments.",
+            "suggested_fix": "Specify a concrete change to a specific video segment (e.g., 'Replace segment video-segment_618 with a new 1.3s clip of Kathryn Hahn speaking directly to camera') and ensure the reference matches the provided segment IDs."
+          }
+        ],
+        "summary": "The plan is rejected due to missing test feasibility metrics and non-specific creative recommendations."
+      }
+    },
+    {
+      "stage": "repair_2",
+      "attempt": 2,
+      "plan": {
+        "case_id": "case_391",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_220",
+            "scope": {
+              "scope_id": "scope_1275"
+            },
+            "allocation_usd": 160.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_220",
+            "scope": {
+              "scope_id": "scope_1275"
+            },
+            "spend_usd": 664.08,
+            "qualifying_outcomes": 110,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.04,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "substitution_rate",
+              "value": 7.41,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 32,
+              "denominator": 432
+            }
+          },
+          {
+            "ad_variant_id": "ad_221",
+            "scope": {
+              "scope_id": "scope_1275"
+            },
+            "spend_usd": 664.08,
+            "qualifying_outcomes": 82,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.1,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "substitution_rate",
+              "value": 6.38,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 24,
+              "denominator": 376
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_220",
+            "element": "video opening",
+            "proposed_change": "Replace the current porch-delivery opening (video-segment_618) with a direct-to-camera greeting from Kathryn Hahn to reduce the 21.01% drop-off rate.",
+            "reference": "00:04.9–00:06.7",
+            "reason": "Segment 618 currently experiences a 21.01% drop-off, suggesting the initial porch-delivery visual is not retaining viewers as effectively as the later segments.",
+            "source_id": "video-segment_618"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_391",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "video creative presentation"
+            ],
+            "held_fixed": [
+              "audience",
+              "placement",
+              "delivery dates",
+              "offer",
+              "destination"
+            ],
+            "finding": "Ad 220 (arm_02) outperformed Ad 221 (arm_01) with a lower cost per outcome ($6.04 vs $8.10) and 34.15% higher outcome volume, while both remained well within the 10% substitution rate limit.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          },
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "A: Current porch-delivery opening",
+              "B: Direct-to-camera opening"
+            ],
+            "varied": [
+              "video opening segment"
+            ],
+            "held_fixed": [
+              "audience",
+              "placement",
+              "offer",
+              "destination",
+              "CTA",
+              "remaining video footage"
+            ],
+            "finding": null,
+            "decision_rule": "Improvement in cost per outcome and retention rate while maintaining substitution rate <= 10%.",
+            "estimated_cost_usd": 160.0,
+            "available_for_test_usd": 0.0,
+            "fits_budget": false,
+            "fits_deadline": true
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_391",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "ab-test_391",
+            "detail": "Comparison of ad_220 and ad_221 performance."
+          },
+          {
+            "source_id": "ad_220",
+            "detail": "Creative details for the winning variant."
+          },
+          {
+            "source_id": "video-segment_618",
+            "detail": "Retention and drop-off metrics for the opening segment of ad_220."
+          }
+        ],
+        "rationale": "Ad 220 is the winner for the Atlanta grocery account, delivering a lower cost per outcome ($6.04) compared to Ad 221 ($8.10) while maintaining a safe substitution rate of 7.41% (well below the 10% limit). Ad 220 is approved for the full $160 budget. A follow-up test is proposed to optimize the opening segment (video-segment_618), which currently sees a 21.01% drop-off. The proposed test is currently unfunded as the full budget is allocated to the winning rollout."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "test_feasibility",
+            "severity": "blocker",
+            "field": "comparisons_json",
+            "description": "The proposed follow-up A/B test is marked as 'fits_budget': false because the entire budget is allocated to the rollout, yet the plan does not explain how to reconcile this with the requirement to propose a clean next test.",
+            "suggested_fix": "Either reduce the rollout allocation to accommodate the test cost or explicitly state that the test is proposed for a future budget cycle, ensuring the 'fits_budget' field reflects the current $0 available for testing."
+          },
+          {
+            "category": "creative_citation",
+            "severity": "blocker",
+            "field": "creative_recommendations_json",
+            "description": "The proposed change suggests replacing the opening with a 'direct-to-camera greeting', but the provided creative inspection for ad_220 does not contain such a segment to use as a reference.",
+            "suggested_fix": "Propose a change based on existing segments or clearly identify that the new creative element must be produced, ensuring the recommendation is grounded in the provided media descriptions."
+          }
+        ],
+        "summary": "The plan is blocked due to an infeasible test proposal (budget conflict) and a hallucinated creative recommendation not supported by the provided media segments."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": false,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_391",
+      "prompt_tokens": 15682,
+      "completion_tokens": 1170,
+      "latency_ms": 4265,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_391",
+      "prompt_tokens": 14935,
+      "completion_tokens": 278,
+      "latency_ms": 1593,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_391",
+      "prompt_tokens": 16784,
+      "completion_tokens": 1295,
+      "latency_ms": 3482,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_391",
+      "prompt_tokens": 14991,
+      "completion_tokens": 325,
+      "latency_ms": 1683,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_391",
+      "prompt_tokens": 16899,
+      "completion_tokens": 1400,
+      "latency_ms": 3597,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_391",
+      "prompt_tokens": 15044,
+      "completion_tokens": 319,
+      "latency_ms": 2790,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_391",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_220",
+        "scope": {
+          "scope_id": "scope_1275"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_220",
+        "scope": {
+          "scope_id": "scope_1275"
+        },
+        "spend_usd": 664.08,
+        "qualifying_outcomes": 110,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 432
+        }
+      },
+      {
+        "ad_variant_id": "ad_221",
+        "scope": {
+          "scope_id": "scope_1275"
+        },
+        "spend_usd": 664.08,
+        "qualifying_outcomes": 82,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 6.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 376
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_220",
+        "element": "video opening",
+        "proposed_change": "Replace the current porch-delivery opening (video-segment_618) with a direct-to-camera greeting from Kathryn Hahn to reduce the 21.01% drop-off rate.",
+        "reference": "00:04.9–00:06.7",
+        "reason": "Segment 618 currently experiences a 21.01% drop-off, suggesting the initial porch-delivery visual is not retaining viewers as effectively as the later segments.",
+        "source_id": "video-segment_618"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_391",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "video creative presentation"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "delivery dates",
+          "offer",
+          "destination"
+        ],
+        "finding": "Ad 220 (arm_02) outperformed Ad 221 (arm_01) with a lower cost per outcome ($6.04 vs $8.10) and 34.15% higher outcome volume, while both remained well within the 10% substitution rate limit.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current porch-delivery opening",
+          "B: Direct-to-camera opening"
+        ],
+        "varied": [
+          "video opening segment"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "destination",
+          "CTA",
+          "remaining video footage"
+        ],
+        "finding": null,
+        "decision_rule": "Improvement in cost per outcome and retention rate while maintaining substitution rate <= 10%.",
+        "estimated_cost_usd": 160.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_391",
+        "detail": "Objective, budget, and secondary limit."
+      },
+      {
+        "source_id": "ab-test_391",
+        "detail": "Comparison of ad_220 and ad_221 performance."
+      },
+      {
+        "source_id": "ad_220",
+        "detail": "Creative details for the winning variant."
+      },
+      {
+        "source_id": "video-segment_618",
+        "detail": "Retention and drop-off metrics for the opening segment of ad_220."
+      }
+    ],
+    "rationale": "Ad 220 is the winner for the Atlanta grocery account, delivering a lower cost per outcome ($6.04) compared to Ad 221 ($8.10) while maintaining a safe substitution rate of 7.41% (well below the 10% limit). Ad 220 is approved for the full $160 budget. A follow-up test is proposed to optimize the opening segment (video-segment_618), which currently sees a 21.01% drop-off. The proposed test is currently unfunded as the full budget is allocated to the winning rollout."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": false
+}

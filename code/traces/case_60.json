@@ -1,0 +1,380 @@
+{
+  "case_id": "case_60",
+  "request": {
+    "case_id": "case_60",
+    "campaign_id": "campaign_16",
+    "question": "Which creative earns the next $150 when the client is optimizing for receipt-verified eligible in-store purchases and caps the invalid campaign-code rate at 10%? Count one eligible paid parlour purchase per campaign code, verified by the store receipt.",
+    "as_of": "2026-05-23",
+    "decision_deadline": "2026-05-25",
+    "budget_usd": "150",
+    "objective": "cost_per_outcome",
+    "success_event": "verified_eligible_in_store_purchase",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "invalid_campaign_code_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_16"
+      },
+      "source_ids": [
+        "campaign_16"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_60",
+        "campaign_id": "campaign_16",
+        "as_of": "2026-05-23"
+      },
+      "source_ids": [
+        "ad_167",
+        "ad_188",
+        "ad_71",
+        "ad_72",
+        "ad_73",
+        "ad_74",
+        "campaign_16",
+        "case_60",
+        "delivery_834",
+        "delivery_835",
+        "delivery_836",
+        "outcome-report_1672",
+        "outcome-report_1673",
+        "outcome-report_1674",
+        "outcome-report_1675",
+        "outcome-report_1676",
+        "outcome-report_1677",
+        "scope_342",
+        "scope_343",
+        "scope_344",
+        "secondary-report_903",
+        "secondary-report_904",
+        "secondary-report_905"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_60",
+        "as_of": "2026-05-23"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_73",
+        "case_id": "case_60",
+        "as_of": "2026-05-23"
+      },
+      "source_ids": [
+        "ad_73"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_74",
+        "case_id": "case_60",
+        "as_of": "2026-05-23"
+      },
+      "source_ids": [
+        "ad_74"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_72",
+        "case_id": "case_60",
+        "as_of": "2026-05-23"
+      },
+      "source_ids": [
+        "ad_72"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_71",
+        "case_id": "case_60",
+        "as_of": "2026-05-23"
+      },
+      "source_ids": [
+        "ad_71"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_167",
+        "case_id": "case_60",
+        "as_of": "2026-05-23"
+      },
+      "source_ids": [
+        "ad_167"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_188",
+        "case_id": "case_60",
+        "as_of": "2026-05-23"
+      },
+      "source_ids": [
+        "ad_188"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74",
+    "campaign_16",
+    "case_60",
+    "delivery_834",
+    "delivery_835",
+    "delivery_836",
+    "outcome-report_1672",
+    "outcome-report_1673",
+    "outcome-report_1674",
+    "outcome-report_1675",
+    "outcome-report_1676",
+    "outcome-report_1677",
+    "scope_342",
+    "scope_343",
+    "scope_344",
+    "secondary-report_903",
+    "secondary-report_904",
+    "secondary-report_905"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_60",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_71",
+            "scope": {
+              "scope_id": "scope_343"
+            },
+            "allocation_usd": 150.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_71",
+            "scope": {
+              "scope_id": "scope_343"
+            },
+            "spend_usd": 373.48,
+            "qualifying_outcomes": 40,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 9.34,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "invalid_campaign_code_rate",
+              "value": 8.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 32,
+              "denominator": 400
+            }
+          },
+          {
+            "ad_variant_id": "ad_72",
+            "scope": {
+              "scope_id": "scope_342"
+            },
+            "spend_usd": 373.48,
+            "qualifying_outcomes": 60,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.22,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "invalid_campaign_code_rate",
+              "value": 11.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": false,
+              "numerator": 44,
+              "denominator": 400
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "campaign_16",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "scope_343",
+            "detail": "Eligible scope with remaining capacity."
+          },
+          {
+            "source_id": "ad_71",
+            "detail": "Passing secondary metric and eligible for funding."
+          },
+          {
+            "source_id": "ad_72",
+            "detail": "Fails secondary limit (11% > 10%)."
+          }
+        ],
+        "rationale": "The campaign objective is to maximize verified in-store purchases while maintaining an invalid campaign-code rate <= 10%. Ad variant 'ad_72' in scope 'scope_342' is excluded because its invalid rate of 11% exceeds the limit. Ad variant 'ad_71' in scope 'scope_343' is the only eligible, passing placement. It has a remaining scope capacity of USD 150, which is fully allocated to meet the requested USD 150 budget."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the only eligible, passing ad variant (ad_71) and allocates the full budget within the scope's capacity."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_60",
+      "prompt_tokens": 10342,
+      "completion_tokens": 825,
+      "latency_ms": 10347,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_60",
+      "prompt_tokens": 9254,
+      "completion_tokens": 51,
+      "latency_ms": 1374,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_60",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_343"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_343"
+        },
+        "spend_usd": 373.48,
+        "qualifying_outcomes": 40,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.34,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 400
+        }
+      },
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_342"
+        },
+        "spend_usd": 373.48,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.22,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 11.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false,
+          "numerator": 44,
+          "denominator": 400
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "campaign_16",
+        "detail": "Objective, budget, and secondary limit."
+      },
+      {
+        "source_id": "scope_343",
+        "detail": "Eligible scope with remaining capacity."
+      },
+      {
+        "source_id": "ad_71",
+        "detail": "Passing secondary metric and eligible for funding."
+      },
+      {
+        "source_id": "ad_72",
+        "detail": "Fails secondary limit (11% > 10%)."
+      }
+    ],
+    "rationale": "The campaign objective is to maximize verified in-store purchases while maintaining an invalid campaign-code rate <= 10%. Ad variant 'ad_72' in scope 'scope_342' is excluded because its invalid rate of 11% exceeds the limit. Ad variant 'ad_71' in scope 'scope_343' is the only eligible, passing placement. It has a remaining scope capacity of USD 150, which is fully allocated to meet the requested USD 150 budget."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

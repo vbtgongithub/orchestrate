@@ -1,0 +1,437 @@
+{
+  "case_id": "case_399",
+  "request": {
+    "case_id": "case_399",
+    "campaign_id": "campaign_26",
+    "question": "Review the A/B report for net contribution from retained Coastal Collection orders. Can the team apply the proposed creative edit in New York before the next flight? Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+    "as_of": "2026-06-20",
+    "decision_deadline": "2026-06-23",
+    "budget_usd": "155",
+    "objective": "net_value",
+    "success_event": "retained_eligible_coastal_collection_order",
+    "outcome_value_usd": "42.0",
+    "incentive_cost_usd": "",
+    "secondary_metric": "coastal_collection_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_26"
+      },
+      "source_ids": [
+        "campaign_26"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_399",
+        "campaign_id": "campaign_26",
+        "as_of": "2026-06-20"
+      },
+      "source_ids": [
+        "ab-test_399",
+        "ad_123",
+        "ad_124",
+        "ad_125",
+        "ad_126",
+        "ad_182",
+        "campaign_26",
+        "case_399",
+        "delivery_684",
+        "delivery_685",
+        "delivery_686",
+        "outcome-report_1423",
+        "outcome-report_1424",
+        "outcome-report_1425",
+        "outcome-report_1426",
+        "outcome-report_1427",
+        "outcome-report_1428",
+        "scope_233",
+        "scope_234",
+        "secondary-report_780",
+        "secondary-report_781",
+        "secondary-report_783"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_399",
+        "as_of": "2026-06-20"
+      },
+      "source_ids": [
+        "ab-test_399"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_123",
+        "case_id": "case_399",
+        "as_of": "2026-06-20"
+      },
+      "source_ids": [
+        "ad_123"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_125",
+        "case_id": "case_399",
+        "as_of": "2026-06-20"
+      },
+      "source_ids": [
+        "ad_125"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_124",
+        "case_id": "case_399",
+        "as_of": "2026-06-20"
+      },
+      "source_ids": [
+        "ad_124"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_126",
+        "case_id": "case_399",
+        "as_of": "2026-06-20"
+      },
+      "source_ids": [
+        "ad_126"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_182",
+        "case_id": "case_399",
+        "as_of": "2026-06-20"
+      },
+      "source_ids": [
+        "ad_182"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ab-test_399",
+    "ad_123",
+    "ad_124",
+    "ad_125",
+    "ad_126",
+    "ad_182",
+    "campaign_26",
+    "case_399",
+    "delivery_684",
+    "delivery_685",
+    "delivery_686",
+    "outcome-report_1423",
+    "outcome-report_1424",
+    "outcome-report_1425",
+    "outcome-report_1426",
+    "outcome-report_1427",
+    "outcome-report_1428",
+    "scope_233",
+    "scope_234",
+    "secondary-report_780",
+    "secondary-report_781",
+    "secondary-report_783"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [
+      "secondary-report_782"
+    ],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_399",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_123",
+            "scope": {
+              "scope_id": "scope_233"
+            },
+            "allocation_usd": 155.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_123",
+            "scope": {
+              "scope_id": "scope_233"
+            },
+            "spend_usd": 373.4,
+            "qualifying_outcomes": 65,
+            "primary": {
+              "name": "net_value",
+              "value": 2356.6,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "coastal_collection_return_rate",
+              "value": 6.61,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 16,
+              "denominator": 242
+            }
+          },
+          {
+            "ad_variant_id": "ad_182",
+            "scope": {
+              "scope_id": "scope_233"
+            },
+            "spend_usd": 373.4,
+            "qualifying_outcomes": 110,
+            "primary": {
+              "name": "net_value",
+              "value": 4246.6,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "coastal_collection_return_rate",
+              "value": null,
+              "unit": "percent",
+              "status": "pending",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": null,
+              "numerator": null,
+              "denominator": 279
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_182",
+            "element": "ad copy opening",
+            "proposed_change": "Maintain the new opening line tested in Arm B, but wait for the return rate to settle before full-scale rollout.",
+            "reference": "Check availability for the Coastal Collection open earbuds first.",
+            "reason": "Arm B (ad_182) shows a 69.23% lift in qualifying outcomes compared to the control (ad_123), but the return rate is currently pending and does not settle until 2026-06-24, which is after the decision deadline.",
+            "source_id": "ab-test_399"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_399",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "opening line of ad copy"
+            ],
+            "held_fixed": [
+              "audience",
+              "platform",
+              "placement",
+              "delivery dates",
+              "media asset",
+              "offer",
+              "CTA",
+              "total arm spend"
+            ],
+            "finding": "Arm B (ad_182) outperformed the control (ad_123) with 110 vs 65 outcomes (+69.23% lift). However, Arm B's return rate is pending until 2026-06-24, failing the decision deadline requirement. Arm A (ad_123) is confirmed to meet the return rate limit (6.61% <= 8%).",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "ab-test_399",
+            "detail": "A/B test results showing performance lift for ad_182 but pending secondary metric status."
+          },
+          {
+            "source_id": "campaign_26",
+            "detail": "Campaign brief confirming decision deadline and success criteria."
+          },
+          {
+            "source_id": "scope_233",
+            "detail": "Scope eligibility and max spend for New York."
+          }
+        ],
+        "rationale": "The team cannot apply the proposed creative edit (ad_182) in New York before the next flight because its secondary metric (return rate) is pending and will not settle until 2026-06-24, which is past the 2026-06-23 decision deadline. Per the policy, we cannot fund placements with pending secondary metrics. Therefore, the full budget of 155 USD is allocated to the confirmed, passing control ad (ad_123) to ensure performance within the return rate guardrail."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies that the creative edit cannot be applied due to the pending secondary metric and correctly allocates the budget to the confirmed, passing control ad."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_399",
+      "prompt_tokens": 10210,
+      "completion_tokens": 1213,
+      "latency_ms": 3487,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_399",
+      "prompt_tokens": 9457,
+      "completion_tokens": 52,
+      "latency_ms": 1447,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_399",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_233"
+        },
+        "allocation_usd": 155.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_233"
+        },
+        "spend_usd": 373.4,
+        "qualifying_outcomes": 65,
+        "primary": {
+          "name": "net_value",
+          "value": 2356.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 6.61,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 242
+        }
+      },
+      {
+        "ad_variant_id": "ad_182",
+        "scope": {
+          "scope_id": "scope_233"
+        },
+        "spend_usd": 373.4,
+        "qualifying_outcomes": 110,
+        "primary": {
+          "name": "net_value",
+          "value": 4246.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 279
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_182",
+        "element": "ad copy opening",
+        "proposed_change": "Maintain the new opening line tested in Arm B, but wait for the return rate to settle before full-scale rollout.",
+        "reference": "Check availability for the Coastal Collection open earbuds first.",
+        "reason": "Arm B (ad_182) shows a 69.23% lift in qualifying outcomes compared to the control (ad_123), but the return rate is currently pending and does not settle until 2026-06-24, which is after the decision deadline.",
+        "source_id": "ab-test_399"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_399",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "opening line of ad copy"
+        ],
+        "held_fixed": [
+          "audience",
+          "platform",
+          "placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "CTA",
+          "total arm spend"
+        ],
+        "finding": "Arm B (ad_182) outperformed the control (ad_123) with 110 vs 65 outcomes (+69.23% lift). However, Arm B's return rate is pending until 2026-06-24, failing the decision deadline requirement. Arm A (ad_123) is confirmed to meet the return rate limit (6.61% <= 8%).",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_399",
+        "detail": "A/B test results showing performance lift for ad_182 but pending secondary metric status."
+      },
+      {
+        "source_id": "campaign_26",
+        "detail": "Campaign brief confirming decision deadline and success criteria."
+      },
+      {
+        "source_id": "scope_233",
+        "detail": "Scope eligibility and max spend for New York."
+      }
+    ],
+    "rationale": "The team cannot apply the proposed creative edit (ad_182) in New York before the next flight because its secondary metric (return rate) is pending and will not settle until 2026-06-24, which is past the 2026-06-23 decision deadline. Per the policy, we cannot fund placements with pending secondary metrics. Therefore, the full budget of 155 USD is allocated to the confirmed, passing control ad (ad_123) to ensure performance within the return rate guardrail."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

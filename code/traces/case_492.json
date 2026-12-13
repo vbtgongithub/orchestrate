@@ -1,0 +1,381 @@
+{
+  "case_id": "case_492",
+  "request": {
+    "case_id": "case_492",
+    "campaign_id": "campaign_26",
+    "question": "Which additional spend can we actually use for net contribution from retained Coastal Collection orders before the next operating cutoff? Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+    "as_of": "2026-06-18",
+    "decision_deadline": "2026-06-21",
+    "budget_usd": "155",
+    "objective": "net_value",
+    "success_event": "retained_eligible_coastal_collection_order",
+    "outcome_value_usd": "42.0",
+    "incentive_cost_usd": "",
+    "secondary_metric": "coastal_collection_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_26"
+      },
+      "source_ids": [
+        "campaign_26"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_492",
+        "campaign_id": "campaign_26",
+        "as_of": "2026-06-18"
+      },
+      "source_ids": [
+        "ad-limit_386",
+        "ad-limit_387",
+        "ad-limit_388",
+        "ad-limit_389",
+        "ad_123",
+        "ad_124",
+        "ad_125",
+        "ad_126",
+        "ad_182",
+        "campaign_26",
+        "case_492",
+        "delivery_1787",
+        "delivery_1788",
+        "outcome-report_3753",
+        "outcome-report_3754",
+        "outcome-report_3755",
+        "outcome-report_3756",
+        "scope_966",
+        "scope_967",
+        "secondary-report_1856",
+        "secondary-report_1857"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_492",
+        "as_of": "2026-06-18"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_123",
+        "case_id": "case_492",
+        "as_of": "2026-06-18"
+      },
+      "source_ids": [
+        "ad_123"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_125",
+        "case_id": "case_492",
+        "as_of": "2026-06-18"
+      },
+      "source_ids": [
+        "ad_125"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_124",
+        "case_id": "case_492",
+        "as_of": "2026-06-18"
+      },
+      "source_ids": [
+        "ad_124"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_126",
+        "case_id": "case_492",
+        "as_of": "2026-06-18"
+      },
+      "source_ids": [
+        "ad_126"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_182",
+        "case_id": "case_492",
+        "as_of": "2026-06-18"
+      },
+      "source_ids": [
+        "ad_182"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_386",
+    "ad-limit_387",
+    "ad-limit_388",
+    "ad-limit_389",
+    "ad_123",
+    "ad_124",
+    "ad_125",
+    "ad_126",
+    "ad_182",
+    "campaign_26",
+    "case_492",
+    "delivery_1787",
+    "delivery_1788",
+    "outcome-report_3753",
+    "outcome-report_3754",
+    "outcome-report_3755",
+    "outcome-report_3756",
+    "scope_966",
+    "scope_967",
+    "secondary-report_1856",
+    "secondary-report_1857"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_492",
+        "allocations_json": [],
+        "unallocated_budget_usd": 155.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_123",
+            "scope": {
+              "scope_id": "scope_966"
+            },
+            "spend_usd": 943.32,
+            "qualifying_outcomes": 276,
+            "primary": {
+              "name": "net_value",
+              "value": 10648.68,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "coastal_collection_return_rate",
+              "value": 4.76,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 24,
+              "denominator": 504
+            }
+          },
+          {
+            "ad_variant_id": "ad_124",
+            "scope": {
+              "scope_id": "scope_967"
+            },
+            "spend_usd": 943.32,
+            "qualifying_outcomes": 204,
+            "primary": {
+              "name": "net_value",
+              "value": 7624.68,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "coastal_collection_return_rate",
+              "value": 4.35,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 12,
+              "denominator": 276
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "campaign_26",
+            "detail": "Objective net_value, budget USD 690, testing allowance USD 340, and secondary limit coastal_collection_return_rate <= 8%."
+          },
+          {
+            "source_id": "case_492",
+            "detail": "Question asks which additional spend can be used for net contribution from retained Coastal Collection orders before the next operating cutoff, using paid fulfilled orders after accounting for returns."
+          },
+          {
+            "source_id": "ad-limit_387",
+            "detail": "ad_123 in scope_966 has remaining_capacity 0 and max_spend_usd 0, blocking further allocation."
+          },
+          {
+            "source_id": "ad-limit_389",
+            "detail": "ad_124 in scope_967 has remaining_capacity null and max_spend_usd 77.0, but no active remaining spend capacity reported."
+          },
+          {
+            "source_id": "outcome-report_3754",
+            "detail": "ad_123 qualifying_outcomes 276, spend_usd 943.32."
+          },
+          {
+            "source_id": "outcome-report_3756",
+            "detail": "ad_124 qualifying_outcomes 204, spend_usd 943.32."
+          },
+          {
+            "source_id": "secondary-report_1856",
+            "detail": "ad_123 secondary return_rate 4.76% with numerator 24 denominator 504, meets <= 8% limit."
+          },
+          {
+            "source_id": "secondary-report_1857",
+            "detail": "ad_124 secondary return_rate 4.35% with numerator 12 denominator 276, meets <= 8% limit."
+          }
+        ],
+        "rationale": "Both ad_123 (scope_966, New York) and ad_124 (scope_967, Massachusetts) pass the secondary guardrail (return rates 4.76% and 4.35%, both <= 8%). However, ad_123 is blocked by active ad limit ad-limit_387 with remaining_capacity 0 and max_spend_usd 0, so no additional spend can be allocated to scope_966. ad_124 in scope_967 has an active ad limit ad-limit_389 with max_spend_usd 77.0 and remaining_capacity null; because remaining_capacity is not a reported positive number, the placement cannot be booked with additional spend under the as-of evidence. With both eligible placements either blocked or lacking confirmed remaining capacity, no allocations_json entries are funded. The entire budget of USD 155.0 remains unallocated. The net_value objective favors minimizing spend per qualifying outcome; ad_123 shows higher net_value (10648.68) but is capped at zero, while ad_124 shows lower net_value (7624.68) but also cannot receive further funding. The question asks for additional spend before the next operating cutoff; until ad-limit_388 becomes active on 2026-06-22 for ad_123 or until a confirmed remaining capacity is reported for ad_124, no additional USD can be deployed."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "No blockers found; the plan correctly leaves the budget unallocated because both placements are either blocked by zero capacity or lack confirmed positive remaining capacity, and all secondary limits and numeric values are grounded in the deterministic evidence."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "sarvam-105b",
+      "role": "planner",
+      "case_id": "case_492",
+      "prompt_tokens": 20173,
+      "completion_tokens": 2048,
+      "latency_ms": 8960,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_492",
+      "prompt_tokens": 8868,
+      "completion_tokens": 54,
+      "latency_ms": 688,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_492",
+    "allocations_json": [],
+    "unallocated_budget_usd": 155.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_966"
+        },
+        "spend_usd": 943.32,
+        "qualifying_outcomes": 276,
+        "primary": {
+          "name": "net_value",
+          "value": 10648.68,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 4.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 504
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_967"
+        },
+        "spend_usd": 943.32,
+        "qualifying_outcomes": 204,
+        "primary": {
+          "name": "net_value",
+          "value": 7624.68,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 4.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 276
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "campaign_26",
+        "detail": "Objective net_value, budget USD 690, testing allowance USD 340, and secondary limit coastal_collection_return_rate <= 8%."
+      },
+      {
+        "source_id": "case_492",
+        "detail": "Question asks which additional spend can be used for net contribution from retained Coastal Collection orders before the next operating cutoff, using paid fulfilled orders after accounting for returns."
+      },
+      {
+        "source_id": "ad-limit_387",
+        "detail": "ad_123 in scope_966 has remaining_capacity 0 and max_spend_usd 0, blocking further allocation."
+      },
+      {
+        "source_id": "ad-limit_389",
+        "detail": "ad_124 in scope_967 has remaining_capacity null and max_spend_usd 77.0, but no active remaining spend capacity reported."
+      },
+      {
+        "source_id": "outcome-report_3754",
+        "detail": "ad_123 qualifying_outcomes 276, spend_usd 943.32."
+      },
+      {
+        "source_id": "outcome-report_3756",
+        "detail": "ad_124 qualifying_outcomes 204, spend_usd 943.32."
+      },
+      {
+        "source_id": "secondary-report_1856",
+        "detail": "ad_123 secondary return_rate 4.76% with numerator 24 denominator 504, meets <= 8% limit."
+      },
+      {
+        "source_id": "secondary-report_1857",
+        "detail": "ad_124 secondary return_rate 4.35% with numerator 12 denominator 276, meets <= 8% limit."
+      }
+    ],
+    "rationale": "Both ad_123 (scope_966, New York) and ad_124 (scope_967, Massachusetts) pass the secondary guardrail (return rates 4.76% and 4.35%, both <= 8%). However, ad_123 is blocked by active ad limit ad-limit_387 with remaining_capacity 0 and max_spend_usd 0, so no additional spend can be allocated to scope_966. ad_124 in scope_967 has an active ad limit ad-limit_389 with max_spend_usd 77.0 and remaining_capacity null; because remaining_capacity is not a reported positive number, the placement cannot be booked with additional spend under the as-of evidence. With both eligible placements either blocked or lacking confirmed remaining capacity, no allocations_json entries are funded. The entire budget of USD 155.0 remains unallocated. The net_value objective favors minimizing spend per qualifying outcome; ad_123 shows higher net_value (10648.68) but is capped at zero, while ad_124 shows lower net_value (7624.68) but also cannot receive further funding. The question asks for additional spend before the next operating cutoff; until ad-limit_388 becomes active on 2026-06-22 for ad_123 or until a confirmed remaining capacity is reported for ad_124, no additional USD can be deployed."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

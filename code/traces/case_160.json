@@ -1,0 +1,464 @@
+{
+  "case_id": "case_160",
+  "request": {
+    "case_id": "case_160",
+    "campaign_id": "campaign_04",
+    "question": "Can we use Lindt to set an engagement target for the next creative test? Which client spend still makes sense for confirmed free-gift claims? Use delivery_2050 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. A gift claim counts once an eligible participant receives confirmation that their bar will be sent.",
+    "as_of": "2026-12-13",
+    "decision_deadline": "2026-12-15",
+    "budget_usd": "135",
+    "objective": "cost_per_outcome",
+    "success_event": "confirmed_eligible_gift_claim",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "rejected_eligible_area_claim_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_04"
+      },
+      "source_ids": [
+        "campaign_04"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_160",
+        "campaign_id": "campaign_04",
+        "as_of": "2026-12-13"
+      },
+      "source_ids": [
+        "ad_147",
+        "ad_148",
+        "ad_18",
+        "ad_19",
+        "ad_20",
+        "ad_21",
+        "ad_22",
+        "ad_23",
+        "campaign_04",
+        "case_160",
+        "delivery_2047",
+        "delivery_2048",
+        "delivery_2049",
+        "delivery_2050",
+        "delivery_2096",
+        "delivery_726",
+        "delivery_727",
+        "outcome-report_1053",
+        "outcome-report_1054",
+        "outcome-report_1055",
+        "outcome-report_1056",
+        "outcome-report_4300",
+        "outcome-report_4301",
+        "outcome-report_4302",
+        "outcome-report_4303",
+        "outcome-report_4304",
+        "outcome-report_4305",
+        "outcome-report_4306",
+        "outcome-report_4307",
+        "outcome-report_4308",
+        "outcome-report_4403",
+        "outcome-report_4404",
+        "scope_1144",
+        "scope_1145",
+        "secondary-report_2104",
+        "secondary-report_2105",
+        "secondary-report_2106"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_160",
+        "as_of": "2026-12-13"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_23",
+        "case_id": "case_160",
+        "as_of": "2026-12-13"
+      },
+      "source_ids": [
+        "ad_23"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_21",
+        "case_id": "case_160",
+        "as_of": "2026-12-13"
+      },
+      "source_ids": [
+        "ad_21"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_18",
+        "case_id": "case_160",
+        "as_of": "2026-12-13"
+      },
+      "source_ids": [
+        "ad_18"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_19",
+        "case_id": "case_160",
+        "as_of": "2026-12-13"
+      },
+      "source_ids": [
+        "ad_19"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_20",
+        "case_id": "case_160",
+        "as_of": "2026-12-13"
+      },
+      "source_ids": [
+        "ad_20"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_22",
+        "case_id": "case_160",
+        "as_of": "2026-12-13"
+      },
+      "source_ids": [
+        "ad_22"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_148",
+        "case_id": "case_160",
+        "as_of": "2026-12-13"
+      },
+      "source_ids": [
+        "ad_148"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_147",
+        "case_id": "case_160",
+        "as_of": "2026-12-13"
+      },
+      "source_ids": [
+        "ad_147"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_147",
+    "ad_148",
+    "ad_18",
+    "ad_19",
+    "ad_20",
+    "ad_21",
+    "ad_22",
+    "ad_23",
+    "campaign_04",
+    "case_160",
+    "delivery_2047",
+    "delivery_2048",
+    "delivery_2049",
+    "delivery_2050",
+    "delivery_2096",
+    "delivery_726",
+    "delivery_727",
+    "outcome-report_1053",
+    "outcome-report_1054",
+    "outcome-report_1055",
+    "outcome-report_1056",
+    "outcome-report_4300",
+    "outcome-report_4301",
+    "outcome-report_4302",
+    "outcome-report_4303",
+    "outcome-report_4304",
+    "outcome-report_4305",
+    "outcome-report_4306",
+    "outcome-report_4307",
+    "outcome-report_4308",
+    "outcome-report_4403",
+    "outcome-report_4404",
+    "scope_1144",
+    "scope_1145",
+    "secondary-report_2104",
+    "secondary-report_2105",
+    "secondary-report_2106"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_160",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_21",
+            "scope": {
+              "scope_id": "scope_1144"
+            },
+            "allocation_usd": 135.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_21",
+            "scope": {
+              "scope_id": "scope_1144"
+            },
+            "spend_usd": 1135.4,
+            "qualifying_outcomes": 140,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.11,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "rejected_eligible_area_claim_rate",
+              "value": 4.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 19,
+              "denominator": 475
+            }
+          },
+          {
+            "ad_variant_id": "ad_23",
+            "scope": {
+              "scope_id": "scope_1144"
+            },
+            "spend_usd": 1135.4,
+            "qualifying_outcomes": 100,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 11.35,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "rejected_eligible_area_claim_rate",
+              "value": 5.77,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 30,
+              "denominator": 520
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_20",
+            "element": "visuals",
+            "proposed_change": "Incorporate high-quality imagery of traditionally wrapped gift boxes into the creative to strengthen the visual promise of a 'free gift'.",
+            "reference": "Wrapped gift boxes (green, red, gold) with red bows",
+            "reason": "The peer creative (Lindt) uses explicit imagery of wrapped gifts to evoke a festive, gift-giving emotion, whereas current Cadbury ads rely on cartoon characters or a booth setting.",
+            "source_id": "ad_20"
+          }
+        ],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_160",
+            "detail": "Budget of 135 USD and secondary limit of 8%."
+          },
+          {
+            "source_id": "scope_1144",
+            "detail": "Eligible scope in Greater London with a max spend of 135 USD."
+          },
+          {
+            "source_id": "ad_21",
+            "detail": "Lowest CPA (8.11 USD) and passing secondary rate (4.0%)."
+          },
+          {
+            "source_id": "ad_23",
+            "detail": "Higher CPA (11.35 USD) but passing secondary rate (5.77%)."
+          },
+          {
+            "source_id": "delivery_2050",
+            "detail": "Lindt engagement data: 1,539 outbound clicks on 58,023 impressions (2.65% CTR)."
+          },
+          {
+            "source_id": "ad_20",
+            "detail": "Peer creative visual details regarding wrapped gift boxes."
+          }
+        ],
+        "rationale": "Lindt's delivery_2050 can be used to set an engagement target for future tests, as it provides a clear benchmark of 1,539 outbound clicks (2.65% CTR) for the same audience and region. For confirmed free-gift claims, spend only makes sense for ad_21 in scope_1144, as it is the most efficient passing variant with a CPA of 8.11 USD (compared to 11.35 USD for ad_23) and a secondary rejection rate of 4.0%, well within the 8% limit. The full budget of 135 USD is allocated to ad_21, matching the scope cap. A creative recommendation is made to adopt Lindt's use of 'Wrapped gift boxes (green, red, gold) with red bows' to better visualize the gift offer."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the most efficient variant (ad_21) within the budget and scope constraints, uses the requested delivery_2050 as a benchmark, and provides a valid creative recommendation based on the peer creative."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_160",
+      "prompt_tokens": 34829,
+      "completion_tokens": 2364,
+      "latency_ms": 144910,
+      "attempts": 3,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_160",
+      "prompt_tokens": 14871,
+      "completion_tokens": 68,
+      "latency_ms": 4376,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_160",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_1144"
+        },
+        "allocation_usd": 135.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_1144"
+        },
+        "spend_usd": 1135.4,
+        "qualifying_outcomes": 140,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.11,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 4.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 19,
+          "denominator": 475
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_1144"
+        },
+        "spend_usd": 1135.4,
+        "qualifying_outcomes": 100,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.35,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 5.77,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 520
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_20",
+        "element": "visuals",
+        "proposed_change": "Incorporate high-quality imagery of traditionally wrapped gift boxes into the creative to strengthen the visual promise of a 'free gift'.",
+        "reference": "Wrapped gift boxes (green, red, gold) with red bows",
+        "reason": "The peer creative (Lindt) uses explicit imagery of wrapped gifts to evoke a festive, gift-giving emotion, whereas current Cadbury ads rely on cartoon characters or a booth setting.",
+        "source_id": "ad_20"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_160",
+        "detail": "Budget of 135 USD and secondary limit of 8%."
+      },
+      {
+        "source_id": "scope_1144",
+        "detail": "Eligible scope in Greater London with a max spend of 135 USD."
+      },
+      {
+        "source_id": "ad_21",
+        "detail": "Lowest CPA (8.11 USD) and passing secondary rate (4.0%)."
+      },
+      {
+        "source_id": "ad_23",
+        "detail": "Higher CPA (11.35 USD) but passing secondary rate (5.77%)."
+      },
+      {
+        "source_id": "delivery_2050",
+        "detail": "Lindt engagement data: 1,539 outbound clicks on 58,023 impressions (2.65% CTR)."
+      },
+      {
+        "source_id": "ad_20",
+        "detail": "Peer creative visual details regarding wrapped gift boxes."
+      }
+    ],
+    "rationale": "Lindt's delivery_2050 can be used to set an engagement target for future tests, as it provides a clear benchmark of 1,539 outbound clicks (2.65% CTR) for the same audience and region. For confirmed free-gift claims, spend only makes sense for ad_21 in scope_1144, as it is the most efficient passing variant with a CPA of 8.11 USD (compared to 11.35 USD for ad_23) and a secondary rejection rate of 4.0%, well within the 8% limit. The full budget of 135 USD is allocated to ad_21, matching the scope cap. A creative recommendation is made to adopt Lindt's use of 'Wrapped gift boxes (green, red, gold) with red bows' to better visualize the gift offer."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

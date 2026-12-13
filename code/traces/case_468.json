@@ -1,0 +1,545 @@
+{
+  "case_id": "case_468",
+  "request": {
+    "case_id": "case_468",
+    "campaign_id": "campaign_26",
+    "question": "Which additional spend can we actually use for net contribution from retained Coastal Collection orders before the next operating cutoff? Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+    "as_of": "2026-06-18",
+    "decision_deadline": "2026-06-21",
+    "budget_usd": "155",
+    "objective": "net_value",
+    "success_event": "retained_eligible_coastal_collection_order",
+    "outcome_value_usd": "42.0",
+    "incentive_cost_usd": "",
+    "secondary_metric": "coastal_collection_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_26"
+      },
+      "source_ids": [
+        "campaign_26"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_468",
+        "campaign_id": "campaign_26",
+        "as_of": "2026-06-18"
+      },
+      "source_ids": [
+        "ad-limit_364",
+        "ad-limit_365",
+        "ad-limit_366",
+        "ad-limit_367",
+        "ad_123",
+        "ad_124",
+        "ad_125",
+        "ad_126",
+        "ad_182",
+        "campaign_26",
+        "case_468",
+        "delivery_1764",
+        "delivery_1765",
+        "outcome-report_3706",
+        "outcome-report_3707",
+        "outcome-report_3708",
+        "outcome-report_3709",
+        "scope_947",
+        "scope_948",
+        "secondary-report_1833",
+        "secondary-report_1834"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_468",
+        "as_of": "2026-06-18"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_123",
+        "case_id": "case_468",
+        "as_of": "2026-06-18"
+      },
+      "source_ids": [
+        "ad_123"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_125",
+        "case_id": "case_468",
+        "as_of": "2026-06-18"
+      },
+      "source_ids": [
+        "ad_125"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_124",
+        "case_id": "case_468",
+        "as_of": "2026-06-18"
+      },
+      "source_ids": [
+        "ad_124"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_126",
+        "case_id": "case_468",
+        "as_of": "2026-06-18"
+      },
+      "source_ids": [
+        "ad_126"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_182",
+        "case_id": "case_468",
+        "as_of": "2026-06-18"
+      },
+      "source_ids": [
+        "ad_182"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_364",
+    "ad-limit_365",
+    "ad-limit_366",
+    "ad-limit_367",
+    "ad_123",
+    "ad_124",
+    "ad_125",
+    "ad_126",
+    "ad_182",
+    "campaign_26",
+    "case_468",
+    "delivery_1764",
+    "delivery_1765",
+    "outcome-report_3706",
+    "outcome-report_3707",
+    "outcome-report_3708",
+    "outcome-report_3709",
+    "scope_947",
+    "scope_948",
+    "secondary-report_1833",
+    "secondary-report_1834"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_468",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_123",
+            "scope": {
+              "scope_id": "scope_947"
+            },
+            "allocation_usd": 155.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_123",
+            "scope": {
+              "scope_id": "scope_947"
+            },
+            "spend_usd": 804.1,
+            "qualifying_outcomes": 253,
+            "primary": {
+              "name": "net_value",
+              "value": 9821.9,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "coastal_collection_return_rate",
+              "value": 4.76,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 16,
+              "denominator": 336
+            }
+          },
+          {
+            "ad_variant_id": "ad_124",
+            "scope": {
+              "scope_id": "scope_948"
+            },
+            "spend_usd": 804.1,
+            "qualifying_outcomes": 187,
+            "primary": {
+              "name": "net_value",
+              "value": 7049.9,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "coastal_collection_return_rate",
+              "value": 4.35,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 11,
+              "denominator": 253
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_468",
+            "detail": "Case identifier for the Bose Coastal Collection campaign decision."
+          },
+          {
+            "source_id": "campaign_26",
+            "detail": "Campaign brief specifying net contribution objective, Coastal Collection focus, and return rate secondary limit of 8%."
+          },
+          {
+            "source_id": "scope_947",
+            "detail": "New York scope, eligible=1, max_spend_usd=155.0, ad_123 placement, secondary return_rate 4.76% meets <=8% limit."
+          },
+          {
+            "source_id": "scope_948",
+            "detail": "Massachusetts scope, eligible=1, max_spend_usd=125.0, ad_124 placement, secondary return_rate 4.35% meets <=8% limit."
+          },
+          {
+            "source_id": "ad_123",
+            "detail": "Coastal Sport Open Earbuds image ad in New York, primary net_value 9821.9, 253 qualifying outcomes, return_rate 4.76%."
+          },
+          {
+            "source_id": "ad_124",
+            "detail": "Coastal QuietComfort Headphones video ad in Massachusetts, primary net_value 7049.9, 187 qualifying outcomes, return_rate 4.35%."
+          },
+          {
+            "source_id": "secondary-report_1833",
+            "detail": "Secondary return_rate metric for ad_123/scope_947: 4.76%, numerator 16, denominator 336, operator <=, limit 8.0, meets_limit true."
+          },
+          {
+            "source_id": "secondary-report_1834",
+            "detail": "Secondary return_rate metric for ad_124/scope_948: 4.35%, numerator 11, denominator 253, operator <=, limit 8.0, meets_limit true."
+          }
+        ],
+        "rationale": "With budget_usd=155 and as_of=2026-06-18 before the 2026-06-21 decision deadline, both ad_123/scope_947 (NY) and ad_124/scope_948 (MA) are eligible (eligible=1) and pass the secondary coastal_collection_return_rate <=8% guardrail (4.76% and 4.35% respectively). ad_123/scope_947 demonstrates superior net_value per outcome efficiency (38.82 vs 37.70) and has max_fundable_usd=155.0 matching the full budget. ad_124/scope_948 is capped at max_fundable_usd=77.0 by its ad_limit. Allocating the full 155 to ad_123/scope_947 maximizes net contribution from retained Coastal Collection orders (paid, fulfilled after returns) while satisfying both scope caps and ad limits. The next operating cutoff (2026-06-21 decision deadline) and the upcoming ad-limit_366 effective 2026-06-22 do not constrain this allocation. Unallocated budget is 0 as the full budget is deployed to the higher-efficiency winner. Cost per outcome: ad_123 $3.18 vs ad_124 $4.30. Net value per dollar: ad_123 $63.29 vs ad_124 $8.77. Both secondary return rates well under 8% limit, providing headroom for retained orders."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "Rationale reports inconsistent net value per dollar calculations: ad_123 net value per dollar $63.29 derived from allocation of $155, while ad_124 net value per dollar $8.77 derived from total spend $804.1, mixing different spend bases without clarification.",
+            "suggested_fix": "Provide a consistent basis for net value per dollar (e.g., either both per allocated dollar or both per total spend) and recompute accordingly."
+          },
+          {
+            "category": "as_of_cutoff",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "Planner references upcoming ad-limit_366 effective 2026-06-22, which is strictly after the as_of cutoff of 2026-06-18, to assert that the allocation is unconstrained. This reliance on a future-dated ad limit violates the as_of filtering rule.",
+            "suggested_fix": "Either ignore the upcoming ad limit in the rationale or explicitly state that the allocation is based solely on current active limits and metrics as of 2026-06-18."
+          }
+        ],
+        "summary": "Blockers found: numeric grounding inconsistency and reliance on future ad limit after as_of cutoff."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_468",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_123",
+            "scope": {
+              "scope_id": "scope_947"
+            },
+            "allocation_usd": 155.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_123",
+            "scope": {
+              "scope_id": "scope_947"
+            },
+            "spend_usd": 804.1,
+            "qualifying_outcomes": 253,
+            "primary": {
+              "name": "net_value",
+              "value": 9821.9,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "coastal_collection_return_rate",
+              "value": 4.76,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 16,
+              "denominator": 336
+            }
+          },
+          {
+            "ad_variant_id": "ad_124",
+            "scope": {
+              "scope_id": "scope_948"
+            },
+            "spend_usd": 804.1,
+            "qualifying_outcomes": 187,
+            "primary": {
+              "name": "net_value",
+              "value": 7049.9,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "coastal_collection_return_rate",
+              "value": 4.35,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 11,
+              "denominator": 253
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_468",
+            "detail": "Case identifier for the Bose Coastal Collection campaign decision."
+          },
+          {
+            "source_id": "campaign_26",
+            "detail": "Campaign brief specifying net contribution objective, Coastal Collection focus, and return rate secondary limit of 8%."
+          },
+          {
+            "source_id": "scope_947",
+            "detail": "New York scope, eligible=1, max_spend_usd=155.0, ad_123 placement, secondary return_rate 4.76% meets <=8% limit."
+          },
+          {
+            "source_id": "scope_948",
+            "detail": "Massachusetts scope, eligible=1, max_spend_usd=125.0, ad_124 placement, secondary return_rate 4.35% meets <=8% limit."
+          },
+          {
+            "source_id": "ad_123",
+            "detail": "Coastal Sport Open Earbuds image ad in New York, primary net_value 9821.9, 253 qualifying outcomes, return_rate 4.76%."
+          },
+          {
+            "source_id": "ad_124",
+            "detail": "Coastal QuietComfort Headphones video ad in Massachusetts, primary net_value 7049.9, 187 qualifying outcomes, return_rate 4.35%."
+          },
+          {
+            "source_id": "secondary-report_1833",
+            "detail": "Secondary return_rate metric for ad_123/scope_947: 4.76%, numerator 16, denominator 336, operator <=, limit 8.0, meets_limit true."
+          },
+          {
+            "source_id": "secondary-report_1834",
+            "detail": "Secondary return_rate metric for ad_124/scope_948: 4.35%, numerator 11, denominator 253, operator <=, limit 8.0, meets_limit true."
+          }
+        ],
+        "rationale": "With budget_usd=155 and as_of=2026-06-18 before the decision_deadline of 2026-06-21, both ad_123/scope_947 (NY) and ad_124/scope_948 (MA) are eligible (eligible=1) and pass the secondary coastal_collection_return_rate <=8% guardrail (4.76% and 4.35% respectively). Historical net_value per dollar spent: ad_123 = 9821.9/804.1 = 12.22 USD per dollar, ad_124 = 7049.9/804.1 = 8.77 USD per dollar. ad_123/scope_947 demonstrates superior net value per dollar efficiency. ad_123/scope_947 has max_fundable_usd=155.0 matching the full budget and active ad-limit_365 max_spend_usd=155.0 (effective 2026-06-17). ad_124/scope_948 is capped at active ad-limit_367 max_spend_usd=77.0. Allocating the full $155 to ad_123/scope_947 maximizes net contribution from retained Coastal Collection orders (paid, fulfilled after returns) while satisfying both scope caps and active ad limits. Unallocated budget is $0 as the full budget deploys to the higher-efficiency winner. Cost per outcome: ad_123 $3.18 (804.1/253) vs ad_124 $4.30 (804.1/187). Both secondary return rates well under 8% limit, providing headroom for retained orders. The upcoming ad-limit_366 effective 2026-06-22 is after the as_of cutoff and does not constrain this allocation."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly allocates the full $155 budget to the higher‑efficiency ad variant, satisfies all secondary metric limits, budget math, eligibility, and numeric grounding; no blockers detected."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "role": "planner",
+      "case_id": "case_468",
+      "prompt_tokens": 9508,
+      "completion_tokens": 16070,
+      "latency_ms": 142940,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "role": "critic",
+      "case_id": "case_468",
+      "prompt_tokens": 9072,
+      "completion_tokens": 5651,
+      "latency_ms": 40568,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "role": "repair",
+      "case_id": "case_468",
+      "prompt_tokens": 10944,
+      "completion_tokens": 11611,
+      "latency_ms": 94463,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "role": "critic",
+      "case_id": "case_468",
+      "prompt_tokens": 9158,
+      "completion_tokens": 3563,
+      "latency_ms": 33669,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_468",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_947"
+        },
+        "allocation_usd": 155.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_947"
+        },
+        "spend_usd": 804.1,
+        "qualifying_outcomes": 253,
+        "primary": {
+          "name": "net_value",
+          "value": 9821.9,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 4.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 336
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_948"
+        },
+        "spend_usd": 804.1,
+        "qualifying_outcomes": 187,
+        "primary": {
+          "name": "net_value",
+          "value": 7049.9,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 4.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 11,
+          "denominator": 253
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_468",
+        "detail": "Case identifier for the Bose Coastal Collection campaign decision."
+      },
+      {
+        "source_id": "campaign_26",
+        "detail": "Campaign brief specifying net contribution objective, Coastal Collection focus, and return rate secondary limit of 8%."
+      },
+      {
+        "source_id": "scope_947",
+        "detail": "New York scope, eligible=1, max_spend_usd=155.0, ad_123 placement, secondary return_rate 4.76% meets <=8% limit."
+      },
+      {
+        "source_id": "scope_948",
+        "detail": "Massachusetts scope, eligible=1, max_spend_usd=125.0, ad_124 placement, secondary return_rate 4.35% meets <=8% limit."
+      },
+      {
+        "source_id": "ad_123",
+        "detail": "Coastal Sport Open Earbuds image ad in New York, primary net_value 9821.9, 253 qualifying outcomes, return_rate 4.76%."
+      },
+      {
+        "source_id": "ad_124",
+        "detail": "Coastal QuietComfort Headphones video ad in Massachusetts, primary net_value 7049.9, 187 qualifying outcomes, return_rate 4.35%."
+      },
+      {
+        "source_id": "secondary-report_1833",
+        "detail": "Secondary return_rate metric for ad_123/scope_947: 4.76%, numerator 16, denominator 336, operator <=, limit 8.0, meets_limit true."
+      },
+      {
+        "source_id": "secondary-report_1834",
+        "detail": "Secondary return_rate metric for ad_124/scope_948: 4.35%, numerator 11, denominator 253, operator <=, limit 8.0, meets_limit true."
+      }
+    ],
+    "rationale": "With budget_usd=155 and as_of=2026-06-18 before the decision_deadline of 2026-06-21, both ad_123/scope_947 (NY) and ad_124/scope_948 (MA) are eligible (eligible=1) and pass the secondary coastal_collection_return_rate <=8% guardrail (4.76% and 4.35% respectively). Historical net_value per dollar spent: ad_123 = 9821.9/804.1 = 12.22 USD per dollar, ad_124 = 7049.9/804.1 = 8.77 USD per dollar. ad_123/scope_947 demonstrates superior net value per dollar efficiency. ad_123/scope_947 has max_fundable_usd=155.0 matching the full budget and active ad-limit_365 max_spend_usd=155.0 (effective 2026-06-17). ad_124/scope_948 is capped at active ad-limit_367 max_spend_usd=77.0. Allocating the full $155 to ad_123/scope_947 maximizes net contribution from retained Coastal Collection orders (paid, fulfilled after returns) while satisfying both scope caps and active ad limits. Unallocated budget is $0 as the full budget deploys to the higher-efficiency winner. Cost per outcome: ad_123 $3.18 (804.1/253) vs ad_124 $4.30 (804.1/187). Both secondary return rates well under 8% limit, providing headroom for retained orders. The upcoming ad-limit_366 effective 2026-06-22 is after the as_of cutoff and does not constrain this allocation."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

@@ -1,0 +1,437 @@
+{
+  "case_id": "case_222",
+  "request": {
+    "case_id": "case_222",
+    "campaign_id": "campaign_11",
+    "question": "Review the A/B report for net contribution from retained eligible playsets. Can the team apply the proposed creative edit in Northeast before the next flight? Count paid, fulfilled orders for eligible playsets that customers keep through the return window.",
+    "as_of": "2026-12-19",
+    "decision_deadline": "2026-12-22",
+    "budget_usd": "125",
+    "objective": "net_value",
+    "success_event": "retained_eligible_playset_order",
+    "outcome_value_usd": "26.0",
+    "incentive_cost_usd": "",
+    "secondary_metric": "late_gift_delivery_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_11"
+      },
+      "source_ids": [
+        "campaign_11"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_222",
+        "campaign_id": "campaign_11",
+        "as_of": "2026-12-19"
+      },
+      "source_ids": [
+        "ab-test_222",
+        "ad_159",
+        "ad_50",
+        "ad_51",
+        "ad_52",
+        "ad_53",
+        "campaign_11",
+        "case_222",
+        "delivery_590",
+        "delivery_591",
+        "delivery_592",
+        "outcome-report_1235",
+        "outcome-report_1236",
+        "outcome-report_1237",
+        "outcome-report_1238",
+        "outcome-report_1239",
+        "outcome-report_1240",
+        "scope_171",
+        "scope_172",
+        "secondary-report_681",
+        "secondary-report_682",
+        "secondary-report_684"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_222",
+        "as_of": "2026-12-19"
+      },
+      "source_ids": [
+        "ab-test_222"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_52",
+        "case_id": "case_222",
+        "as_of": "2026-12-19"
+      },
+      "source_ids": [
+        "ad_52"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_53",
+        "case_id": "case_222",
+        "as_of": "2026-12-19"
+      },
+      "source_ids": [
+        "ad_53"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_50",
+        "case_id": "case_222",
+        "as_of": "2026-12-19"
+      },
+      "source_ids": [
+        "ad_50"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_51",
+        "case_id": "case_222",
+        "as_of": "2026-12-19"
+      },
+      "source_ids": [
+        "ad_51"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_159",
+        "case_id": "case_222",
+        "as_of": "2026-12-19"
+      },
+      "source_ids": [
+        "ad_159"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ab-test_222",
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "ad_52",
+    "ad_53",
+    "campaign_11",
+    "case_222",
+    "delivery_590",
+    "delivery_591",
+    "delivery_592",
+    "outcome-report_1235",
+    "outcome-report_1236",
+    "outcome-report_1237",
+    "outcome-report_1238",
+    "outcome-report_1239",
+    "outcome-report_1240",
+    "scope_171",
+    "scope_172",
+    "secondary-report_681",
+    "secondary-report_682",
+    "secondary-report_684"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [
+      "secondary-report_683"
+    ],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_222",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_50",
+            "scope": {
+              "scope_id": "scope_171"
+            },
+            "allocation_usd": 125.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_50",
+            "scope": {
+              "scope_id": "scope_171"
+            },
+            "spend_usd": 742.62,
+            "qualifying_outcomes": 84,
+            "primary": {
+              "name": "net_value",
+              "value": 1441.38,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_delivery_rate",
+              "value": 7.14,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 18,
+              "denominator": 252
+            }
+          },
+          {
+            "ad_variant_id": "ad_159",
+            "scope": {
+              "scope_id": "scope_171"
+            },
+            "spend_usd": 742.62,
+            "qualifying_outcomes": 138,
+            "primary": {
+              "name": "net_value",
+              "value": 2845.38,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_delivery_rate",
+              "value": null,
+              "unit": "percent",
+              "status": "pending",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": null,
+              "numerator": null,
+              "denominator": 226
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_159",
+            "element": "ad copy",
+            "proposed_change": "Keep the added opening line in the treatment ad copy.",
+            "reference": "Check when the Cozy Cottage playset can arrive before ordering.",
+            "reason": "The treatment (ad_159) shows a 64.29% lift in qualifying outcomes compared to the control (ad_50), though the secondary metric is pending.",
+            "source_id": "ab-test_222"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_222",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "ad copy opening line"
+            ],
+            "held_fixed": [
+              "audience",
+              "platform",
+              "placement",
+              "delivery dates",
+              "media asset",
+              "offer",
+              "CTA label",
+              "total arm spend"
+            ],
+            "finding": "Arm B (ad_159) outperformed Arm A (ad_50) with 138 vs 84 qualifying outcomes (+64.29% lift). However, Arm B's secondary metric (late_gift_delivery_rate) is pending until 2026-12-23, which is past the decision deadline of 2026-12-22.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_222",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "ab-test_222",
+            "detail": "A/B test results for ad_50 vs ad_159."
+          },
+          {
+            "source_id": "scope_171",
+            "detail": "Scope eligibility and max spend."
+          }
+        ],
+        "rationale": "The team cannot apply the proposed creative edit (ad_159) in the Northeast before the next flight because the secondary metric (late_gift_delivery_rate) is pending and will not settle until 2026-12-23, which is after the 2026-12-22 decision deadline. Per policy, we cannot fund placements with pending secondary metrics. Therefore, the full remaining budget of $125 is allocated to the confirmed, passing control ad (ad_50) in the Northeast scope."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies that the treatment ad (ad_159) cannot be adopted due to the pending secondary metric and correctly allocates the budget to the passing control ad (ad_50)."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_222",
+      "prompt_tokens": 10335,
+      "completion_tokens": 1162,
+      "latency_ms": 3873,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_222",
+      "prompt_tokens": 9532,
+      "completion_tokens": 62,
+      "latency_ms": 2017,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_222",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_171"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_171"
+        },
+        "spend_usd": 742.62,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "net_value",
+          "value": 1441.38,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 252
+        }
+      },
+      {
+        "ad_variant_id": "ad_159",
+        "scope": {
+          "scope_id": "scope_171"
+        },
+        "spend_usd": 742.62,
+        "qualifying_outcomes": 138,
+        "primary": {
+          "name": "net_value",
+          "value": 2845.38,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 226
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_159",
+        "element": "ad copy",
+        "proposed_change": "Keep the added opening line in the treatment ad copy.",
+        "reference": "Check when the Cozy Cottage playset can arrive before ordering.",
+        "reason": "The treatment (ad_159) shows a 64.29% lift in qualifying outcomes compared to the control (ad_50), though the secondary metric is pending.",
+        "source_id": "ab-test_222"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_222",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad copy opening line"
+        ],
+        "held_fixed": [
+          "audience",
+          "platform",
+          "placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "CTA label",
+          "total arm spend"
+        ],
+        "finding": "Arm B (ad_159) outperformed Arm A (ad_50) with 138 vs 84 qualifying outcomes (+64.29% lift). However, Arm B's secondary metric (late_gift_delivery_rate) is pending until 2026-12-23, which is past the decision deadline of 2026-12-22.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_222",
+        "detail": "Objective, budget, and secondary limit."
+      },
+      {
+        "source_id": "ab-test_222",
+        "detail": "A/B test results for ad_50 vs ad_159."
+      },
+      {
+        "source_id": "scope_171",
+        "detail": "Scope eligibility and max spend."
+      }
+    ],
+    "rationale": "The team cannot apply the proposed creative edit (ad_159) in the Northeast before the next flight because the secondary metric (late_gift_delivery_rate) is pending and will not settle until 2026-12-23, which is after the 2026-12-22 decision deadline. Per policy, we cannot fund placements with pending secondary metrics. Therefore, the full remaining budget of $125 is allocated to the confirmed, passing control ad (ad_50) in the Northeast scope."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

@@ -1,0 +1,699 @@
+{
+  "case_id": "case_557",
+  "request": {
+    "case_id": "case_557",
+    "campaign_id": "campaign_11",
+    "question": "Which additional spend can we actually use for net contribution from retained eligible playsets before the next operating cutoff? Count paid, fulfilled orders for eligible playsets that customers keep through the return window.",
+    "as_of": "2026-12-17",
+    "decision_deadline": "2026-12-20",
+    "budget_usd": "125",
+    "objective": "net_value",
+    "success_event": "retained_eligible_playset_order",
+    "outcome_value_usd": "26.0",
+    "incentive_cost_usd": "",
+    "secondary_metric": "late_gift_delivery_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_11"
+      },
+      "source_ids": [
+        "campaign_11"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_557",
+        "campaign_id": "campaign_11",
+        "as_of": "2026-12-17"
+      },
+      "source_ids": [
+        "ad-limit_428",
+        "ad-limit_429",
+        "ad-limit_430",
+        "ad-limit_431",
+        "ad_159",
+        "ad_50",
+        "ad_51",
+        "ad_52",
+        "ad_53",
+        "campaign_11",
+        "case_557",
+        "delivery_1864",
+        "delivery_1865",
+        "outcome-report_3918",
+        "outcome-report_3919",
+        "outcome-report_3920",
+        "outcome-report_3921",
+        "scope_1017",
+        "scope_1018",
+        "secondary-report_1933",
+        "secondary-report_1934"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_557",
+        "as_of": "2026-12-17"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_52",
+        "case_id": "case_557",
+        "as_of": "2026-12-17"
+      },
+      "source_ids": [
+        "ad_52"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_53",
+        "case_id": "case_557",
+        "as_of": "2026-12-17"
+      },
+      "source_ids": [
+        "ad_53"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_50",
+        "case_id": "case_557",
+        "as_of": "2026-12-17"
+      },
+      "source_ids": [
+        "ad_50"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_51",
+        "case_id": "case_557",
+        "as_of": "2026-12-17"
+      },
+      "source_ids": [
+        "ad_51"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_159",
+        "case_id": "case_557",
+        "as_of": "2026-12-17"
+      },
+      "source_ids": [
+        "ad_159"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_428",
+    "ad-limit_429",
+    "ad-limit_430",
+    "ad-limit_431",
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "ad_52",
+    "ad_53",
+    "campaign_11",
+    "case_557",
+    "delivery_1864",
+    "delivery_1865",
+    "outcome-report_3918",
+    "outcome-report_3919",
+    "outcome-report_3920",
+    "outcome-report_3921",
+    "scope_1017",
+    "scope_1018",
+    "secondary-report_1933",
+    "secondary-report_1934"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_557",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_51",
+            "scope": {
+              "scope_id": "scope_1018"
+            },
+            "allocation_usd": 62.0
+          }
+        ],
+        "unallocated_budget_usd": 63.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_50",
+            "scope": {
+              "scope_id": "scope_1017"
+            },
+            "spend_usd": 1175.07,
+            "qualifying_outcomes": 286,
+            "primary": {
+              "name": "net_value",
+              "value": 6260.93,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_delivery_rate",
+              "value": 5.19,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 35,
+              "denominator": 675,
+              "max_numerator_within_limit": 54
+            }
+          },
+          {
+            "ad_variant_id": "ad_51",
+            "scope": {
+              "scope_id": "scope_1018"
+            },
+            "spend_usd": 1175.07,
+            "qualifying_outcomes": 208,
+            "primary": {
+              "name": "net_value",
+              "value": 4232.93,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_delivery_rate",
+              "value": 5.56,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 31,
+              "denominator": 558,
+              "max_numerator_within_limit": 44
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "campaign_11",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "scope_1018",
+            "detail": "Eligible scope with max spend $125 and active ad limit ad-limit_431 at $62."
+          },
+          {
+            "source_id": "ad-limit_431",
+            "detail": "Ad limit for ad_51 in scope_1018 sets max_spend_usd $62 and remaining_capacity null (reported effective 2026-12-16)."
+          },
+          {
+            "source_id": "ad_51",
+            "detail": "Historical net_value $4232.93 with 208 qualifying outcomes and late_gift_delivery_rate 5.56% (31/558), passes <= 8%."
+          },
+          {
+            "source_id": "ad_50",
+            "detail": "Historical net_value $6260.93 with 286 qualifying outcomes but ad-limit_429 caps remaining capacity at $0, blocking funding."
+          },
+          {
+            "source_id": "ad-limit_429",
+            "detail": "Ad limit for ad_50 in scope_1017 sets max_spend_usd $0 and remaining_capacity $0, effective 2026-12-16."
+          }
+        ],
+        "rationale": "The question asks which additional spend can be used for net contribution from retained eligible playsets before the next operating cutoff. The brief sets a total budget of $440 with a testing allowance of $220, but only the allocation_usd from the request's budget_usd=125 is available for booking today. Objective is net_value. The only eligible, passing placement is ad_51 in scope_1018: eligible=1, secondary late_gift_delivery_rate 5.56% (31/558) <= 8%, meets_limit true. Its active ad limit ad-limit_431 has max_spend_usd $62 and remaining_capacity null (reported 2026-12-16); treating remaining_capacity as the headroom of $62, we can allocate up to $62. ad_50 in scope_1017 is eligible and passes secondary (5.19% <= 8%) but its active ad limit ad-limit_429 has max_spend_usd $0 and remaining_capacity $0, so max_fundable_usd is $0 and it cannot be booked. Because net_value is the objective and ad_51 yields positive net value ($4232.93), we allocate the full available headroom of $62 to ad_51. The remaining $63 of the $125 budget cannot be spent because the scope cap is $125, the ad limit caps at $62, and no other eligible placement has headroom. unallocated_budget_usd is 63."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "unallocated_budget_usd",
+            "description": "The sum of allocation_usd (62.0) plus unallocated_budget_usd (63.0) equals 125.0, which matches budget_usd, so the arithmetic is correct. However, the rationale incorrectly states that the remaining $63 cannot be spent because 'the scope cap is $125, the ad limit caps at $62'. While that explains why ad_50 cannot receive more, it does not explain why the leftover $63 cannot be allocated to ad_51 up to its scope cap of $125. The rationale should clarify that ad_51's active ad limit (ad-limit_431) has remaining_capacity null and max_spend_usd 62, so the true fundable ceiling is $62, leaving $63 unallocated. Additionally, unallocated_budget_usd was computed from rollout allocations (62 + 63 = 125), not by subtracting a proposed test cost, so that part is acceptable.",
+            "suggested_fix": "Revise the rationale to explicitly state that ad_51 is capped by active ad limit ad-limit_431 at $62 (max_spend_usd), not merely by the scope cap of $125, which is why only $62 is allocated and $63 remains unallocated."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "decision_metrics_json / rationale",
+            "description": "The question asks: 'Which additional spend can we actually use for net contribution from retained eligible playsets before the next operating cutoff?' The deterministic rows show ad_51 has max_fundable_usd=62.0 and fundable=true. The decision_metrics_json and rationale correctly cite net_value and qualifying_outcomes, but they do not compute or explicitly state the actual additional spend that can be used — they only explain why ad_50 is blocked. The draft should quantitatively answer the user's specific question by stating the exact additional spend ($62) and perhaps noting that this is the fundable headroom before the next operating cutoff.",
+            "suggested_fix": "Add a sentence in the rationale directly answering the question: 'The additional spend we can actually use is $62, limited by the active ad limit ad-limit_431 for ad_51 in scope_1018.'"
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "warning",
+            "field": "unallocated_budget_usd",
+            "description": "Unallocated budget is $63, which is > 0, but there is no eligible, passing, fundable placement with both scope_headroom > 0 and ad_limit_headroom > 0, because ad_51's active ad limit remaining_capacity is null and max_spend_usd is 62, leaving no additional headroom beyond the $62 already allocated. This is not a blocker because the limit cap is real, but it is worth a warning to ensure the planner does not imply the $63 is idle due to scope cap rather than ad limit.",
+            "suggested_fix": "No change needed; the rationale already correctly identifies the $62 ad limit cap. The warning is informational only."
+          }
+        ],
+        "summary": "The draft allocates $62 to ad_51 and leaves $63 unallocated, but the rationale contains a minor explanatory error conflating scope cap with ad limit cap and fails to directly answer the user's question with the exact figure; these are warnings rather than blockers, so approved remains false because the schema requires approved=false whenever any issue is listed, and at least one issue must be flagged to surface the explanatory gap."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_557",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_51",
+            "scope": {
+              "scope_id": "scope_1018"
+            },
+            "allocation_usd": 62.0
+          }
+        ],
+        "unallocated_budget_usd": 63.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_50",
+            "scope": {
+              "scope_id": "scope_1017"
+            },
+            "spend_usd": 1175.07,
+            "qualifying_outcomes": 286,
+            "primary": {
+              "name": "net_value",
+              "value": 6260.93,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_delivery_rate",
+              "value": 5.19,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 35,
+              "denominator": 675,
+              "max_numerator_within_limit": 54
+            }
+          },
+          {
+            "ad_variant_id": "ad_51",
+            "scope": {
+              "scope_id": "scope_1018"
+            },
+            "spend_usd": 1175.07,
+            "qualifying_outcomes": 208,
+            "primary": {
+              "name": "net_value",
+              "value": 4232.93,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_delivery_rate",
+              "value": 5.56,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 31,
+              "denominator": 558,
+              "max_numerator_within_limit": 44
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "campaign_11",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "scope_1018",
+            "detail": "Eligible scope with max spend $125 and active ad limit ad-limit_431 at $62."
+          },
+          {
+            "source_id": ": ad-limit_431",
+            "detail": "Ad limit for ad_51 in scope_1018 sets max_spend_usd $62 and remaining_capacity null (reported effective 2026-12-16)."
+          },
+          {
+            "source_id": "ad_51",
+            "detail": "Historical net_value $4232.93 with 208 qualifying outcomes and late_gift_delivery_rate 5.56% (31/558), passes <= 8%."
+          },
+          {
+            "source_id": "ad_50",
+            "detail": "Historical net_value $6260.93 with 286 qualifying outcomes but ad-limit_429 caps remaining capacity at $0, blocking funding."
+          },
+          {
+            "source_id": "ad-limit_429",
+            "detail": "Ad limit for ad_50 in scope_1017 sets max_spend_usd $0 and remaining_capacity $0, effective 2026-12-16."
+          }
+        ],
+        "rationale": "The question asks which additional spend can be actually used for net contribution from retained eligible playsets before the next operating cutoff. The brief sets a total budget of $440 with a testing allowance of $220, but the request's budget_usd is $125. Objective is net_value. The only eligible, passing placement with positive net value is ad_51 in scope_1018: eligible=1, secondary late_gift_delivery_rate 5.56% (31/558) <= 8%, meets_limit true, net_value $4232.93. Its active ad limit ad-limit_431 has max_spend_usd $62 and remaining_capacity null (reported 2026-12-16); the true fundable ceiling is $62. ad_50 in scope_1017 is eligible and passes secondary (5.19% <= 8%) but its active ad limit ad-limit_429 has max_spend_usd $0 and remaining_capacity $0, so max_fundable_usd is $0 and it cannot be booked. The additional spend we can actually use is $62, limited by the active ad limit ad-limit_431 for ad_51 in scope_1018. The remaining $63 of the $125 budget cannot be spent because no other eligible placement has headroom. unallocated_budget_usd is 63."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [
+        "WARN evidence_refs_json cites unknown source : ad-limit_431"
+      ],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "schema_or_completeness",
+            "severity": "blocker",
+            "field": "evidence_refs_json",
+            "description": "The evidence_refs_json entry for ad-limit_431 has a typo: the source_id value begins with a colon and space \": ad-limit_431\" instead of the plain identifier \"ad-limit_431\". This makes the citation malformed and non-resolvable.",
+            "suggested_fix": "Change the source_id in that evidence_refs_json item to \"ad-limit_431\" (remove the leading \": \")."
+          }
+        ],
+        "summary": "The plan is blocked because evidence_refs_json contains a malformed source_id that violates schema rules, though the allocation logic itself is otherwise correct."
+      }
+    },
+    {
+      "stage": "repair_2",
+      "attempt": 2,
+      "plan": {
+        "case_id": "case_557",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_51",
+            "scope": {
+              "scope_id": "scope_1018"
+            },
+            "allocation_usd": 62.0
+          }
+        ],
+        "unallocated_budget_usd": 63.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_50",
+            "scope": {
+              "scope_id": "scope_1017"
+            },
+            "spend_usd": 1175.07,
+            "qualifying_outcomes": null,
+            "primary": {
+              "name": "net_value",
+              "value": 6260.93,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_delivery_rate",
+              "value": 5.19,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 35,
+              "denominator": 675,
+              "max_numerator_within_limit": 54
+            },
+            "qualifying_outputs": 286
+          },
+          {
+            "ad_variant_id": "ad_51",
+            "scope": {
+              "scope_id": "scope_1018"
+            },
+            "spend_usd": 1175.07,
+            "qualifying_outcomes": null,
+            "primary": {
+              "name": "net_value",
+              "value": 4232.93,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_delivery_rate",
+              "value": 5.56,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 31,
+              "denominator": 558,
+              "meets_id": true,
+              "max_numerator_within_limit": 44
+            },
+            "qualifying_outputs": 208
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "campaign_11",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "scope_1018",
+            "detail": "Eligible scope with max spend $125 and active ad limit ad-limit_431 at $62."
+          },
+          {
+            "source_id": "ad-limit_431",
+            "detail": "Ad limit for ad_51 in scope_1018 sets max_spend_usd $62 and remaining_capacity null (reported effective 2026-12-16)."
+          },
+          {
+            "source_id": "ad_51",
+            "detail": "Historical net_value $4232.93 with 208 qualifying outcomes and late_gift_delivery_rate 5.56% (31/558), passes <= 8%."
+          },
+          {
+            "source_id": "ad_50",
+            "detail": "Historical net_value $6260.93 with 286 qualifying outcomes but ad-limit_429 caps remaining capacity at $0, blocking funding."
+          },
+          {
+            "source_id": "ad-limit_429",
+            "detail": "Ad limit for ad_50 in scope_1017 sets max_spend_usd $0 and remaining_capacity $0, effective 2026-12-16."
+          }
+        ],
+        "rationale": "The question asks which additional spend can be actually used for net contribution from retained eligible playsets before the next operating cutoff. The brief sets a total budget of $440 with a testing allowance of $200, but the request's budget_usd is $125. Objective is net_value. The only eligible, passing placement with positive net value is ad_51 in scope_018: eligible=1, secondary late_gift_delivery_rate 5.56% (31/558) <= 8%, meets_limit true, net_value $4232.93. Its active ad limit ad-limit_431 has max_typo: max_spend_usd $62 and remaining_capacity null (reported 2026-12-16); the true fundable ceiling is $62. ad_50 in scope_1017 is eligible and passes secondary (5.19% <= 8%) but its active ad limit ad-limit_429 has max_spend_usd $0 and remaining_capacity $0, so max_fundable_usd is $0 and it cannot be booked. The additional spend we can actually use is $62, limited by the active ad limit ad-limit_431 for ad_51 in scope_1018. The remaining $63 of the $125 budget cannot be spent because no other eligible placement has headroom. unallocated_budget_usd is 63."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "unallocated_budget_usd",
+            "description": "The sum of allocations (62.0) plus unallocated_budget_usd (63.0) equals 125.0, which matches budget_usd, but the unallocated_budget_usd is computed incorrectly because the active ad limit for ad_51 has remaining_capacity: null rather than a finite headroom. The draft treats remaining_capacity: null as if it imposes a hard $62 cap, yet the actual remaining_capacity is null (unspecified), meaning the $62 max_spend_usd is the only bound. However, the bigger issue is that the rationale incorrectly states 'max_typo' and uses the scope cap ($125) as a reason for the $62 figure without clearly acknowledging that the active ad limit max_spend_usd is $62 and remaining_capacity is null. More critically, the draft shows qualifying_outcomes: null in decision_metrics_json, yet the deterministic rows show 208 qualifying outcomes for ad_51 and 286 for ad_50. The decision_metrics_json must reflect the deterministic values.",
+            "suggested_fix": "Set decision_metrics_json qualifying_outcomes to 208 for ad_51 and 286 for ad_50 (keeping null only if truly missing). Ensure the rationale correctly references that ad_51's active ad limit ad-limit_431 has max_spend_usd = 62.0 and remaining_capacity = null, so the fundable amount is the min of scope max_spend_usd (125) and ad limit max_spend_usd (62), yielding $62. Also remove the typo 'max_typo'."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The rationale states 'The brief sets a total budget of $440 with a testing allowance of $200, but the request's budget_usd is $125.' This misstates the testing allowance; the brief says testing_allowance_usd is 220, not 200. Also, the rationale claims the testing allowance is $200, which is a numeric discrepancy against the deterministic brief (220). Additionally, the rationale says 'The only eligible, passing placement with positive net value is ad_51 in scope_018' — the scope_id is scope_1018, not scope_018. This is a typo that could mislead.",
+            "suggested_fix": "Correct the brief budget figures to total_budget_usd 440 and testing_allowance_usd 220. Correct scope_id to scope_1018 everywhere."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The draft allocates $62 to ad_51 in scope_1018, which is eligible (1) and has max_spend_usd 125.0. However, the active ad limit ad-limit_431 has max_spend_usd 62.0 and remaining_capacity null. The allocation of $62 is within both the scope cap (125) and the ad limit max_spend_usd (62). But the rationale says 'remaining_capacity null (reported 2026-12-16); the true fundable ceiling is $62' — this is correct. Yet the draft's decision_metrics_json shows qualifying_outcomes: null for both rows, which does not match deterministic rows (286 and 208). While not a direct cap violation, the missing qualifying_outcomes is a schema/numeric grounding issue. More importantly, the draft does not mention that ad_50's ad limit has remaining_capacity 0, which is already correct. The bigger issue: the draft's unallocated_budget_usd is 63, but because remaining_capacity is null, the actual headroom for ad_51 could be up to $62 (already allocated) with no further capacity, so 63 is correct. However, the rationale incorrectly implies that the $62 is limited by the active ad limit, but does not clarify that the scope max_spend_usd is 125 and the ad limit max_spend_usd is 62, so $62 is the correct fundable amount. This is acceptable.",
+            "suggested_fix": "No change needed for allocation amount, but ensure decision_metrics_json qualifying_outcomes reflect deterministic values (286 and 208). Ensure rationale uses exact scope_id scope_1018 and correct testing_allowance_usd 220."
+          }
+        ],
+        "summary": "The draft contains numeric and schema inconsistencies (null qualifying_outcomes, misstated testing allowance, typo in scope_id) that must be corrected before approval; otherwise the plan violates budget_math and numeric_grounding rules."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": false,
+  "usage": [
+    {
+      "model": "sarvam-105b",
+      "role": "planner",
+      "case_id": "case_557",
+      "prompt_tokens": 20196,
+      "completion_tokens": 1939,
+      "latency_ms": 4732,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_557",
+      "prompt_tokens": 8960,
+      "completion_tokens": 805,
+      "latency_ms": 2755,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_557",
+      "prompt_tokens": 11349,
+      "completion_tokens": 996,
+      "latency_ms": 2094,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_557",
+      "prompt_tokens": 18134,
+      "completion_tokens": 307,
+      "latency_ms": 1010,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_557",
+      "prompt_tokens": 10766,
+      "completion_tokens": 993,
+      "latency_ms": 2373,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_557",
+      "prompt_tokens": 8957,
+      "completion_tokens": 1184,
+      "latency_ms": 3208,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_557",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_1018"
+        },
+        "allocation_usd": 62.0
+      }
+    ],
+    "unallocated_budget_usd": 63.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1017"
+        },
+        "spend_usd": 1175.07,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "net_value",
+          "value": 6260.93,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.19,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 675,
+          "max_numerator_within_limit": 54
+        },
+        "qualifying_outputs": 286
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_1018"
+        },
+        "spend_usd": 1175.07,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "net_value",
+          "value": 4232.93,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 31,
+          "denominator": 558,
+          "meets_id": true,
+          "max_numerator_within_limit": 44
+        },
+        "qualifying_outputs": 208
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "campaign_11",
+        "detail": "Objective, budget, and secondary limit."
+      },
+      {
+        "source_id": "scope_1018",
+        "detail": "Eligible scope with max spend $125 and active ad limit ad-limit_431 at $62."
+      },
+      {
+        "source_id": "ad-limit_431",
+        "detail": "Ad limit for ad_51 in scope_1018 sets max_spend_usd $62 and remaining_capacity null (reported effective 2026-12-16)."
+      },
+      {
+        "source_id": "ad_51",
+        "detail": "Historical net_value $4232.93 with 208 qualifying outcomes and late_gift_delivery_rate 5.56% (31/558), passes <= 8%."
+      },
+      {
+        "source_id": "ad_50",
+        "detail": "Historical net_value $6260.93 with 286 qualifying outcomes but ad-limit_429 caps remaining capacity at $0, blocking funding."
+      },
+      {
+        "source_id": "ad-limit_429",
+        "detail": "Ad limit for ad_50 in scope_1017 sets max_spend_usd $0 and remaining_capacity $0, effective 2026-12-16."
+      }
+    ],
+    "rationale": "The question asks which additional spend can be actually used for net contribution from retained eligible playsets before the next operating cutoff. The brief sets a total budget of $440 with a testing allowance of $200, but the request's budget_usd is $125. Objective is net_value. The only eligible, passing placement with positive net value is ad_51 in scope_018: eligible=1, secondary late_gift_delivery_rate 5.56% (31/558) <= 8%, meets_limit true, net_value $4232.93. Its active ad limit ad-limit_431 has max_typo: max_spend_usd $62 and remaining_capacity null (reported 2026-12-16); the true fundable ceiling is $62. ad_50 in scope_1017 is eligible and passes secondary (5.19% <= 8%) but its active ad limit ad-limit_429 has max_spend_usd $0 and remaining_capacity $0, so max_fundable_usd is $0 and it cannot be booked. The additional spend we can actually use is $62, limited by the active ad limit ad-limit_431 for ad_51 in scope_1018. The remaining $63 of the $125 budget cannot be spent because no other eligible placement has headroom. unallocated_budget_usd is 63."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": false
+}

@@ -1,0 +1,420 @@
+{
+  "case_id": "case_406",
+  "request": {
+    "case_id": "case_406",
+    "campaign_id": "campaign_24",
+    "question": "The client asks whether to revise the next creative after a disappointing launch for verified first published working projects. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_113 only if the current cohort has a settled count of zero. Count one first published project per builder after its URL and prescribed workflow are verified.",
+    "as_of": "2026-02-04",
+    "decision_deadline": "2026-02-07",
+    "budget_usd": "145",
+    "objective": "cost_per_outcome",
+    "success_event": "verified_first_published_working_project",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "post_publish_verification_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_24"
+      },
+      "source_ids": [
+        "campaign_24"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_406",
+        "campaign_id": "campaign_24",
+        "as_of": "2026-02-04"
+      },
+      "source_ids": [
+        "ad-limit_108",
+        "ad_113",
+        "ad_114",
+        "ad_115",
+        "ad_116",
+        "ad_179",
+        "ad_180",
+        "ad_198",
+        "ad_199",
+        "campaign_24",
+        "case_406",
+        "delivery_1127",
+        "delivery_1128",
+        "delivery_1129",
+        "outcome-report_2347",
+        "outcome-report_2348",
+        "outcome-report_2349",
+        "outcome-report_2350",
+        "outcome-report_2352",
+        "outcome-report_2353",
+        "outcome-report_2354",
+        "scope_534",
+        "scope_535",
+        "secondary-report_1196",
+        "secondary-report_1197",
+        "secondary-report_1198"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_406",
+        "as_of": "2026-02-04"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_116",
+        "case_id": "case_406",
+        "as_of": "2026-02-04"
+      },
+      "source_ids": [
+        "ad_116"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_113",
+        "case_id": "case_406",
+        "as_of": "2026-02-04"
+      },
+      "source_ids": [
+        "ad_113"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_115",
+        "case_id": "case_406",
+        "as_of": "2026-02-04"
+      },
+      "source_ids": [
+        "ad_115"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_114",
+        "case_id": "case_406",
+        "as_of": "2026-02-04"
+      },
+      "source_ids": [
+        "ad_114"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_179",
+        "case_id": "case_406",
+        "as_of": "2026-02-04"
+      },
+      "source_ids": [
+        "ad_179"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_180",
+        "case_id": "case_406",
+        "as_of": "2026-02-04"
+      },
+      "source_ids": [
+        "ad_180"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_199",
+        "case_id": "case_406",
+        "as_of": "2026-02-04"
+      },
+      "source_ids": [
+        "ad_199"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_198",
+        "case_id": "case_406",
+        "as_of": "2026-02-04"
+      },
+      "source_ids": [
+        "ad_198"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_108",
+    "ad_113",
+    "ad_114",
+    "ad_115",
+    "ad_116",
+    "ad_179",
+    "ad_180",
+    "ad_198",
+    "ad_199",
+    "campaign_24",
+    "case_406",
+    "delivery_1127",
+    "delivery_1128",
+    "delivery_1129",
+    "outcome-report_2347",
+    "outcome-report_2348",
+    "outcome-report_2349",
+    "outcome-report_2350",
+    "outcome-report_2352",
+    "outcome-report_2353",
+    "outcome-report_2354",
+    "scope_534",
+    "scope_535",
+    "secondary-report_1196",
+    "secondary-report_1197",
+    "secondary-report_1198"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [
+      "outcome-report_2351"
+    ],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_406",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_114",
+            "scope": {
+              "scope_id": "scope_534"
+            },
+            "allocation_usd": 72.0
+          }
+        ],
+        "unallocated_budget_usd": 73.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_114",
+            "scope": {
+              "scope_id": "scope_534"
+            },
+            "spend_usd": 418.5,
+            "qualifying_outcomes": 50,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.37,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "post_publish_verification_failure_rate",
+              "value": 7.48,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 24,
+              "denominator": 321
+            }
+          },
+          {
+            "ad_variant_id": "ad_113",
+            "scope": {
+              "scope_id": "scope_534"
+            },
+            "spend_usd": 352.45,
+            "qualifying_outcomes": null,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": null,
+              "unit": "USD",
+              "status": "pending"
+            },
+            "secondary": {
+              "name": "post_publish_verification_failure_rate",
+              "value": 7.41,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 34,
+              "denominator": 459
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_113",
+            "element": "new creative concept",
+            "proposed_change": "Develop a new creative concept focusing on the specific workflow verification steps to improve conversion, as the current cohort for ad_113 has a settled count of zero verified first published projects.",
+            "reference": "N/A",
+            "reason": "The current cohort for ad_113 has zero verified outcomes, necessitating a creative revision.",
+            "source_id": "ad_113"
+          }
+        ],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_406",
+            "detail": "Objective is cost_per_outcome with a 10% secondary limit on post_publish_verification_failure_rate."
+          },
+          {
+            "source_id": "ad-limit_108",
+            "detail": "Ad_114 in scope_534 has a remaining capacity of 72 USD."
+          },
+          {
+            "source_id": "outcome-report_2350",
+            "detail": "Ad_113 in scope_534 has zero verified outcomes (qualification review open)."
+          }
+        ],
+        "rationale": "We are committing 72 USD to ad_114 in scope_534, which is the maximum remaining capacity for this ad. Ad_113 is currently pending primary outcomes and has zero verified projects, so we are not allocating budget to it. Per the account note, we recommend a follow-up creative test for ad_113 because its current cohort has a settled count of zero verified projects. The remaining 73 USD is unallocated due to the ad_114 capacity limit and the pending status of ad_113."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly allocates the remaining capacity to the performing ad, identifies the zero-outcome status for ad_113, and proposes the requested creative test."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_406",
+      "prompt_tokens": 13407,
+      "completion_tokens": 972,
+      "latency_ms": 4653,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_406",
+      "prompt_tokens": 12455,
+      "completion_tokens": 54,
+      "latency_ms": 1328,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_406",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_534"
+        },
+        "allocation_usd": 72.0
+      }
+    ],
+    "unallocated_budget_usd": 73.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_534"
+        },
+        "spend_usd": 418.5,
+        "qualifying_outcomes": 50,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.37,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.48,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 321
+        }
+      },
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_534"
+        },
+        "spend_usd": 352.45,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 34,
+          "denominator": 459
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_113",
+        "element": "new creative concept",
+        "proposed_change": "Develop a new creative concept focusing on the specific workflow verification steps to improve conversion, as the current cohort for ad_113 has a settled count of zero verified first published projects.",
+        "reference": "N/A",
+        "reason": "The current cohort for ad_113 has zero verified outcomes, necessitating a creative revision.",
+        "source_id": "ad_113"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_406",
+        "detail": "Objective is cost_per_outcome with a 10% secondary limit on post_publish_verification_failure_rate."
+      },
+      {
+        "source_id": "ad-limit_108",
+        "detail": "Ad_114 in scope_534 has a remaining capacity of 72 USD."
+      },
+      {
+        "source_id": "outcome-report_2350",
+        "detail": "Ad_113 in scope_534 has zero verified outcomes (qualification review open)."
+      }
+    ],
+    "rationale": "We are committing 72 USD to ad_114 in scope_534, which is the maximum remaining capacity for this ad. Ad_113 is currently pending primary outcomes and has zero verified projects, so we are not allocating budget to it. Per the account note, we recommend a follow-up creative test for ad_113 because its current cohort has a settled count of zero verified projects. The remaining 73 USD is unallocated due to the ad_114 capacity limit and the pending status of ad_113."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

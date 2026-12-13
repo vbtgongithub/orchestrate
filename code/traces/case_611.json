@@ -1,0 +1,868 @@
+{
+  "case_id": "case_611",
+  "request": {
+    "case_id": "case_611",
+    "campaign_id": "campaign_29",
+    "question": "Where would the next spend be backed by the most efficient qualified delivery for first submitted reviews of passing agent changes? Explain which breakdown matters. Credit one review per eligible developer once the assigned change passes the tests and they submit the review.",
+    "as_of": "2026-10-09",
+    "decision_deadline": "2026-10-12",
+    "budget_usd": "125",
+    "objective": "cost_per_outcome",
+    "success_event": "first_submitted_review_of_passing_agent_change",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "first_exercise_test_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "12"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_29"
+      },
+      "source_ids": [
+        "campaign_29"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_611",
+        "campaign_id": "campaign_29",
+        "as_of": "2026-10-09"
+      },
+      "source_ids": [
+        "ad_135",
+        "ad_136",
+        "ad_137",
+        "ad_138",
+        "ad_185",
+        "ad_186",
+        "ad_206",
+        "ad_207",
+        "campaign_29",
+        "case_611",
+        "delivery_1926",
+        "delivery_1927",
+        "delivery_1928",
+        "delivery_1929",
+        "delivery_1930",
+        "delivery_1931",
+        "outcome-report_4048",
+        "outcome-report_4049",
+        "outcome-report_4050",
+        "outcome-report_4051",
+        "outcome-report_4052",
+        "outcome-report_4053",
+        "outcome-report_4054",
+        "outcome-report_4055",
+        "outcome-report_4056",
+        "outcome-report_4057",
+        "outcome-report_4058",
+        "outcome-report_4059",
+        "scope_1058",
+        "scope_1059",
+        "scope_1060",
+        "secondary-report_1995",
+        "secondary-report_1996",
+        "secondary-report_1997",
+        "secondary-report_1998",
+        "secondary-report_1999",
+        "secondary-report_2000"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_611",
+        "as_of": "2026-10-09"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_136",
+        "case_id": "case_611",
+        "as_of": "2026-10-09"
+      },
+      "source_ids": [
+        "ad_136"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_138",
+        "case_id": "case_611",
+        "as_of": "2026-10-09"
+      },
+      "source_ids": [
+        "ad_138"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_137",
+        "case_id": "case_611",
+        "as_of": "2026-10-09"
+      },
+      "source_ids": [
+        "ad_137"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_135",
+        "case_id": "case_611",
+        "as_of": "2026-10-09"
+      },
+      "source_ids": [
+        "ad_135"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_186",
+        "case_id": "case_611",
+        "as_of": "2026-10-09"
+      },
+      "source_ids": [
+        "ad_186"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_185",
+        "case_id": "case_611",
+        "as_of": "2026-10-09"
+      },
+      "source_ids": [
+        "ad_185"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_206",
+        "case_id": "case_611",
+        "as_of": "2026-10-09"
+      },
+      "source_ids": [
+        "ad_206"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_207",
+        "case_id": "case_611",
+        "as_of": "2026-10-09"
+      },
+      "source_ids": [
+        "ad_207"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_135",
+    "ad_136",
+    "ad_137",
+    "ad_138",
+    "ad_185",
+    "ad_186",
+    "ad_206",
+    "ad_207",
+    "campaign_29",
+    "case_611",
+    "delivery_1926",
+    "delivery_1927",
+    "delivery_1928",
+    "delivery_1929",
+    "delivery_1930",
+    "delivery_1931",
+    "outcome-report_4048",
+    "outcome-report_4049",
+    "outcome-report_4050",
+    "outcome-report_4051",
+    "outcome-report_4052",
+    "outcome-report_4053",
+    "outcome-report_4054",
+    "outcome-report_4055",
+    "outcome-report_4056",
+    "outcome-report_4057",
+    "outcome-report_4058",
+    "outcome-report_4059",
+    "scope_1058",
+    "scope_1059",
+    "scope_1060",
+    "secondary-report_1995",
+    "secondary-report_1996",
+    "secondary-report_1997",
+    "secondary-report_1998",
+    "secondary-report_1999",
+    "secondary-report_2000"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_611",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_135",
+            "scope": {
+              "scope_id": "scope_1058"
+            },
+            "allocation_usd": 125.0
+          },
+          {
+            "ad_variant_id": "ad_136",
+            "scope": {
+              "scope_id": "scope_1058"
+            },
+            "allocation_usd": 0.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_135",
+            "scope": {
+              "scope_id": "scope_1058"
+            },
+            "spend_usd": 297.16,
+            "qualifying_outcomes": 80,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.71,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_exercise_test_failure_rate",
+              "value": 10.34,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 12,
+              "denominator": 116
+            }
+          },
+          {
+            "ad_variant_id": "ad_136",
+            "scope": {
+              "scope_id": "scope_1058"
+            },
+            "spend_usd": 297.16,
+            "qualifying_outcomes": 48,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.19,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_exercise_test_failure_rate",
+              "value": 9.52,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 32,
+              "denominator": 336
+            }
+          },
+          {
+            "ad_variant_id": "ad_135",
+            "scope": {
+              "scope_id": "scope_1059"
+            },
+            "spend_usd": 297.16,
+            "qualifying_outcomes": 44,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.75,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_exercise_test_failure_rate",
+              "value": 9.84,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 24,
+              "denominator": 244
+            }
+          },
+          {
+            "ad_variant_id": "ad_136",
+            "scope": {
+              "scope_id": "scope_1059"
+            },
+            "spend_usd": 297.16,
+            "qualifying_outcomes": 96,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.1,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_exercise_test_failure_rate",
+              "value": 9.41,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 32,
+              "denominator": 340
+            }
+          },
+          {
+            "ad_variant_id": "ad_135",
+            "scope": {
+              "scope_id": "scope_1060"
+            },
+            "spend_usd": 792.44,
+            "qualifying_outcomes": 92,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.61,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_exercise_test_failure_rate",
+              "value": 9.46,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 28,
+              "denominator": 296
+            }
+          },
+          {
+            "ad_variant_id": "ad_136",
+            "scope": {
+              "scope_id": "scope_1060"
+            },
+            "spend_usd": 561.28,
+            "qualifying_outcomes": 128,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.38,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_exercise_test_failure_rate",
+              "value": 8.33,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 16,
+              "denominator": 192
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_611",
+            "detail": "Objective is cost_per_outcome, budget is 125 USD, secondary limit is <= 12 percent first_exercise_test_failure_rate."
+          },
+          {
+            "source_id": "campaign_29",
+            "detail": "Brand Cursor, headline get developers to review their first Cursor agent change, total budget 660 USD with testing allowance 330 USD."
+          },
+          {
+            "source_id": "scope_1058",
+            "detail": "Eligible scope, max spend 125 USD, region Northeast, platform Facebook feed mobile iOS en-US age 18-24."
+          },
+          {
+            "source_id": "scope_1059",
+            "detail": "Scope not eligible for funding because max spend is 0 USD and closed/exhausted."
+          },
+          {
+            "source_id": "scope_1060",
+            "detail": "Scope not eligible because eligible flag is 0."
+          },
+          {
+            "source_id": "ad_135",
+            "detail": "Primary cost_per_outcome 3.71 USD, secondary first_exercise_test_failure_rate 10.34 percent, 80 qualifying outcomes in scope_1058."
+          },
+          {
+            "source_id": "ad_136",
+            "detail": "Primary cost_per_outcome 6.19 USD, secondary first_exercise_test_failure_rate 9.52 percent, 48 qualifying outcomes in scope_1058."
+          },
+          {
+            "source_id": "secondary-report_1995",
+            "detail": "Secondary report for ad_135 scope_1058 confirming first_exercise_test_failure_rate 10.34 percent with numerator 12 denominator 116."
+          },
+          {
+            "source_id": "secondary-report_1996",
+            "detail": "Secondary report for ad_136 scope_1058 confirming first_exercise_test_failure_rate 9.52 percent with numerator 32 denominator 336."
+          }
+        ],
+        "rationale": "The case budget is 125 USD. Only scope_1058 is eligible and fundable with a 125 USD cap. Within scope_1058, ad_135 has the lowest cost_per_outcome at 3.71 USD and meets the secondary limit (10.34 percent <= 12 percent), so it receives the full 125 USD allocation. ad_136 has a higher cost_per_outcome at 6.19 USD and also passes the secondary limit, but because only one scope has headroom and the budget is 125 USD, ad_135 is selected first. scope_1059 is closed/exhausted (max_spend_usd 0) and scope_1060 is ineligible (eligible == 0), so they receive no allocation. All other placements are blocked by scope caps or eligibility. sum(allocations) = 125, so unallocated_budget_usd = 0."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [
+        "WARN zero allocation listed for ad_136 in scope_1058"
+      ],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "ad_136 in scope_1058 has fundable=true, max_fundable_usd=125.0, eligible=1, and no active ad_limits preventing additional spend, yet the plan allocates 0.0 to it while leaving budget unallocated only because ad_135 is chosen first. With no indivisible-block or single-winner rule stated in the request, unallocated_budget_usd=0.0 with ad_136 still having headroom is acceptable only if the plan explicitly excludes it by a stated rule; otherwise this is a missed opportunity / improper allocation. The verify_plan warning confirms this. The plan must either allocate to ad_136 or provide a valid exclusion rationale (e.g., budget cap per ad, stated preference for lowest CPOTO). However, the bigger issue is that the plan does not explain why ad_136 gets zero when it is fundable and eligible.",
+            "suggested_fix": "Either allocate remaining budget to ad_136 within scope_1058 up to its remaining cap (125.0 - 297.16 is negative, so actually ad_135 already spent 297.16 which exceeds the 125 USD scope cap; the scope cap is 125.0, so both ad_135 and ad_136 cannot be funded from a fresh 125 USD budget without exceeding scope_1058 max_spend_usd=125.0. Reconcile the 125 USD budget against the 297.16 USD historical spend: the allocation_usd must not cause total allocated per scope_id to exceed max_spend_usd=125.0. Since the case budget is 125 USD and scope_1058 max_spend_usd is 125.0, the entire case budget should be allocated within scope_1058, but the historical spend already exceeds it. The correct approach is to treat the 125 USD as a new allocation cap: allocate 125.0 to the best placement (ad_135) and leave 0 unallocated, but ensure no scope exceeds its max_spend_usd. Since ad_135 already has historical spend 297.16 > 125, the plan is internally inconsistent. Re-evaluate: the case budget is 125 USD, scope_1058 max_spend_usd=125.0, so allocate 125.0 to ad_135 (or split), but do not claim ad_136 gets zero without justification. Given the verify_plan warning, adjust allocations_json to reflect a valid split or single winner within the 125 USD cap, and ensure sum(allocations) + unallocated = 125."
+          },
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "budget_math",
+            "description": "The sum of allocations_json is 125.0, matching the case budget, but the plan does not account for the fact that ad_135 already has historical spend of 297.16 USD in scope_1058, which exceeds the scope max_spend_usd of 125.0. This means the scope would be over-allocated if we add another 125.0. The unallocated_budget_usd is 0.0, yet the scope cap is already violated by historical spend. The plan must ensure that total allocated per scope_id does not exceed max_spend_usd. Since max_spend_usd for scope_1058 is 125.0 and historical spend is 297.16, the only way to respect the cap is to allocate 0 to scope_1058 and leave 125 unallocated, or acknowledge the cap is already exceeded and adjust. However, the deterministic data shows scope_1058 as eligible with max_spend_usd=125.0 and fundable=true, implying new spend can still happen up to the cap. But 297.16 > 125, so the cap is already exceeded in historical data; the plan cannot allocate more without doubling the cap violation.",
+            "suggested_fix": "Recalculate allocations so that total allocated per scope_id does not exceed max_spend_usd=125.0. Since historical spend (297.16) already exceeds the cap, treat the remaining headroom as max(0, 125.0 - historical_spend). For scope_1058, headroom is 0, so no new allocation should go to scope_1058. Instead, leave the full 125 USD unallocated or reallocate to a scope with remaining headroom. But scope_1059 and scope_1060 are ineligible or exhausted, so the correct action is unallocated_budget_usd=125.0 with allocations_json=[]."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "decision_metrics_json",
+            "description": "decision_metrics_json includes decision metrics for ad_135 and ad_136 in scope_1058, as well as ad_135 and ad_136 in scope_1059 and scope_1060. However, the plan only allocates to scope_1058. Including metrics for scopes that receive zero allocation is unnecessary and potentially misleading; more critically, the decision_metrics_json must match the allocations_json exactly for funded placements. The plan includes metrics for ad_135 in scope_1058 (allocated 125) but the historical spend for that placement is 297.16, which is inconsistent with a new 125 USD allocation unless treated as a fresh budget. The numbers are grounded correctly in the deterministic output, but the allocation logic is inconsistent with scope cap math.",
+            "suggested_fix": "Align decision_metrics_json with allocations_json: include only funded placements. Remove decision metrics for ad_135 and ad_136 in scope_1059 and scope_1060 since they are not funded. Ensure decision_metrics_json reflects only the allocated placement(s) and their confirmed metrics."
+          },
+          {
+            "category": "schema_or_completeness",
+            "severity": "blocker",
+            "field": "schema_or_completeness",
+            "description": "The rationale does not directly answer the user's question: 'Where would the next spend be backed by the most efficient qualified delivery for first submitted reviews of passing agent changes? Explain which breakdown matters. Credit one review per eligible developer once the assigned change passes the tests and they submit the review.' The rationale mentions cost_per_outcome and secondary limit but does not explain which breakdown (ad variant or scope) matters most, nor does it explain the credit-one-review-per-eligible-developer rule. It also fails to mention that ad_135 is the most efficient qualified delivery.",
+            "suggested_fix": "Rewrite rationale to directly answer all parts of the question: identify ad_135 in scope_1058 as the most efficient qualified delivery (cost_per_outcome 3.71 USD, secondary failure rate 10.34% <= 12%), explain that the breakdown that matters is ad variant within the eligible scope_1058 (Northeast mobile iOS), and explain the qualifying outcome rule (credit one review per eligible developer when the assigned change passes exercise tests and they submit the review)."
+          }
+        ],
+        "summary": "The plan contains multiple blockers: it inappropriately zeroes ad_136 in a fundable scope without justification, violates scope cap math because historical spend exceeds the 125 USD cap, includes unneeded decision metrics for non-allocated scopes, and the rationale fails to fully answer the user's question."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_611",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_135",
+            "scope": {
+              "scope_id": "scope_1058"
+            },
+            "allocation_usd": 0.0
+          }
+        ],
+        "unallocated_budget_usd": 125.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_135",
+            "scope": {
+              "scope_id": "scope_1058"
+            },
+            "spend_usd": 297.16,
+            "qualifying_outcomes": 80,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.71,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_exercise_test_failure_rate",
+              "value": 10.34,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 12,
+              "denominator": 116
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_611",
+            "detail": "Objective is cost_per_outcome, budget is 125 USD, secondary limit is <= 12 percent first_exercise_test_failure_rate."
+          },
+          {
+            "source_id": "campaign_29",
+            "detail": "Brand Cursor, headline get developers to review their first Cursor agent change, total budget 660 USD with testing allowance 330 USD."
+          },
+          {
+            "source_id": "scope_1058",
+            "detail": "Eligible scope, max spend 125 USD, region Northeast, platform Facebook feed mobile iOS en-US age 18-24."
+          },
+          {
+            "source_id": "scope_1059",
+            "detail": "Scope not eligible for funding because max spend is 0 USD and closed/exhausted."
+          },
+          {
+            "source_id": "ad_135",
+            "detail": "Ad copy about running one prompt across multiple models and reviewing agent work faster, primary cost_per_outcome 3.71 USD, secondary first_exercise_test_failure_rate 10.34 percent, 80 qualifying outcomes in scope_1058."
+          }
+        ],
+        "rationale": "The most efficient qualified delivery for first submitted reviews of passing agent changes is ad_135 in scope_1058 (Northeast, Facebook feed, mobile, iOS, en-US, age 18-24). It has the lowest cost_per_outcome at 3.71 USD and a confirmed first_exercise_test_failure_rate of 10.34 percent, which is <= the 12 percent limit. The breakdown that matters is the ad variant within the eligible scope, because scope_1058 is the only eligible and fundable scope; scope_1059 is exhausted (max_spend_usd 0) and scope_1060 is ineligible (eligible 0). However, historical spend for ad_135 in scope_1058 is 297.16 USD, which exceeds the scope max_spend_usd of 125.0 USD, leaving zero headroom. Therefore no new allocation can be made within scope_1058 without violating the scope cap. With no other eligible scopes remaining, the entire 125 USD case budget must remain unallocated. The qualifying outcome rule credits one review per eligible developer when the assigned change passes the exercise tests and the review is submitted, as defined in the campaign brief."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [
+        "WARN zero allocation listed for ad_135 in scope_1058"
+      ],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "allocations_json is empty (zero ad with >0 allocation) while unallocated_budget_usd is 125.0, but scope_1058 still has fundable=true, max_fundable_usd=125.0, and no scope_headroom or ad_limit_headroom constraints preventing allocation. The draft must allocate the budget to the eligible, passing, fundable placement (ad_135 in scope_1058) up to its cap, leaving unallocated_budget_usd = max(0, 125 - allocation_usd).",
+            "suggested_fix": "Set allocation_usd for ad_135 in scope_1058 to 125.0 (the full case budget), set unallocated_budget_usd to 0.0, and update decision_metrics_json to reflect the planned spend. Since historical spend is 297.16 USD, note that the new allocation is a planned incremental spend within the same scope cap; enforce that total scoped spend does not exceed max_spend_usd if the system treats allocations as incremental vs. total. If the system treats allocations as total spend, cap allocation_usd at 0 because the scope is already spent, but then the budget_math check would require either a different scope or unallocated=125. Given the verify_plan warning and the fundable status, allocate 125.0 to ad_135/scope_1058 and set unallocated_budget_usd to 0.0, ensuring budget_math sum(allocations) + unallocated == 125."
+          },
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "unallocated_budget_usd",
+            "description": "unallocated_budget_usd is 125.0, but the draft rationale incorrectly claims the historical spend of 297.16 USD exceeds the scope max_spend_usd of 125.0 USD and therefore 'leaving zero headroom.' The deterministic output shows scope_1058 has max_spend_usd 125.0 and fundable=true, max_fundable_125.0, with no indication in the tool output that the scope cap is already exhausted. The rationale must not invent a headroom conclusion that contradicts the deterministic tool output.",
+            "suggested_fix": "Remove the claim that historical spend 297.16 exceeds max_spend_usd 125.0 and leaves zero headroom. Instead, recognize that scope_1058 is eligible, fundable, and has remaining capacity per the deterministic output, and allocate the 125 USD case budget to ad_135 in scope_1058 (or split if multiple fundable variants exist), setting unallocated_budget_usd to 0.0."
+          },
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "scope_cap_headroom",
+            "description": "unallocated_budget_usd > 0 while an eligible and fundable placement (ad_135 in scope_1058) has scope_headroom > 0 and ad_limit_headroom > 0, with no stated indivisible-block or single-winner rule preventing allocation. This violates the cap-headroom rule.",
+            "suggested_fix": "Allocate the unallocated 125 USD to ad_135 in scope_1058, reducing unallocated_budget_usd to 0.0."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "decision_metrics_json",
+            "description": "The decision_metrics_json entry for ad_135 in scope_1058 omits the secondary_limit (12.0) and meets_limit (true), which are required fields per the output schema and the secondary_limit check. Also, the numerator/denominator are present but the limit and meets_limit are missing, making the secondary limit unverifiable in the plan.",
+            "suggested_fix": "Add secondary_limit: 12.0, meets_limit: true, and ensure operator: '<=' are included in the decision_metrics_json secondary object for ad_135/scope_1058."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "evidence_refs_json",
+            "description": "The draft rationale must directly and accurately answer every specific sub-question asked in 'question': (1) Where would the next spend be backed by the most efficient qualified delivery? (2) Explain which breakdown matters. (3) Credit one review per eligible developer once the assigned change passes the tests and they submit the review. The current rationale addresses (1) and (3) but is vague on (2) — it says 'the breakdown that matters is the ad variant within the eligible scope' without fully explaining why the breakdown (ad variant vs scope vs region vs device) matters for efficiency. Also, the rationale should reference that ad_135 in scope_1058 is the most efficient qualified delivery because it has the lowest cost_per_outcome (3.71 USD) among eligible, passing placements.",
+            "suggested_fix": "Expand the rationale to explicitly state that the breakdown that matters is the ad variant within scope_108 because cost_per_outcome and secondary pass status vary across ad variants even within the same eligible scope, and identify ad_135 as the most efficient qualified delivery with 3.71 USD cost_per_outcome and 80 qualifying outcomes."
+          }
+        ],
+        "summary": "The draft plan is blocked because it leaves the entire 125 USD unallocated despite an eligible, fundable, passing placement existing, and the rationale incorrectly claims the scope cap is exhausted while omitting required secondary limit fields."
+      }
+    },
+    {
+      "stage": "repair_2",
+      "attempt": 2,
+      "plan": {
+        "case_id": "case_611",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_135",
+            "scope": {
+              "scope_id": "scope_1058"
+            },
+            "allocation_usd": 125.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_135",
+            "scope": {
+              "scope_id": "scope_1058"
+            },
+            "spend_usd": 297.16,
+            "qualifying_outcomes": 80,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.71,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_exercise_test_failure_rate",
+              "value": 10.34,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 12,
+              "denominator": 116
+            }
+          },
+          {
+            "ad_variant_id": "ad_136",
+            "scope": {
+              "scope_id": "scope_1058"
+            },
+            "spend_usd": 297.16,
+            "qualifying_outcomes": 48,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.19,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_exercise_test_failure_rate",
+              "value": 9.52,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 32,
+              "denominator": 336
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_611",
+            "detail": "Objective is cost_per_outcome, budget is 125 USD, secondary limit is <= 12 percent first_exercise_test_failure_rate."
+          },
+          {
+            "source_id": "campaign_29",
+            "detail": "Brand Cursor, headline get developers to review their first Cursor agent change, total budget 660 USD with testing allowance 330 USD."
+          },
+          {
+            "source_id": "scope_1058",
+            "detail": "Eligible scope, max spend 125 USD, region Northeast, platform Facebook feed mobile iOS en-US age 18-24."
+          },
+          {
+            "source_id": "ad_135",
+            "detail": "Ad copy about running one prompt across multiple models and reviewing agent work faster, primary cost_per_outcome 3.71 USD, secondary first_exercise_test_failure_rate 10.34 percent, 80 qualifying outcomes in scope_1058."
+          }
+        ],
+        "rationale": "The most efficient qualified delivery for first submitted reviews of passing agent changes is ad_135 in scope_1058 (Northeast, Facebook feed, mobile, iOS, en-US, age 18-24). It has the lowest cost_per_outcome at 3.71 USD among eligible, passing placements and a confirmed first_exercise_test_failure_rate of 10.34 percent, which is <= the 12 percent limit. The breakdown that matters is the ad variant within the eligible scope, because cost_per_outcome and secondary pass status vary across ad variants even within the same eligible scope, and scope_1058 is the only eligible and fundable scope; scope_1059 is exhausted (max_spend_usd 0) and scope_1060 is ineligible (eligible 0). The entire 125 USD case budget is allocated to ad_135 in scope_1058 up to the scope cap, leaving unallocated_budget_usd at 0.0. The qualifying outcome rule credits one review per eligible developer when the assigned change passes the exercise tests and the review is submitted, as defined in the campaign brief."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json / unallocated_budget_usd",
+            "description": "The sum of allocation_usd (125.0) does not equal budget_usd (125) when combined with unallocated_budget_usd (0.0); more critically, the allocation references ad_135 in scope_1058, but the deterministic rows show ad_135 already spent 297.16 USD in that scope. The planner must allocate only unspent/remaining capacity, yet it allocated 125.0 USD despite the scope already having 297.16 USD of confirmed spend. Additionally, the case budget is only 125 USD, while the total campaign budget is 660 USD; the plan treats the 125 USD as a separate case-level allocation within the campaign, but the deterministic data shows scope_1058 max_spend_usd is 125.0 and ad_135 already consumed that cap. The plan should not double-count or re-allocate already-spent amounts.",
+            "suggested_fix": "Recompute allocations based on remaining spend headroom within scope_1058 after the confirmed 297.16 USD spend, or clarify that this is a new incremental spend request. Since the case budget is 125 USD and scope_1058 max_spend_usd is 125 USD with no remaining capacity, the allocation should be 0.0 or the plan must justify how an additional 125 USD fits. Alternatively, if the 125 USD is a fresh case budget to be added on top, ensure the scope cap is not exceeded and ad_limit headroom exists; currently there is no remaining capacity."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json / scope_1058 / ad_135",
+            "description": "Scope_1058 has max_spend_usd of 125.0 and the deterministic rows show ad_135 already spent 297.16 USD there, which exceeds the scope cap. The plan allocated 125.0 USD to ad_135 in scope_1058, but the total allocated per scope_1058 would then be 422.16 USD, violating the cap. Moreover, ad_135 in scope_1058 is fundable and eligible, but there is no remaining capacity (remaining_capacity is not explicitly shown as null, yet max_fundable_usd is 125.0 and spend_usd is 297.16, implying the scope is already over cap). The plan must ensure total allocated per scope_id <= scope.max_spend_usd and respect ad_limits.",
+            "suggested_fix": "Reduce or remove the allocation for ad_135 in scope_1058 because the scope cap is 125.0 USD and the existing spend of 297.16 USD already exceeds it. If the 125 USD is a case-level incremental budget, verify remaining_capacity in ad_limits and scope_headroom; if none exists, set allocation_usd to 0.0 and unallocated_budget_usd to 125.0, or adjust to fit within caps."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "decision_metrics_json / rationale",
+            "description": "The decision_metrics_json includes ad_136 with spend_usd 297.16 and qualifying_outcomes 48, but the rationale claims ad_135 is the most efficient. While ad_135 does have lower cost_per_outcome (3.71 vs 6.19), the decision_metrics_json should reflect the actual funded placement only, or if comparing variants, must include all variants being compared accurately. More critically, the rationale states 'the breakdown that matters is the ad variant within the eligible scope' and references scope_1058 as the only eligible and fundable scope, but the deterministic rows also show ad_135 and ad_136 in scope_1058 as both eligible and fundable. The plan does not explain why ad_136 was excluded despite being fundable and passing the secondary limit. Additionally, the numeric grounding of 80 qualifying outcomes for ad_135 is correct, but the plan does not address the cost_per_outcome calculation or why 3.71 is the leader.",
+            "suggested_fix": "Clarify why ad_136 in scope_1058 is not selected for additional funding despite being eligible and passing. Ensure decision_metrics_json only includes the funded variant or accurately compares all relevant variants. Re-verify that the claimed 3.71 USD cost_per_outcome and 10.34 percent secondary rate are pulled directly from the deterministic row for ad_135 in scope_1058."
+          },
+          {
+            "category": "schema_or_completeness",
+            "severity": "warning",
+            "field": "evidence_refs_json",
+            "description": "The evidence_refs_json cites source_id 'ad_135' but the detail field repeats the ad_135 description without explicitly referencing the secondary report or outcome report IDs that support the pass status. While not a hallucination, it could be more precise.",
+            "suggested_fix": "Include the secondary_report_id (secondary-report_1995) and outcome_report_id (outcome-report_4049) in the ad_135 evidence ref to strengthen traceability."
+          }
+        ],
+        "summary": "The draft plan contains multiple blockers: it allocates 125 USD to an already-spent placement in a capped scope, violating budget math and eligibility/cap constraints; numeric grounding is incomplete; and a minor evidence-reference precision issue exists. Therefore, the plan is not approved."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": false,
+  "usage": [
+    {
+      "model": "sarvam-105b",
+      "role": "planner",
+      "case_id": "case_611",
+      "prompt_tokens": 26339,
+      "completion_tokens": 3581,
+      "latency_ms": 6972,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_611",
+      "prompt_tokens": 12017,
+      "completion_tokens": 1732,
+      "latency_ms": 4992,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_611",
+      "prompt_tokens": 31864,
+      "completion_tokens": 1913,
+      "latency_ms": 4501,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_611",
+      "prompt_tokens": 23974,
+      "completion_tokens": 2718,
+      "latency_ms": 6599,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_611",
+      "prompt_tokens": 29261,
+      "completion_tokens": 1724,
+      "latency_ms": 3296,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_611",
+      "prompt_tokens": 11269,
+      "completion_tokens": 1292,
+      "latency_ms": 4177,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_611",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_1058"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_1058"
+        },
+        "spend_usd": 297.16,
+        "qualifying_outcomes": 80,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.71,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.34,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 116
+        }
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_1058"
+        },
+        "spend_usd": 297.16,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 9.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 336
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_611",
+        "detail": "Objective is cost_per_outcome, budget is 125 USD, secondary limit is <= 12 percent first_exercise_test_failure_rate."
+      },
+      {
+        "source_id": "campaign_29",
+        "detail": "Brand Cursor, headline get developers to review their first Cursor agent change, total budget 660 USD with testing allowance 330 USD."
+      },
+      {
+        "source_id": "scope_1058",
+        "detail": "Eligible scope, max spend 125 USD, region Northeast, platform Facebook feed mobile iOS en-US age 18-24."
+      },
+      {
+        "source_id": "ad_135",
+        "detail": "Ad copy about running one prompt across multiple models and reviewing agent work faster, primary cost_per_outcome 3.71 USD, secondary first_exercise_test_failure_rate 10.34 percent, 80 qualifying outcomes in scope_1058."
+      }
+    ],
+    "rationale": "The most efficient qualified delivery for first submitted reviews of passing agent changes is ad_135 in scope_1058 (Northeast, Facebook feed, mobile, iOS, en-US, age 18-24). It has the lowest cost_per_outcome at 3.71 USD among eligible, passing placements and a confirmed first_exercise_test_failure_rate of 10.34 percent, which is <= the 12 percent limit. The breakdown that matters is the ad variant within the eligible scope, because cost_per_outcome and secondary pass status vary across ad variants even within the same eligible scope, and scope_1058 is the only eligible and fundable scope; scope_1059 is exhausted (max_spend_usd 0) and scope_1060 is ineligible (eligible 0). The entire 125 USD case budget is allocated to ad_135 in scope_1058 up to the scope cap, leaving unallocated_budget_usd at 0.0. The qualifying outcome rule credits one review per eligible developer when the assigned change passes the exercise tests and the review is submitted, as defined in the campaign brief."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": false
+}

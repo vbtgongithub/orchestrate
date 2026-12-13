@@ -1,0 +1,428 @@
+{
+  "case_id": "case_145",
+  "request": {
+    "case_id": "case_145",
+    "campaign_id": "campaign_20",
+    "question": "The California Nike team has reserved one Air Monarch IV media block. Compare the signed per-order contribution, the expected retained mix and the incentive before recommending which ad should fill it. Count an eligible paid and fulfilled Air Monarch IV order after the return window if it was kept. The reservations are full-budget alternatives. Use at most one and leave the budget unallocated if neither offers positive net value. For each, project whole qualifying outcomes by multiplying its reservation price by historical outcomes per historical ad dollar and rounding down. Use the signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution. Use the settled historical secondary rate to check eligibility.",
+    "as_of": "2026-09-25",
+    "decision_deadline": "2026-09-28",
+    "budget_usd": "125",
+    "objective": "net_value",
+    "success_event": "retained_eligible_air_monarch_iv_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "2.00",
+    "secondary_metric": "eligible_air_monarch_iv_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_20"
+      },
+      "source_ids": [
+        "campaign_20"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_145",
+        "campaign_id": "campaign_20",
+        "as_of": "2026-09-25"
+      },
+      "source_ids": [
+        "ad-limit_749",
+        "ad-limit_751",
+        "ad_173",
+        "ad_218",
+        "ad_219",
+        "ad_92",
+        "ad_93",
+        "ad_94",
+        "ad_95",
+        "ad_96",
+        "campaign_20",
+        "case_145",
+        "delivery_1977",
+        "delivery_2225",
+        "delivery_738",
+        "delivery_739",
+        "delivery_906",
+        "delivery_907",
+        "delivery_908",
+        "outcome-report_1077",
+        "outcome-report_1078",
+        "outcome-report_1079",
+        "outcome-report_1080",
+        "outcome-report_1840",
+        "outcome-report_1841",
+        "outcome-report_1842",
+        "outcome-report_1843",
+        "outcome-report_1844",
+        "outcome-report_1845",
+        "outcome-report_1846",
+        "outcome-report_4154",
+        "outcome-report_4155",
+        "outcome-report_4676",
+        "outcome-report_4677",
+        "scope_389",
+        "scope_390",
+        "secondary-report_975",
+        "secondary-report_976",
+        "secondary-report_977"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_145",
+        "as_of": "2026-09-25"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_95",
+        "case_id": "case_145",
+        "as_of": "2026-09-25"
+      },
+      "source_ids": [
+        "ad_95"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_94",
+        "case_id": "case_145",
+        "as_of": "2026-09-25"
+      },
+      "source_ids": [
+        "ad_94"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_96",
+        "case_id": "case_145",
+        "as_of": "2026-09-25"
+      },
+      "source_ids": [
+        "ad_96"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_92",
+        "case_id": "case_145",
+        "as_of": "2026-09-25"
+      },
+      "source_ids": [
+        "ad_92"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_93",
+        "case_id": "case_145",
+        "as_of": "2026-09-25"
+      },
+      "source_ids": [
+        "ad_93"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_173",
+        "case_id": "case_145",
+        "as_of": "2026-09-25"
+      },
+      "source_ids": [
+        "ad_173"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_219",
+        "case_id": "case_145",
+        "as_of": "2026-09-25"
+      },
+      "source_ids": [
+        "ad_219"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_218",
+        "case_id": "case_145",
+        "as_of": "2026-09-25"
+      },
+      "source_ids": [
+        "ad_218"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_749",
+    "ad-limit_751",
+    "ad_173",
+    "ad_218",
+    "ad_219",
+    "ad_92",
+    "ad_93",
+    "ad_94",
+    "ad_95",
+    "ad_96",
+    "campaign_20",
+    "case_145",
+    "delivery_1977",
+    "delivery_2225",
+    "delivery_738",
+    "delivery_739",
+    "delivery_906",
+    "delivery_907",
+    "delivery_908",
+    "outcome-report_1077",
+    "outcome-report_1078",
+    "outcome-report_1079",
+    "outcome-report_1080",
+    "outcome-report_1840",
+    "outcome-report_1841",
+    "outcome-report_1842",
+    "outcome-report_1843",
+    "outcome-report_1844",
+    "outcome-report_1845",
+    "outcome-report_1846",
+    "outcome-report_4154",
+    "outcome-report_4155",
+    "outcome-report_4676",
+    "outcome-report_4677",
+    "scope_389",
+    "scope_390",
+    "secondary-report_975",
+    "secondary-report_976",
+    "secondary-report_977"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [
+      "ad-limit_750"
+    ],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_145",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_92",
+            "scope": {
+              "scope_id": "scope_389"
+            },
+            "allocation_usd": 125.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_92",
+            "scope": {
+              "scope_id": "scope_389"
+            },
+            "spend_usd": 1480.87,
+            "qualifying_outcomes": 221,
+            "primary": {
+              "name": "net_value",
+              "value": 4265.13,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_air_monarch_iv_return_rate",
+              "value": 7.14,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 102,
+              "denominator": 1428
+            }
+          },
+          {
+            "ad_variant_id": "ad_93",
+            "scope": {
+              "scope_id": "scope_389"
+            },
+            "spend_usd": 1480.87,
+            "qualifying_outcomes": 289,
+            "primary": {
+              "name": "net_value",
+              "value": 3143.13,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_air_monarch_iv_return_rate",
+              "value": 7.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 119,
+              "denominator": 1700
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "ad-limit_749",
+            "detail": "Signed finance terms for ad_92: $28.00 contribution per order."
+          },
+          {
+            "source_id": "ad-limit_751",
+            "detail": "Signed finance terms for ad_93: $18.00 contribution per order."
+          },
+          {
+            "source_id": "case_145",
+            "detail": "Objective: net_value; Incentive: $2.00; Reservation: $125.00."
+          }
+        ],
+        "rationale": "Both ad_92 and ad_93 are eligible and meet the return rate limit of 10%. For ad_92: projected outcomes = floor(125 / (1480.87/221)) = 18. Net value = (18 * ($28.00 - $2.00)) - $125 = $343. For ad_93: projected outcomes = floor(125 / (1480.87/289)) = 24. Net value = (24 * ($18.00 - $2.00)) - $125 = $259. Ad_92 yields a higher net value ($343 vs $259) and is selected to fill the reservation."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly calculates projected outcomes, net value, and selects the ad with the higher net value while adhering to all constraints."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_145",
+      "prompt_tokens": 12887,
+      "completion_tokens": 917,
+      "latency_ms": 6354,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_145",
+      "prompt_tokens": 11909,
+      "completion_tokens": 48,
+      "latency_ms": 8360,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_145",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_389"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_389"
+        },
+        "spend_usd": 1480.87,
+        "qualifying_outcomes": 221,
+        "primary": {
+          "name": "net_value",
+          "value": 4265.13,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 102,
+          "denominator": 1428
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_389"
+        },
+        "spend_usd": 1480.87,
+        "qualifying_outcomes": 289,
+        "primary": {
+          "name": "net_value",
+          "value": 3143.13,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 119,
+          "denominator": 1700
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_749",
+        "detail": "Signed finance terms for ad_92: $28.00 contribution per order."
+      },
+      {
+        "source_id": "ad-limit_751",
+        "detail": "Signed finance terms for ad_93: $18.00 contribution per order."
+      },
+      {
+        "source_id": "case_145",
+        "detail": "Objective: net_value; Incentive: $2.00; Reservation: $125.00."
+      }
+    ],
+    "rationale": "Both ad_92 and ad_93 are eligible and meet the return rate limit of 10%. For ad_92: projected outcomes = floor(125 / (1480.87/221)) = 18. Net value = (18 * ($28.00 - $2.00)) - $125 = $343. For ad_93: projected outcomes = floor(125 / (1480.87/289)) = 24. Net value = (24 * ($18.00 - $2.00)) - $125 = $259. Ad_92 yields a higher net value ($343 vs $259) and is selected to fill the reservation."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

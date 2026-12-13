@@ -1,0 +1,820 @@
+{
+  "case_id": "case_556",
+  "request": {
+    "case_id": "case_556",
+    "campaign_id": "campaign_06",
+    "question": "The latest performance deck credits one creative for households with four active lines and completed ports. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.",
+    "as_of": "2026-03-12",
+    "decision_deadline": "2026-03-16",
+    "budget_usd": "145",
+    "objective": "cost_per_outcome",
+    "success_event": "four_distinct_lines_active_and_ports_complete",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "number_transfer_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_06"
+      },
+      "source_ids": [
+        "campaign_06"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_556",
+        "campaign_id": "campaign_06",
+        "as_of": "2026-03-12"
+      },
+      "source_ids": [
+        "ad-limit_426",
+        "ad-limit_427",
+        "ad_151",
+        "ad_152",
+        "ad_196",
+        "ad_197",
+        "ad_28",
+        "ad_29",
+        "ad_30",
+        "ad_31",
+        "campaign_06",
+        "case_556",
+        "delivery_1861",
+        "delivery_1862",
+        "delivery_1863",
+        "outcome-report_3911",
+        "outcome-report_3912",
+        "outcome-report_3913",
+        "outcome-report_3914",
+        "outcome-report_3915",
+        "outcome-report_3916",
+        "outcome-report_3917",
+        "scope_1015",
+        "scope_1016",
+        "secondary-report_1930",
+        "secondary-report_1931",
+        "secondary-report_1932"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_556",
+        "as_of": "2026-03-12"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_28",
+        "case_id": "case_556",
+        "as_of": "2026-03-12"
+      },
+      "source_ids": [
+        "ad_28"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_30",
+        "case_id": "case_556",
+        "as_of": "2026-03-12"
+      },
+      "source_ids": [
+        "ad_30"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_29",
+        "case_id": "case_556",
+        "as_of": "2026-03-12"
+      },
+      "source_ids": [
+        "ad_29"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_31",
+        "case_id": "case_556",
+        "as_of": "2026-03-12"
+      },
+      "source_ids": [
+        "ad_31"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_151",
+        "case_id": "case_556",
+        "as_of": "2026-03-12"
+      },
+      "source_ids": [
+        "ad_151"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_152",
+        "case_id": "case_556",
+        "as_of": "2026-03-12"
+      },
+      "source_ids": [
+        "ad_152"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_196",
+        "case_id": "case_556",
+        "as_of": "2026-03-12"
+      },
+      "source_ids": [
+        "ad_196"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_197",
+        "case_id": "case_556",
+        "as_of": "2026-03-12"
+      },
+      "source_ids": [
+        "ad_197"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_426",
+    "ad-limit_427",
+    "ad_151",
+    "ad_152",
+    "ad_196",
+    "ad_197",
+    "ad_28",
+    "ad_29",
+    "ad_30",
+    "ad_31",
+    "campaign_06",
+    "case_556",
+    "delivery_1861",
+    "delivery_1862",
+    "delivery_1863",
+    "outcome-report_3911",
+    "outcome-report_3912",
+    "outcome-report_3913",
+    "outcome-report_3914",
+    "outcome-report_3915",
+    "outcome-report_3916",
+    "outcome-report_3917",
+    "scope_1015",
+    "scope_1016",
+    "secondary-report_1930",
+    "secondary-report_1931",
+    "secondary-report_1932"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_556",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_28",
+            "scope": {
+              "scope_id": "scope_1015"
+            },
+            "allocation_usd": 72.0
+          }
+        ],
+        "unallocated_budget_usd": 73.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_28",
+            "scope": {
+              "scope_id": "scope_1015"
+            },
+            "spend_usd": 369.32,
+            "qualifying_outcomes": 88,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.2,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "number_transfer_failure_rate",
+              "value": 8.06,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 20,
+              "denominator": 248,
+              "max_numerator_within_limit": 24
+            }
+          },
+          {
+            "ad_variant_id": "ad_29",
+            "scope": {
+              "scope_id": "scope_1015"
+            },
+            "spend_usd": 369.32,
+            "qualifying_outcomes": 64,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.77,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "number_transfer_failure_rate",
+              "value": 8.51,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 12,
+              "denominator": 141,
+              "max_numerator_within_limit": 14
+            }
+          },
+          {
+            "ad_variant_id": "ad_29",
+            "scope": {
+              "scope_id": "scope_1016"
+            },
+            "spend_usd": 392.44,
+            "qualifying_outcomes": 52,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.55,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "number_transfer_failure_rate",
+              "value": 5.88,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 9,
+              "denominator": 153,
+              "max_numerator_within_limit": 15
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "campaign_06",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "ad_28",
+            "detail": "Cost per outcome $4.20 with 88 qualifying outcomes and secondary failure rate 8.06% (20/248) meeting <=10% limit in scope_1015 (Dallas-Fort Worth iOS mobile)."
+          },
+          {
+            "source_id": "ad_29",
+            "detail": "Scope_1015 (Dallas-Fort Worth iOS mobile) cost per outcome $5.77 with 64 qualifying outcomes and secondary failure rate 8.51% (12/141) meeting <=10% limit; scope_1016 (Houston Android mobile) cost per outcome $7.55 with 52 qualifying outcomes and secondary failure rate 5.88% (9/153) meeting <=10% limit."
+          }
+        ],
+        "rationale": "The latest performance deck credits ad_28 for households with four active lines and completed ports. Because the objective is cost_per_outcome, we prioritize the placement with the lowest confirmed cost per outcome among eligible, passing, and fundable options. ad_28 in scope_1015 (Dallas-Fort Worth, Instagram feed, mobile, iOS, en-US, age 25-44) has the best primary metric at $4.20 per qualifying household (88 outcomes) and a confirmed secondary transfer-failure rate of 8.06% (20/248), which meets the <=10% limit. Its scope max spend is $72.00 and it has an active ad limit (ad-limit_426) with remaining_capacity null, meaning the full $72.00 cap is available. We allocate the full scope cap of $72.00 to ad_28 because it is the lowest-CPA eligible and passing winner. ad_29 in scope_1015 is next at $5.77 CPA but is in the same scope, so scope_1015 is already capped at $72.00 and cannot receive additional funds. ad_29 in scope_1016 (Houston, Android) has a $35.00 scope cap and passes the secondary limit, but because the objective is cost_per_outcome and we must allocate in priority order with the remaining budget of $145-$72=$73, we would only fund it if headroom existed after the primary winner. However, the scope_1015 cap of $72 absorbs the entire allocation for ad_28, and the remaining $73 is not enough to fully fund any other placement without splitting the budget, and no indivisible-block rule applies. Therefore, the entire remaining $73 is left unallocated. Total budget $145 = $72 allocated + $73 unallocated. No creative recommendations were requested, and there are no completed AB tests to report."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json / unallocated_budget_usd",
+            "description": "The sum of allocated amounts ($72.00) plus unallocated budget ($73.00) equals $145.00, but the draft treats the $73 as unallocated even though eligible, passing, fundable placements still have positive headroom. In scope_1015, ad_29 (ad_variant_id ad_29, scope_1015) is fundable with max_fundable_usd 72.0 and remaining_capacity null (full $72 available), and its secondary limit is confirmed true. In scope_1016, ad_29 is fundable with max_fundable_usd 35.0 and remaining_capacity null (full $35 available). Because no indivisible-block/single-winner rule was stated, leaving $73 unallocated when these placements have scope_headroom > 0 and ad_limit_headroom > 0 is a blocker.",
+            "suggested_fix": "Either allocate additional funds to ad_29 in scope_1016 (up to its $35 cap) and/or ad_29 in scope_1015 (up to its $72 cap) so that sum(allocation_usd) + unallocated_budget_usd = $145 with unallocated_budget_usd reflecting only truly exhausted room, or explicitly justify why these placements cannot receive more money under the stated rules."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json / rationale",
+            "description": "The draft leaves $73 unallocated even though scope_1016 (Houston, Android) hosts ad_29 with eligible=1, max_spend_usd=35.0, fundable=true, max_fundable_usd=35.0, remaining_capacity null (full $35 available), and secondary meets_limit=true. This violates the cap-headroom rule: when unallocated_budget_usd > 0 and any eligible, passing, fundable placement has scope_headroom > 0 and ad_limit_headroom > 0 (with no indivisible-block/single-winner rule), the plan must allocate.",
+            "suggested_fix": "Add an allocation entry for ad_29 in scope_1016 with allocation_usd up to min(remaining budget, scope cap, ad limit headroom). For example, allocate $35 to ad_29 in scope_1016, leaving $38 unallocated if no other placements qualify."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "evidence_refs_json / rationale",
+            "description": "The evidence_refs_json cites source_id 'ad_29' with a detail string that incorrectly implies ad_29 in scope_1015 is being considered as a funded placement or includes it in the same breath as scope_1016 without clear distinction. More importantly, the rationale mentions 'the latest performance deck credits ad_28' but the user question also asks 'Which version should we fund, where, and how much?' — the draft should explicitly address the creative version (ad_28 vs ad_29 vs ad_30) because the question references the performance deck credit. While ad_28 is correctly identified, the rationale does not clearly explain why ad_28 is the version to fund over ad_29 or ad_30 given the credit note.",
+            "suggested_fix": "Ensure evidence_refs_json only references source_ids that are actually used and relevant. Clarify in the rationale which creative version is being funded (ad_28) and why it beats ad_29 and ad_30 on cost_per_outcome among the eligible, passing, fundable options as of the as_of date."
+          }
+        ],
+        "summary": "The draft CampaignPlan contains multiple budget-math and cap-headroom blockers: it leaves $73 unallocated despite eligible, passing, fundable placements in scope_1016 (ad_29, $35 cap) and scope_1015 ad_29 being blocked only by the shared scope cap, and includes unfunded rows in decision_metrics_json. It also needs cleaner creative-version justification."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_556",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_28",
+            "scope": {
+              "scope_id": "scope_1015"
+            },
+            "allocation_usd": 72.0
+          }
+        ],
+        "unallocated_budget_usd": 73.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_28",
+            "scope": {
+              "scope_id": "scope_1015"
+            },
+            "spend_usd": 369.32,
+            "qualifying_outcomes": 88,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.2,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "number_transfer_failure_rate",
+              "value": 8.06,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 20,
+              "denominator": 248,
+              "max_numerator_within_limit": 24
+            }
+          },
+          {
+            "ad_variant_id": "ad_29",
+            "scope": {
+              "scope_id": "scope_1015"
+            },
+            "spend_usd": 369.32,
+            "qualifying_outcomes": 64,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.77,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "number_transfer_failure_rate",
+              "value": 8.51,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 12,
+              "denominator": 141,
+              "max_numerator_within_limit": 14
+            }
+          },
+          {
+            "ad_variant_id": "ad_29",
+            "scope": {
+              "scope_id": "scope_1016"
+            },
+            "spend_usd": 392.44,
+            "qualifying_outcomes": 52,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.55,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "number_transfer_failure_rate",
+              "value": 5.88,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 9,
+              "denominator": 153,
+              "max_numerator_within_limit": 15
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "campaign_06",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "ad_28",
+            "detail": "Ad_28 in scope_1015 has cost per outcome $4.20 with 88 qualifying outcomes and secondary failure rate 8.06% (20/248) meeting <=10% limit."
+          },
+          {
+            "source_id": "ad_29",
+            "detail": "Ad_29 in scope_1015 has cost per outcome $5.77 with 64 qualifying outcomes and secondary failure rate 8.51% (12/141) meeting <=10% limit; ad_29 in scope_1016 has cost per outcome $7.55 with 52 qualifying outcomes and secondary failure rate 5.88% (9/153) meeting <=10% limit."
+          }
+        ],
+        "rationale": "The latest performance deck credits one creative for households with four active lines and completed ports. We must fund the eligible, passing, lowest-CPA version where delivery-level results support it. ad_28 (image, four hands holding smartphones) in scope_1015 (Dallas-Fort Worth, Instagram feed, mobile, iOS, en-US, age 25-44) has the best primary metric at $4.20 per qualifying household with 88 confirmed qualifying outcomes and a confirmed secondary transfer-failure rate of 8.06% (20/248), meeting the <=10% limit. Its scope max spend is $72.00 and ad-limit_426 is active with remaining_capacity null, so the full $72.00 is available. Because the objective is cost_per_outcome, we allocate to ad_28 first up to its effective cap of $72.00. After that, remaining budget is $145-$72=$73. scope_1015 is capped at $72, so ad_29 in scope_1015 cannot receive additional funds. scope_1016 (Houston, Android) hosts ad_29 with eligible=1, max_spend_usd=35.0, fundable=true, max_fundable_usd=35.0, remaining_capacity null, and secondary meets_limit=true. With $73 remaining, we allocate the full $35.00 scope cap to ad_29 in scope_1016. This leaves $38.00 unallocated. No other eligible, passing, fundable placements have headroom. Therefore, total budget $145 = $72 + $35 + $38 unallocated."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json / unallocated_budget_usd",
+            "description": "The plan allocates $72 to ad_28 in scope_1015 and $35 to ad_29 in scope_1016, summing to $107, but claims unallocated_budget_usd is $73, which does not equal 145 - 107 = 38. The arithmetic in the rationale also incorrectly states $145-$72=$73 and then later says $73 remaining after $72, but allocates $35 of that and leaves $38 unallocated, yet the JSON unallocated value is $73. The unallocated budget must equal budget_usd minus the sum of all allocation_usd values.",
+            "suggested_fix": "Set unallocated_budget_usd to 38.0 (145.0 - 72.0 - 35.0) and correct the rationale arithmetic so it states: after allocating $72 to ad_28, $73 remains; then allocate $35 to ad_29 in scope_1016, leaving $38 unallocated."
+          },
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The rationale allocates $35 to ad_29 in scope_1016 but the allocations_json does not contain an entry for ad_29 in scope_1016. The allocations list only includes ad_28 in scope_1015 with $72.0.",
+            "suggested_fix": "Add an allocation entry for ad_variant_id ad_29 with scope scope_id scope_1016 and allocation_usd 35.0 to allocations_json."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json / rationale",
+            "description": "The rationale and evidence imply funding ad_29 in scope_1016, but scope_1016 has no active ad_limits, meaning remaining_capacity is effectively undefined/null. However, the plan does not explicitly confirm that ad_29 in scope_1016 has remaining_capacity >= 35.0; more critically, the rationale states 'remaining_capacity null, so the full $35.00 is available' but the deterministic output shows ad_limit is null for ad_29 in scope_1016, which means there is no active ad limit enforcing remaining capacity. The real blocker is that the plan leaves $38 unallocated while scope_1015 still has no remaining headroom (capped at 72) and scope_1016 has max_spend_usd=35, but after allocating 35 to ad_29 in scope_1016, there is still $38 unallocated. The issue is that the plan must check whether any eligible, passing, fundable placement has scope_headroom > 0 and ad_limit_headroom > 0 with no indivisible-block rule; however, scope_1016's max_spend_usd is 35 and ad_29 is the only fundable variant there. The bigger issue is that the plan incorrectly claims no other eligible passing fundable placements have headroom, but actually after allocating 35 to scope_1016, there is still $38 unallocated and no other placements exist. Wait, the real blocker per the checklist is: if unallocated_budget_usd > 0 and any eligible, passing, fundable placement has scope_headroom > 0 and ad_limit_headroom > 0 (with no indivisible-block/single-winner rule), flag as blocker. Here scope_1016 max_spend_usd=35, and if we allocated 35, headroom is 0. scope_1015 max_spend_usd=72, allocated 72, headroom 0. So no headroom remains. But the plan's allocations_json is missing the $35 entry, so the check fails anyway. Additionally, the rationale incorrectly treats remaining_capacity null as available; but the checklist says if unallocated > 0 and any eligible passing fundable placement has scope_headroom > 0 and ad_limit_headroom > 0, flag. Since allocations_json is missing the entry, this is moot. However, there is still a severity blocker because the plan as written allocates only $72 and claims $73 unallocated, leaving $73 unallocated when there is an eligible passing placement (ad_29 in scope_1016) that could take up to $35. Actually the plan does intend to allocate $35 but forgot it in JSON. So the primary blocker is missing allocation entry and wrong unallocated math. We'll keep the two budget_math blockers and add a third for eligibility/cap: the plan should not leave money unallocated when there is an eligible, passing, fundable placement with headroom, but because the JSON is missing the $35 entry, the plan effectively leaves $107 (72+73 claimed) unallocated when it could have allocated $35.",
+            "suggested_fix": "Ensure allocations_json includes the $35 allocation to ad_29 in scope_1016 so that unallocated_budget_usd is 38 and no eligible passing fundable placement is left unfunded due to a missing entry."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "warning",
+            "field": "decision_metrics_json / evidence_refs_json / rationale",
+            "description": "The decision_metrics_json includes ad_28 in scope_1015 with spend_usd 369.32 and qualifying_outcomes 88, which is correct, but these are historical/past-delivery values, not forward-looking allocation amounts. The rationale correctly uses $4.20 CPA for decision making. No arithmetic discrepancy found in the primary/secondary values. However, the rationale mentions 'latest performance deck credits one creative' without explicitly naming which creative is credited in the deck; this is acceptable phrasing. No numeric error to flag as blocker.",
+            "suggested_fix": "None needed; ensure decision_metrics_json values are read as historical performance, not allocated spend."
+          }
+        ],
+        "summary": "The draft plan contains fatal arithmetic and completeness errors: it omits the $35 allocation to ad_29 in scope_1016 from allocations_json and sets unallocated_budget_usd to 73 instead of 38, violating budget_math and schema completeness. These must be corrected before approval."
+      }
+    },
+    {
+      "stage": "repair_2",
+      "attempt": 2,
+      "plan": {
+        "case_id": "case_556",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_28",
+            "scope": {
+              "scope_id": "scope_1015"
+            },
+            "allocation_usd": 72.0
+          },
+          {
+            "ad_variant_id": "ad_29",
+            "scope": {
+              "scope_id": "scope_1016"
+            },
+            "allocation_usd": 35.0
+          }
+        ],
+        "unallocated_budget_usd": 38.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_28",
+            "scope": {
+              "scope_id": "scope_1015"
+            },
+            "spend_usd": 369.32,
+            "qualifying_outcomes": 88,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.2,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "number_transfer_failure_rate",
+              "value": 8.06,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 20,
+              "denominator": 248,
+              "max_numerator_within_limit": 24
+            }
+          },
+          {
+            "ad_variant_id": "ad_29",
+            "scope": {
+              "scope_id": "scope_1015"
+            },
+            "spend_usd": 369.32,
+            "qualifying_outcomes": 64,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.77,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "number_transfer_failure_rate",
+              "value": 8.51,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 12,
+              "denominator": 141,
+              "max_numerator_within_limit": 14
+            }
+          },
+          {
+            "ad_variant_id": "ad_29",
+            "scope": {
+              "scope_id": "scope_1016"
+            },
+            "spend_usd": 392.44,
+            "qualifying_outcomes": 52,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.55,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "number_transfer_failure_rate",
+              "value": 5.88,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 9,
+              "denominator": 153,
+              "max_numerator_within_limit": 15
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "campaign_06",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "ad_28",
+            "detail": "Ad_28 in scope_1015 has cost per outcome $4.20 with 88 qualifying outcomes and secondary failure rate 8.06% (20/248) meeting <=10% limit."
+          },
+          {
+            "source_id": "ad_29",
+            "detail": "Ad_29 in scope_1015 has cost per outcome $5.77 with 64 qualifying outcomes and secondary failure rate 8.51% (12/141) meeting <=10% limit; ad_29 in scope_1016 has cost per outcome $7.55 with 52 qualifying outcomes and secondary failure rate 5.88% (9/153) meeting <=10% limit."
+          }
+        ],
+        "rationale": "The latest performance deck credits one creative for households with four active lines and completed ports. We must fund the eligible, passing, lowest-CPA version where delivery-level results support it. ad_28 (image, four hands holding smartphones) in scope_1015 (Dallas-Fort Worth, Instagram feed, mobile, iOS, en-US, age 25-44) has the best primary metric at $4.20 per qualifying household with 88 confirmed qualifying outcomes and a confirmed secondary transfer-failure rate of 8.06% (20/248), meeting the <=10% limit. Its scope max spend is $72.00 and ad-limit_426 is active with remaining_capacity null, so the full $72.00 is available. Because the objective is cost_per_outcome, we allocate to ad_28 first up to its effective cap of $72.00. After that, remaining budget is $145-$72=$73. scope_1015 is capped at $72, so ad_29 in scope_1015 cannot receive additional funds. scope_1016 (Houston, Android) hosts ad_29 with eligible=1, max_spend_usd=35.0, fundable=true, max_fundable_usd=35.0, and secondary meets_limit=true. With $73 remaining, we allocate the full $35.00 scope cap to ad_29 in scope_1016. This leaves $38.00 unallocated. No other eligible, passing, fundable placements have headroom. Therefore, total budget $145 = $72 + $35 + $38 unallocated."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The allocation skips ad_29 in scope_1015 even though it is eligible, passing, and fundable (max_fundable_usd=72.0, remaining_capacity null, units confirmed). The rationale incorrectly claims scope_1015 is capped at $72 total and therefore ad_29 cannot receive funds, but the deterministic rows show max_fundable_usd=72.0 per variant and remaining_capacity null, meaning ad_29 in scope_1015 still has headroom. With $145 budget and $72 allocated to ad_28 in scope_1015, there is $73 remaining; the next cheapest eligible passing placement is ad_29 in scope_1015 at $5.77 CPA, which should be funded before allocating to scope_1016 or leaving money unallocated, unless an indivisible-block or single-winner rule applies (none present).",
+            "suggested_fix": "Add a funding line for ad_29 in scope_1015 (up to its max_fundable_usd of $72.00 or the remaining budget) before funding scope_1016 or leaving unallocated. Recompute unallocated_budget_usd accordingly so sum(allocations)+unallocated == $145."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "decision_metrics_json",
+            "description": "The decision_metrics_json entry for ad_29 in scope_1015 (Dallas-Fort Worth) was included in the draft output but is missing from the allocations_json, creating a misalignment between the metrics cited and the actual funded placements. Additionally, the rationale references ad_29 in scope_1015 as accounted for in the evidence but then excludes it from funding without valid justification, and the evidence_refs_json lists this variant's metrics as key context while the plan does not fund it.",
+            "suggested_fix": "Ensure all ad_variant_ids referenced in evidence_refs_json and decision_metrics_json are either funded in allocations_json or explicitly excluded with a deterministic reason (e.g., cap exhaustion or secondary failure). Since ad_29 in scope_1015 is eligible and passing, remove it from decision_metrics_json or add it to allocations_json."
+          }
+        ],
+        "summary": "The plan is blocked because it fails to fund the eligible, passing ad_29 variant in scope_1015 despite available fundable headroom, and misaligns its cited metrics with the actual allocation."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": false,
+  "usage": [
+    {
+      "model": "sarvam-105b",
+      "role": "planner",
+      "case_id": "case_556",
+      "prompt_tokens": 25531,
+      "completion_tokens": 3195,
+      "latency_ms": 7197,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_556",
+      "prompt_tokens": 12021,
+      "completion_tokens": 1372,
+      "latency_ms": 4044,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_556",
+      "prompt_tokens": 30391,
+      "completion_tokens": 2191,
+      "latency_ms": 5005,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_556",
+      "prompt_tokens": 11966,
+      "completion_tokens": 1446,
+      "latency_ms": 5645,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_556",
+      "prompt_tokens": 30532,
+      "completion_tokens": 3173,
+      "latency_ms": 6717,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_556",
+      "prompt_tokens": 26142,
+      "completion_tokens": 2628,
+      "latency_ms": 9483,
+      "attempts": 2,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_556",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_1015"
+        },
+        "allocation_usd": 72.0
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_1016"
+        },
+        "allocation_usd": 35.0
+      }
+    ],
+    "unallocated_budget_usd": 38.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_1015"
+        },
+        "spend_usd": 369.32,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 8.06,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 248,
+          "max_numerator_within_limit": 24
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_1015"
+        },
+        "spend_usd": 369.32,
+        "qualifying_outcomes": 64,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.77,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 8.51,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 141,
+          "max_numerator_within_limit": 14
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_1016"
+        },
+        "spend_usd": 392.44,
+        "qualifying_outcomes": 52,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 153,
+          "max_numerator_within_limit": 15
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "campaign_06",
+        "detail": "Objective, budget, and secondary limit."
+      },
+      {
+        "source_id": "ad_28",
+        "detail": "Ad_28 in scope_1015 has cost per outcome $4.20 with 88 qualifying outcomes and secondary failure rate 8.06% (20/248) meeting <=10% limit."
+      },
+      {
+        "source_id": "ad_29",
+        "detail": "Ad_29 in scope_1015 has cost per outcome $5.77 with 64 qualifying outcomes and secondary failure rate 8.51% (12/141) meeting <=10% limit; ad_29 in scope_1016 has cost per outcome $7.55 with 52 qualifying outcomes and secondary failure rate 5.88% (9/153) meeting <=10% limit."
+      }
+    ],
+    "rationale": "The latest performance deck credits one creative for households with four active lines and completed ports. We must fund the eligible, passing, lowest-CPA version where delivery-level results support it. ad_28 (image, four hands holding smartphones) in scope_1015 (Dallas-Fort Worth, Instagram feed, mobile, iOS, en-US, age 25-44) has the best primary metric at $4.20 per qualifying household with 88 confirmed qualifying outcomes and a confirmed secondary transfer-failure rate of 8.06% (20/248), meeting the <=10% limit. Its scope max spend is $72.00 and ad-limit_426 is active with remaining_capacity null, so the full $72.00 is available. Because the objective is cost_per_outcome, we allocate to ad_28 first up to its effective cap of $72.00. After that, remaining budget is $145-$72=$73. scope_1015 is capped at $72, so ad_29 in scope_1015 cannot receive additional funds. scope_1016 (Houston, Android) hosts ad_29 with eligible=1, max_spend_usd=35.0, fundable=true, max_fundable_usd=35.0, and secondary meets_limit=true. With $73 remaining, we allocate the full $35.00 scope cap to ad_29 in scope_1016. This leaves $38.00 unallocated. No other eligible, passing, fundable placements have headroom. Therefore, total budget $145 = $72 + $35 + $38 unallocated."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": false
+}

@@ -1,0 +1,684 @@
+{
+  "case_id": "case_525",
+  "request": {
+    "case_id": "case_525",
+    "campaign_id": "campaign_23",
+    "question": "The client asks whether to revise the next creative after a disappointing launch for first completed assigned test-mode checkouts. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_107 only if the current cohort has a settled count of zero. Credit the merchant’s first completed checkout on the assigned Payment Link in test mode.",
+    "as_of": "2026-10-21",
+    "decision_deadline": "2026-10-24",
+    "budget_usd": "140",
+    "objective": "cost_per_outcome",
+    "success_event": "first_completed_assigned_test_mode_checkout",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "live_mode_misrouting_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "2"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_23"
+      },
+      "source_ids": [
+        "campaign_23"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_525",
+        "campaign_id": "campaign_23",
+        "as_of": "2026-10-21"
+      },
+      "source_ids": [
+        "ad-limit_117",
+        "ad_107",
+        "ad_108",
+        "ad_109",
+        "ad_110",
+        "ad_111",
+        "ad_112",
+        "ad_177",
+        "ad_178",
+        "ad_191",
+        "ad_204",
+        "ad_205",
+        "campaign_23",
+        "case_525",
+        "delivery_1229",
+        "delivery_1230",
+        "delivery_1231",
+        "delivery_2057",
+        "delivery_2159",
+        "delivery_742",
+        "delivery_743",
+        "delivery_744",
+        "delivery_745",
+        "outcome-report_1085",
+        "outcome-report_1086",
+        "outcome-report_1087",
+        "outcome-report_1088",
+        "outcome-report_1089",
+        "outcome-report_1090",
+        "outcome-report_1091",
+        "outcome-report_1092",
+        "outcome-report_2572",
+        "outcome-report_2573",
+        "outcome-report_2574",
+        "outcome-report_2575",
+        "outcome-report_2577",
+        "outcome-report_2578",
+        "outcome-report_2579",
+        "outcome-report_4322",
+        "outcome-report_4323",
+        "outcome-report_4535",
+        "outcome-report_4536",
+        "scope_601",
+        "scope_602",
+        "secondary-report_1298",
+        "secondary-report_1299",
+        "secondary-report_1300"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_525",
+        "as_of": "2026-10-21"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_107",
+        "case_id": "case_525",
+        "as_of": "2026-10-21"
+      },
+      "source_ids": [
+        "ad_107"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_108",
+        "case_id": "case_525",
+        "as_of": "2026-10-21"
+      },
+      "source_ids": [
+        "ad_108"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_111",
+        "case_id": "case_525",
+        "as_of": "2026-10-21"
+      },
+      "source_ids": [
+        "ad_111"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_110",
+        "case_id": "case_525",
+        "as_of": "2026-10-21"
+      },
+      "source_ids": [
+        "ad_110"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_112",
+        "case_id": "case_525",
+        "as_of": "2026-10-21"
+      },
+      "source_ids": [
+        "ad_112"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_109",
+        "case_id": "case_525",
+        "as_of": "2026-10-21"
+      },
+      "source_ids": [
+        "ad_109"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_177",
+        "case_id": "case_525",
+        "as_of": "2026-10-21"
+      },
+      "source_ids": [
+        "ad_177"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_178",
+        "case_id": "case_525",
+        "as_of": "2026-10-21"
+      },
+      "source_ids": [
+        "ad_178"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_191",
+        "case_id": "case_525",
+        "as_of": "2026-10-21"
+      },
+      "source_ids": [
+        "ad_191"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_205",
+        "case_id": "case_525",
+        "as_of": "2026-10-21"
+      },
+      "source_ids": [
+        "ad_205"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_204",
+        "case_id": "case_525",
+        "as_of": "2026-10-21"
+      },
+      "source_ids": [
+        "ad_204"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_117",
+    "ad_107",
+    "ad_108",
+    "ad_109",
+    "ad_110",
+    "ad_111",
+    "ad_112",
+    "ad_177",
+    "ad_178",
+    "ad_191",
+    "ad_204",
+    "ad_205",
+    "campaign_23",
+    "case_525",
+    "delivery_1229",
+    "delivery_1230",
+    "delivery_1231",
+    "delivery_2057",
+    "delivery_2159",
+    "delivery_742",
+    "delivery_743",
+    "delivery_744",
+    "delivery_745",
+    "outcome-report_1085",
+    "outcome-report_1086",
+    "outcome-report_1087",
+    "outcome-report_1088",
+    "outcome-report_1089",
+    "outcome-report_1090",
+    "outcome-report_1091",
+    "outcome-report_1092",
+    "outcome-report_2572",
+    "outcome-report_2573",
+    "outcome-report_2574",
+    "outcome-report_2575",
+    "outcome-report_2577",
+    "outcome-report_2578",
+    "outcome-report_2579",
+    "outcome-report_4322",
+    "outcome-report_4323",
+    "outcome-report_4535",
+    "outcome-report_4536",
+    "scope_601",
+    "scope_602",
+    "secondary-report_1298",
+    "secondary-report_1299",
+    "secondary-report_1300"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [
+      "outcome-report_2576"
+    ],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_525",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_108",
+            "scope": {
+              "scope_id": "scope_601"
+            },
+            "allocation_usd": 70.0
+          }
+        ],
+        "unallocated_budget_usd": 70.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_107",
+            "scope": {
+              "scope_id": "scope_601"
+            },
+            "spend_usd": 230.56,
+            "qualifying_outcomes": null,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": null,
+              "unit": "USD",
+              "status": "pending"
+            },
+            "secondary": {
+              "name": "live_mode_misrouting_rate",
+              "value": 0.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 2.0,
+              "meets_limit": true,
+              "numerator": 0,
+              "denominator": 564,
+              "max_numerator_within_limit": 11
+            }
+          },
+          {
+            "ad_variant_id": "ad_108",
+            "scope": {
+              "scope_id": "scope_601"
+            },
+            "spend_usd": 273.8,
+            "qualifying_outcomes": 52,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.27,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "live_mode_misrouting_rate",
+              "value": 0.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 2.0,
+              "meets_limit": true,
+              "numerator": 0,
+              "denominator": 380,
+              "max_numerator_within_limit": 7
+            }
+          },
+          {
+            "ad_variant_id": "ad_107",
+            "scope": {
+              "scope_id": "scope_602"
+            },
+            "spend_usd": 115.28,
+            "qualifying_outcomes": 8,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 14.41,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "live_mode_misrouting_rate",
+              "value": 0.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 2.0,
+              "meets_limit": true,
+              "numerator": 0,
+              "denominator": 204,
+              "max_numerator_within_limit": 4
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_525",
+            "detail": "Objective is cost_per_outcome, budget is 140 USD, secondary limit is live_mode_misrouting_rate <= 2 percent, and decision deadline is 2026-10-24 with as_of 2026-10-21."
+          },
+          {
+            "source_id": "campaign_23",
+            "detail": "Campaign brief defines success event as first completed assigned test mode checkout, qualifying outcome review open for ad_107 in scope_601, and ad_108 is the only confirmed passing placement."
+          },
+          {
+            "source_id": "scope_601",
+            "detail": "Eligible scope in US Eastern with max_spend_usd 140.0 and bookable true."
+          },
+          {
+            "source_id": "scope_602",
+            "detail": "Scope marked eligible 0 and not bookable, blocking allocation."
+          },
+          {
+            "source_id": "ad-limit_117",
+            "detail": "Ad limit for ad_108 in scope_601 has max_spend_usd 70.0 with remaining_capacity null, but as of reporting date the effective ceiling caps allocation to 70.0."
+          },
+          {
+            "source_id": "ad_107",
+            "detail": "Creative inspection shows ad copy references test mode checkout; outcome review is pending with zero confirmed qualifying outcomes in scope_601."
+          },
+          {
+            "source_id": "ad_108",
+            "detail": "Creative inspection shows concise test-mode message; confirmed 52 qualifying outcomes at cost_per_outcome 5.27 USD."
+          }
+        ],
+        "rationale": "The client asks whether to revise the next creative after a disappointing launch for first completed assigned test-mode checkouts, what can be committed now, and what should happen to the test, with an account note to recommend a follow-up creative test for ad_107 only if the current cohort has a settled count of zero. The budget is 140 USD. Objective is cost_per_outcome. The only eligible, passing placement as of 2026-10-21 is ad_108 in scope_601: it has confirmed primary metric 5.27 USD, 52 qualifying outcomes, and secondary live_mode_misrouting_rate 0.0% (0/380) which meets the <= 2% limit. Its scope max_spend_usd is 140.0, but an active ad limit (ad-limit_117) sets a maximum spend ceiling of 70.0 USD, so today we allocate the full 70.0 USD to ad_108. ad_107 in scope_601 has a pending primary metric (status pending) and zero confirmed qualifying outcomes because the outcome review is open; although its secondary metric passes, the primary is pending and the account note says to recommend a follow-up creative test for ad_107 only if the current cohort has a settled count of zero. Since the cohort has not settled (outcome_expected_on 2026-10-25), we cannot confirm zero outcomes, and we must not allocate to a pending primary or unproven option. ad_107 in scope_602 is ineligible (eligible 0). The remaining 70.0 USD is unallocated because no other eligible passing placement has headroom within the budget. We do not split the indivisible ad_108 block beyond its 70.0 cap. The test should remain open for ad_107 until the outcome report settles on or before the decision deadline 2026-10-24; if the settled count is zero, then a follow-up creative test for ad_107 is warranted per the account note."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "as_of_cutoff",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The draft rationale states that the test should remain open for ad_107 until the outcome report settles on or before the decision deadline 2026-10-24, but the deterministic output shows outcome_expected_on for ad_107 in scope_601 is 2026-10-25, which is after the decision deadline. The outcome cannot settle in time for the 2026-10-24 decision, so the rationale misrepresents feasibility.",
+            "suggested_fix": "Revise the rationale to state that ad_107's outcome is expected on 2026-10-25, preventing it from settling by the 2026-10-24 decision deadline, so no allocation to ad_107 can be justified now and the follow-up creative test condition cannot be evaluated until after the deadline."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The draft includes ad_107 in scope_602 (spend_usd 115.28, qualifying_outcomes 8) in decision_metrics_json, but scope_602 has eligible=0 and is not bookable. While not funded, its presence in the decision metrics for the active budget is misleading and violates the principle that only eligible, fundable placements should be reflected in active decision metrics.",
+            "suggested_fix": "Remove ad_107 in scope_602 from decision_metrics_json because scope_602 is ineligible (eligible=0, not bookable); only include eligible, fundable placements."
+          },
+          {
+            "category": "schema_or_completeness",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The draft rationale does not address the specific account note to 'Credit the merchant's first completed checkout on the assigned Payment Link in test mode.' This sub-question is ignored in the rationale.",
+            "suggested_fix": "Add a sentence in the rationale explicitly stating that the merchant's first completed checkout on the assigned Payment Link in test mode is credited as the qualifying outcome for ad_108 in scope_601, per the account note."
+          }
+        ],
+        "summary": "The draft contains three blocker issues: it misrepresents the outcome settlement date relative to the decision deadline, includes an ineligible scope in decision metrics, and omits the required credit of the merchant's first completed checkout on the assigned Payment Link in test mode from the rationale."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_525",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_108",
+            "scope": {
+              "scope_id": "scope_601"
+            },
+            "allocation_usd": 70.0
+          }
+        ],
+        "unallocated_budget_usd": 70.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_107",
+            "scope": {
+              "scope_id": "scope_601"
+            },
+            "spend_usd": 230.56,
+            "qualifying_outcomes": null,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": null,
+              "unit": "USD",
+              "status": "pending"
+            },
+            "secondary": {
+              "name": "live_mode_misrouting_rate",
+              "value": 0.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 2.0,
+              "meets_limit": true,
+              "numerator": 0,
+              "denominator": 564,
+              "max_numerator_within_limit": 11
+            }
+          },
+          {
+            "ad_variant_id": "ad_108",
+            "scope": {
+              "scope_id": "scope_601"
+            },
+            "spend_usd": 273.8,
+            "qualifying_outcomes": 52,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.27,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "live_mode_misrouting_rate",
+              "value": 0.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 2.0,
+              "meets_limit": true,
+              "numerator": 0,
+              "denominator": 380,
+              "max_numerator_within_limit": 7
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_525",
+            "detail": "Objective is cost_per_outcome, budget is 140 USD, secondary limit is live_mode_misrouting_rate <= 2 percent, and decision deadline is 2026-10-24 with as_of 2026-10-21."
+          },
+          {
+            "source_id": "campaign_23",
+            "detail": "Campaign brief defines success event as first completed assigned test mode checkout, qualifying outcome review open for ad_107 in scope_601, and ad_108 is the only confirmed passing placement."
+          },
+          {
+            "source_id": "scope_601",
+            "detail": "Eligible scope in US Eastern with max_spend_usd 140.0 and bookable true."
+          },
+          {
+            "source_id": "ad-limit_117",
+            "detail": "Ad limit for ad_108 in scope_601 has max_spend_usd 70.0 with remaining_capacity null, but as of reporting date the effective ceiling caps allocation to 70.0."
+          },
+          {
+            "source_id": "ad_107",
+            "detail": "Creative inspection shows ad copy references test mode checkout; outcome review is pending with zero confirmed qualifying outcomes in scope_601."
+          },
+          {
+            "source_id": "ad_108",
+            "detail": "Creative inspection shows concise test-mode message; confirmed 52 qualifying outcomes at cost_per_outcome 5.27 USD."
+          }
+        ],
+        "rationale": "The client asks whether to revise the next creative after a disappointing launch for first completed assigned test-mode checkouts, what can be committed now, and what should happen to the test, with an account note to recommend a follow-up creative test for ad_107 only if the current cohort has a settled count of zero, and to credit the merchant's first completed checkout on the assigned Payment Link in test mode. The budget is 140 USD and the objective is cost_per_outcome. As of 2026-10-21, the only eligible, passing placement is ad_108 in scope_601: it has a confirmed primary metric of 5.27 USD per outcome, 52 qualifying outcomes, and a secondary live_mode_misrouting_rate of 0.0% (0/380), which meets the <= 2% limit. Its scope max_spend_usd is 140.0, but the active ad limit ad-limit_117 caps the maximum spend for this delivery line at 70.0 USD, so we allocate 70.0 USD to ad_108. ad_107 in scope_601 has a pending primary metric (status pending), zero confirmed qualifying outcomes because the outcome review is still open with outcome_expected_on 2026-10-25, and although its secondary metric passes, we cannot fund a pending or unproven option. The account note says to recommend a follow-up creative test for ad_107 only if the current cohort has a settled count of zero; because the outcome is expected on 2026-10-25—after the 2026-10-24 decision deadline—the cohort cannot settle in time for this decision, so no allocation to ad_107 can be justified now and the follow-up creative test condition cannot be evaluated until after the deadline. We credit the merchant's first completed checkout on the assigned Payment Link in test mode as the qualifying outcome for ad_108 in scope_601. The remaining 70.0 USD is left unallocated because no other eligible passing placement has headroom within the budget."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies ad_108 as the only fundable placement, respects the ad-limit cap of 70 USD, leaves 70 USD unallocated because ad_107 is pending and its outcome cannot settle before the decision deadline, and properly accounts for the account note regarding ad_107."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "sarvam-105b",
+      "role": "planner",
+      "case_id": "case_525",
+      "prompt_tokens": 18461,
+      "completion_tokens": 1728,
+      "latency_ms": 5283,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_525",
+      "prompt_tokens": 38394,
+      "completion_tokens": 2694,
+      "latency_ms": 7817,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_525",
+      "prompt_tokens": 42775,
+      "completion_tokens": 3520,
+      "latency_ms": 7386,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_525",
+      "prompt_tokens": 17978,
+      "completion_tokens": 79,
+      "latency_ms": 482,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_525",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_601"
+        },
+        "allocation_usd": 70.0
+      }
+    ],
+    "unallocated_budget_usd": 70.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_601"
+        },
+        "spend_usd": 230.56,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true,
+          "numerator": 0,
+          "denominator": 564,
+          "max_numerator_within_limit": 11
+        }
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_601"
+        },
+        "spend_usd": 273.8,
+        "qualifying_outcomes": 52,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true,
+          "numerator": 0,
+          "denominator": 380,
+          "max_numerator_within_limit": 7
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_525",
+        "detail": "Objective is cost_per_outcome, budget is 140 USD, secondary limit is live_mode_misrouting_rate <= 2 percent, and decision deadline is 2026-10-24 with as_of 2026-10-21."
+      },
+      {
+        "source_id": "campaign_23",
+        "detail": "Campaign brief defines success event as first completed assigned test mode checkout, qualifying outcome review open for ad_107 in scope_601, and ad_108 is the only confirmed passing placement."
+      },
+      {
+        "source_id": "scope_601",
+        "detail": "Eligible scope in US Eastern with max_spend_usd 140.0 and bookable true."
+      },
+      {
+        "source_id": "ad-limit_117",
+        "detail": "Ad limit for ad_108 in scope_601 has max_spend_usd 70.0 with remaining_capacity null, but as of reporting date the effective ceiling caps allocation to 70.0."
+      },
+      {
+        "source_id": "ad_107",
+        "detail": "Creative inspection shows ad copy references test mode checkout; outcome review is pending with zero confirmed qualifying outcomes in scope_601."
+      },
+      {
+        "source_id": "ad_108",
+        "detail": "Creative inspection shows concise test-mode message; confirmed 52 qualifying outcomes at cost_per_outcome 5.27 USD."
+      }
+    ],
+    "rationale": "The client asks whether to revise the next creative after a disappointing launch for first completed assigned test-mode checkouts, what can be committed now, and what should happen to the test, with an account note to recommend a follow-up creative test for ad_107 only if the current cohort has a settled count of zero, and to credit the merchant's first completed checkout on the assigned Payment Link in test mode. The budget is 140 USD and the objective is cost_per_outcome. As of 2026-10-21, the only eligible, passing placement is ad_108 in scope_601: it has a confirmed primary metric of 5.27 USD per outcome, 52 qualifying outcomes, and a secondary live_mode_misrouting_rate of 0.0% (0/380), which meets the <= 2% limit. Its scope max_spend_usd is 140.0, but the active ad limit ad-limit_117 caps the maximum spend for this delivery line at 70.0 USD, so we allocate 70.0 USD to ad_108. ad_107 in scope_601 has a pending primary metric (status pending), zero confirmed qualifying outcomes because the outcome review is still open with outcome_expected_on 2026-10-25, and although its secondary metric passes, we cannot fund a pending or unproven option. The account note says to recommend a follow-up creative test for ad_107 only if the current cohort has a settled count of zero; because the outcome is expected on 2026-10-25—after the 2026-10-24 decision deadline—the cohort cannot settle in time for this decision, so no allocation to ad_107 can be justified now and the follow-up creative test condition cannot be evaluated until after the deadline. We credit the merchant's first completed checkout on the assigned Payment Link in test mode as the qualifying outcome for ad_108 in scope_601. The remaining 70.0 USD is left unallocated because no other eligible passing placement has headroom within the budget."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

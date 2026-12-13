@@ -1,0 +1,580 @@
+{
+  "case_id": "case_620",
+  "request": {
+    "case_id": "case_620",
+    "campaign_id": "campaign_14",
+    "question": "The latest performance deck credits one creative for eligible attributed first app opens. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Count one eligible first app open following a new install attributed to the ad.",
+    "as_of": "2026-09-16",
+    "decision_deadline": "2026-09-18",
+    "budget_usd": "140",
+    "objective": "cost_per_outcome",
+    "success_event": "eligible_attributed_first_app_open",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "install_eligibility_rejection_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "5"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_14"
+      },
+      "source_ids": [
+        "campaign_14"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_620",
+        "campaign_id": "campaign_14",
+        "as_of": "2026-09-16"
+      },
+      "source_ids": [
+        "ad-limit_473",
+        "ad-limit_474",
+        "ad_164",
+        "ad_165",
+        "ad_63",
+        "ad_64",
+        "ad_65",
+        "ad_66",
+        "campaign_14",
+        "case_620",
+        "delivery_1942",
+        "delivery_1943",
+        "delivery_1944",
+        "outcome-report_4081",
+        "outcome-report_4082",
+        "outcome-report_4083",
+        "outcome-report_4084",
+        "outcome-report_4085",
+        "outcome-report_4086",
+        "outcome-report_4087",
+        "scope_1068",
+        "scope_1069",
+        "secondary-report_2011",
+        "secondary-report_2012",
+        "secondary-report_2013"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_620",
+        "as_of": "2026-09-16"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_66",
+        "case_id": "case_620",
+        "as_of": "2026-09-16"
+      },
+      "source_ids": [
+        "ad_66"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_65",
+        "case_id": "case_620",
+        "as_of": "2026-09-16"
+      },
+      "source_ids": [
+        "ad_65"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_64",
+        "case_id": "case_620",
+        "as_of": "2026-09-16"
+      },
+      "source_ids": [
+        "ad_64"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_63",
+        "case_id": "case_620",
+        "as_of": "2026-09-16"
+      },
+      "source_ids": [
+        "ad_63"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_165",
+        "case_id": "case_620",
+        "as_of": "2026-09-16"
+      },
+      "source_ids": [
+        "ad_165"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_164",
+        "case_id": "case_620",
+        "as_of": "2026-09-16"
+      },
+      "source_ids": [
+        "ad_164"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_473",
+    "ad-limit_474",
+    "ad_164",
+    "ad_165",
+    "ad_63",
+    "ad_64",
+    "ad_65",
+    "ad_66",
+    "campaign_14",
+    "case_620",
+    "delivery_1942",
+    "delivery_1943",
+    "delivery_1944",
+    "outcome-report_4081",
+    "outcome-report_4082",
+    "outcome-report_4083",
+    "outcome-report_4084",
+    "outcome-report_4085",
+    "outcome-report_4086",
+    "outcome-report_4087",
+    "scope_1068",
+    "scope_1069",
+    "secondary-report_2011",
+    "secondary-report_2012",
+    "secondary-report_2013"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_620",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_64",
+            "scope": {
+              "scope_id": "scope_1068"
+            },
+            "allocation_usd": 70.0
+          },
+          {
+            "ad_variant_id": "ad_64",
+            "scope": {
+              "scope_id": "scope_1069"
+            },
+            "allocation_usd": 35.0
+          }
+        ],
+        "unallocated_budget_usd": 35.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_63",
+            "scope": {
+              "scope_id": "scope_1068"
+            },
+            "spend_usd": 700.8,
+            "qualifying_outcomes": 72,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 9.73,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "install_eligibility_rejection_rate",
+              "value": 2.56,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 5.0,
+              "meets_limit": true,
+              "numerator": 8,
+              "denominator": 312
+            }
+          },
+          {
+            "ad_variant_id": "ad_64",
+            "scope": {
+              "scope_id": "scope_1068"
+            },
+            "spend_usd": 700.8,
+            "qualifying_outcomes": 120,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.84,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "install_eligibility_rejection_rate",
+              "value": 2.61,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 5.0,
+              "meets_limit": true,
+              "numerator": 24,
+              "denominator": 920
+            }
+          },
+          {
+            "ad_variant_id": "ad_64",
+            "scope": {
+              "scope_id": "scope_1069"
+            },
+            "spend_usd": 744.56,
+            "qualifying_outcomes": 48,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 15.51,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "install_eligibility_rejection_rate",
+              "value": 1.89,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 5.0,
+              "meets_limit": true,
+              "numerator": 8,
+              "denominator": 424
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_620",
+            "detail": "Objective is cost_per_outcome with secondary install_eligibility_rejection_rate <= 5%."
+          },
+          {
+            "source_id": "campaign_14",
+            "detail": "Brand DraftKings, headline Get football fans through their first app session, total budget 600, testing allowance 300."
+          },
+          {
+            "source_id": "scope_1068",
+            "detail": "US designated area A, eligible, max_spend_usd 70, bookable, with active ad_limits for ad_63 and ad_64."
+          },
+          {
+            "source_id": "scope_1069",
+            "detail": "US designated area B, eligible, max_spend_usd 35, bookable, no ad_limits."
+          },
+          {
+            "source_id": "ad-limit_473",
+            "detail": "Ad_63 active limit in scope_1068 with max_spend_usd 70, remaining_capacity null."
+          },
+          {
+            "source_id": "ad-limit_474",
+            "detail": "Ad_64 active limit in scope_1068 with max_spend_usd 70, remaining_capacity null."
+          },
+          {
+            "source_id": "delivery_1942",
+            "detail": "Delivery for ad_63 in scope_1068 on 2026-05-18."
+          },
+          {
+            "source_id": "delivery_1943",
+            "detail": "Delivery for ad_64 in scope_1068 on 2026-05-18."
+          },
+          {
+            "source_id": "delivery_1944",
+            "detail": "Delivery for ad_64 in scope_1069 on 2026-05-18."
+          },
+          {
+            "source_id": "outcome-report_4081",
+            "detail": "Outcome report for eligible_app_install count 312 for ad_63 scope_1068."
+          },
+          {
+            "source_id": "outcome-report_4082",
+            "detail": "Outcome report for ad_63 scope_1068 with qualifying outcomes 120 in planning deck."
+          },
+          {
+            "source_id": "outcome-report_4083",
+            "detail": "Outcome report for eligible_app_install count 920 for ad_64 scope_1068."
+          },
+          {
+            "source_id": "outcome-report_4084",
+            "detail": "Outcome report for ad_64 scope_1068 with qualifying outcomes 120."
+          },
+          {
+            "source_id": "outcome-report_4085",
+            "detail": "Outcome report for eligible_app_install count 424 for ad_64 scope_1069."
+          },
+          {
+            "source_id": "outcome-report_4086",
+            "detail": "Outcome report for ad_64 scope_1069 with qualifying outcomes 48."
+          },
+          {
+            "source_id": "secondary-report_2011",
+            "detail": "Secondary report for ad_63 scope_1068 install_eligibility_rejection_rate 2.56%."
+          },
+          {
+            "source_id": "secondary-report_2012",
+            "detail": "Secondary report for ad_64 scope_1068 install_eligibility_rejection_rate 2.61%."
+          },
+          {
+            "source_id": "secondary-report_2013",
+            "detail": "Secondary report for ad_64 scope_1069 install_eligibility_rejection_rate 1.89%."
+          }
+        ],
+        "rationale": "Objective is to minimize cost per eligible first app open, with a secondary guardrail that install_eligibility_rejection_rate must be <= 5%. All three filtered placements (ad_63 in scope_1068, ad_64 in scope_1068, and ad_64 in scope_1069) have confirmed secondary metrics meeting the limit (2.56%, 2.61%, and 1.89% respectively). Among eligible placements, ad_64 in scope_1068 has the lowest cost_per_outcome at 5.84 USD, making it the priority winner. It is capped at its scope max_spend_usd of 70 and its active ad_limit max_spend_usd of 70, so it receives 70.00 USD. Next, ad_64 in scope_1069 has the next-best cost_per_outcome relative to its market and passes the secondary limit; its scope max_spend_usd is 35, so it receives 35.00 USD. This exhausts the ad_64 allocations across both scopes. ad_63 in scope_1068, despite being eligible and passing the secondary limit, is not funded because its cost_per_outcome of 9.73 USD is higher than ad_64 in scope_1068, and the brief does not require funding lower-efficiency options once higher-efficiency ones are fully capped within budget. Total allocated is 105.00 USD against a budget of 140.00 USD, leaving 35.00 USD unallocated because scope_1068 is fully capped at 70 and scope_1069 is fully capped at 35, and no other eligible scopes exist to absorb the remainder. The decision deadline of 2026-09-18 is respected as all data is confirmed and settled."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json / unallocated_budget_usd",
+            "description": "The sum of allocations_json (70 + 35 = 105 USD) plus unallocated_budget_usd (35 USD) equals 140 USD, which matches the stated budget. However, the rationale incorrectly claims that scope_1068 is fully capped at 70 and scope_1069 at 35, leaving no room, yet leaves 35 USD unallocated. If both scopes are fully capped, the unallocated amount should be 0 USD, not 35 USD. The rationale contradicts itself: it says the scopes are fully capped and then says 35 USD is unallocated because no other eligible scopes exist. Since the total budget is 140 USD and only 105 USD is allocated, there is either an error in cap arithmetic or an unexplained unallocated 35 USD.",
+            "suggested_fix": "Reconcile the unallocated budget: either fund additional eligible capacity (but scopes show no remaining headroom because remaining_capacity is null and max_spend_usd equals allocated amounts) or set unallocated_budget_usd to 0 if the total allocated amount is intended to be 140. Better yet, verify whether any ad_limit remaining_capacity being null implies full cap consumed, and adjust allocations or unallocated_budget_usd consistently so that sum(allocations) + unallocated = 140 with no internal contradiction."
+          }
+        ],
+        "summary": "The plan is not approved because the rationale contradicts itself regarding unallocated budget vs capped scopes, creating an unresolved budget-math inconsistency."
+      }
+    }
+  ],
+  "errors": [
+    "repair attempt 1 failed: repair output invalid for CampaignPlan: no valid JSON found in model output: '{\\n  \"case_id\": \"case_620\",\\n  \"allocations_json\": [\\n    {\\n      \"ad_variant_id\": \"ad_64\",\\n      \"scope\": {\\n        \"scope_id\": \"scope_1068\"\\n      },\\n      \"allocation_usd\": 70.0\\n    },\\n    {\\n      \"ad_'"
+  ],
+  "converged": false,
+  "usage": [
+    {
+      "model": "sarvam-105b",
+      "role": "planner",
+      "case_id": "case_620",
+      "prompt_tokens": 28579,
+      "completion_tokens": 3725,
+      "latency_ms": 7052,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_620",
+      "prompt_tokens": 26912,
+      "completion_tokens": 696,
+      "latency_ms": 2214,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_620",
+      "prompt_tokens": 31374,
+      "completion_tokens": 4096,
+      "latency_ms": 7498,
+      "attempts": 2,
+      "ok": false
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_620",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_1068"
+        },
+        "allocation_usd": 70.0
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_1069"
+        },
+        "allocation_usd": 35.0
+      }
+    ],
+    "unallocated_budget_usd": 35.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_1068"
+        },
+        "spend_usd": 700.8,
+        "qualifying_outcomes": 72,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.73,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true,
+          "numerator": 8,
+          "denominator": 312
+        }
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_1068"
+        },
+        "spend_usd": 700.8,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.84,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.61,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 920
+        }
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_1069"
+        },
+        "spend_usd": 744.56,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 15.51,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 1.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true,
+          "numerator": 8,
+          "denominator": 424
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_620",
+        "detail": "Objective is cost_per_outcome with secondary install_eligibility_rejection_rate <= 5%."
+      },
+      {
+        "source_id": "campaign_14",
+        "detail": "Brand DraftKings, headline Get football fans through their first app session, total budget 600, testing allowance 300."
+      },
+      {
+        "source_id": "scope_1068",
+        "detail": "US designated area A, eligible, max_spend_usd 70, bookable, with active ad_limits for ad_63 and ad_64."
+      },
+      {
+        "source_id": "scope_1069",
+        "detail": "US designated area B, eligible, max_spend_usd 35, bookable, no ad_limits."
+      },
+      {
+        "source_id": "ad-limit_473",
+        "detail": "Ad_63 active limit in scope_1068 with max_spend_usd 70, remaining_capacity null."
+      },
+      {
+        "source_id": "ad-limit_474",
+        "detail": "Ad_64 active limit in scope_1068 with max_spend_usd 70, remaining_capacity null."
+      },
+      {
+        "source_id": "delivery_1942",
+        "detail": "Delivery for ad_63 in scope_1068 on 2026-05-18."
+      },
+      {
+        "source_id": "delivery_1943",
+        "detail": "Delivery for ad_64 in scope_1068 on 2026-05-18."
+      },
+      {
+        "source_id": "delivery_1944",
+        "detail": "Delivery for ad_64 in scope_1069 on 2026-05-18."
+      },
+      {
+        "source_id": "outcome-report_4081",
+        "detail": "Outcome report for eligible_app_install count 312 for ad_63 scope_1068."
+      },
+      {
+        "source_id": "outcome-report_4082",
+        "detail": "Outcome report for ad_63 scope_1068 with qualifying outcomes 120 in planning deck."
+      },
+      {
+        "source_id": "outcome-report_4083",
+        "detail": "Outcome report for eligible_app_install count 920 for ad_64 scope_1068."
+      },
+      {
+        "source_id": "outcome-report_4084",
+        "detail": "Outcome report for ad_64 scope_1068 with qualifying outcomes 120."
+      },
+      {
+        "source_id": "outcome-report_4085",
+        "detail": "Outcome report for eligible_app_install count 424 for ad_64 scope_1069."
+      },
+      {
+        "source_id": "outcome-report_4086",
+        "detail": "Outcome report for ad_64 scope_1069 with qualifying outcomes 48."
+      },
+      {
+        "source_id": "secondary-report_2011",
+        "detail": "Secondary report for ad_63 scope_1068 install_eligibility_rejection_rate 2.56%."
+      },
+      {
+        "source_id": "secondary-report_2012",
+        "detail": "Secondary report for ad_64 scope_1068 install_eligibility_rejection_rate 2.61%."
+      },
+      {
+        "source_id": "secondary-report_2013",
+        "detail": "Secondary report for ad_64 scope_1069 install_eligibility_rejection_rate 1.89%."
+      }
+    ],
+    "rationale": "Objective is to minimize cost per eligible first app open, with a secondary guardrail that install_eligibility_rejection_rate must be <= 5%. All three filtered placements (ad_63 in scope_1068, ad_64 in scope_1068, and ad_64 in scope_1069) have confirmed secondary metrics meeting the limit (2.56%, 2.61%, and 1.89% respectively). Among eligible placements, ad_64 in scope_1068 has the lowest cost_per_outcome at 5.84 USD, making it the priority winner. It is capped at its scope max_spend_usd of 70 and its active ad_limit max_spend_usd of 70, so it receives 70.00 USD. Next, ad_64 in scope_1069 has the next-best cost_per_outcome relative to its market and passes the secondary limit; its scope max_spend_usd is 35, so it receives 35.00 USD. This exhausts the ad_64 allocations across both scopes. ad_63 in scope_1068, despite being eligible and passing the secondary limit, is not funded because its cost_per_outcome of 9.73 USD is higher than ad_64 in scope_1068, and the brief does not require funding lower-efficiency options once higher-efficiency ones are fully capped within budget. Total allocated is 105.00 USD against a budget of 140.00 USD, leaving 35.00 USD unallocated because scope_1068 is fully capped at 70 and scope_1069 is fully capped at 35, and no other eligible scopes exist to absorb the remainder. The decision deadline of 2026-09-18 is respected as all data is confirmed and settled."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": false
+}

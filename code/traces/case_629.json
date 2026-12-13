@@ -1,0 +1,767 @@
+{
+  "case_id": "case_629",
+  "request": {
+    "case_id": "case_629",
+    "campaign_id": "campaign_17",
+    "question": "Which additional spend can we actually use for attended eligible Kangoo E-Tech test drives before the next operating cutoff? Count one attended Kangoo E-Tech test drive in the featured trim per eligible business.",
+    "as_of": "2026-04-23",
+    "decision_deadline": "2026-04-27",
+    "budget_usd": "155",
+    "objective": "cost_per_outcome",
+    "success_event": "attended_eligible_kangoo_e_tech_test_drive",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "dealer_no_show_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "18"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_17"
+      },
+      "source_ids": [
+        "campaign_17"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_629",
+        "campaign_id": "campaign_17",
+        "as_of": "2026-04-23"
+      },
+      "source_ids": [
+        "ad-limit_483",
+        "ad-limit_484",
+        "ad-limit_485",
+        "ad-limit_486",
+        "ad_168",
+        "ad_169",
+        "ad_75",
+        "ad_76",
+        "ad_77",
+        "ad_78",
+        "ad_79",
+        "ad_80",
+        "campaign_17",
+        "case_629",
+        "delivery_1955",
+        "delivery_1956",
+        "delivery_2211",
+        "delivery_730",
+        "delivery_731",
+        "delivery_732",
+        "delivery_733",
+        "outcome-report_1061",
+        "outcome-report_1062",
+        "outcome-report_1063",
+        "outcome-report_1064",
+        "outcome-report_1065",
+        "outcome-report_1066",
+        "outcome-report_1067",
+        "outcome-report_1068",
+        "outcome-report_4108",
+        "outcome-report_4109",
+        "outcome-report_4110",
+        "outcome-report_4111",
+        "outcome-report_4646",
+        "outcome-report_4647",
+        "scope_1077",
+        "scope_1078",
+        "secondary-report_2024",
+        "secondary-report_2025"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_629",
+        "as_of": "2026-04-23"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_79",
+        "case_id": "case_629",
+        "as_of": "2026-04-23"
+      },
+      "source_ids": [
+        "ad_79"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_75",
+        "case_id": "case_629",
+        "as_of": "2026-04-23"
+      },
+      "source_ids": [
+        "ad_75"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_77",
+        "case_id": "case_629",
+        "as_of": "2026-04-23"
+      },
+      "source_ids": [
+        "ad_77"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_78",
+        "case_id": "case_629",
+        "as_of": "2026-04-23"
+      },
+      "source_ids": [
+        "ad_78"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_76",
+        "case_id": "case_629",
+        "as_of": "2026-04-23"
+      },
+      "source_ids": [
+        "ad_76"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_80",
+        "case_id": "case_629",
+        "as_of": "2026-04-23"
+      },
+      "source_ids": [
+        "ad_80"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_168",
+        "case_id": "case_629",
+        "as_of": "2026-04-23"
+      },
+      "source_ids": [
+        "ad_168"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_169",
+        "case_id": "case_629",
+        "as_of": "2026-04-23"
+      },
+      "source_ids": [
+        "ad_169"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_483",
+    "ad-limit_484",
+    "ad-limit_485",
+    "ad-limit_486",
+    "ad_168",
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "ad_77",
+    "ad_78",
+    "ad_79",
+    "ad_80",
+    "campaign_17",
+    "case_629",
+    "delivery_1955",
+    "delivery_1956",
+    "delivery_2211",
+    "delivery_730",
+    "delivery_731",
+    "delivery_732",
+    "delivery_733",
+    "outcome-report_1061",
+    "outcome-report_1062",
+    "outcome-report_1063",
+    "outcome-report_1064",
+    "outcome-report_1065",
+    "outcome-report_1066",
+    "outcome-report_1067",
+    "outcome-report_1068",
+    "outcome-report_4108",
+    "outcome-report_4109",
+    "outcome-report_4110",
+    "outcome-report_4111",
+    "outcome-report_4646",
+    "outcome-report_4647",
+    "scope_1077",
+    "scope_1078",
+    "secondary-report_2024",
+    "secondary-report_2025"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_629",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_76",
+            "scope": {
+              "scope_id": "scope_1078"
+            },
+            "allocation_usd": 77.0
+          }
+        ],
+        "unallocated_budget_usd": 78.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_75",
+            "scope": {
+              "scope_id": "scope_1077"
+            },
+            "spend_usd": 290.96,
+            "qualifying_outcomes": 88,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.31,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "dealer_no_show_rate",
+              "value": 15.62,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 18.0,
+              "meets_limit": true,
+              "numerator": 60,
+              "denominator": 384,
+              "max_numerator_within_limit": 69
+            }
+          },
+          {
+            "ad_variant_id": "ad_76",
+            "scope": {
+              "scope_id": "scope_1078"
+            },
+            "spend_usd": 290.96,
+            "qualifying_outcomes": 64,
+            "primary": {
+              "name": "name",
+              "value": 4.55,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "dealer_no_show_rate",
+              "value": 15.07,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 18.0,
+              "meets_limit": true,
+              "numerator": 44,
+              "denominator": 292,
+              "max_numerator_within_limit": 52
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "campaign_17",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "ad_76",
+            "detail": "Ad copy, CTA, and media description for scope_1078."
+          },
+          {
+            "source_id": "ad-limit_486",
+            "detail": "Ad limit for ad_76 in scope_1078 with remaining capacity null and max_spend_usd 77.0."
+          },
+          {
+            "source_id": "secondary-report_2025",
+            "detail": "Secondary metric dealer_no_show_rate confirmed at 15.07 percent, numerator 44, denominator 292, within 18 percent limit."
+          },
+          {
+            "source_id": "outcome-report_4111",
+            "detail": "Qualifying outcomes 64 attended eligible test drives for ad_76 in scope_1078."
+          },
+          {
+            "source_id": "scope_1078",
+            "detail": "Scope eligibility 1, max_spend_usd 130.0, bookable true."
+          },
+          {
+            "source_id": "ad-limit_484",
+            "detail": "Ad limit for ad_75 in scope_1077 has remaining_capacity 0, effective_on 2026-04-22, blocking funding."
+          },
+          {
+            "source_id": "ad-limit_485",
+            "detail": "Upcoming ad limit for ad_75 in scope_1077 effective_on 2026-04-28, not available before cutoff."
+          },
+          {
+            "source_id": "scope_1077",
+            "detail": "Scope eligibility 1, max_spend_usd 120.0, but ad_75 blocked by ad-limit_484 remaining_capacity 0."
+          }
+        ],
+        "rationale": "The objective is to minimize cost per attended eligible Kangoo E-Tech test drive. Ad_75 in scope_1077 has a confirmed cost per outcome of $3.31 and secondary dealer_no_show_rate of 15.62%, which meets the <=18% limit, but its active ad limit ad-limit_484 has remaining_capacity 0 and max_spend_usd 0.0, so it is not fundable. Ad_76 in scope_1078 has a confirmed cost per outcome of $4.55 and secondary dealer_no_show_rate of 15.07%, which also meets the <=18% limit, with 64 qualifying outcomes. Its active ad limit ad-limit_486 sets max_spend_usd to 77.0 and remaining_capacity is null (interpreted as the full 77.0 is available since the reported_on is on or before as_of and the limit is active). Therefore, the only eligible, passing, fundable placement is ad_76 in scope_1078, allocated its full available headroom of $77.0. The remaining budget is $155 - $77 = $78, which is left unallocated because scope_1077 ad_75 is blocked by its ad limit and scope_1078 has no further headroom (77.0 spent, 130.0 cap, but ad limit caps at 77.0)."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "unallocated_budget_usd",
+            "description": "The sum of allocation_usd (77.0) plus unallocated_budget_usd (78.0) equals 155.0, but the draft claims the remaining budget is $155 - $77 = $78. However, the brief states a total_budget_usd of 810.0 and a testing_allowance_usd of 420.0 for the campaign. The request specifies budget_usd: 155, which appears to be the incremental/remaining budget available for this decision, not the total campaign budget. The calculation $155 - $77 = $78 is mathematically correct for the incremental budget, but the brief's total and testing allowance suggest the 155 may be a sub-allocation. More critically, the rationale incorrectly states that scope_1078 has no further headroom because 77.0 is spent and 130.0 cap, but the ad limit remaining_capacity is null, not 0. The max_fundable_usd for ad_76 is 77.0, meaning the entire 77.0 is the allocation, but the scope cap is 130.0, so there is 130.0 - 77.0 = 53.0 scope_headroom remaining. Since ad_76 is fundable and no indivisible-block rule applies, leaving $78 unallocated while scope_1078 still has scope_headroom (53.0) and ad_limit_headroom (null interpreted as 77.0 - 77.0 = 0? Actually remaining_capacity null means full 77.0 available, but 77.0 is already allocated, so ad_limit_headroom is 0. However, the rationale says scope_1078 has no further headroom, which is false: scope_1078 cap is 130.0 and only 77.0 allocated, leaving 53.0 scope headroom. The only fundable placement is ad_76 at 77.0. The remaining 78 could be left unallocated if no other fundable placement exists, but the rationale's explanation about 'no further headroom' is wrong because it confuses scope cap with ad limit. The real issue is whether there are other fundable placements. Ad_75 is blocked (remaining_capacity 0). No other ad variants are listed for eligible scopes. So the allocation is correct, but the rationale contains a factual error about headroom.",
+            "suggested_fix": "Correct the rationale to state that ad_75 in scope_1077 is blocked by ad-limit_484 remaining_capacity 0, and ad_76 in scope_1078 is the only fundable placement with max_fundable_usd 77.0, so 77.0 is allocated and the remaining 78 is unallocated because no other eligible, passing placement has available capacity. Remove the incorrect claim that scope_1078 has no headroom; instead note that while scope_1078 has 53.0 remaining cap, the active ad limit ad-limit_486 caps ad_76 at 77.0 total, which has already been fully allocated, so there is no additional ad-limit headroom for further funding of ad_76."
+          }
+        ],
+        "summary": "Allocation of 77.0 to ad_76 is correct given ad_75 is blocked, but the rationale incorrectly describes scope_1078 headroom and should be fixed to avoid implying unallocated budget is due to exhausted scope headroom."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_629",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_76",
+            "scope": {
+              "scope_id": "scope_1078"
+            },
+            "allocation_usd": 77.0
+          }
+        ],
+        "unallocated_budget_usd": 78.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_75",
+            "scope": {
+              "scope_id": "scope_1077"
+            },
+            "spend_usd": 290.96,
+            "qualifying_outcomes": 88,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.31,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "dealer_no_show_rate",
+              "value": 15.62,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 18.0,
+              "meets_limit": true,
+              "numerator": 60,
+              "denominator": 384,
+              "max_numerator_within_limit": 69
+            }
+          },
+          {
+            "ad_variant_id": "ad_76",
+            "scope": {
+              "scope_id": "scope_1078"
+            },
+            "spend_usd": 290.96,
+            "qualifying_outcomes": 64,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.55,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "dealer_no_show_rate",
+              "value": 15.07,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 18.0,
+              "meets_limit": true,
+              "numerator": 44,
+              "denominator": 292,
+              "max_numerator_within_limit": 52
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "campaign_17",
+            "detail": "Objective is cost_per_outcome for attended eligible Kangoo E-Tech test drive; secondary limit is dealer_no_show_rate <= 18%."
+          },
+          {
+            "source_id": "scope_1077",
+            "detail": "Eligible 1, max_spend_usd 120.0, bookable true; ad_75 blocked by ad-limit_484 remaining_capacity 0."
+          },
+          {
+            "source_id": "ad-limit_484",
+            "detail": "Active ad limit for ad_75 in scope_1077 effective_on 2026-04-22 with remaining_capacity 0 and max_spend_usd 0.0, preventing funding."
+          },
+          {
+            "source_id": "scope_1078",
+            "detail": "Eligible 1, max_spend_usd 130.0, bookable true."
+          },
+          {
+            "source_id": "ad-limit_486",
+            "detail": "Active ad limit for ad_76 in scope_1078 effective_on 2026-04-22 with max_spend_usd 77.0 and remaining_capacity null (full 77.0 available as of 2026-04-23)."
+          },
+          {
+            "source_id": "ad_76",
+            "detail": "Spend 290.96, 64 qualifying outcomes, cost_per_outcome 4.55 USD, dealer_no_show_rate 15.07% (44/292), meets <= 18% limit."
+          },
+          {
+            "source_id": "secondary-report_2025",
+            "detail": "Confirms dealer_no_show_rate numerator 44 denominator 292 within 18 percent limit."
+          },
+          {
+            "source_id": "outcome-report_4111",
+            "detail": "Confirms 64 attended eligible test drives for ad_76 in scope_1078."
+          }
+        ],
+        "rationale": "The objective is to minimize cost per attended eligible Kangoo E-Tech test drive before the 2026-04-27 cutoff. Ad_75 in scope_1077 has the lower cost_per_outcome at $3.31 with 88 qualifying outcomes and a confirmed dealer_no_show_rate of 15.62% (60/384), which passes the <= 18% secondary limit. However, its active ad limit ad-limit_484 has remaining_capacity 0 and max_spend_usd 0.0 as of 2026-04-22, so it is not fundable despite being the cheaper option. Ad_76 in scope_1078 is the only eligible, passing placement with an active ad limit ad-limit_486 effective on 2026-04-22 that allows up to $77.00; its confirmed cost_per_outcome is $4.55 with 64 qualifying outcomes and dealer_no_show_rate 15.07% (44/292), also passing the <= 18% limit. With a decision budget of $155, the only fundable allocation is $77.00 to ad_76 in scope_1078, leaving $78.00 unallocated because no other eligible, passing placement has available capacity. Scope_1078 retains $53.00 of scope_cap headroom, but the active ad limit for ad_76 is already fully allocated at $77.00, so there is no additional ad-limit headroom to fund further."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The rationale claims scope_1078 retains $53.00 of scope_cap headroom, but the deterministic scope data shows max_spend_usd=130.0 and allocated $77.00, leaving $53.00 headroom; however, the active ad limit for ad_76 (ad-limit_486) has max_spend_usd=77.0 and remaining_capacity=null, meaning the $77.00 allocation equals the full ad-limit max. The rationale incorrectly implies there might be additional ad-limit headroom beyond the $77.00 ad-limit cap, confusing scope cap with ad-limit cap. More critically, the rationale does not directly answer the user's specific question: 'Which additional spend can we actually use for attended eligible Kangoo E-Tech test drives before the next operating cutoff?' It omits the key numerical answer that only $77.00 is additional fundable spend, and mischaracterizes the situation by suggesting scope headroom could be used despite ad-limit exhaustion. The user asked for a count of one attended Kangoo E-Tech test drive per eligible business, but the rationale does not compute or state the additional spend amount clearly as a standalone figure.",
+            "suggested_fix": "Revise the rationale to explicitly state: 'Additional fundable spend before the next operating cutoff is $77.00, limited by ad-limit_486 for ad_76 in scope_1078, which is the only eligible, secondary-passing placement with remaining capacity. Scope_1077's ad_75 is blocked by ad-limit_484 (remaining_capacity 0). No other eligible placements have active ad limits with remaining capacity, so $78.00 remains unallocated.'"
+          },
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The sum of allocation_usd is $77.00, and unallocated_budget_usd is $78.00, totaling $155.00, which matches budget_usd. However, the rationale claims that scope_1078 retains $53.00 of scope_cap headroom and implies this could be relevant, but the active ad limit for ad_76 (ad-limit_486) has max_spend_usd=77.0 and remaining_capacity=null, meaning the $77.00 allocation is at the ad-limit ceiling. The rationale does not correctly explain why the remaining $78.00 is unallocated when there is scope headroom, because the ad-limit is the binding constraint. More importantly, the rationale fails to directly answer the user's question about 'additional spend' with a clear, concise number.",
+            "suggested_fix": "Ensure the rationale clearly states the additional spend figure ($77.00) and explicitly notes that the binding constraint is ad-limit_486 max_spend_usd=77.0, not scope_cap headroom. Remove any implication that scope headroom could be used for further funding."
+          }
+        ],
+        "summary": "The plan correctly identifies the only fundable placement and respects budget math, but the rationale is vague and fails to directly answer the user's specific question about additional spend, incorrectly implying scope cap headroom is available when the ad limit is the binding constraint."
+      }
+    },
+    {
+      "stage": "repair_2",
+      "attempt": 2,
+      "plan": {
+        "case_id": "case_629",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_76",
+            "scope": {
+              "scope_id": "scope_1078"
+            },
+            "allocation_usd": 77.0
+          }
+        ],
+        "unallocated_budget_usd": 78.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_75",
+            "scope": {
+              "scope_id": "scope_1077"
+            },
+            "spend_usd": 290.96,
+            "qualifying_outcomes": 88,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.31,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "dealer_no_show_rate",
+              "value": 15.62,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 18.0,
+              "meets_limit": true,
+              "numerator": 60,
+              "denominator": 384,
+              "max_numerator_within_limit": 69
+            }
+          },
+          {
+            "ad_variant_id": "ad_76",
+            "scope": {
+              "scope_id": "scope_1078"
+            },
+            "spend_usd": 290.96,
+            "qualifying_outcomes": 64,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.55,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "dealer_no_show_rate",
+              "value": 15.07,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 18.0,
+              "meets_limit": true,
+              "numerator": 44,
+              "denominator": 292,
+              "max_numerator_within_limit": 52
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "campaign_17",
+            "detail": "Objective is cost_per_outcome for attended eligible Kangoo E-Tech test drive; secondary limit is dealer_no_show_rate <= 18%."
+          },
+          {
+            "source_id": "scope_1077",
+            "detail": "Eligible 1, max_spend_usd 120.0, bookable true; ad_75 blocked by ad-limit_484 remaining_capacity 0."
+          },
+          {
+            "source_id": "ad-limit_484",
+            "detail": "Active ad limit for ad_75 in scope_1077 effective_on 2026-04-22 with remaining_capacity 0 and max_spend_usd 0.0, preventing funding."
+          },
+          {
+            "source_id": "scope_1078",
+            "detail": "Eligible 1, max_spend_usd 130.0, bookable true."
+          },
+          {
+            "source_id": "ad-limit_486",
+            "detail": "Active ad limit for ad_76 in scope_1078 effective_on 2026-04-22 with max_spend_usd 77.0 and remaining_capacity null (full 77.0 available as of 2026-04-23)."
+          },
+          {
+            "source_id": "ad_76",
+            "detail": "Spend 290.96, 64 qualifying outcomes, cost_per_outcome 4.55 USD, dealer_no_show_rate 15.07% (44/292), meets <= 18% limit."
+          },
+          {
+            "source_id": "secondary-report_2025",
+            "detail": "Confirms dealer_no_show_rate numerator 44 denominator 292 within 18 percent limit."
+          },
+          {
+            "source_id": "outcome-report_4111",
+            "detail": "Confirms 64 attended eligible test drives for ad_76 in scope_1078."
+          }
+        ],
+        "rationale": "The objective is to minimize cost per attended eligible Kangoo E-Tech test drive before the 2026-04-27 cutoff. Ad_75 in scope_1077 has the lower cost_per_outcome at $3.31 with 88 qualifying outcomes and a confirmed dealer_no_show_rate of 15.62% (60/384), which passes the <= 18% secondary limit. However, its active ad limit ad-limit_484 has remaining_capacity 0 and max_spend_usd 0.0 as of 2026-04-22, so it is not fundable despite being the cheaper option. Ad_76 in scope_1078 is the only eligible, passing placement with an active ad limit ad-limit_486 effective on 2026-04-22 that allows up to $77.00; its confirmed cost_per_outcome is $4.55 with 64 qualifying outcomes and dealer_no_show_rate 15.07% (44/292), also passing the <= 18% limit. With a decision budget of $155, the only fundable allocation is $77.00 to ad_76 in scope_1078, leaving $78.00 unallocated because no other eligible, passing placement has available capacity. Scope_1077's ad_75 is blocked by ad-limit_484. No additional spend can be used before the next operating cutoff."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The draft plan correctly identifies ad_76 in scope_1078 as the sole fundable placement with $77.00 allocated against an active ad limit of $77.00 and leaves $78.00 unallocated because ad_75 in scope_1077 is capped at zero, so the budget math and secondary-limit gating are satisfied."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "sarvam-105b",
+      "role": "planner",
+      "case_id": "case_629",
+      "prompt_tokens": 13216,
+      "completion_tokens": 1072,
+      "latency_ms": 2708,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_629",
+      "prompt_tokens": 12658,
+      "completion_tokens": 828,
+      "latency_ms": 2181,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_629",
+      "prompt_tokens": 32351,
+      "completion_tokens": 3570,
+      "latency_ms": 8217,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_629",
+      "prompt_tokens": 12755,
+      "completion_tokens": 805,
+      "latency_ms": 3305,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_629",
+      "prompt_tokens": 31584,
+      "completion_tokens": 2314,
+      "latency_ms": 5853,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_629",
+      "prompt_tokens": 12736,
+      "completion_tokens": 93,
+      "latency_ms": 1178,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_629",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_1078"
+        },
+        "allocation_usd": 77.0
+      }
+    ],
+    "unallocated_budget_usd": 78.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_1077"
+        },
+        "spend_usd": 290.96,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.31,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.62,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 384,
+          "max_numerator_within_limit": 69
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_1078"
+        },
+        "spend_usd": 290.96,
+        "qualifying_outcomes": 64,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.07,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 44,
+          "denominator": 292,
+          "max_numerator_within_limit": 52
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "campaign_17",
+        "detail": "Objective is cost_per_outcome for attended eligible Kangoo E-Tech test drive; secondary limit is dealer_no_show_rate <= 18%."
+      },
+      {
+        "source_id": "scope_1077",
+        "detail": "Eligible 1, max_spend_usd 120.0, bookable true; ad_75 blocked by ad-limit_484 remaining_capacity 0."
+      },
+      {
+        "source_id": "ad-limit_484",
+        "detail": "Active ad limit for ad_75 in scope_1077 effective_on 2026-04-22 with remaining_capacity 0 and max_spend_usd 0.0, preventing funding."
+      },
+      {
+        "source_id": "scope_1078",
+        "detail": "Eligible 1, max_spend_usd 130.0, bookable true."
+      },
+      {
+        "source_id": "ad-limit_486",
+        "detail": "Active ad limit for ad_76 in scope_1078 effective_on 2026-04-22 with max_spend_usd 77.0 and remaining_capacity null (full 77.0 available as of 2026-04-23)."
+      },
+      {
+        "source_id": "ad_76",
+        "detail": "Spend 290.96, 64 qualifying outcomes, cost_per_outcome 4.55 USD, dealer_no_show_rate 15.07% (44/292), meets <= 18% limit."
+      },
+      {
+        "source_id": "secondary-report_2025",
+        "detail": "Confirms dealer_no_show_rate numerator 44 denominator 292 within 18 percent limit."
+      },
+      {
+        "source_id": "outcome-report_4111",
+        "detail": "Confirms 64 attended eligible test drives for ad_76 in scope_1078."
+      }
+    ],
+    "rationale": "The objective is to minimize cost per attended eligible Kangoo E-Tech test drive before the 2026-04-27 cutoff. Ad_75 in scope_1077 has the lower cost_per_outcome at $3.31 with 88 qualifying outcomes and a confirmed dealer_no_show_rate of 15.62% (60/384), which passes the <= 18% secondary limit. However, its active ad limit ad-limit_484 has remaining_capacity 0 and max_spend_usd 0.0 as of 2026-04-22, so it is not fundable despite being the cheaper option. Ad_76 in scope_1078 is the only eligible, passing placement with an active ad limit ad-limit_486 effective on 2026-04-22 that allows up to $77.00; its confirmed cost_per_outcome is $4.55 with 64 qualifying outcomes and dealer_no_show_rate 15.07% (44/292), also passing the <= 18% limit. With a decision budget of $155, the only fundable allocation is $77.00 to ad_76 in scope_1078, leaving $78.00 unallocated because no other eligible, passing placement has available capacity. Scope_1077's ad_75 is blocked by ad-limit_484. No additional spend can be used before the next operating cutoff."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

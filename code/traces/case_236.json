@@ -1,0 +1,474 @@
+{
+  "case_id": "case_236",
+  "request": {
+    "case_id": "case_236",
+    "campaign_id": "campaign_03",
+    "question": "Seattle has one pickup slot left. Which existing version can we book under the latest placement approval? Use the clip itself and the video segment report to recommend what to bring into the opening of a later test. Count only first paid app orders from attributed installs once a participating store fulfills them.",
+    "as_of": "2026-06-04",
+    "decision_deadline": "2026-06-06",
+    "budget_usd": "130",
+    "objective": "cost_per_outcome",
+    "success_event": "first_fulfilled_attributed_app_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "seven_day_uninstall_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_03"
+      },
+      "source_ids": [
+        "campaign_03"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_236",
+        "campaign_id": "campaign_03",
+        "as_of": "2026-06-04"
+      },
+      "source_ids": [
+        "ad-limit_625",
+        "ad-limit_626",
+        "ad-limit_628",
+        "ad-limit_629",
+        "ad_12",
+        "ad_13",
+        "ad_14",
+        "ad_146",
+        "ad_15",
+        "ad_16",
+        "ad_17",
+        "ad_192",
+        "ad_193",
+        "campaign_03",
+        "case_236",
+        "delivery_2097",
+        "delivery_2098",
+        "delivery_2099",
+        "delivery_2218",
+        "delivery_2348",
+        "delivery_724",
+        "delivery_725",
+        "outcome-report_1049",
+        "outcome-report_1050",
+        "outcome-report_1051",
+        "outcome-report_1052",
+        "outcome-report_4405",
+        "outcome-report_4406",
+        "outcome-report_4407",
+        "outcome-report_4408",
+        "outcome-report_4409",
+        "outcome-report_4410",
+        "outcome-report_4661",
+        "outcome-report_4662",
+        "outcome-report_4930",
+        "outcome-report_4931",
+        "scope_1179",
+        "scope_1180",
+        "secondary-report_2146",
+        "secondary-report_2147",
+        "secondary-report_2148",
+        "secondary-report_586",
+        "secondary-report_587",
+        "video-segment_449",
+        "video-segment_450",
+        "video-segment_451",
+        "video-segment_475"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_236",
+        "as_of": "2026-06-04"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_12",
+        "case_id": "case_236",
+        "as_of": "2026-06-04"
+      },
+      "source_ids": [
+        "ad_12"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_17",
+        "case_id": "case_236",
+        "as_of": "2026-06-04"
+      },
+      "source_ids": [
+        "ad_17"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_16",
+        "case_id": "case_236",
+        "as_of": "2026-06-04"
+      },
+      "source_ids": [
+        "ad_16"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_13",
+        "case_id": "case_236",
+        "as_of": "2026-06-04"
+      },
+      "source_ids": [
+        "ad_13"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_14",
+        "case_id": "case_236",
+        "as_of": "2026-06-04"
+      },
+      "source_ids": [
+        "ad_14"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_15",
+        "case_id": "case_236",
+        "as_of": "2026-06-04"
+      },
+      "source_ids": [
+        "ad_15"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_146",
+        "case_id": "case_236",
+        "as_of": "2026-06-04"
+      },
+      "source_ids": [
+        "ad_146"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_192",
+        "case_id": "case_236",
+        "as_of": "2026-06-04"
+      },
+      "source_ids": [
+        "ad_192"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_193",
+        "case_id": "case_236",
+        "as_of": "2026-06-04"
+      },
+      "source_ids": [
+        "ad_193"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_625",
+    "ad-limit_626",
+    "ad-limit_628",
+    "ad-limit_629",
+    "ad_12",
+    "ad_13",
+    "ad_14",
+    "ad_146",
+    "ad_15",
+    "ad_16",
+    "ad_17",
+    "ad_192",
+    "ad_193",
+    "campaign_03",
+    "case_236",
+    "delivery_2097",
+    "delivery_2098",
+    "delivery_2099",
+    "delivery_2218",
+    "delivery_2348",
+    "delivery_724",
+    "delivery_725",
+    "outcome-report_1049",
+    "outcome-report_1050",
+    "outcome-report_1051",
+    "outcome-report_1052",
+    "outcome-report_4405",
+    "outcome-report_4406",
+    "outcome-report_4407",
+    "outcome-report_4408",
+    "outcome-report_4409",
+    "outcome-report_4410",
+    "outcome-report_4661",
+    "outcome-report_4662",
+    "outcome-report_4930",
+    "outcome-report_4931",
+    "scope_1179",
+    "scope_1180",
+    "secondary-report_2146",
+    "secondary-report_2147",
+    "secondary-report_2148",
+    "secondary-report_586",
+    "secondary-report_587",
+    "video-segment_449",
+    "video-segment_450",
+    "video-segment_451",
+    "video-segment_475"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [
+      "ad-limit_627",
+      "ad-limit_630"
+    ],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_236",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_12",
+            "scope": {
+              "scope_id": "scope_1179"
+            },
+            "allocation_usd": 130.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_12",
+            "scope": {
+              "scope_id": "scope_1179"
+            },
+            "spend_usd": 666.32,
+            "qualifying_outcomes": 104,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.41,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 6.52,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 24,
+              "denominator": 368
+            }
+          },
+          {
+            "ad_variant_id": "ad_13",
+            "scope": {
+              "scope_id": "scope_1179"
+            },
+            "spend_usd": 666.32,
+            "qualifying_outcomes": 104,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.41,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 7.84,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 32,
+              "denominator": 408
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_13",
+            "element": "video opening",
+            "proposed_change": "Bring the 'Order ahead in the app' segment to the very beginning of the video.",
+            "reference": "00:04–00:07.8",
+            "reason": "This segment achieved the highest CTA click rate (3.6 per 100 starts) compared to the current opening (0.9 per 100 starts), which suffers from the largest drop-off (39.24%).",
+            "source_id": "video-segment_451"
+          }
+        ],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "scope_1179",
+            "detail": "Seattle scope is eligible with 130 USD remaining capacity."
+          },
+          {
+            "source_id": "ad-limit_629",
+            "detail": "Ad 12 is approved for Seattle mobile video with the required pickup-time choice."
+          },
+          {
+            "source_id": "video-segment_451",
+            "detail": "Segment 00:04–00:07.8 shows highest CTA performance."
+          }
+        ],
+        "rationale": "Both ad_12 and ad_13 are eligible and meet the secondary uninstall rate limit of 10%. Ad_12 is selected for the final Seattle slot as it has a higher remaining capacity (130 USD) compared to ad_13 (105 USD), allowing for full utilization of the remaining budget. For future testing, the segment from 00:04–00:07.8 of ad_13 is recommended for the opening, as it significantly outperforms the current opening segment in CTA clicks per 100 starts."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the eligible ad variant (ad_12) for the final Seattle slot based on budget capacity and secondary metric compliance, and provides a data-backed creative recommendation based on video segment performance."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_236",
+      "prompt_tokens": 17050,
+      "completion_tokens": 990,
+      "latency_ms": 3762,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_236",
+      "prompt_tokens": 16109,
+      "completion_tokens": 64,
+      "latency_ms": 1212,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_236",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_1179"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_1179"
+        },
+        "spend_usd": 666.32,
+        "qualifying_outcomes": 104,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.41,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 368
+        }
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_1179"
+        },
+        "spend_usd": 666.32,
+        "qualifying_outcomes": 104,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.41,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 408
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_13",
+        "element": "video opening",
+        "proposed_change": "Bring the 'Order ahead in the app' segment to the very beginning of the video.",
+        "reference": "00:04–00:07.8",
+        "reason": "This segment achieved the highest CTA click rate (3.6 per 100 starts) compared to the current opening (0.9 per 100 starts), which suffers from the largest drop-off (39.24%).",
+        "source_id": "video-segment_451"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_1179",
+        "detail": "Seattle scope is eligible with 130 USD remaining capacity."
+      },
+      {
+        "source_id": "ad-limit_629",
+        "detail": "Ad 12 is approved for Seattle mobile video with the required pickup-time choice."
+      },
+      {
+        "source_id": "video-segment_451",
+        "detail": "Segment 00:04–00:07.8 shows highest CTA performance."
+      }
+    ],
+    "rationale": "Both ad_12 and ad_13 are eligible and meet the secondary uninstall rate limit of 10%. Ad_12 is selected for the final Seattle slot as it has a higher remaining capacity (130 USD) compared to ad_13 (105 USD), allowing for full utilization of the remaining budget. For future testing, the segment from 00:04–00:07.8 of ad_13 is recommended for the opening, as it significantly outperforms the current opening segment in CTA clicks per 100 starts."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

@@ -1,0 +1,517 @@
+{
+  "case_id": "case_331",
+  "request": {
+    "case_id": "case_331",
+    "campaign_id": "campaign_19",
+    "question": "Can we use Meesho to set an engagement target for the next creative test? Which client spend still makes sense for first paid delivered eligible app orders? Use delivery_2187 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.",
+    "as_of": "2026-11-21",
+    "decision_deadline": "2026-11-24",
+    "budget_usd": "120",
+    "objective": "cost_per_outcome",
+    "success_event": "first_paid_delivered_eligible_app_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "first_order_delivery_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_19"
+      },
+      "source_ids": [
+        "campaign_19"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_331",
+        "campaign_id": "campaign_19",
+        "as_of": "2026-11-21"
+      },
+      "source_ids": [
+        "ad_171",
+        "ad_172",
+        "ad_189",
+        "ad_190",
+        "ad_216",
+        "ad_217",
+        "ad_85",
+        "ad_86",
+        "ad_87",
+        "ad_88",
+        "ad_89",
+        "ad_90",
+        "ad_91",
+        "campaign_19",
+        "case_331",
+        "delivery_1984",
+        "delivery_2184",
+        "delivery_2185",
+        "delivery_2186",
+        "delivery_2187",
+        "delivery_734",
+        "delivery_735",
+        "delivery_736",
+        "delivery_737",
+        "outcome-report_1069",
+        "outcome-report_1070",
+        "outcome-report_1071",
+        "outcome-report_1072",
+        "outcome-report_1073",
+        "outcome-report_1074",
+        "outcome-report_1075",
+        "outcome-report_1076",
+        "outcome-report_4169",
+        "outcome-report_4170",
+        "outcome-report_4587",
+        "outcome-report_4588",
+        "outcome-report_4589",
+        "outcome-report_4590",
+        "outcome-report_4591",
+        "outcome-report_4592",
+        "outcome-report_4593",
+        "outcome-report_4594",
+        "outcome-report_4595",
+        "scope_1243",
+        "scope_1244",
+        "secondary-report_2221",
+        "secondary-report_2222",
+        "secondary-report_2223"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_331",
+        "as_of": "2026-11-21"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_86",
+        "case_id": "case_331",
+        "as_of": "2026-11-21"
+      },
+      "source_ids": [
+        "ad_86"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_85",
+        "case_id": "case_331",
+        "as_of": "2026-11-21"
+      },
+      "source_ids": [
+        "ad_85"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_88",
+        "case_id": "case_331",
+        "as_of": "2026-11-21"
+      },
+      "source_ids": [
+        "ad_88"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_90",
+        "case_id": "case_331",
+        "as_of": "2026-11-21"
+      },
+      "source_ids": [
+        "ad_90"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_87",
+        "case_id": "case_331",
+        "as_of": "2026-11-21"
+      },
+      "source_ids": [
+        "ad_87"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_91",
+        "case_id": "case_331",
+        "as_of": "2026-11-21"
+      },
+      "source_ids": [
+        "ad_91"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_89",
+        "case_id": "case_331",
+        "as_of": "2026-11-21"
+      },
+      "source_ids": [
+        "ad_89"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_171",
+        "case_id": "case_331",
+        "as_of": "2026-11-21"
+      },
+      "source_ids": [
+        "ad_171"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_172",
+        "case_id": "case_331",
+        "as_of": "2026-11-21"
+      },
+      "source_ids": [
+        "ad_172"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_189",
+        "case_id": "case_331",
+        "as_of": "2026-11-21"
+      },
+      "source_ids": [
+        "ad_189"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_190",
+        "case_id": "case_331",
+        "as_of": "2026-11-21"
+      },
+      "source_ids": [
+        "ad_190"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_216",
+        "case_id": "case_331",
+        "as_of": "2026-11-21"
+      },
+      "source_ids": [
+        "ad_216"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_217",
+        "case_id": "case_331",
+        "as_of": "2026-11-21"
+      },
+      "source_ids": [
+        "ad_217"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_171",
+    "ad_172",
+    "ad_189",
+    "ad_190",
+    "ad_216",
+    "ad_217",
+    "ad_85",
+    "ad_86",
+    "ad_87",
+    "ad_88",
+    "ad_89",
+    "ad_90",
+    "ad_91",
+    "campaign_19",
+    "case_331",
+    "delivery_1984",
+    "delivery_2184",
+    "delivery_2185",
+    "delivery_2186",
+    "delivery_2187",
+    "delivery_734",
+    "delivery_735",
+    "delivery_736",
+    "delivery_737",
+    "outcome-report_1069",
+    "outcome-report_1070",
+    "outcome-report_1071",
+    "outcome-report_1072",
+    "outcome-report_1073",
+    "outcome-report_1074",
+    "outcome-report_1075",
+    "outcome-report_1076",
+    "outcome-report_4169",
+    "outcome-report_4170",
+    "outcome-report_4587",
+    "outcome-report_4588",
+    "outcome-report_4589",
+    "outcome-report_4590",
+    "outcome-report_4591",
+    "outcome-report_4592",
+    "outcome-report_4593",
+    "outcome-report_4594",
+    "outcome-report_4595",
+    "scope_1243",
+    "scope_1244",
+    "secondary-report_2221",
+    "secondary-report_2222",
+    "secondary-report_2223"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_331",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_85",
+            "scope": {
+              "scope_id": "scope_1243"
+            },
+            "allocation_usd": 120.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_85",
+            "scope": {
+              "scope_id": "scope_1243"
+            },
+            "spend_usd": 778.61,
+            "qualifying_outcomes": 147,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.3,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_order_delivery_failure_rate",
+              "value": 6.25,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 14,
+              "denominator": 224
+            }
+          },
+          {
+            "ad_variant_id": "ad_86",
+            "scope": {
+              "scope_id": "scope_1243"
+            },
+            "spend_usd": 778.61,
+            "qualifying_outcomes": 119,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.54,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_order_delivery_failure_rate",
+              "value": 6.9,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 28,
+              "denominator": 406
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_91",
+            "element": "new creative concept",
+            "proposed_change": "Test a creative featuring a clear product set (e.g., traditional Indian apparel) with explicit offer text (e.g., 'Up to 35% off') and a strong CTA, as the current Meesho peer creative lacks branding and offer clarity.",
+            "reference": "media/meesho/first-order-offer-953573607005202.jpg",
+            "reason": "The peer creative (ad_91) shows high engagement potential but lacks clear promotional messaging, which likely contributes to the higher CPA observed in some segments.",
+            "source_id": "ad_91"
+          }
+        ],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "scope_1243",
+            "detail": "Only scope eligible for funding in Hyderabad."
+          },
+          {
+            "source_id": "ad_85",
+            "detail": "Lowest cost per outcome (5.3 USD) among eligible, passing variants."
+          },
+          {
+            "source_id": "delivery_2187",
+            "detail": "Reference extract for Meesho performance review."
+          }
+        ],
+        "rationale": "The budget of 120 USD is fully allocated to ad_85 in scope_1243, which is the most cost-efficient eligible variant (5.3 USD CPA) and meets the secondary failure rate limit (6.25% <= 10%). Ad_86 is also eligible and passing but has a higher CPA (6.54 USD). Pune (scope_1244) is ineligible. Meesho's performance (ad_91) provides a benchmark for engagement but is not bookable; it cannot be used to set a formal engagement target for the next test due to the lack of comparable outcome definitions and the 'unavailable' status of its secondary metrics. The suggested creative test focuses on improving offer clarity based on the visual and copy gaps identified in the Meesho peer creative."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the eligible, high-performing variant (ad_85) for allocation, adheres to budget constraints, and provides a valid creative recommendation based on peer analysis."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_331",
+      "prompt_tokens": 15654,
+      "completion_tokens": 1044,
+      "latency_ms": 6453,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_331",
+      "prompt_tokens": 14768,
+      "completion_tokens": 58,
+      "latency_ms": 5257,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_331",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1243"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1243"
+        },
+        "spend_usd": 778.61,
+        "qualifying_outcomes": 147,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.3,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 14,
+          "denominator": 224
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_1243"
+        },
+        "spend_usd": 778.61,
+        "qualifying_outcomes": 119,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.54,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 6.9,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 406
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_91",
+        "element": "new creative concept",
+        "proposed_change": "Test a creative featuring a clear product set (e.g., traditional Indian apparel) with explicit offer text (e.g., 'Up to 35% off') and a strong CTA, as the current Meesho peer creative lacks branding and offer clarity.",
+        "reference": "media/meesho/first-order-offer-953573607005202.jpg",
+        "reason": "The peer creative (ad_91) shows high engagement potential but lacks clear promotional messaging, which likely contributes to the higher CPA observed in some segments.",
+        "source_id": "ad_91"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_1243",
+        "detail": "Only scope eligible for funding in Hyderabad."
+      },
+      {
+        "source_id": "ad_85",
+        "detail": "Lowest cost per outcome (5.3 USD) among eligible, passing variants."
+      },
+      {
+        "source_id": "delivery_2187",
+        "detail": "Reference extract for Meesho performance review."
+      }
+    ],
+    "rationale": "The budget of 120 USD is fully allocated to ad_85 in scope_1243, which is the most cost-efficient eligible variant (5.3 USD CPA) and meets the secondary failure rate limit (6.25% <= 10%). Ad_86 is also eligible and passing but has a higher CPA (6.54 USD). Pune (scope_1244) is ineligible. Meesho's performance (ad_91) provides a benchmark for engagement but is not bookable; it cannot be used to set a formal engagement target for the next test due to the lack of comparable outcome definitions and the 'unavailable' status of its secondary metrics. The suggested creative test focuses on improving offer clarity based on the visual and copy gaps identified in the Meesho peer creative."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

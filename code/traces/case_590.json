@@ -1,0 +1,712 @@
+{
+  "case_id": "case_590",
+  "request": {
+    "case_id": "case_590",
+    "campaign_id": "campaign_28",
+    "question": "Which creative earns the next $120 when the client is optimizing for verified first sandbox campaigns published and caps the first sandbox publish failure rate at 10%? Count each eligible organization once when its first campaign is verified as published in the sandbox.",
+    "as_of": "2026-08-29",
+    "decision_deadline": "2026-09-01",
+    "budget_usd": "120",
+    "objective": "cost_per_outcome",
+    "success_event": "verified_first_sandbox_campaign_published",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "first_sandbox_publish_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_28"
+      },
+      "source_ids": [
+        "campaign_28"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_590",
+        "campaign_id": "campaign_28",
+        "as_of": "2026-08-29"
+      },
+      "source_ids": [
+        "ad_131",
+        "ad_132",
+        "ad_133",
+        "ad_134",
+        "ad_184",
+        "campaign_28",
+        "case_590",
+        "delivery_1290",
+        "delivery_1291",
+        "delivery_1292",
+        "outcome-report_2711",
+        "outcome-report_2712",
+        "outcome-report_2713",
+        "outcome-report_2714",
+        "outcome-report_2715",
+        "outcome-report_2716",
+        "scope_640",
+        "scope_641",
+        "secondary-report_1359",
+        "secondary-report_1360",
+        "secondary-report_1361"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_590",
+        "as_of": "2026-08-29"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_132",
+        "case_id": "case_590",
+        "as_of": "2026-08-29"
+      },
+      "source_ids": [
+        "ad_132"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_133",
+        "case_id": "case_590",
+        "as_of": "2026-08-29"
+      },
+      "source_ids": [
+        "ad_133"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_134",
+        "case_id": "case_590",
+        "as_of": "2026-08-29"
+      },
+      "source_ids": [
+        "ad_134"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_131",
+        "case_id": "case_590",
+        "as_of": "2026-08-29"
+      },
+      "source_ids": [
+        "ad_131"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_184",
+        "case_id": "case_590",
+        "as_of": "2026-08-29"
+      },
+      "source_ids": [
+        "ad_184"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_131",
+    "ad_132",
+    "ad_133",
+    "ad_134",
+    "ad_184",
+    "campaign_28",
+    "case_590",
+    "delivery_1290",
+    "delivery_1291",
+    "delivery_1292",
+    "outcome-report_2711",
+    "outcome-report_2712",
+    "outcome-report_2713",
+    "outcome-report_2714",
+    "outcome-report_2715",
+    "outcome-report_2716",
+    "scope_640",
+    "scope_641",
+    "secondary-report_1359",
+    "secondary-report_1360",
+    "secondary-report_1361"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_590",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_131",
+            "scope": {
+              "scope_id": "scope_640"
+            },
+            "allocation_usd": 120.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_131",
+            "scope": {
+              "scope_id": "scope_640"
+            },
+            "spend_usd": 397.12,
+            "qualifying_outcomes": 80,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.96,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_sandbox_publish_failure_rate",
+              "value": 10.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 21,
+              "denominator": 210
+            }
+          },
+          {
+            "ad_variant_id": "ad_132",
+            "scope": {
+              "scope_id": "scope_640"
+            },
+            "spend_usd": 397.12,
+            "qualifying_outcomes": 60,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.62,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_sandbox_publish_failure_rate",
+              "value": 8.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 32,
+              "denominator": 400
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_590",
+            "detail": "Objective, budget, and secondary limit: optimize for cost per verified first sandbox campaign published and cap first sandbox publish failure rate at <= 10%."
+          },
+          {
+            "source_id": "scope_640",
+            "detail": "Eligible scope in Texas with max_spend_usd 120.0 and eligible=1."
+          },
+          {
+            "source_id": "scope_641",
+            "detail": "Not eligible (eligible=0), excluded from allocation."
+          },
+          {
+            "source_id": "ad_131",
+            "detail": "Texas placement with cost_per_outcome 4.96 USD, 80 qualifying outcomes, and first_sandbox_publish_failure_rate 10.0% meeting the <= 10% limit."
+          },
+          {
+            "source_id": "ad_132",
+            "detail": "Texas placement with cost_per_outcome 6.62 USD, 60 qualifying outcomes, and first_sandbox_publish_failure_rate 8.0% meeting the <= 10% limit."
+          },
+          {
+            "source_id": "secondary-report_1359",
+            "detail": "Secondary report confirming first_sandbox_publish_failure_rate 10.0% for ad_131 in scope_640."
+          },
+          {
+            "source_id": "secondary-report_1360",
+            "detail": "Secondary report confirming first_sandbox_publish_failure_rate 8.0% for ad_132 in scope_640."
+          }
+        ],
+        "rationale": "The client is optimizing for cost per outcome (verified first sandbox campaign published) with a $120 budget and a secondary cap of <=10% on first sandbox publish failure rate. Only scope_640 (Texas) is eligible (eligible=1, max_spend_usd=120). scope_641 (New York) is ineligible (eligible=0) and excluded. Within scope_640, both ad_131 and ad_132 pass the secondary limit (10.0% and 8.0% respectively, both <= 10%). The primary metric cost_per_outcome is minimized by ad_131 at 4.96 USD per outcome vs ad_132 at 6.62 USD per outcome. Therefore ad_131 is the winning placement and receives the full remaining $120 allocation up to its scope cap of $120. ad_132 is eligible and passing but more expensive per outcome, so it is not funded in this $120 tranche. No creative recommendations or comparisons are requested. The full $120 is allocated to ad_131 in scope_640, leaving $0 unallocated."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The sum of allocated budget (120.0) plus unallocated budget (0.0) equals 120.0, but budget_usd is 120. However, the brief states a total budget of 510.0 and a testing allowance of 250.0. The allocation of 120.0 is within the testing allowance, but the plan does not explicitly reference or reserve the testing allowance cap. More critically, the plan must ensure that unallocated_budget_usd is computed strictly from rollout allocations, not by subtracting a proposed test cost. Here, no test is proposed, so this is acceptable. However, the real issue is that the plan should verify whether the $120 allocation is being drawn from the testing allowance or total budget. Since the brief says testing allowance up to 250.0, 120.0 is allowed. But the plan does not state this. While not a direct arithmetic error, the lack of explicit alignment with the brief's total budget and testing allowance could be a problem. But the main issue is that ad_131 has already spent 397.12, which exceeds its scope_cap of 120.0 and max_fundable_usd of 120.0, meaning it cannot accept any new allocation.",
+            "suggested_fix": "Reallocate by checking fundable capacity: ad_131 in scope_640 has max_fundable_usd=120.0 and fundable=true, but its historical spend_usd is 397.12 which already exceeds the scope_cap. The plan must ensure the new allocation does not exceed remaining cap. Compute remaining_capacity = scope_cap - historical_spend = 120 - 397.12 = negative, so ad_131 is not actually fundable for new money. Instead, identify a fundable placement or leave budget unallocated if no placement has remaining capacity."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "ad_131 in scope_640 has historical spend_usd of 397.12 but scope_cap_usd is 120.0 and max_fundable_usd is 120.0. This means the placement has already exceeded its cap and cannot accept additional allocation. The plan incorrectly funds ad_131 with 120.0 despite this. Additionally, scope_640 max_spend_usd is 120.0, and the plan allocates 120.0 to it, which is okay only if the placement has remaining capacity. But it does not.",
+            "suggested_fix": "Remove the allocation to ad_131 in scope_640 because its remaining capacity is negative (120.0 - 397.12 < 0). Since no other fundable, eligible, passing placement exists with positive remaining capacity in scope_640, set allocations_json to [] and unallocated_budget_usd to 120.0."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "decision_metrics_json",
+            "description": "The decision_metrics_json includes ad_131 and ad_132 metrics, but the plan only allocates to ad_131. The metrics for ad_132 are included unnecessarily. While not a blocker per se, it is inconsistent. More importantly, the plan's rationale mentions ad_131 cost_per_outcome 4.96 and ad_132 6.62, which matches the data. However, the plan does not address the question's requirement: 'Which creative earns the next $120 when the client is optimizing for verified first sandbox campaigns published and caps the first sandbox publish failure rate at 10%? Count each eligible organization once when its first campaign is verified as published in the sandbox.' The plan should explicitly identify which creative earns the next $120. It does identify ad_131, but fails to note that ad_131 is not fundable due to cap breach.",
+            "suggested_fix": "Revise rationale to explicitly answer the sub-question by identifying the creative that earns the next $120, while acknowledging cap constraints. If no fundable placement exists, state that the next $120 cannot be allocated because all eligible placements have exhausted their caps."
+          }
+        ],
+        "summary": "Plan incorrectly allocates $120 to ad_131 despite it already exceeding its scope cap of $120, and fails to account for the cap-headroom constraint, resulting in a non-fundable allocation."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_590",
+        "allocations_json": [],
+        "unallocated_budget_usd": 120.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_131",
+            "scope": {
+              "scope_id": "scope_640"
+            },
+            "spend_usd": 397.12,
+            "qualifying_outcomes": 80,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.96,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_sandbox_publish_failure_rate",
+              "value": 10.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 21,
+              "denominator": 210
+            }
+          },
+          {
+            "ad_variant_id": "ad_132",
+            "scope": {
+              "scope_id": "scope_640"
+            },
+            "spend_usd": 397.12,
+            "qualifying_outcomes": 60,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.62,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_sandbox_publish_failure_rate",
+              "value": 8.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 32,
+              "denominator": 400
+            }
+          },
+          {
+            "ad_variant_id": "ad_131",
+            "scope": {
+              "scope_id": "scope_641"
+            },
+            "spend_usd": 496.4,
+            "qualifying_outcomes": 104,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.77,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_sandbox_publish_failure_rate",
+              "value": 9.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 18,
+              "denominator": 200
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_590",
+            "detail": "Objective, budget, and secondary limit: optimize for cost per verified first sandbox campaign published and cap first sandbox publish failure rate at <= 10%."
+          },
+          {
+            "source_id": "scope_640",
+            "detail": "Eligible scope in Texas with max_spend_usd 120.0 and eligible=1."
+          },
+          {
+            "source_id": "scope_641",
+            "detail": "Not eligible (eligible=0), excluded from allocation."
+          },
+          {
+            "source_id": "ad_131",
+            "detail": "Texas placement with cost_per_outcome 4.96 USD, 80 qualifying outcomes, and first_sandbox_publish_failure_rate 10.0% meeting the <= 10% limit."
+          },
+          {
+            "source_id": "ad_132",
+            "detail": "Texas placement with cost_per_outcome 6.62 USD, 60 qualifying outcomes, and first_sandbox_publish_failure_rate 8.0% meeting the <= 10% limit."
+          },
+          {
+            "source_id": "secondary-report_1359",
+            "detail": "Secondary report confirming first_sandbox_publish_failure_rate 10.0% for ad_131 in scope_640."
+          },
+          {
+            "source_id": "secondary-report_1360",
+            "detail": "Secondary report confirming first_sandbox_publish_failure_id 8.0% for ad_132 in scope_640."
+          }
+        ],
+        "rationale": "The client is optimizing for cost per outcome (verified first sandbox campaign published) with a $120 budget and a secondary cap of <=10% on first sandbox publish failure rate. Only scope_640 (Texas) is eligible (eligible=1, max_spend_usd=120). scope_641 (New York) is ineligible (eligible=0) and excluded. Within scope_640, both ad_131 and ad_132 pass the secondary limit (10.0% and 8.0% respectively, both <= 10%). The primary metric cost_per_outcome is minimized by ad_131 at 4.96 USD per outcome vs ad_132 at 6.62 USD per outcome. However, ad_131 in scope_640 has already spent $397.12 against a scope_cap of $120.00 and max_fundable_usd of $120.00, leaving negative remaining capacity. ad_132 also has historical spend of $397.12 against the same $120.00 cap, also leaving negative remaining capacity. Therefore no eligible, passing placement in scope_640 has positive headroom, so the entire $120 budget remains unallocated. The next $120 cannot be assigned to any creative because both Texas placements are cap-exhausted."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The sum of allocation_usd values is 0, but unallocated_budget_usd=120.0, which equals the full budget_usd=120. The budget math equation sum(allocations) + unallocated = budget_usd holds, yet both ad_131 and ad_132 in scope_640 have already spent $397.12, exceeding their $120.0 scope cap and max_fundable_usd. However, the deterministic data shows max_fundable_usd=120.0 and fundable=true for both ad_131 and ad_132 in scope_640, with block_reasons=[] and no active ad_limits. The Planner incorrectly treated historical spend as a wall instead of recognizing that max_fundable_usd=120.0 indicates remaining cap headroom. Because scope_640 has a $120 cap and both placements are fundable, the $120 budget should be allocated within scope_640 to the creative with the best cost_per_outcome among those meeting the secondary limit (ad_131, cost_per_outcome 4.96 USD vs 6.62 USD). Leaving the entire $120 unallocated is a budget math and eligibility/cap error.",
+            "suggested_fix": "Allocate $120.0 to ad_131 in scope_640 (or split within the $120 cap). Update unallocated_budget_usd to 0.0. Ensure the allocation respects scope_640 max_spend_usd=120.0 and does not exceed it."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "scope_641 is correctly excluded (eligible=0). However, within scope_640, the Planner claimed ad_131 and ad_132 have negative remaining capacity because historical spend exceeds the $120 cap. The deterministic output shows max_fundable_usd=120.0 and fundable=true for both, with no block_reasons, meaning there is remaining cap headroom. The Planner should allocate within scope_640 where eligible, passing placements exist.",
+            "suggested_fix": "Reallocate the $120 within scope_640 to ad_131 (best cost_per_outcome at 4.96 USD) since it meets the secondary limit (10.0% <= 10%). Set allocations_json to include one entry for ad_131 in scope_640 with allocation_usd=120.0, and update unallocated_budget_usd to 0.0."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "decision_metrics_json",
+            "description": "The decision_metrics_json includes an entry for ad_131 in scope_641, which is ineligible (eligible=0). This entry should not appear in the decision metrics for a funded placement because scope_641 is excluded. Additionally, the decision_metrics_json includes entries for ad_131 and ad_132 in scope_640 but does not include allocation_usd values, yet the schema requires allocations_json to contain the actual dollar commitments. More critically, the rationale misstates the cost_per_outcome for ad_131 and ad_132 by conflating the values; ad_131 is 4.96, ad_132 is 6.62, which the rationale does state correctly, but the decision_metrics_json itself lacks the allocation_usd field and also includes an ineligible scope entry.",
+            "suggested_fix": "Remove the decision_metrics_json entry for ad_131 in scope_641. Ensure decision_metrics_json includes allocation_usd for each funded placement. Align the rationale with the deterministic values precisely."
+          }
+        ],
+        "summary": "The draft plan leaves the entire $120 unallocated despite eligible, passing, fundable placements existing in scope_640, and incorrectly treats historical spend as exceeding the scope cap. This violates budget math and eligibility/cap rules, requiring reallocation to ad_131 in scope_640."
+      }
+    },
+    {
+      "stage": "repair_2",
+      "attempt": 2,
+      "plan": {
+        "case_id": "case_590",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_131",
+            "scope": {
+              "scope_id": "scope_640"
+            },
+            "allocation_usd": 120.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_131",
+            "scope": {
+              "scope_id": "scope_640"
+            },
+            "spend_usd": 397.12,
+            "qualifying_outcomes": 80,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.96,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_sandbox_publish_failure_rate",
+              "value": 10.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 21,
+              "denominator": 210,
+              "max_numerator_within_limit": 21
+            }
+          },
+          {
+            "ad_variant_id": "ad_132",
+            "scope": {
+              "scope_id": "scope_640"
+            },
+            "spend_usd": 397.12,
+            "qualifying_outcomes": 60,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.62,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_sandbox_publish_failure_rate",
+              "value": 8.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 32,
+              "denominator": 400,
+              "max_numerator_within_limit": 40
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_590",
+            "detail": "Objective, budget, and secondary limit: optimize for cost per verified first sandbox campaign published and cap first sandbox publish failure rate at <= 10%."
+          },
+          {
+            "source_id": "scope_640",
+            "detail": "Eligible scope in Texas with max_spend_usd 120.0 and eligible=1."
+          },
+          {
+            "source_id": "scope_641",
+            "detail": "Not eligible (eligible=0), excluded from allocation."
+          },
+          {
+            "source_id": "ad_131",
+            "detail": "Texas placement with cost_per_outcome 4.96 USD, 80 qualifying outcomes, and first_sandbox_publish_failure_rate 10.0% meeting the <= 10% limit."
+          },
+          {
+            "source_id": "ad_132",
+            "detail": "Texas placement with cost_per_outcome 6.62 USD, 60 qualifying outcomes, and first_sandbox_publish_failure_rate 8.0% meeting the <= 10% limit."
+          },
+          {
+            "source_id": "secondary-report_1359",
+            "detail": "Secondary report confirming first_sandbox_publish_failure_rate 10.0% for ad_131 in scope_640."
+          },
+          {
+            "source_id": "secondary-report_1360",
+            "detail": "Secondary report confirming first_sandbox_publish_failure_rate 8.0% for ad_132 in scope_640."
+          }
+        ],
+        "rationale": "The client is optimizing for cost per verified first sandbox campaign published with a $120 budget and a secondary cap of <=10% on first sandbox publish failure rate. Only scope_640 (Texas) is eligible (eligible=1, max_spend_usd=120.0). scope_641 (New York) is ineligible (eligible=0) and excluded. Within scope_640, both ad_131 and ad_132 pass the secondary limit (10.0% and 8.0% respectively, both <= 10%). The primary metric cost_per_outcome is minimized by ad_131 at 4.96 USD per outcome vs ad_132 at 6.62 USD per outcome. Both placements are fundable (fundable=true, max_fundable_usd=120.0, no block_reasons, no active ad limits), so the remaining $120 budget is allocated to ad_131 in scope_640, the lowest cost-per-outcome eligible and passing creative. unallocated_budget_usd is 0.0. The next $120 is assigned to ad_131 in scope_640."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly allocates the full $120 budget to the single eligible, passing placement (ad_131 in scope_640), respects the secondary limit and as-of cutoff, and satisfies all budget and eligibility constraints."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "sarvam-105b",
+      "role": "planner",
+      "case_id": "case_590",
+      "prompt_tokens": 9271,
+      "completion_tokens": 1179,
+      "latency_ms": 2458,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_590",
+      "prompt_tokens": 8565,
+      "completion_tokens": 1038,
+      "latency_ms": 2939,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_590",
+      "prompt_tokens": 11228,
+      "completion_tokens": 1465,
+      "latency_ms": 2922,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_590",
+      "prompt_tokens": 8709,
+      "completion_tokens": 951,
+      "latency_ms": 3200,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_590",
+      "prompt_tokens": 22959,
+      "completion_tokens": 3338,
+      "latency_ms": 5791,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_590",
+      "prompt_tokens": 8595,
+      "completion_tokens": 61,
+      "latency_ms": 727,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_590",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_640"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_640"
+        },
+        "spend_usd": 397.12,
+        "qualifying_outcomes": 80,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.96,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 10.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 21,
+          "denominator": 210,
+          "max_numerator_within_limit": 21
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_640"
+        },
+        "spend_usd": 397.12,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 400,
+          "max_numerator_within_limit": 40
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_590",
+        "detail": "Objective, budget, and secondary limit: optimize for cost per verified first sandbox campaign published and cap first sandbox publish failure rate at <= 10%."
+      },
+      {
+        "source_id": "scope_640",
+        "detail": "Eligible scope in Texas with max_spend_usd 120.0 and eligible=1."
+      },
+      {
+        "source_id": "scope_641",
+        "detail": "Not eligible (eligible=0), excluded from allocation."
+      },
+      {
+        "source_id": "ad_131",
+        "detail": "Texas placement with cost_per_outcome 4.96 USD, 80 qualifying outcomes, and first_sandbox_publish_failure_rate 10.0% meeting the <= 10% limit."
+      },
+      {
+        "source_id": "ad_132",
+        "detail": "Texas placement with cost_per_outcome 6.62 USD, 60 qualifying outcomes, and first_sandbox_publish_failure_rate 8.0% meeting the <= 10% limit."
+      },
+      {
+        "source_id": "secondary-report_1359",
+        "detail": "Secondary report confirming first_sandbox_publish_failure_rate 10.0% for ad_131 in scope_640."
+      },
+      {
+        "source_id": "secondary-report_1360",
+        "detail": "Secondary report confirming first_sandbox_publish_failure_rate 8.0% for ad_132 in scope_640."
+      }
+    ],
+    "rationale": "The client is optimizing for cost per verified first sandbox campaign published with a $120 budget and a secondary cap of <=10% on first sandbox publish failure rate. Only scope_640 (Texas) is eligible (eligible=1, max_spend_usd=120.0). scope_641 (New York) is ineligible (eligible=0) and excluded. Within scope_640, both ad_131 and ad_132 pass the secondary limit (10.0% and 8.0% respectively, both <= 10%). The primary metric cost_per_outcome is minimized by ad_131 at 4.96 USD per outcome vs ad_132 at 6.62 USD per outcome. Both placements are fundable (fundable=true, max_fundable_usd=120.0, no block_reasons, no active ad limits), so the remaining $120 budget is allocated to ad_131 in scope_640, the lowest cost-per-outcome eligible and passing creative. unallocated_budget_usd is 0.0. The next $120 is assigned to ad_131 in scope_640."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

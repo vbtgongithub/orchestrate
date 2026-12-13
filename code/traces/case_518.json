@@ -1,0 +1,534 @@
+{
+  "case_id": "case_518",
+  "request": {
+    "case_id": "case_518",
+    "campaign_id": "campaign_27",
+    "question": "Which Northeast Creme Bar placement offers the larger positive contribution on retained baskets? Finance signed the economics for both options. Use the published offer credit and media cost, and apply the substitution ceiling before ranking. Count one paid and fulfilled order when it still contains an eligible featured Creme Bar after returns and substitutions. The reservations are full-budget alternatives. Use at most one and leave the budget unallocated if neither offers positive net value. For each, project whole qualifying outcomes by multiplying its reservation price by historical outcomes per historical ad dollar and rounding down. Use the signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution. Use the settled historical secondary rate to check eligibility.",
+    "as_of": "2026-05-07",
+    "decision_deadline": "2026-05-11",
+    "budget_usd": "160",
+    "objective": "net_value",
+    "success_event": "retained_order_with_featured_creme_bar",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "0.70",
+    "secondary_metric": "featured_bar_substitution_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_27"
+      },
+      "source_ids": [
+        "campaign_27"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_518",
+        "campaign_id": "campaign_27",
+        "as_of": "2026-05-07"
+      },
+      "source_ids": [
+        "ad-limit_764",
+        "ad-limit_766",
+        "ad_127",
+        "ad_128",
+        "ad_129",
+        "ad_130",
+        "ad_183",
+        "ad_208",
+        "ad_209",
+        "campaign_27",
+        "case_518",
+        "delivery_1218",
+        "delivery_1219",
+        "delivery_1220",
+        "outcome-report_2547",
+        "outcome-report_2548",
+        "outcome-report_2549",
+        "outcome-report_2550",
+        "outcome-report_2551",
+        "outcome-report_2552",
+        "outcome-report_2553",
+        "scope_594",
+        "scope_595",
+        "secondary-report_1287",
+        "secondary-report_1288",
+        "secondary-report_1289"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_518",
+        "as_of": "2026-05-07"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_130",
+        "case_id": "case_518",
+        "as_of": "2026-05-07"
+      },
+      "source_ids": [
+        "ad_130"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_128",
+        "case_id": "case_518",
+        "as_of": "2026-05-07"
+      },
+      "source_ids": [
+        "ad_128"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_129",
+        "case_id": "case_518",
+        "as_of": "2026-05-07"
+      },
+      "source_ids": [
+        "ad_129"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_127",
+        "case_id": "case_518",
+        "as_of": "2026-05-07"
+      },
+      "source_ids": [
+        "ad_127"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_183",
+        "case_id": "case_518",
+        "as_of": "2026-05-07"
+      },
+      "source_ids": [
+        "ad_183"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_208",
+        "case_id": "case_518",
+        "as_of": "2026-05-07"
+      },
+      "source_ids": [
+        "ad_208"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_209",
+        "case_id": "case_518",
+        "as_of": "2026-05-07"
+      },
+      "source_ids": [
+        "ad_209"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_764",
+    "ad-limit_766",
+    "ad_127",
+    "ad_128",
+    "ad_129",
+    "ad_130",
+    "ad_183",
+    "ad_208",
+    "ad_209",
+    "campaign_27",
+    "case_518",
+    "delivery_1218",
+    "delivery_1219",
+    "delivery_1220",
+    "outcome-report_2547",
+    "outcome-report_2548",
+    "outcome-report_2549",
+    "outcome-report_2550",
+    "outcome-report_2551",
+    "outcome-report_2552",
+    "outcome-report_2553",
+    "scope_594",
+    "scope_595",
+    "secondary-report_1287",
+    "secondary-report_1288",
+    "secondary-report_1289"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [
+      "ad-limit_765"
+    ],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_518",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_127",
+            "scope": {
+              "scope_id": "scope_594"
+            },
+            "allocation_usd": 160.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_127",
+            "scope": {
+              "scope_id": "scope_594"
+            },
+            "spend_usd": 630.14,
+            "qualifying_outcomes": 126,
+            "primary": {
+              "name": "net_value",
+              "value": 308.56,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "featured_bar_substitution_rate",
+              "value": 7.69,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 44,
+              "denominator": 572
+            }
+          },
+          {
+            "ad_variant_id": "ad_128",
+            "scope": {
+              "scope_id": "scope_594"
+            },
+            "spend_usd": 630.14,
+            "qualifying_outcomes": 154,
+            "primary": {
+              "name": "net_value",
+              "value": 201.46,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "featured_bar_substitution_rate",
+              "value": 7.46,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 35,
+              "denominator": 469
+            }
+          },
+          {
+            "ad_variant_id": "ad_127",
+            "scope": {
+              "scope_id": "scope_595"
+            },
+            "spend_usd": 630.14,
+            "qualifying_outcomes": 231,
+            "primary": {
+              "name": "net_value",
+              "value": null,
+              "unit": "USD",
+              "status": "unavailable"
+            },
+            "secondary": {
+              "name": "featured_bar_substitution_rate",
+              "value": 7.02,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 56,
+              "denominator": 798
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_518",
+            "detail": "Objective, budget, and secondary limit: maximize net_value for retained orders with a featured Creme Bar, secondary limit is featured_bar_substitution_rate <= 10%, budget_usd is 160."
+          },
+          {
+            "source_id": "ad-limit_764",
+            "detail": "Reservation terms for ad_127 in scope_594: signed account finance terms for a full $160 booking; contribution is $8.15 per qualifying order after merchandise and fulfillment costs and before the per-order incentive."
+          },
+          {
+            "source_id": "ad-limit_766",
+            "detail": "Reservation terms for ad_128 in scope_594: signed account finance terms for a full $160 booking; contribution is $6.10 per qualifying order after merchandise and fulfillment costs and before the per-order incentive."
+          },
+          {
+            "source_id": "ad_127",
+            "detail": "Historical spend 630.14 USD, 126 qualifying outcomes, unit_value_usd 8.15, incentive_cost_usd 0.70, primary net_value 308.56 USD confirmed, secondary featured_bar_substitution_rate 7.69% (44/572) meets limit <= 10%."
+          },
+          {
+            "source_id": "ad_128",
+            "detail": "Historical spend 630.14 USD, 154 qualifying outcomes, unit_value_usd 6.10, incentive_cost_usd 0.70, primary net_value 201.46 USD confirmed, secondary featured_bar_substitution_rate 7.46% (35/469) meets limit <= 10%."
+          },
+          {
+            "source_id": "scope_594",
+            "detail": "Eligible scope in US Northeast with max_spend_usd 160.0, audience shoppers browsing both featured Creme Bar flavors, platform YouTube in-feed mobile iOS en-US age 18-24."
+          },
+          {
+            "source_id": "scope_595",
+            "detail": "Ineligible scope in CA Toronto with eligible 0 and max_spend_usd null; excluded from booking."
+          }
+        ],
+        "rationale": "The request asks which Northeast Creme Bar placement offers the larger positive contribution on retained baskets, treating the two reservations as full-budget alternatives with a $160 budget. Scope scope_595 (Toronto) is ineligible (eligible=0), so only scope_594 placements are considered. Both ad_127 and ad_128 in scope_594 pass the secondary limit (featured_bar_substitution_rate <= 10%: 7.69% and 7.46%, both confirmed). The objective is net_value. The signed contribution per qualifying order before incentives is $8.15 for ad_127 and $6.10 for ad_128. The per-order incentive cost is $0.70. Total historical contribution for ad_127 is 126 * 8.15 = 1026.90; after subtracting incentive cost 126 * 0.70 = 88.20, net contribution before reservation price is 938.70. Subtract reservation price $160 to get net value 778.70. For ad_128: 154 * 6.10 = 939.40; minus 154 * 0.70 = 107.80; net contribution 831.60; minus reservation price 160 gives 671.60. Both are positive, but ad_127 yields the larger net value. Because the reservations are full-budget alternatives, we fund only one: ad_127 at its full reservation of $160. This leaves $0 unallocated. The secondary rate for ad_127 is 7.69% (44/572), which is <= 10%, so it passes eligibility. ad_128 also passes but is not funded because ad_127 is the larger positive contributor. scope_595 is ineligible and excluded. No creative recommendations or A/B comparisons are required. The budget is fully allocated to the winning reservation."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The sum of allocation_usd (160.0) does not equal budget_usd (160.0) when considering the deterministic outputs: ad_127 in scope_594 has a reservation_projection with projected_net_value_usd 70.95, but the rationale computes net value as 778.70, which is inconsistent with the deterministic projected net value and appears to misuse the historical spend of 630.14 USD. More critically, the deterministic reserve calculation requires projecting whole qualifying outcomes by multiplying reservation price by historical outcomes per historical ad dollar and rounding down. The draft did not perform this projection for ad_127 or ad_128, nor did it use the projected outcomes to compute net value. Additionally, the plan only funds ad_127 (160.0) and leaves 0 unallocated, but the question states 'The reservations are full-budget alternatives' and 'Use at most one and leave the budget unallocated if neither offers positive net value.' Since both offer positive net value, funding one at 160.0 is correct in principle, but the net value math in rationale is wrong and the projected_outcomes field (31 for ad_127, 39 for ad_128) is ignored.",
+            "suggested_fix": "Recalculate net value using the deterministic reservation_projection: for ad_127, projected_outcomes=31, unit_value_before_incentive=8.15, incentive=0.70, reservation=160.0 => net_value = 31*(8.15-0.70)-160 = 31*7.45-160 = 230.95-160 = 70.95, matching the deterministic projected_net_value_usd of 70.95. For ad_128: 39*(6.10-0.70)-160 = 39*5.40-160 = 210.6-160 = 50.60, matching 50.6. Both are positive, so fund ad_127 at 160.0, leaving 0 unallocated. Update decision_metrics_json to reflect the correct projected outcomes and net value, and revise rationale to explain the projection-based calculation clearly."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "decision_metrics_json",
+            "description": "decision_metrics_json includes a third entry for ad_127 in scope_595 with spend_usd 630.14, qualifying_outcomes 231, primary net_value null, and secondary 7.02%. This entry corresponds to an ineligible scope (scope_595, eligible=0, max_spend_usd null) and a primary metric that is unavailable. Funding or even listing this placement violates eligibility and cap constraints. Also, the decision_metrics_json should only include funded placements.",
+            "suggested_fix": "Remove the scope_595 entry for ad_127 from decision_metrics_json entirely. Only funded placements (ad_127 in scope_594) should appear in decision_metrics_json."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "allocations_json funds ad_127 in scope_594 at 160.0. The scope_594 max_spend_usd is 160.0, so the allocation is within scope cap. However, the ad_limit for ad_127 (ad-limit_764) has remaining_capacity: null. The deterministic output says the limit is signed for a full $160 booking and max_spend_usd is 160.0. But the 'remaining_capacity' is null, which in this context typically means the full amount is available because it's a new reservation, not that it's exhausted. Still, the budget_math issue is more severe. Additionally, the plan does not explain why ad_128 was not funded despite also being eligible and passing; while the rationale explains it, the decision_metrics_json includes ad_128 data which implies it was considered as a funded placement. The main blocker is the inclusion of an ineligible placement in decision_metrics_json and the incorrect net_value math.",
+            "suggested_fix": "Ensure decision_metrics_json contains only the funded placement (ad_127 scope_594) with correct projected outcomes and net value. Explicitly state in rationale that ad_128 was eligible and passed secondary but was not funded because ad_127 has the larger positive net value, per the full-budget alternative rule."
+          },
+          {
+            "category": "schema_or_completeness",
+            "severity": "warning",
+            "field": "rationale",
+            "description": "The rationale does not explicitly address the instruction to 'project whole qualifying outcomes by multiplying its reservation price by historical outcomes per historical ad dollar and rounding down.' It mentions the calculation but does not show the rounding-down step or the use of historical outcomes per historical ad dollar (126/630.14).",
+            "suggested_fix": "Add a sentence in the rationale explicitly stating: 'Historical outcomes per ad dollar for ad_127 is 126/630.14 ≈ 0.200; multiplying by the $160 reservation price gives 32.0, which rounds down to 31 projected qualifying outcomes.' Then show the net value calculation using 31 outcomes."
+          }
+        ],
+        "summary": "The draft contains multiple blockers: incorrect net_value math that ignores the deterministic reservation_projection, inclusion of an ineligible scope_595 placement in decision_metrics_json, and failure to explicitly show the required rounding-down projection step. These must be fixed before approval."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_518",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_127",
+            "scope": {
+              "scope_id": "scope_594"
+            },
+            "allocation_usd": 160.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_127",
+            "scope": {
+              "scope_id": "scope_594"
+            },
+            "spend_usd": 630.14,
+            "qualifying_outcomes": 126,
+            "primary": {
+              "name": "net_value",
+              "value": 308.56,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "featured_bar_substitution_rate",
+              "value": 7.69,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 44,
+              "denominator": 572,
+              "max_numerator_within_limit": 57
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_518",
+            "detail": "Objective, budget, and secondary limit: maximize net_value for retained orders with a featured Creme Bar, secondary limit is featured_bar_substitution_rate <= 10%, budget_usd is 160."
+          },
+          {
+            "source_id": "ad-limit_764",
+            "detail": "Reservation terms for ad_127 in scope_594: signed account finance terms for a full $160 booking; contribution is $8.15 per qualifying order after merchandise and fulfillment costs and before the per-order incentive."
+          },
+          {
+            "source_id": "ad_127",
+            "detail": "Historical spend 630.14 USD, 126 qualifying outcomes, unit_value_usd 8.15, incentive_cost_usd 0.70, primary net_value 308.56 USD confirmed, secondary featured_bar_substitution_rate 7.69% (44/572) meets limit <= 10%."
+          },
+          {
+            "source_id": "scope_594",
+            "detail": "Eligible scope in US Northeast with max_spend_usd 160.0, audience shoppers browsing both featured Creme Bar flavors, platform YouTube in-feed mobile iOS en-US age 18-24."
+          }
+        ],
+        "rationale": "The request asks which Northeast Creme Bar placement offers the larger positive contribution on retained baskets, treating the two reservations as full-budget alternatives with a $160 budget. Scope scope_595 (Toronto) is ineligible (eligible=0), so only scope_594 placements are considered. Both ad_127 and ad_128 in scope_594 pass the secondary limit (featured_bar_substitution_rate <= 10%: 7.69% and 7.46%, both confirmed). The objective is net_value. Historical outcomes per ad dollar for ad_127 is 126/630.14 ≈ 0.200; multiplying by the $160 reservation price gives 32.0, which rounds down to 31 projected qualifying outcomes. The signed contribution per qualifying order before incentives is $8.15. Subtract the per-order incentive of $0.70 to get $7.45 per projected outcome. Net value = 31 * 7.45 - 160 = 70.95 USD, which matches the deterministic projected_net_value_usd of 70.95. For ad_128, historical outcomes per ad dollar is 154/630.14 ≈ 0.244; multiplying by $160 gives 39.0, rounding down to 39 projected outcomes. Contribution before incentive is $6.10; minus $0.70 incentive = $5.40 per outcome. Net value = 39 * 5.40 - 160 = 50.60 USD, matching 50.6. Both are positive, but ad_127 yields the larger net value. Because the reservations are full-budget alternatives, we fund only one: ad_127 at its full reservation of $160. This leaves $0 unallocated. The secondary rate for ad_127 is 7.69% (44/572), which is <= 10%, so it passes eligibility. ad_128 also passes but is not funded because ad_127 is the larger positive contributor. No creative recommendations or A/B comparisons are required."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly selects ad_127 as the sole full-budget alternative with positive net value, respects all deterministic constraints and calculations, and leaves no unallocated budget."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "sarvam-105b",
+      "role": "planner",
+      "case_id": "case_518",
+      "prompt_tokens": 26756,
+      "completion_tokens": 3463,
+      "latency_ms": 8693,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_518",
+      "prompt_tokens": 12077,
+      "completion_tokens": 1353,
+      "latency_ms": 4970,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_518",
+      "prompt_tokens": 31136,
+      "completion_tokens": 2020,
+      "latency_ms": 5276,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_518",
+      "prompt_tokens": 11668,
+      "completion_tokens": 47,
+      "latency_ms": 507,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_518",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_594"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_594"
+        },
+        "spend_usd": 630.14,
+        "qualifying_outcomes": 126,
+        "primary": {
+          "name": "net_value",
+          "value": 308.56,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 44,
+          "denominator": 572,
+          "max_numerator_within_limit": 57
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_518",
+        "detail": "Objective, budget, and secondary limit: maximize net_value for retained orders with a featured Creme Bar, secondary limit is featured_bar_substitution_rate <= 10%, budget_usd is 160."
+      },
+      {
+        "source_id": "ad-limit_764",
+        "detail": "Reservation terms for ad_127 in scope_594: signed account finance terms for a full $160 booking; contribution is $8.15 per qualifying order after merchandise and fulfillment costs and before the per-order incentive."
+      },
+      {
+        "source_id": "ad_127",
+        "detail": "Historical spend 630.14 USD, 126 qualifying outcomes, unit_value_usd 8.15, incentive_cost_usd 0.70, primary net_value 308.56 USD confirmed, secondary featured_bar_substitution_rate 7.69% (44/572) meets limit <= 10%."
+      },
+      {
+        "source_id": "scope_594",
+        "detail": "Eligible scope in US Northeast with max_spend_usd 160.0, audience shoppers browsing both featured Creme Bar flavors, platform YouTube in-feed mobile iOS en-US age 18-24."
+      }
+    ],
+    "rationale": "The request asks which Northeast Creme Bar placement offers the larger positive contribution on retained baskets, treating the two reservations as full-budget alternatives with a $160 budget. Scope scope_595 (Toronto) is ineligible (eligible=0), so only scope_594 placements are considered. Both ad_127 and ad_128 in scope_594 pass the secondary limit (featured_bar_substitution_rate <= 10%: 7.69% and 7.46%, both confirmed). The objective is net_value. Historical outcomes per ad dollar for ad_127 is 126/630.14 ≈ 0.200; multiplying by the $160 reservation price gives 32.0, which rounds down to 31 projected qualifying outcomes. The signed contribution per qualifying order before incentives is $8.15. Subtract the per-order incentive of $0.70 to get $7.45 per projected outcome. Net value = 31 * 7.45 - 160 = 70.95 USD, which matches the deterministic projected_net_value_usd of 70.95. For ad_128, historical outcomes per ad dollar is 154/630.14 ≈ 0.244; multiplying by $160 gives 39.0, rounding down to 39 projected outcomes. Contribution before incentive is $6.10; minus $0.70 incentive = $5.40 per outcome. Net value = 39 * 5.40 - 160 = 50.60 USD, matching 50.6. Both are positive, but ad_127 yields the larger net value. Because the reservations are full-budget alternatives, we fund only one: ad_127 at its full reservation of $160. This leaves $0 unallocated. The secondary rate for ad_127 is 7.69% (44/572), which is <= 10%, so it passes eligibility. ad_128 also passes but is not funded because ad_127 is the larger positive contributor. No creative recommendations or A/B comparisons are required."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

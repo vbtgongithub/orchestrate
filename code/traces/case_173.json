@@ -1,0 +1,375 @@
+{
+  "case_id": "case_173",
+  "request": {
+    "case_id": "case_173",
+    "campaign_id": "campaign_15",
+    "question": "Where would the next spend be backed by the most efficient qualified delivery for fulfilled featured multipack orders? Explain which breakdown matters. Count each paid order for the featured multipack once it is fulfilled.",
+    "as_of": "2026-12-19",
+    "decision_deadline": "2026-12-22",
+    "budget_usd": "145",
+    "objective": "cost_per_outcome",
+    "success_event": "fulfilled_featured_multipack_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "stock_related_cancellation_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_15"
+      },
+      "source_ids": [
+        "campaign_15"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_173",
+        "campaign_id": "campaign_15",
+        "as_of": "2026-12-19"
+      },
+      "source_ids": [
+        "ad_166",
+        "ad_67",
+        "ad_68",
+        "ad_69",
+        "ad_70",
+        "campaign_15",
+        "case_173",
+        "delivery_1434",
+        "delivery_1435",
+        "delivery_1436",
+        "delivery_1437",
+        "delivery_1438",
+        "delivery_1439",
+        "outcome-report_3018",
+        "outcome-report_3019",
+        "outcome-report_3020",
+        "outcome-report_3021",
+        "outcome-report_3022",
+        "outcome-report_3023",
+        "outcome-report_3024",
+        "outcome-report_3025",
+        "outcome-report_3026",
+        "outcome-report_3027",
+        "outcome-report_3028",
+        "outcome-report_3029",
+        "scope_735",
+        "scope_736",
+        "scope_737",
+        "secondary-report_1503",
+        "secondary-report_1504",
+        "secondary-report_1505",
+        "secondary-report_1506",
+        "secondary-report_1507",
+        "secondary-report_1508"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_173",
+        "as_of": "2026-12-19"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_67",
+        "case_id": "case_173",
+        "as_of": "2026-12-19"
+      },
+      "source_ids": [
+        "ad_67"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_70",
+        "case_id": "case_173",
+        "as_of": "2026-12-19"
+      },
+      "source_ids": [
+        "ad_70"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_68",
+        "case_id": "case_173",
+        "as_of": "2026-12-19"
+      },
+      "source_ids": [
+        "ad_68"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_69",
+        "case_id": "case_173",
+        "as_of": "2026-12-19"
+      },
+      "source_ids": [
+        "ad_69"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_166",
+        "case_id": "case_173",
+        "as_of": "2026-12-19"
+      },
+      "source_ids": [
+        "ad_166"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_166",
+    "ad_67",
+    "ad_68",
+    "ad_69",
+    "ad_70",
+    "campaign_15",
+    "case_173",
+    "delivery_1434",
+    "delivery_1435",
+    "delivery_1436",
+    "delivery_1437",
+    "delivery_1438",
+    "delivery_1439",
+    "outcome-report_3018",
+    "outcome-report_3019",
+    "outcome-report_3020",
+    "outcome-report_3021",
+    "outcome-report_3022",
+    "outcome-report_3023",
+    "outcome-report_3024",
+    "outcome-report_3025",
+    "outcome-report_3026",
+    "outcome-report_3027",
+    "outcome-report_3028",
+    "outcome-report_3029",
+    "scope_735",
+    "scope_736",
+    "scope_737",
+    "secondary-report_1503",
+    "secondary-report_1504",
+    "secondary-report_1505",
+    "secondary-report_1506",
+    "secondary-report_1507",
+    "secondary-report_1508"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_173",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_68",
+            "scope": {
+              "scope_id": "scope_736"
+            },
+            "allocation_usd": 145.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_68",
+            "scope": {
+              "scope_id": "scope_736"
+            },
+            "spend_usd": 929.6,
+            "qualifying_outcomes": 210,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.43,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "stock_related_cancellation_rate",
+              "value": 5.38,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 40,
+              "denominator": 744
+            }
+          },
+          {
+            "ad_variant_id": "ad_67",
+            "scope": {
+              "scope_id": "scope_736"
+            },
+            "spend_usd": 929.6,
+            "qualifying_outcomes": 80,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 11.62,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "stock_related_cancellation_rate",
+              "value": 5.56,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 34,
+              "denominator": 612
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "scope_736",
+            "detail": "Only scope eligible for funding with remaining capacity."
+          },
+          {
+            "source_id": "ad_68",
+            "detail": "Most efficient ad variant in scope_736 with a CPA of 4.43 USD."
+          }
+        ],
+        "rationale": "The campaign objective is to minimize cost per fulfilled featured multipack order. Within the only eligible scope (scope_736), ad_68 (CPA 4.43 USD) significantly outperforms ad_67 (CPA 11.62 USD). Both variants meet the secondary guardrail (stock_related_cancellation_rate <= 8%). The entire budget of 145 USD is allocated to ad_68 in scope_736, as it is the most efficient qualified delivery option. The breakdown by ad variant within the eligible scope is the critical factor for efficiency."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the only eligible scope and allocates the full budget to the most efficient ad variant, adhering to all constraints and secondary metrics."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_173",
+      "prompt_tokens": 11040,
+      "completion_tokens": 783,
+      "latency_ms": 2663,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_173",
+      "prompt_tokens": 9941,
+      "completion_tokens": 50,
+      "latency_ms": 981,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_173",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_736"
+        },
+        "allocation_usd": 145.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_736"
+        },
+        "spend_usd": 929.6,
+        "qualifying_outcomes": 210,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.43,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 744
+        }
+      },
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_736"
+        },
+        "spend_usd": 929.6,
+        "qualifying_outcomes": 80,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 34,
+          "denominator": 612
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_736",
+        "detail": "Only scope eligible for funding with remaining capacity."
+      },
+      {
+        "source_id": "ad_68",
+        "detail": "Most efficient ad variant in scope_736 with a CPA of 4.43 USD."
+      }
+    ],
+    "rationale": "The campaign objective is to minimize cost per fulfilled featured multipack order. Within the only eligible scope (scope_736), ad_68 (CPA 4.43 USD) significantly outperforms ad_67 (CPA 11.62 USD). Both variants meet the secondary guardrail (stock_related_cancellation_rate <= 8%). The entire budget of 145 USD is allocated to ad_68 in scope_736, as it is the most efficient qualified delivery option. The breakdown by ad variant within the eligible scope is the critical factor for efficiency."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

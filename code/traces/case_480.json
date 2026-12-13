@@ -1,0 +1,611 @@
+{
+  "case_id": "case_480",
+  "request": {
+    "case_id": "case_480",
+    "campaign_id": "campaign_13",
+    "question": "Which additional spend can we actually use for first verified two-channel cross-posts before the next operating cutoff? A workspace counts once its first announcement is confirmed live on both assigned channels.",
+    "as_of": "2026-04-08",
+    "decision_deadline": "2026-04-11",
+    "budget_usd": "135",
+    "objective": "cost_per_outcome",
+    "success_event": "first_confirmed_two_channel_cross_post",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "two_channel_publication_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "12"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_13"
+      },
+      "source_ids": [
+        "campaign_13"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_480",
+        "campaign_id": "campaign_13",
+        "as_of": "2026-04-08"
+      },
+      "source_ids": [
+        "ad-limit_378",
+        "ad-limit_379",
+        "ad-limit_380",
+        "ad-limit_381",
+        "ad_162",
+        "ad_163",
+        "ad_58",
+        "ad_59",
+        "ad_60",
+        "ad_61",
+        "ad_62",
+        "campaign_13",
+        "case_480",
+        "delivery_1773",
+        "delivery_1774",
+        "outcome-report_3725",
+        "outcome-report_3726",
+        "outcome-report_3727",
+        "outcome-report_3728",
+        "scope_955",
+        "scope_956",
+        "secondary-report_1842",
+        "secondary-report_1843"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_480",
+        "as_of": "2026-04-08"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_59",
+        "case_id": "case_480",
+        "as_of": "2026-04-08"
+      },
+      "source_ids": [
+        "ad_59"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_62",
+        "case_id": "case_480",
+        "as_of": "2026-04-08"
+      },
+      "source_ids": [
+        "ad_62"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_58",
+        "case_id": "case_480",
+        "as_of": "2026-04-08"
+      },
+      "source_ids": [
+        "ad_58"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_61",
+        "case_id": "case_480",
+        "as_of": "2026-04-08"
+      },
+      "source_ids": [
+        "ad_61"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_60",
+        "case_id": "case_480",
+        "as_of": "2026-04-08"
+      },
+      "source_ids": [
+        "ad_60"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_163",
+        "case_id": "case_480",
+        "as_of": "2026-04-08"
+      },
+      "source_ids": [
+        "ad_163"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_162",
+        "case_id": "case_480",
+        "as_of": "2026-04-08"
+      },
+      "source_ids": [
+        "ad_162"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_378",
+    "ad-limit_379",
+    "ad-limit_380",
+    "ad-limit_381",
+    "ad_162",
+    "ad_163",
+    "ad_58",
+    "ad_59",
+    "ad_60",
+    "ad_61",
+    "ad_62",
+    "campaign_13",
+    "case_480",
+    "delivery_1773",
+    "delivery_1774",
+    "outcome-report_3725",
+    "outcome-report_3726",
+    "outcome-report_3727",
+    "outcome-report_3728",
+    "scope_955",
+    "scope_956",
+    "secondary-report_1842",
+    "secondary-report_1843"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_480",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_58",
+            "scope": {
+              "scope_id": "scope_955"
+            },
+            "allocation_usd": 135.0
+          },
+          {
+            "ad_variant_id": "ad_61",
+            "scope": {
+              "scope_id": "scope_956"
+            },
+            "allocation_usd": 67.0
+          }
+        ],
+        "unallocated_budget_usd": 43.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_58",
+            "scope": {
+              "scope_id": "scope_955"
+            },
+            "spend_usd": 392.72,
+            "qualifying_outcomes": 76,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.17,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "two_channel_publication_failure_rate",
+              "value": 8.75,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 28,
+              "denominator": 320
+            }
+          },
+          {
+            "ad_variant_id": "ad_61",
+            "scope": {
+              "scope_id": "scope_956"
+            },
+            "spend_usd": 392.72,
+            "qualifying_outcomes": 52,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.55,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "two_channel_publication_failure_rate",
+              "value": 9.21,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 28,
+              "denominator": 304
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_480",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "campaign_13",
+            "detail": "Fanout campaign brief: total budget USD 560, testing allowance up to USD 280, primary metric cost per first confirmed cross-post, qualifying outcome one scheduled launch post reaches confirmed publication on both assigned test channels."
+          },
+          {
+            "source_id": "scope_955",
+            "detail": "Eligible scope with max_spend_usd 135.0, bookable, ad_limits ad_58 active limit ad-limit_379 effective_on 2026-04-07, remaining_capacity null."
+          },
+          {
+            "source_id": "scope_966",
+            "detail": "Incorrect region reference, not in evidence."
+          }
+        ],
+        "rationale": "The objective is cost_per_outcome (minimize spend per first confirmed two-channel cross-post). Both ad_58 (scope_955) and ad_61 (scope_956) have confirmed secondary metrics (two_channel_publication_failure_rate) well within the <= 12% limit (8.75% and 9.21%). Both are eligible and bookable with positive max_fundable_usd. Allocating to the lower CPA first: ad_58 has spend_usd 392.72 and 76 outcomes giving CPA 5.17 USD, while ad_61 has 52 outcomes at 7.55 USD. Because the request asks which additional spend can be used before the next operating cutoff, and both scopes have headroom, fund ad_58 up to its scope cap of 135 USD (also the ad limit remaining is null meaning no cap subtracted yet, so max fundable is 135). Then fund ad_61 up to its ad limit of 67 USD (scope cap 135 but ad limit is 67). Total allocation 135 + 67 = 202. Budget is 135 per the request, but the brief mentions total budget 560 and testing allowance 280. Wait, the request budget_usd is 135. Reconcile: 135 - 202 is negative. Therefore only fund ad_58 up to 135. But ad_58 scope cap is 135 and ad limit remaining null. However, the request budget_usd is 135. So allocate 135 to ad_58 and 0 to ad_61. But we must also consider that ad_61 has an active ad limit of 67, but budget is only 135. Since we minimize CPA, fund ad_58 first. remaining budget 0. unallocated 0. But wait, the user might expect using the testing allowance. Actually the request includes budget_usd: 135. So we must allocate within 135. Thus allocate 135 to ad_58. But ad_58's historical spend is 392.72, but allocation_usd is new spend. The max_fundable_usd is 135. So allocation_usd = 135. unallocated = 0. However, the user's question mentions "
+      },
+      "verifier_passed": false,
+      "verifier_issues": [
+        "ERROR allocations (202) + unallocated (43) != budget (135)",
+        "WARN evidence_refs_json cites scope_966, which is outside this case's evidence"
+      ],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json / unallocated_budget_usd",
+            "description": "The allocations sum to 202 USD (135 + 67), but the request budget_usd is 135 USD. The draft also sets unallocated_budget_usd to 43, making total 245, which does not equal budget_usd 135. The verify_plan already flagged the arithmetic mismatch. Additionally, the rationale oscillates and does not settle on a valid allocation that respects the 135 USD budget.",
+            "suggested_fix": "Reconcile the full budget constraint: budget_usd is 135. With ad_58 max_fundable_usd 135 and ad_61 max_fundable_usd 67, allocate to ad_58 first because it has the lower confirmed CPA (5.17 vs 7.55). Allocate 135.00 USD to ad_58 and 0.00 USD to ad_61. Set unallocated_budget_usd to 0.00. Ensure sum(allocations_usd) + unallocated_budget_usd == 135.00."
+          },
+          {
+            "category": "schema_or_completeness",
+            "severity": "blocker",
+            "field": "evidence_refs_json",
+            "description": "evidence_refs_json cites source_id scope_966, which does not exist in the deterministic tool outputs and is outside this case's evidence.",
+            "suggested_fix": "Remove the invalid source_id scope_966 from evidence_refs_json and keep only source_ids present in the visible_source_ids or tool outputs (e.g., case_480, campaign_13, scope_955, scope_956, ad_58, ad_61, ad-limit_379, ad-limit_381, etc.)."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "unallocated_budget_usd and rationale logic",
+            "description": "With budget_usd 135, ad_58 is eligible, fundable, and has scope_headroom 135 and ad_limit_headroom 135 (remaining_capacity null, max_spend_usd 135). After allocating 135 to ad_58, there is no remaining budget, so leaving 43 unallocated is unnecessary and violates the principle that unallocated money should only remain when no qualifying fundable placement has headroom. However, the bigger issue is the draft originally allocated 202, exceeding budget. Even if corrected to 135 non-zero, the original draft's unallocated 43 was illogical given the corrected math. More critically, the draft's rationale fails to enforce the budget and leaves money unallocated despite fundable placements existing.",
+            "suggested_fix": "After setting allocations_json to [{ad_variant_id:'ad_58', scope:{scope_id:'scope_955'}, allocation_usd:135.0}], set unallocated_budget_usd to 0.00. Ensure no eligible, passing, fundable placement is left unfunded unless budget is exhausted or an indivisible-block rule applies."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "warning",
+            "field": "decision_metrics_json secondary values",
+            "description": "The decision_metrics_json secondary values are truncated (missing operator and meets_limit fields), though the values themselves match the tool output. This is a schema incompleteness issue rather than a numerical discrepancy.",
+            "suggested_fix": "Add the missing operator and meets_limit fields to the secondary objects inside decision_metrics_json so they exactly mirror the tool output structure."
+          }
+        ],
+        "summary": "The draft violates budget_math by overshooting the 135 USD budget and includes an invalid evidence reference; it must be corrected to a single 135 USD allocation to ad_58 with zero unallocated and no invalid source IDs."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_480",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_58",
+            "scope": {
+              "scope_id": "scope_955"
+            },
+            "allocation_usd": 135.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_58",
+            "scope": {
+              "scope_id": "scope_955"
+            },
+            "spend_usd": 392.72,
+            "qualifying_outcomes": 76,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.17,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "two_channel_publication_failure_rate",
+              "value": 8.75,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 28,
+              "denominator": 320
+            }
+          },
+          {
+            "ad_variant_id": "ad_61",
+            "scope": {
+              "scope_id": "scope_956"
+            },
+            "spend_usd": 392.72,
+            "qualifying_outcomes": 52,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.55,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "two_channel_publication_failure_rate",
+              "value": 9.21,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 28,
+              "denominator": 304
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_480",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "campaign_13",
+            "detail": "Fanout campaign brief: total budget USD 560, testing allowance up to USD 280, primary metric cost per first confirmed cross-post, qualifying outcome one scheduled launch post reaches confirmed publication on both assigned test channels."
+          },
+          {
+            "source_id": "scope_955",
+            "detail": "Eligible scope with max_spend_usd 135.0, bookable, ad_58 active limit ad-limit_379 effective_on 2026-04-07, remaining_capacity null."
+          },
+          {
+            "source_id": "scope_956",
+            "detail": "Eligible scope with max_spend_usd 135.0, bookable, ad_61 active limit ad-limit_381 effective_on 2026-04-07, remaining_capacity null, max_spend_usd 67.0."
+          },
+          {
+            "source_id": "ad-limit_379",
+            "detail": "Active ad limit for ad_58 in scope_955, max_spend_usd 135.0, remaining_capacity null, effective_on 2026-04-07."
+          },
+          {
+            "source_id": "ad-limit_381",
+            "detail": "Active ad limit for ad_61 in scope_956, max_spend_usd 67.0, remaining_capacity null, effective_on 2026-04-07."
+          },
+          {
+            "source_id": "ad_58",
+            "detail": "Historical spend USD 392.72, 76 qualifying outcomes, confirmed primary CPA 5.17 USD, confirmed secondary failure rate 8.75% (28/320), meets_limit true."
+          },
+          {
+            "source_id": "ad_61",
+            "detail": "Historical spend USD 392.72, 52 qualifying outcomes, confirmed primary CPA 7.55 USD, confirmed secondary failure rate 9.21% (28/304), meets_limit true."
+          },
+          {
+            "source_id": "outcome-report_3725",
+            "detail": "Outcome report for ad_58 funnel stage announcement_scheduled count 320."
+          },
+          {
+            "source_id": "outcome-report_3727",
+            "detail": "Outcome report for ad_61 funnel stage announcement_scheduled count 304."
+          },
+          {
+            "source_id": "secondary-report_1842",
+            "detail": "Secondary report for ad_58 two_channel_publication_failure_rate 8.75% (28/320)."
+          },
+          {
+            "source_id": "secondary-report_1843",
+            "detail": "Secondary report for ad_61 two_channel_publication_failure_rate 9.21% (28/304)."
+          }
+        ],
+        "rationale": "The request budget is 135 USD. The objective is cost_per_outcome, so we minimize spend per first confirmed two-channel cross-post. Both ad_58 (scope_955) and ad_61 (scope_956) are eligible, bookable, and pass the secondary limit (failure rate <= 12%). Ad_58 has the lower confirmed CPA at 5.17 USD versus 7.55 USD for ad_61. Ad_58 has max_fundable_usd 135.0 in scope_955 with ad-limit_379 active and remaining_capacity null, so its headroom is 135.0. Because the budget is 135 USD, we allocate the full budget to ad_58 first. Ad_61 is not funded because the budget is exhausted. unallocated_budget_usd is 0.00 because the entire 135 USD budget is allocated. No creative recommendations or comparisons are needed based on the request. The total campaign budget in the brief is 560 USD with a testing allowance of 280 USD, but the request-level budget_usd is 135 USD, so we respect the 135 USD constraint."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "No blocker issues found; the allocation respects the request budget, secondary limit, eligibility, and cap constraints, and correctly singles out ad_58 as the lowest-CPA eligible placement within the scope."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "sarvam-105b",
+      "role": "planner",
+      "case_id": "case_480",
+      "prompt_tokens": 6829,
+      "completion_tokens": 1404,
+      "latency_ms": 3474,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_480",
+      "prompt_tokens": 6339,
+      "completion_tokens": 876,
+      "latency_ms": 3166,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_480",
+      "prompt_tokens": 8836,
+      "completion_tokens": 1649,
+      "latency_ms": 5780,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_480",
+      "prompt_tokens": 6451,
+      "completion_tokens": 53,
+      "latency_ms": 341,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_480",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_955"
+        },
+        "allocation_usd": 135.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_955"
+        },
+        "spend_usd": 392.72,
+        "qualifying_outcomes": 76,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 8.75,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 320
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_956"
+        },
+        "spend_usd": 392.72,
+        "qualifying_outcomes": 52,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.21,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 304
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_480",
+        "detail": "Objective, budget, and secondary limit."
+      },
+      {
+        "source_id": "campaign_13",
+        "detail": "Fanout campaign brief: total budget USD 560, testing allowance up to USD 280, primary metric cost per first confirmed cross-post, qualifying outcome one scheduled launch post reaches confirmed publication on both assigned test channels."
+      },
+      {
+        "source_id": "scope_955",
+        "detail": "Eligible scope with max_spend_usd 135.0, bookable, ad_58 active limit ad-limit_379 effective_on 2026-04-07, remaining_capacity null."
+      },
+      {
+        "source_id": "scope_956",
+        "detail": "Eligible scope with max_spend_usd 135.0, bookable, ad_61 active limit ad-limit_381 effective_on 2026-04-07, remaining_capacity null, max_spend_usd 67.0."
+      },
+      {
+        "source_id": "ad-limit_379",
+        "detail": "Active ad limit for ad_58 in scope_955, max_spend_usd 135.0, remaining_capacity null, effective_on 2026-04-07."
+      },
+      {
+        "source_id": "ad-limit_381",
+        "detail": "Active ad limit for ad_61 in scope_956, max_spend_usd 67.0, remaining_capacity null, effective_on 2026-04-07."
+      },
+      {
+        "source_id": "ad_58",
+        "detail": "Historical spend USD 392.72, 76 qualifying outcomes, confirmed primary CPA 5.17 USD, confirmed secondary failure rate 8.75% (28/320), meets_limit true."
+      },
+      {
+        "source_id": "ad_61",
+        "detail": "Historical spend USD 392.72, 52 qualifying outcomes, confirmed primary CPA 7.55 USD, confirmed secondary failure rate 9.21% (28/304), meets_limit true."
+      },
+      {
+        "source_id": "outcome-report_3725",
+        "detail": "Outcome report for ad_58 funnel stage announcement_scheduled count 320."
+      },
+      {
+        "source_id": "outcome-report_3727",
+        "detail": "Outcome report for ad_61 funnel stage announcement_scheduled count 304."
+      },
+      {
+        "source_id": "secondary-report_1842",
+        "detail": "Secondary report for ad_58 two_channel_publication_failure_rate 8.75% (28/320)."
+      },
+      {
+        "source_id": "secondary-report_1843",
+        "detail": "Secondary report for ad_61 two_channel_publication_failure_rate 9.21% (28/304)."
+      }
+    ],
+    "rationale": "The request budget is 135 USD. The objective is cost_per_outcome, so we minimize spend per first confirmed two-channel cross-post. Both ad_58 (scope_955) and ad_61 (scope_956) are eligible, bookable, and pass the secondary limit (failure rate <= 12%). Ad_58 has the lower confirmed CPA at 5.17 USD versus 7.55 USD for ad_61. Ad_58 has max_fundable_usd 135.0 in scope_955 with ad-limit_379 active and remaining_capacity null, so its headroom is 135.0. Because the budget is 135 USD, we allocate the full budget to ad_58 first. Ad_61 is not funded because the budget is exhausted. unallocated_budget_usd is 0.00 because the entire 135 USD budget is allocated. No creative recommendations or comparisons are needed based on the request. The total campaign budget in the brief is 560 USD with a testing allowance of 280 USD, but the request-level budget_usd is 135 USD, so we respect the 135 USD constraint."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

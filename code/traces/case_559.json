@@ -1,0 +1,399 @@
+{
+  "case_id": "case_559",
+  "request": {
+    "case_id": "case_559",
+    "campaign_id": "campaign_11",
+    "question": "Can we commit the last $125 today? The client needs net contribution from retained eligible playsets and wants a plan before the booking deadline. Require at least 11 confirmed outcomes before funding an unproven option. Count paid, fulfilled orders for eligible playsets that customers keep through the return window.",
+    "as_of": "2026-12-16",
+    "decision_deadline": "2026-12-19",
+    "budget_usd": "125",
+    "objective": "net_value",
+    "success_event": "retained_eligible_playset_order",
+    "outcome_value_usd": "26.0",
+    "incentive_cost_usd": "",
+    "secondary_metric": "late_gift_delivery_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_11"
+      },
+      "source_ids": [
+        "campaign_11"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_559",
+        "campaign_id": "campaign_11",
+        "as_of": "2026-12-16"
+      },
+      "source_ids": [
+        "ad-limit_121",
+        "ad_159",
+        "ad_50",
+        "ad_51",
+        "ad_52",
+        "ad_53",
+        "campaign_11",
+        "case_559",
+        "delivery_1262",
+        "delivery_1263",
+        "outcome-report_2648",
+        "outcome-report_2649",
+        "outcome-report_2650",
+        "outcome-report_2651",
+        "scope_622",
+        "secondary-report_1331",
+        "secondary-report_1332"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_559",
+        "as_of": "2026-12-16"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_52",
+        "case_id": "case_559",
+        "as_of": "2026-12-16"
+      },
+      "source_ids": [
+        "ad_52"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_53",
+        "case_id": "case_559",
+        "as_of": "2026-12-16"
+      },
+      "source_ids": [
+        "ad_53"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_50",
+        "case_id": "case_559",
+        "as_of": "2026-12-16"
+      },
+      "source_ids": [
+        "ad_50"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_51",
+        "case_id": "case_559",
+        "as_of": "2026-12-16"
+      },
+      "source_ids": [
+        "ad_51"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_159",
+        "case_id": "case_559",
+        "as_of": "2026-12-16"
+      },
+      "source_ids": [
+        "ad_159"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_121",
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "ad_52",
+    "ad_53",
+    "campaign_11",
+    "case_559",
+    "delivery_1262",
+    "delivery_1263",
+    "outcome-report_2648",
+    "outcome-report_2649",
+    "outcome-report_2650",
+    "outcome-report_2651",
+    "scope_622",
+    "secondary-report_1331",
+    "secondary-report_1332"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [
+      "outcome-report_2652"
+    ],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_559",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_51",
+            "scope": {
+              "scope_id": "scope_622"
+            },
+            "allocation_usd": 62.0
+          }
+        ],
+        "unallocated_budget_usd": 63.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_50",
+            "scope": {
+              "scope_id": "scope_622"
+            },
+            "spend_usd": 115.06,
+            "qualifying_outcomes": null,
+            "primary": {
+              "name": "net_value",
+              "value": null,
+              "unit": "USD",
+              "status": "pending"
+            },
+            "secondary": {
+              "name": "late_gift_delivery_rate",
+              "value": 6.06,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 6,
+              "denominator": 99
+            }
+          },
+          {
+            "ad_variant_id": "ad_51",
+            "scope": {
+              "scope_id": "scope_622"
+            },
+            "spend_usd": 115.06,
+            "qualifying_outcomes": 13,
+            "primary": {
+              "name": "net_value",
+              "value": 222.94,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_delivery_rate",
+              "value": 5.68,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 5,
+              "denominator": 88
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_559",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "campaign_11",
+            "detail": "Campaign brief: Barnes & Noble Calico Critters playsets, total budget 440 USD, testing allowance 220 USD, net contribution primary metric, retained eligible playset order success event, outcome value 26.0 USD, secondary metric late_gift_delivery_rate limit 8 percent."
+          },
+          {
+            "source_id": "scope_622",
+            "detail": "Eligible scope in US Northeast on YouTube in-feed tablet iPadOS adults 45-54, max_spend_usd 125.0, eligible 1, block_reasons none."
+          },
+          {
+            "source_id": "ad-limit_121",
+            "detail": "Active ad limit for ad_51 in scope_622 with max_spend_usd 62.0, effective_on 2026-12-15, reported_on 2026-12-15, remaining_capacity null."
+          },
+          {
+            "source_id": "ad_50",
+            "detail": "Historical spend 115.06 USD, primary net_value pending, qualifying_outcomes null, secondary late_gift_delivery_rate 6.06 percent confirmed, meets_limit true, numerator 6 denominator 99."
+          },
+          {
+            "source_id": "ad_51",
+            "detail": "Historical spend 115.06 USD, qualifying_outcomes 13, primary net_value 222.94 USD confirmed, secondary late_gift_delivery_rate 5.68 percent confirmed, meets_limit true, numerator 5 denominator 88."
+          },
+          {
+            "source_id": "secondary-report_1331",
+            "detail": "Secondary report for ad_50 confirming late_gift_delivery_rate 6.06 percent with numerator 6 denominator 99."
+          },
+          {
+            "source_id": "secondary-report_1332",
+            "detail": "Secondary report for ad_51 confirming late_gift_delivery_id 5.68 percent with numerator 5 denominator 88."
+          },
+          {
+            "source_id": "outcome-report_2649",
+            "detail": "Outcome report for ad_51 with 13 qualifying retained eligible playset orders."
+          }
+        ],
+        "rationale": "The client asked whether the last $125 can be committed today and wants a plan before the booking deadline. The objective is net_value, and the secondary limit is late_gift_delivery_rate <= 8%. The client also requires at least 11 confirmed outcomes before funding an unproven option. Ad_50 has pending primary metric and zero confirmed qualifying outcomes, so it fails the 11-outcome gate and is ineligible for funding despite passing the secondary limit. Ad_51 has confirmed primary net_value of 222.94 USD, confirmed secondary rate 5.68% (meets limit), and 13 confirmed qualifying outcomes, exceeding the 11-outcome threshold. Scope_622 has max_spend_usd 125.0 and ad_51 has an active ad limit ad-limit_121 with max_spend_usd 62.0 and remaining_capacity null. Because remaining_capacity is null, the ad limit effectively caps at 62.0 USD (the max_spend_usd). The allocation to ad_51 is therefore 62 USD, the maximum allowable under the ad limit and scope cap. The remaining unallocated budget is 125 - 62 = 63 USD. Ad_50 cannot receive any allocation because its primary is pending and it has no confirmed outcomes, failing the minimum-outcome gate. No other scopes or placements are eligible. Therefore, unallocated_budget_usd is 63."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "All deterministically verified criteria are satisfied: secondary limits, budget math, outcome gate, ad-limit/scope-cap compliance, and as-of grounding."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "sarvam-105b",
+      "role": "planner",
+      "case_id": "case_559",
+      "prompt_tokens": 9057,
+      "completion_tokens": 1499,
+      "latency_ms": 3562,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_559",
+      "prompt_tokens": 8574,
+      "completion_tokens": 44,
+      "latency_ms": 427,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_559",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_622"
+        },
+        "allocation_usd": 62.0
+      }
+    ],
+    "unallocated_budget_usd": 63.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_622"
+        },
+        "spend_usd": 115.06,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 6.06,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 99
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_622"
+        },
+        "spend_usd": 115.06,
+        "qualifying_outcomes": 13,
+        "primary": {
+          "name": "net_value",
+          "value": 222.94,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.68,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 5,
+          "denominator": 88
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_559",
+        "detail": "Objective, budget, and secondary limit."
+      },
+      {
+        "source_id": "campaign_11",
+        "detail": "Campaign brief: Barnes & Noble Calico Critters playsets, total budget 440 USD, testing allowance 220 USD, net contribution primary metric, retained eligible playset order success event, outcome value 26.0 USD, secondary metric late_gift_delivery_rate limit 8 percent."
+      },
+      {
+        "source_id": "scope_622",
+        "detail": "Eligible scope in US Northeast on YouTube in-feed tablet iPadOS adults 45-54, max_spend_usd 125.0, eligible 1, block_reasons none."
+      },
+      {
+        "source_id": "ad-limit_121",
+        "detail": "Active ad limit for ad_51 in scope_622 with max_spend_usd 62.0, effective_on 2026-12-15, reported_on 2026-12-15, remaining_capacity null."
+      },
+      {
+        "source_id": "ad_50",
+        "detail": "Historical spend 115.06 USD, primary net_value pending, qualifying_outcomes null, secondary late_gift_delivery_rate 6.06 percent confirmed, meets_limit true, numerator 6 denominator 99."
+      },
+      {
+        "source_id": "ad_51",
+        "detail": "Historical spend 115.06 USD, qualifying_outcomes 13, primary net_value 222.94 USD confirmed, secondary late_gift_delivery_rate 5.68 percent confirmed, meets_limit true, numerator 5 denominator 88."
+      },
+      {
+        "source_id": "secondary-report_1331",
+        "detail": "Secondary report for ad_50 confirming late_gift_delivery_rate 6.06 percent with numerator 6 denominator 99."
+      },
+      {
+        "source_id": "secondary-report_1332",
+        "detail": "Secondary report for ad_51 confirming late_gift_delivery_id 5.68 percent with numerator 5 denominator 88."
+      },
+      {
+        "source_id": "outcome-report_2649",
+        "detail": "Outcome report for ad_51 with 13 qualifying retained eligible playset orders."
+      }
+    ],
+    "rationale": "The client asked whether the last $125 can be committed today and wants a plan before the booking deadline. The objective is net_value, and the secondary limit is late_gift_delivery_rate <= 8%. The client also requires at least 11 confirmed outcomes before funding an unproven option. Ad_50 has pending primary metric and zero confirmed qualifying outcomes, so it fails the 11-outcome gate and is ineligible for funding despite passing the secondary limit. Ad_51 has confirmed primary net_value of 222.94 USD, confirmed secondary rate 5.68% (meets limit), and 13 confirmed qualifying outcomes, exceeding the 11-outcome threshold. Scope_622 has max_spend_usd 125.0 and ad_51 has an active ad limit ad-limit_121 with max_spend_usd 62.0 and remaining_capacity null. Because remaining_capacity is null, the ad limit effectively caps at 62.0 USD (the max_spend_usd). The allocation to ad_51 is therefore 62 USD, the maximum allowable under the ad limit and scope cap. The remaining unallocated budget is 125 - 62 = 63 USD. Ad_50 cannot receive any allocation because its primary is pending and it has no confirmed outcomes, failing the minimum-outcome gate. No other scopes or placements are eligible. Therefore, unallocated_budget_usd is 63."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

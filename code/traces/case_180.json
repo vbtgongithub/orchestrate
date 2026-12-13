@@ -1,0 +1,357 @@
+{
+  "case_id": "case_180",
+  "request": {
+    "case_id": "case_180",
+    "campaign_id": "campaign_11",
+    "question": "Which creative earns the next $125 when the client is optimizing for net contribution from retained eligible playsets and caps the late gift delivery rate at 8%? Count paid, fulfilled orders for eligible playsets that customers keep through the return window.",
+    "as_of": "2026-12-20",
+    "decision_deadline": "2026-12-23",
+    "budget_usd": "125",
+    "objective": "net_value",
+    "success_event": "retained_eligible_playset_order",
+    "outcome_value_usd": "26.0",
+    "incentive_cost_usd": "",
+    "secondary_metric": "late_gift_delivery_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_11"
+      },
+      "source_ids": [
+        "campaign_11"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_180",
+        "campaign_id": "campaign_11",
+        "as_of": "2026-12-20"
+      },
+      "source_ids": [
+        "ad_159",
+        "ad_50",
+        "ad_51",
+        "ad_52",
+        "ad_53",
+        "campaign_11",
+        "case_180",
+        "delivery_940",
+        "delivery_941",
+        "delivery_942",
+        "outcome-report_1918",
+        "outcome-report_1919",
+        "outcome-report_1920",
+        "outcome-report_1921",
+        "outcome-report_1922",
+        "outcome-report_1923",
+        "scope_411",
+        "scope_412",
+        "secondary-report_1009",
+        "secondary-report_1010",
+        "secondary-report_1011"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_180",
+        "as_of": "2026-12-20"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_52",
+        "case_id": "case_180",
+        "as_of": "2026-12-20"
+      },
+      "source_ids": [
+        "ad_52"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_53",
+        "case_id": "case_180",
+        "as_of": "2026-12-20"
+      },
+      "source_ids": [
+        "ad_53"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_50",
+        "case_id": "case_180",
+        "as_of": "2026-12-20"
+      },
+      "source_ids": [
+        "ad_50"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_51",
+        "case_id": "case_180",
+        "as_of": "2026-12-20"
+      },
+      "source_ids": [
+        "ad_51"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_159",
+        "case_id": "case_180",
+        "as_of": "2026-12-20"
+      },
+      "source_ids": [
+        "ad_159"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "ad_52",
+    "ad_53",
+    "campaign_11",
+    "case_180",
+    "delivery_940",
+    "delivery_941",
+    "delivery_942",
+    "outcome-report_1918",
+    "outcome-report_1919",
+    "outcome-report_1920",
+    "outcome-report_1921",
+    "outcome-report_1922",
+    "outcome-report_1923",
+    "scope_411",
+    "scope_412",
+    "secondary-report_1009",
+    "secondary-report_1010",
+    "secondary-report_1011"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_180",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_50",
+            "scope": {
+              "scope_id": "scope_411"
+            },
+            "allocation_usd": 125.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_50",
+            "scope": {
+              "scope_id": "scope_411"
+            },
+            "spend_usd": 1048.08,
+            "qualifying_outcomes": 209,
+            "primary": {
+              "name": "net_value",
+              "value": 4385.92,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_delivery_rate",
+              "value": 8.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 52,
+              "denominator": 650
+            }
+          },
+          {
+            "ad_variant_id": "ad_51",
+            "scope": {
+              "scope_id": "scope_411"
+            },
+            "spend_usd": 1048.08,
+            "qualifying_outcomes": 154,
+            "primary": {
+              "name": "net_value",
+              "value": 2955.92,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_delivery_rate",
+              "value": 6.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 66,
+              "denominator": 1100
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_180",
+            "detail": "Objective: net_value; Secondary limit: late_gift_delivery_rate <= 8%."
+          },
+          {
+            "source_id": "scope_411",
+            "detail": "Eligible scope in Northeast with $125 remaining capacity."
+          },
+          {
+            "source_id": "ad_50",
+            "detail": "Ad variant with higher net value ($4385.92) compared to ad_51 ($2955.92)."
+          }
+        ],
+        "rationale": "Both ad_50 and ad_51 are eligible and meet the secondary limit of <= 8% late gift delivery rate. Ad_50 is selected as the winner because it yields a higher net value ($4385.92) compared to ad_51 ($2955.92). The full $125 budget is allocated to ad_50 in scope_411, which is the maximum remaining capacity for this scope."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the higher-performing creative (ad_50) that meets the secondary delivery rate constraint and allocates the full budget within the eligible scope."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_180",
+      "prompt_tokens": 9427,
+      "completion_tokens": 823,
+      "latency_ms": 5034,
+      "attempts": 4,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_180",
+      "prompt_tokens": 8350,
+      "completion_tokens": 54,
+      "latency_ms": 32908,
+      "attempts": 7,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_180",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_411"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_411"
+        },
+        "spend_usd": 1048.08,
+        "qualifying_outcomes": 209,
+        "primary": {
+          "name": "net_value",
+          "value": 4385.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 52,
+          "denominator": 650
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_411"
+        },
+        "spend_usd": 1048.08,
+        "qualifying_outcomes": 154,
+        "primary": {
+          "name": "net_value",
+          "value": 2955.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 6.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 66,
+          "denominator": 1100
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_180",
+        "detail": "Objective: net_value; Secondary limit: late_gift_delivery_rate <= 8%."
+      },
+      {
+        "source_id": "scope_411",
+        "detail": "Eligible scope in Northeast with $125 remaining capacity."
+      },
+      {
+        "source_id": "ad_50",
+        "detail": "Ad variant with higher net value ($4385.92) compared to ad_51 ($2955.92)."
+      }
+    ],
+    "rationale": "Both ad_50 and ad_51 are eligible and meet the secondary limit of <= 8% late gift delivery rate. Ad_50 is selected as the winner because it yields a higher net value ($4385.92) compared to ad_51 ($2955.92). The full $125 budget is allocated to ad_50 in scope_411, which is the maximum remaining capacity for this scope."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

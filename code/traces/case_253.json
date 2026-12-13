@@ -1,0 +1,472 @@
+{
+  "case_id": "case_253",
+  "request": {
+    "case_id": "case_253",
+    "campaign_id": "campaign_15",
+    "question": "Can we commit the last $145 today? The client needs fulfilled featured multipack orders and wants a plan before the booking deadline. Require at least 11 confirmed outcomes before funding an unproven option. Count each paid order for the featured multipack once it is fulfilled.",
+    "as_of": "2026-12-16",
+    "decision_deadline": "2026-12-19",
+    "budget_usd": "145",
+    "objective": "cost_per_outcome",
+    "success_event": "fulfilled_featured_multipack_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "stock_related_cancellation_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_15"
+      },
+      "source_ids": [
+        "campaign_15"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_253",
+        "campaign_id": "campaign_15",
+        "as_of": "2026-12-16"
+      },
+      "source_ids": [
+        "ad-limit_96",
+        "ad_166",
+        "ad_67",
+        "ad_68",
+        "ad_69",
+        "ad_70",
+        "campaign_15",
+        "case_253",
+        "delivery_1003",
+        "delivery_1004",
+        "outcome-report_2062",
+        "outcome-report_2063",
+        "outcome-report_2064",
+        "outcome-report_2065",
+        "outcome-report_2066",
+        "scope_453",
+        "secondary-report_1072",
+        "secondary-report_1073"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_253",
+        "as_of": "2026-12-16"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_67",
+        "case_id": "case_253",
+        "as_of": "2026-12-16"
+      },
+      "source_ids": [
+        "ad_67"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_70",
+        "case_id": "case_253",
+        "as_of": "2026-12-16"
+      },
+      "source_ids": [
+        "ad_70"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_68",
+        "case_id": "case_253",
+        "as_of": "2026-12-16"
+      },
+      "source_ids": [
+        "ad_68"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_69",
+        "case_id": "case_253",
+        "as_of": "2026-12-16"
+      },
+      "source_ids": [
+        "ad_69"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_166",
+        "case_id": "case_253",
+        "as_of": "2026-12-16"
+      },
+      "source_ids": [
+        "ad_166"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_96",
+    "ad_166",
+    "ad_67",
+    "ad_68",
+    "ad_69",
+    "ad_70",
+    "campaign_15",
+    "case_253",
+    "delivery_1003",
+    "delivery_1004",
+    "outcome-report_2062",
+    "outcome-report_2063",
+    "outcome-report_2064",
+    "outcome-report_2065",
+    "outcome-report_2066",
+    "scope_453",
+    "secondary-report_1072",
+    "secondary-report_1073"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_253",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_67",
+            "scope": {
+              "scope_id": "scope_453"
+            },
+            "allocation_usd": 145.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_67",
+            "scope": {
+              "scope_id": "scope_453"
+            },
+            "spend_usd": 104.45,
+            "qualifying_outcomes": 22,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.75,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "stock_related_cancellation_rate",
+              "value": 6.25,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 6,
+              "denominator": 96
+            }
+          },
+          {
+            "ad_variant_id": "ad_68",
+            "scope": {
+              "scope_id": "scope_453"
+            },
+            "spend_usd": 104.45,
+            "qualifying_outcomes": 13,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.03,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "stock_related_cancellation_rate",
+              "value": 5.41,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 4,
+              "denominator": 74
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_253",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "scope_453",
+            "detail": "Scope eligibility and max spend."
+          },
+          {
+            "source_id": "ad-limit_96",
+            "detail": "Ad limit for ad_68."
+          }
+        ],
+        "rationale": "The client requested to allocate the remaining $145 budget. Ad_67 is the clear winner with a cost per outcome of $4.75 (vs $8.03 for ad_68) and 22 confirmed outcomes, exceeding the 11-outcome threshold. Ad_68 is capped at $72 total spend by ad-limit_96, and its performance is significantly worse. Ad_67 has sufficient headroom in scope_453 (max $145) to absorb the full $145, which is the remaining budget. Both ads meet the secondary stock-related cancellation rate limit of 8%."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The allocation of $145 to ad_67 exceeds the scope_453 max_spend_usd of $145.0, but the ad has already spent $104.45. The remaining headroom is $40.55 ($145 - $104.45).",
+            "suggested_fix": "Reduce the allocation for ad_67 to $40.55 to respect the scope cap, and leave the remaining $104.45 as unallocated_budget_usd."
+          }
+        ],
+        "summary": "The proposed allocation exceeds the scope's maximum spend capacity."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_253",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_67",
+            "scope": {
+              "scope_id": "scope_453"
+            },
+            "allocation_usd": 40.55
+          }
+        ],
+        "unallocated_budget_usd": 104.45,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_67",
+            "scope": {
+              "scope_id": "scope_453"
+            },
+            "spend_usd": 104.45,
+            "qualifying_outcomes": 22,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.75,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "stock_related_cancellation_rate",
+              "value": 6.25,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 6,
+              "denominator": 96
+            }
+          },
+          {
+            "ad_variant_id": "ad_68",
+            "scope": {
+              "scope_id": "scope_453"
+            },
+            "spend_usd": 104.45,
+            "qualifying_outcomes": 13,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.03,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "stock_related_cancellation_rate",
+              "value": 5.41,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 4,
+              "denominator": 74
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_253",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "scope_453",
+            "detail": "Scope eligibility and max spend of $145.0."
+          },
+          {
+            "source_id": "ad-limit_96",
+            "detail": "Ad limit for ad_68."
+          }
+        ],
+        "rationale": "The client requested to allocate the remaining $145 budget. Ad_67 is the top performer with a cost per outcome of $4.75 and 22 confirmed outcomes, exceeding the 11-outcome threshold. Scope_453 has a total cap of $145.0, and ad_67 has already spent $104.45, leaving $40.55 in remaining headroom. Ad_68 is ineligible for further funding as it has already exceeded its specific ad-limit of $72.0. Consequently, $40.55 is allocated to ad_67, and the remaining $104.45 is left unallocated due to the scope cap constraint."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the top performer, respects the scope cap and ad-level limits, and adheres to the outcome threshold requirement."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_253",
+      "prompt_tokens": 8960,
+      "completion_tokens": 816,
+      "latency_ms": 2951,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_253",
+      "prompt_tokens": 7877,
+      "completion_tokens": 201,
+      "latency_ms": 1238,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_253",
+      "prompt_tokens": 9690,
+      "completion_tokens": 846,
+      "latency_ms": 5308,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_253",
+      "prompt_tokens": 7903,
+      "completion_tokens": 48,
+      "latency_ms": 860,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_253",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_453"
+        },
+        "allocation_usd": 40.55
+      }
+    ],
+    "unallocated_budget_usd": 104.45,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_453"
+        },
+        "spend_usd": 104.45,
+        "qualifying_outcomes": 22,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 96
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_453"
+        },
+        "spend_usd": 104.45,
+        "qualifying_outcomes": 13,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.03,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 74
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_253",
+        "detail": "Objective, budget, and secondary limit."
+      },
+      {
+        "source_id": "scope_453",
+        "detail": "Scope eligibility and max spend of $145.0."
+      },
+      {
+        "source_id": "ad-limit_96",
+        "detail": "Ad limit for ad_68."
+      }
+    ],
+    "rationale": "The client requested to allocate the remaining $145 budget. Ad_67 is the top performer with a cost per outcome of $4.75 and 22 confirmed outcomes, exceeding the 11-outcome threshold. Scope_453 has a total cap of $145.0, and ad_67 has already spent $104.45, leaving $40.55 in remaining headroom. Ad_68 is ineligible for further funding as it has already exceeded its specific ad-limit of $72.0. Consequently, $40.55 is allocated to ad_67, and the remaining $104.45 is left unallocated due to the scope cap constraint."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

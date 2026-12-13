@@ -1,0 +1,428 @@
+{
+  "case_id": "case_346",
+  "request": {
+    "case_id": "case_346",
+    "campaign_id": "campaign_20",
+    "question": "Nike wants to maximize contribution from one California Air Monarch IV booking. Reconcile the finalized order count, product mix contribution and offer credit under the current return ceiling before moving the budget. Count one retained qualifying paid and fulfilled Air Monarch IV order once its returns window has settled. The reservations are full-budget alternatives. Use at most one and leave the budget unallocated if neither offers positive net value. For each, project whole qualifying outcomes by multiplying its reservation price by historical outcomes per historical ad dollar and rounding down. Use the signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution. Use the settled historical secondary rate to check eligibility.",
+    "as_of": "2026-09-25",
+    "decision_deadline": "2026-09-28",
+    "budget_usd": "125",
+    "objective": "net_value",
+    "success_event": "retained_eligible_air_monarch_iv_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "3.00",
+    "secondary_metric": "eligible_air_monarch_iv_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_20"
+      },
+      "source_ids": [
+        "campaign_20"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_346",
+        "campaign_id": "campaign_20",
+        "as_of": "2026-09-25"
+      },
+      "source_ids": [
+        "ad-limit_752",
+        "ad-limit_754",
+        "ad_173",
+        "ad_218",
+        "ad_219",
+        "ad_92",
+        "ad_93",
+        "ad_94",
+        "ad_95",
+        "ad_96",
+        "campaign_20",
+        "case_346",
+        "delivery_1081",
+        "delivery_1082",
+        "delivery_1083",
+        "delivery_1977",
+        "delivery_2225",
+        "delivery_738",
+        "delivery_739",
+        "outcome-report_1077",
+        "outcome-report_1078",
+        "outcome-report_1079",
+        "outcome-report_1080",
+        "outcome-report_2243",
+        "outcome-report_2244",
+        "outcome-report_2245",
+        "outcome-report_2246",
+        "outcome-report_2248",
+        "outcome-report_2249",
+        "outcome-report_4154",
+        "outcome-report_4155",
+        "outcome-report_4676",
+        "outcome-report_4677",
+        "scope_504",
+        "scope_505",
+        "secondary-report_1150",
+        "secondary-report_1151",
+        "secondary-report_1152"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_346",
+        "as_of": "2026-09-25"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_95",
+        "case_id": "case_346",
+        "as_of": "2026-09-25"
+      },
+      "source_ids": [
+        "ad_95"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_94",
+        "case_id": "case_346",
+        "as_of": "2026-09-25"
+      },
+      "source_ids": [
+        "ad_94"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_96",
+        "case_id": "case_346",
+        "as_of": "2026-09-25"
+      },
+      "source_ids": [
+        "ad_96"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_92",
+        "case_id": "case_346",
+        "as_of": "2026-09-25"
+      },
+      "source_ids": [
+        "ad_92"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_93",
+        "case_id": "case_346",
+        "as_of": "2026-09-25"
+      },
+      "source_ids": [
+        "ad_93"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_173",
+        "case_id": "case_346",
+        "as_of": "2026-09-25"
+      },
+      "source_ids": [
+        "ad_173"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_219",
+        "case_id": "case_346",
+        "as_of": "2026-09-25"
+      },
+      "source_ids": [
+        "ad_219"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_218",
+        "case_id": "case_346",
+        "as_of": "2026-09-25"
+      },
+      "source_ids": [
+        "ad_218"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_752",
+    "ad-limit_754",
+    "ad_173",
+    "ad_218",
+    "ad_219",
+    "ad_92",
+    "ad_93",
+    "ad_94",
+    "ad_95",
+    "ad_96",
+    "campaign_20",
+    "case_346",
+    "delivery_1081",
+    "delivery_1082",
+    "delivery_1083",
+    "delivery_1977",
+    "delivery_2225",
+    "delivery_738",
+    "delivery_739",
+    "outcome-report_1077",
+    "outcome-report_1078",
+    "outcome-report_1079",
+    "outcome-report_1080",
+    "outcome-report_2243",
+    "outcome-report_2244",
+    "outcome-report_2245",
+    "outcome-report_2246",
+    "outcome-report_2248",
+    "outcome-report_2249",
+    "outcome-report_4154",
+    "outcome-report_4155",
+    "outcome-report_4676",
+    "outcome-report_4677",
+    "scope_504",
+    "scope_505",
+    "secondary-report_1150",
+    "secondary-report_1151",
+    "secondary-report_1152"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [
+      "outcome-report_2247"
+    ],
+    "secondary_reports": [],
+    "ad_limits": [
+      "ad-limit_753"
+    ],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_346",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_93",
+            "scope": {
+              "scope_id": "scope_504"
+            },
+            "allocation_usd": 125.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_93",
+            "scope": {
+              "scope_id": "scope_504"
+            },
+            "spend_usd": 899.19,
+            "qualifying_outcomes": 153,
+            "primary": {
+              "name": "net_value",
+              "value": 2902.86,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_air_monarch_iv_return_rate",
+              "value": 7.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 14,
+              "denominator": 200
+            }
+          },
+          {
+            "ad_variant_id": "ad_92",
+            "scope": {
+              "scope_id": "scope_504"
+            },
+            "spend_usd": 899.19,
+            "qualifying_outcomes": 207,
+            "primary": {
+              "name": "net_value",
+              "value": 2164.41,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_air_monarch_iv_return_rate",
+              "value": 7.14,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 26,
+              "denominator": 364
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "ad-limit_754",
+            "detail": "Finance terms for ad_93: $27.85 contribution per order."
+          },
+          {
+            "source_id": "ad-limit_752",
+            "detail": "Finance terms for ad_92: $17.80 contribution per order."
+          },
+          {
+            "source_id": "scope_504",
+            "detail": "Eligible scope for California Air Monarch IV booking."
+          }
+        ],
+        "rationale": "Both ad_92 and ad_93 are eligible and meet the return rate limit of 10%. Ad_93 yields a higher projected net value per order ($27.85 - $3.00 incentive = $24.85) compared to ad_92 ($17.80 - $3.00 incentive = $14.80). Projecting outcomes for ad_93: (125 / 899.19) * 153 = 21.27, rounded down to 21 outcomes. Projected net value for ad_93: (21 * $24.85) - $125 = $396.85. Projecting outcomes for ad_92: (125 / 899.19) * 207 = 28.78, rounded down to 28 outcomes. Projected net value for ad_92: (28 * $14.80) - $125 = $289.40. Ad_93 is the superior choice for maximizing contribution."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the superior booking (ad_93) based on the requested net value calculation, adheres to all budget and eligibility constraints, and performs the required outcome projections accurately."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_346",
+      "prompt_tokens": 12862,
+      "completion_tokens": 970,
+      "latency_ms": 5902,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_346",
+      "prompt_tokens": 11933,
+      "completion_tokens": 59,
+      "latency_ms": 3306,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_346",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_504"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_504"
+        },
+        "spend_usd": 899.19,
+        "qualifying_outcomes": 153,
+        "primary": {
+          "name": "net_value",
+          "value": 2902.86,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 14,
+          "denominator": 200
+        }
+      },
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_504"
+        },
+        "spend_usd": 899.19,
+        "qualifying_outcomes": 207,
+        "primary": {
+          "name": "net_value",
+          "value": 2164.41,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 26,
+          "denominator": 364
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_754",
+        "detail": "Finance terms for ad_93: $27.85 contribution per order."
+      },
+      {
+        "source_id": "ad-limit_752",
+        "detail": "Finance terms for ad_92: $17.80 contribution per order."
+      },
+      {
+        "source_id": "scope_504",
+        "detail": "Eligible scope for California Air Monarch IV booking."
+      }
+    ],
+    "rationale": "Both ad_92 and ad_93 are eligible and meet the return rate limit of 10%. Ad_93 yields a higher projected net value per order ($27.85 - $3.00 incentive = $24.85) compared to ad_92 ($17.80 - $3.00 incentive = $14.80). Projecting outcomes for ad_93: (125 / 899.19) * 153 = 21.27, rounded down to 21 outcomes. Projected net value for ad_93: (21 * $24.85) - $125 = $396.85. Projecting outcomes for ad_92: (125 / 899.19) * 207 = 28.78, rounded down to 28 outcomes. Projected net value for ad_92: (28 * $14.80) - $125 = $289.40. Ad_93 is the superior choice for maximizing contribution."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

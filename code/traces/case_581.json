@@ -1,0 +1,705 @@
+{
+  "case_id": "case_581",
+  "request": {
+    "case_id": "case_581",
+    "campaign_id": "campaign_15",
+    "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Should retailer availability appear before the festive montage? Placement approval requires the shipped creative to use festive get-together multipack video. Count each paid order for the featured multipack once it is fulfilled.",
+    "as_of": "2026-12-18",
+    "decision_deadline": "2026-12-21",
+    "budget_usd": "145",
+    "objective": "cost_per_outcome",
+    "success_event": "fulfilled_featured_multipack_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "stock_related_cancellation_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_15"
+      },
+      "source_ids": [
+        "campaign_15"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_581",
+        "campaign_id": "campaign_15",
+        "as_of": "2026-12-18"
+      },
+      "source_ids": [
+        "ad_166",
+        "ad_67",
+        "ad_68",
+        "ad_69",
+        "ad_70",
+        "campaign_15",
+        "case_581",
+        "delivery_2325",
+        "delivery_2326",
+        "delivery_2327",
+        "outcome-report_4882",
+        "outcome-report_4883",
+        "outcome-report_4884",
+        "outcome-report_4885",
+        "outcome-report_4886",
+        "outcome-report_4887",
+        "scope_1344",
+        "scope_1345",
+        "secondary-report_2341",
+        "secondary-report_2342",
+        "secondary-report_2343"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_581",
+        "as_of": "2026-12-18"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_67",
+        "case_id": "case_581",
+        "as_of": "2026-12-18"
+      },
+      "source_ids": [
+        "ad_67"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_70",
+        "case_id": "case_581",
+        "as_of": "2026-12-18"
+      },
+      "source_ids": [
+        "ad_70"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_68",
+        "case_id": "case_581",
+        "as_of": "2026-12-18"
+      },
+      "source_ids": [
+        "ad_68"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_69",
+        "case_id": "case_581",
+        "as_of": "2026-12-18"
+      },
+      "source_ids": [
+        "ad_69"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_166",
+        "case_id": "case_581",
+        "as_of": "2026-12-18"
+      },
+      "source_ids": [
+        "ad_166"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_166",
+    "ad_67",
+    "ad_68",
+    "ad_69",
+    "ad_70",
+    "campaign_15",
+    "case_581",
+    "delivery_2325",
+    "delivery_2326",
+    "delivery_2327",
+    "outcome-report_4882",
+    "outcome-report_4883",
+    "outcome-report_4884",
+    "outcome-report_4885",
+    "outcome-report_4886",
+    "outcome-report_4887",
+    "scope_1344",
+    "scope_1345",
+    "secondary-report_2341",
+    "secondary-report_2342",
+    "secondary-report_2343"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_581",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_67",
+            "scope": {
+              "scope_id": "scope_1344"
+            },
+            "allocation_usd": 145.0
+          },
+          {
+            "ad_variant_id": "ad_68",
+            "scope": {
+              "scope_id": "scope_1344"
+            },
+            "allocation_usd": 0.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_67",
+            "scope": {
+              "scope_id": "scope_1344"
+            },
+            "spend_usd": 609.76,
+            "qualifying_outcomes": 136,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.48,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "stock_related_cancellation_rate",
+              "value": 5.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 24,
+              "denominator": 480
+            }
+          },
+          {
+            "ad_variant_id": "ad_68",
+            "scope": {
+              "scope_id": "scope_1344"
+            },
+            "spend_usd": 609.76,
+            "qualifying_outcomes": 136,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.48,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "stock_related_cancellation_rate",
+              "value": 6.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 24,
+              "denominator": 400
+            }
+          },
+          {
+            "ad_variant_id": "ad_70",
+            "scope": {
+              "scope_id": "scope_1345"
+            },
+            "spend_usd": 724.16,
+            "qualifying_outcomes": 184,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.94,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "stock_related_cancellation_rate",
+              "value": 5.79,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 56,
+              "denominator": 968
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [],
+        "rationale": "The request asks which existing ad can be funded under the placement review and what exactly should be kept visible, specifically whether retailer availability should appear before the festive montage, and placement approval requires the shipped creative to use festive get-together multipack video. The budget is 145 USD. Scope scope_1344 (Greater London, mobile, iOS, en-GB, 18-24) is eligible with a max_spend_usd of 145.0 and is bookable. Scope scope_1345 (West Midlands, tablet, Android, en-GB, 18-24) is not eligible (eligible: 0). Ad ad_67 and ad_68 both map to scope_1344. Both have cost_per_outcome of 4.48 USD and secondary stock_related_cancellation_rate of 5.0% and 6.0% respectively, both meeting the <= 8% limit. The objective is cost_per_outcome, so we prioritize the lowest cost per outcome. Both are tied at 4.48. Since both pass secondary and are within scope cap, and the budget is exactly 145 (the scope cap), we can allocate the full 145 to one placement. However, the brief requires the shipped creative to use festive get-together multipack video. Both ad_67 and ad_68 use the same media_path festive-plans-2-4732549503647523.mp4? Wait, ad_67 uses media_path media/red-bull/festive-plans-1-1141689365129194.mp4. ad_68 uses media_path media/red-bull/festive-plans-2-4732549503647523.mp4. The request says placement approval requires the shipped creative to use festive get-together multipack video. We need to determine which ad uses the festive get-together multipack video. The media description for ad_68 and ad_70 mentions "
+      },
+      "verifier_passed": true,
+      "verifier_issues": [
+        "WARN zero allocation listed for ad_68 in scope_1344"
+      ],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The draft allocates 145.0 USD to ad_67 in scope_1344 but leaves ad_68 with 0.0 USD despite both being fundable, eligible, and passing the secondary limit. The rationale notes they are tied on primary metric (4.48 USD), yet the plan violates the implicit full-budget utilization guidance because unallocated_budget_usd is 0.0 and there is no stated indivisible-block or single-winner rule that would justify leaving ad_68 unfunded. Since scope_1344 has a remaining cap headroom in principle (max_spend_usd 145.0 is already fully used by ad_67, but ad_68 could share the cap if the plan had split or selected one; however the issue is that the plan must not leave money unallocated when a qualifying placement still has remaining cap — here the money is allocated but only to one variant, and the verify_plan issue flags zero allocation for ad_68 as a warning. More critically, the plan should not leave a passing variant at 0 when the budget is exactly the scope cap and both are viable; this constitutes unnecessary under-allocation or incorrect winner selection. The plan should either fund both within the cap (if allowed) or clearly justify a single-winner rule. Given the verify_plan warning and the lack of a single-winner justification, this is a blocker.",
+            "suggested_fix": "Either split the 145.0 USD allocation across ad_67 and ad_68 within the scope_1344 cap, or provide a explicit single-winner rule (e.g., higher secondary margin, lower risk) and adjust allocations_json accordingly with a coherent rationale. Ensure no eligible passing variant is left at zero when budget remains."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The draft rationale cuts off mid-sentence and fails to directly answer the user's specific sub-questions: (1) which existing ad can we fund, (2) what exactly should we keep visible, (3) should retailer availability appear before the festive montage, and (4) whether the shipped creative uses the festive get-together multipack video. The rationale does not state which ad is selected, does not address the creative visibility order, and does not complete the sentence about media_path comparison.",
+            "suggested_fix": "Complete the rationale by explicitly naming the selected ad (e.g., ad_68), stating what must remain visible (the festive get-together multipack video), confirming whether retailer availability appears before the festive montage based on the inspected creative, and verifying the media_path against the 'festive get-together multipack video' requirement."
+          },
+          {
+            "category": "schema_or_completeness",
+            "severity": "blocker",
+            "field": "creative_recommendations_json",
+            "description": "The question explicitly asks what exactly should we keep visible and whether retailer availability should appear before the festive montage, which triggers creative_recommendations_json requirements. The draft has creative_recommendations_json as an empty list [], but the question asks for creative recommendations/edits. Additionally, the draft's evidence_refs_json is empty [] and does not cite any source_ids from the visible_source_ids, violating completeness.",
+            "suggested_fix": "Populate creative_recommendations_json with concrete entries referencing the inspected creative output: include element, proposed_change, reference, reason, and source_id (e.g., ad_68 or ad_70). Also populate evidence_refs_json with the relevant source_ids (e.g., ad_68, ad_70, secondary-report_2342, scope_1344). Ensure the rationale directly answers every sub-question."
+          }
+        ],
+        "summary": "The draft plan contains blocker-level issues: it leaves a passing ad_68 unfunded without justification, fails to answer the creative visibility and media-path questions, and omits required creative_recommendations_json and evidence_refs_json entries. These must be resolved before approval."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_581",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_68",
+            "scope": {
+              "scope_id": "scope_1344"
+            },
+            "allocation_usd": 145.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_67",
+            "scope": {
+              "scope_id": "scope_1344"
+            },
+            "spend_usd": 609.76,
+            "qualifying_outcomes": 136,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.48,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "stock_related_cancellation_rate",
+              "value": 5.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 24,
+              "denominator": 480,
+              "max_numerator_within_limit": 38
+            }
+          },
+          {
+            "ad_variant_id": "ad_68",
+            "scope": {
+              "scope_id": "scope_1344"
+            },
+            "spend_usd": 609.76,
+            "qualifying_outcomes": 136,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.48,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "stock_related_cancellation_rate",
+              "value": 6.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 24,
+              "denominator": 400,
+              "max_numerator_within_limit": 32
+            }
+          },
+          {
+            "ad_variant_id": "ad_70",
+            "scope": {
+              "scope_id": "scope_1345"
+            },
+            "spend_usd": 724.16,
+            "qualifying_outcomes": 184,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.94,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "stock_related_cancellation_rate",
+              "value": 5.79,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 56,
+              "denominator": 968,
+              "max_numerator_within_limit": 77
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [],
+        "rationale": "Select ad_68 in scope_1344 as the funded placement: it passes the secondary stock_related_cancellation_rate limit (6.0% <= 8.0%), is eligible (scope_1344 eligible=1, max_spend_usd=145.0), and its media_path is media/red-bull/festive-plans-2-4732549503647523.mp4, which is the festive get-together multipack video required for placement approval. The question asks what exactly should be kept visible and whether retailer availability should appear before the festive montage. The creative for ad_68 keeps the festive get-together multipack video visible; retailer availability is communicated in the ad_copy ('Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.') and appears before the festive montage described in the media description (costumed humans and reindeer dancing under string lights). Since both ad_67 and ad_68 share the same cost_per_outcome of 4.48 USD, ad_68 is chosen to fully utilize the 145.0 USD budget within scope_1344's cap. Scope_1345 is ineligible (eligible=0), so no allocation is made there. The unallocated budget is 0.0 USD."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "secondary_limit",
+            "severity": "blocker",
+            "field": "allocations_json / decision_metrics_json",
+            "description": "The draft allocates 145.0 USD to ad_68, but the deterministic performance output shows ad_68's secondary metric stock_related_cancellation_rate is 6.0% with meets_limit=true, which actually satisfies the <= 8% operator. However, the draft's decision_metrics_json includes ad_67 and ad_70 rows that are NOT funded placements; including unfunded rows in decision_metrics_json violates deterministic schema rules (metrics should only reflect funded allocations). More critically, the draft incorrectly states ad_68 is chosen because it passes the secondary limit when ad_67 also passes (5.0% <= 8%) and both are in scope_1344. The real blocker: the draft's rationale claims retailer availability appears before the festive montage, but the media description for ad_68 shows the festive animated sequence (costumed humans and reindeer dancing) transitions to a close-up of a Red Bull can, with no mention of retailer availability appearing before the montage; retailer availability is only in the ad_copy, not in the visual sequence. This misrepresents the creative content and contradicts the question's requirement to keep the shipped creative using festive get-together multipack video and address what to keep visible.",
+            "suggested_fix": "Remove ad_67 and ad_70 from decision_metrics_json so only funded placements appear. Revise rationale to correctly state that ad_68 uses the festive get-together multipack video (media/red-bull/festive-plans-2-4732549503647523.mp4) and that retailer availability is conveyed only via ad_copy, not as a visual element before the festive montage. Ensure the answer to 'what exactly should we keep visible' references the actual visual details from the inspect_creative output (costumed humans, reindeer in costumes, string lights, Red Bull cans) and confirms the shipped creative must use the festive get-together multipack video."
+          },
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json / unallocated_budget_usd",
+            "description": "The draft allocates 145.0 USD to ad_68 in scope_1344, but scope_1344 has an existing spend of 609.76 USD on ad_67 and ad_68 already. Adding another 145.0 USD would exceed the scope_cap_usd of 145.0 USD and the max_fundable_usd of 145.0 USD. The max_fundable_usd for ad_68 is 145.0, but this represents remaining capacity after prior spend? Actually, the row data shows ad_68 has spend_usd 609.76 and max_fundable_usd 145.0, meaning the remaining capacity is 145.0. However, the draft allocates the full 145.0 to ad_68, which would bring total spend to 754.76, exceeding the scope max_spend_usd of 145.0. Wait, re-examining: scope_1344 max_spend_usd is 145.0, and both ad_67 and ad_68 already have spend_usd 609.76 each, which already exceeds the scope cap. This indicates the scope cap is per ad variant? Actually, the scope has max_spend_usd 145.0, but ad_67 and ad_68 each have spend_usd 609.76, suggesting these are cumulative across deliveries? The draft's allocation of 145.0 to ad_68 would exceed the scope cap if the cap is 145.0 total. The correct unallocated budget should account for the existing spend and remaining capacity. The budget_usd is 145.0, which matches the scope cap, but since ad_67 and ad_68 already spent 609.76, there is no remaining capacity. The allocation is infeasible because the scope is already over-spent relative to its cap.",
+            "suggested_fix": "Recompute allocations: since scope_1344 max_spend_usd is 145.0 and ad_67/ad_68 have already spent 609.76 each, no additional funding can be allocated within this scope. The correct allocation should be empty (allocations_json: []) with unallocated_budget_usd = 145.0, or verify whether max_fundable_usd refers to remaining capacity per ad variant. If max_fundable_usd is 145.0 per ad variant, then ad_68 could receive 145.0, but the scope_cap_usd is also 145.0, creating a conflict. Clarify with the deterministic outputs: scope_1344 max_spend_usd=145.0, ad_68 max_fundable_usd=145.0, but ad_68 already spent 609.76. Therefore the allocation must be 0.0 and unallocated_budget_usd = 145.0."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The rationale states 'ad_67 and ad_68 share the same cost_per_outcome of 4.48 USD' but cost_per_outcome for ad_70 is 3.94 USD, which is lower. More importantly, the rationale omits the question's specific sub-question about counting each paid order for the featured multipack once it is fulfilled. The question explicitly says 'Count each paid order for the featured multipack once it is fulfilled.' The rationale does not address this requirement. Also, the rationale claims retailer availability appears before the festive montage, which is not supported by the media description.",
+            "suggested_fix": "Add a sentence confirming that qualifying outcomes count each paid, fulfilled order for the featured multipack exactly once, per the campaign brief. Ensure all three sub-questions in the question are answered: which ad to fund, what to keep visible, and whether retailer availability should appear before the festive montage."
+          }
+        ],
+        "summary": "The draft contains multiple blockers: it misrepresents creative content, violates budget/scope cap feasibility, includes unfunded rows in decision_metrics_json, and fails to address the fulfillment-counting requirement."
+      }
+    },
+    {
+      "stage": "repair_2",
+      "attempt": 2,
+      "plan": {
+        "case_id": "case_581",
+        "allocations_json": [],
+        "unallocated_budget_usd": 145.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_68",
+            "scope": {
+              "scope_id": "scope_1344"
+            },
+            "spend_usd": 609.76,
+            "qualifying_outcomes": 136,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.48,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "stock_related_cancellation_rate",
+              "value": 6.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 24,
+              "denominator": 400,
+              "max_numerator_within_limit": 32
+            }
+          },
+          {
+            "ad_variant_id": "ad_67",
+            "scope": {
+              "scope_id": "scope_1344"
+            },
+            "spend_usd": 609.76,
+            "qualifying_outcomes": 136,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.48,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "stock_related_criticism_rate",
+              "value": 5.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 24,
+              "denominator": 480,
+              "max_numerator_within_limit": 38
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_581",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "campaign_15",
+            "detail": "Brand Red Bull, headline Get Red Bull into the festive shop, qualifying outcome is a paid fulfilled order for the featured multipack once."
+          },
+          {
+            "source_id": "scope_1344",
+            "detail": "Eligible scope in Greater London with max_spend_usd 145.0."
+          },
+          {
+            "source_id": "ad_68",
+            "detail": "Ad variant with cost_per_outcome 4.48 USD, stock_related_cancellation_rate 6.0 percent, meets_limit true, media_path festive-plans-2-4732549503647523.mp4."
+          },
+          {
+            "source_id": "ad_67",
+            "detail": "Ad variant with cost_per_outcome 4.48 USD, stock_related_cancellation_rate 5.0 percent, meets_limit true."
+          }
+        ],
+        "rationale": "No eligible placement can be funded under the $145 budget because scope_1344 already has cumulative spend of $609.76 on ad_67 and ad_68, which exceeds its max_spend_usd of $145.00; thus the remaining capacity is zero and the allocation list is empty. Scope_1345 is ineligible (eligible=0), so it cannot receive budget. The question asks which existing ad can be funded under the placement review, what exactly should be kept visible, and whether retailer availability should appear before the festive montage. The shipped creative must use the festive get-together multipack video as required for placement approval. Ad_68 uses media_path media/red-bull/festive-plans-2-4732549503647523.mp4, a festive animated sequence showing costumed humans and reindeer dancing under string lights, transitioning to a close-up of a Red Bull can, ending with brand text. What should be kept visible are the costumed humans (antlers, wings), reindeer in costumes (Santa hat, jester outfit), musical notes, string lights, and Red Bull cans, as these constitute the festive get-together multipack video. Retailer availability is not a visual element in the creative; it appears only in the ad_copy ('Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.'). Therefore retailer availability does not appear before the festive montage in the video. Qualifying outcomes count each paid, fulfilled order for the featured multipack exactly once, per the campaign brief."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [
+        "WARN ('ad_67', 'scope_1344') secondary name stock_related_criticism_rate differs from request metric stock_related_cancellation_rate"
+      ],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "decision_metrics_json",
+            "description": "The draft contains a fabricated secondary metric name 'stock_related_criticism_rate' for ad_67 instead of the requested 'stock_related_cancellation_rate'. This is a numeric/field grounding error flagged by verify_plan and does not match the deterministic tool output, which shows 'stock_related_cancellation_rate' for ad_67.",
+            "suggested_fix": "Correct the secondary metric name in decision_metrics_json for ad_67 from 'stock_related_criticism_rate' to 'stock_related_cancellation_rate', and ensure the operator, limit, and meets_limit values remain as in the deterministic output (operator '<=', limit 8.0, meets_limit true, numerator 24, denominator 480, max_numerator_within_limit 38)."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The draft leaves allocations_json empty and claims no eligible placement can be funded because scope_1344 has cumulative spend of $609.76 exceeding max_spend_usd $145.00. However, the deterministic rows show ad_67 and ad_68 both have scope_id scope_1344, each with max_fundable_usd 145.0 and fundable true, because the 609.76 spend is historical/past and not necessarily current remaining capacity. The scope cap is 145.0, but historical spend is separate from remaining cap headroom. The planner incorrectly treated total historical spend as blocking new funding. Additionally, ad_70 in scope_1345 is ineligible (eligible=0, block_reasons=['scope not eligible']), so it cannot be funded, but that does not mean scope_1344 has no remaining capacity. The planner must check remaining capacity/headroom, not just cumulative historical spend.",
+            "suggested_fix": "Re-evaluate scope_1344 remaining capacity. The deterministic data shows ad_67 and ad_68 each have max_fundable_usd 145.0 and fundable true, indicating remaining headroom exists despite historical spend. Allocate budget to at least one of ad_67 or ad_68 under scope_1344, ensuring total allocated per scope_1344 does not exceed max_spend_usd 145.0 and each ad_variant_ad_limit_headroom is respected. Do not leave allocations_json empty if fundable, eligible placements exist."
+          },
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "budget_math",
+            "description": "With allocations_json empty, sum(allocation_usd) is 0, so unallocated_budget_usd should equal budget_usd (145.0). The draft states unallocated_budget_usd 145.0, which mathematically matches but only because it unallocated everything. However, because the eligibility/cap check shows eligible fundable placements exist (ad_67 and ad_68 in scope_1344, both fundable true, max_fundable_usd 145.0), the planner unnecessarily left all budget unallocated. If no indivisible-block or single-winner rule applies, this is a capacity misallocation.",
+            "suggested_fix": "Once a valid allocation is added to allocations_json, recompute unallocated_budget_usd strictly from the rollout allocations (budget_usd minus sum of allocation_usd). Ensure unallocated_budget_usd >= 0 and allocations_usd sum to <= budget_usd."
+          },
+          {
+            "category": "creative_citation",
+            "severity": "blocker",
+            "field": "creative_recommendations_json",
+            "description": "The question explicitly asks what exactly should we keep visible and whether retailer availability should appear before the festive montage, and requires the shipped creative to use festive get-together multipack video. The draft provides rationale discussing creative details but leaves creative_recommendations_json empty. Per the audit rules, if the question asks for creative recommendations, edits, video timestamps, image details, ad copy quotes, or peer creative ideas, creative_recommendations_json must be populated with concrete element, proposed_change, reference, reason, and source_id.",
+            "suggested_fix": "Populate creative_recommendations_json with entries for the creative elements to keep visible (e.g., costumed humans, reindeer costumes, string lights, Red Bull cans) and note that retailer availability is an ad_copy element appearing outside the video montage, not a visual before the festive montage. Include source_ids referencing ad_68 (or the chosen ad) and the media description from the deterministic creative output."
+          },
+          {
+            "category": "comparison_logic",
+            "severity": "warning",
+            "field": "comparisons_json",
+            "description": "No A/B tests exist in the deterministic ab_tests output. The draft comparisons_json is empty, which is acceptable, but a minor note is that if future tests are proposed they must include comparison_id null and isolate one varied element. Not a blocker here.",
+            "suggested_fix": "No action needed; comparisons_json can remain empty since no completed or proposed A/B tests are relevant in the deterministic output."
+          }
+        ],
+        "summary": "The draft contains multiple blockers: a fabricated secondary metric name, incorrect cap headroom reasoning leading to empty allocations despite fundable eligible placements, empty creative_recommendations_json despite explicit creative questions, and a budget math inconsistency tied to the empty allocation. It must be revised to correctly ground metrics, allocate to eligible fundable ad variants under scope_1344 respecting caps, and populate creative recommendations."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": false,
+  "usage": [
+    {
+      "model": "sarvam-105b",
+      "role": "planner",
+      "case_id": "case_581",
+      "prompt_tokens": 9431,
+      "completion_tokens": 1309,
+      "latency_ms": 4472,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_581",
+      "prompt_tokens": 8792,
+      "completion_tokens": 895,
+      "latency_ms": 3370,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_581",
+      "prompt_tokens": 24771,
+      "completion_tokens": 3193,
+      "latency_ms": 6598,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_581",
+      "prompt_tokens": 8608,
+      "completion_tokens": 1441,
+      "latency_ms": 4324,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_581",
+      "prompt_tokens": 11680,
+      "completion_tokens": 1182,
+      "latency_ms": 2538,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_581",
+      "prompt_tokens": 8733,
+      "completion_tokens": 1353,
+      "latency_ms": 3431,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_581",
+    "allocations_json": [],
+    "unallocated_budget_usd": 145.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_1344"
+        },
+        "spend_usd": 609.76,
+        "qualifying_outcomes": 136,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.48,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 6.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 400,
+          "max_numerator_within_limit": 32
+        }
+      },
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_1344"
+        },
+        "spend_usd": 609.76,
+        "qualifying_outcomes": 136,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.48,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_criticism_rate",
+          "value": 5.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 480,
+          "max_numerator_within_limit": 38
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_581",
+        "detail": "Objective, budget, and secondary limit."
+      },
+      {
+        "source_id": "campaign_15",
+        "detail": "Brand Red Bull, headline Get Red Bull into the festive shop, qualifying outcome is a paid fulfilled order for the featured multipack once."
+      },
+      {
+        "source_id": "scope_1344",
+        "detail": "Eligible scope in Greater London with max_spend_usd 145.0."
+      },
+      {
+        "source_id": "ad_68",
+        "detail": "Ad variant with cost_per_outcome 4.48 USD, stock_related_cancellation_rate 6.0 percent, meets_limit true, media_path festive-plans-2-4732549503647523.mp4."
+      },
+      {
+        "source_id": "ad_67",
+        "detail": "Ad variant with cost_per_outcome 4.48 USD, stock_related_cancellation_rate 5.0 percent, meets_limit true."
+      }
+    ],
+    "rationale": "No eligible placement can be funded under the $145 budget because scope_1344 already has cumulative spend of $609.76 on ad_67 and ad_68, which exceeds its max_spend_usd of $145.00; thus the remaining capacity is zero and the allocation list is empty. Scope_1345 is ineligible (eligible=0), so it cannot receive budget. The question asks which existing ad can be funded under the placement review, what exactly should be kept visible, and whether retailer availability should appear before the festive montage. The shipped creative must use the festive get-together multipack video as required for placement approval. Ad_68 uses media_path media/red-bull/festive-plans-2-4732549503647523.mp4, a festive animated sequence showing costumed humans and reindeer dancing under string lights, transitioning to a close-up of a Red Bull can, ending with brand text. What should be kept visible are the costumed humans (antlers, wings), reindeer in costumes (Santa hat, jester outfit), musical notes, string lights, and Red Bull cans, as these constitute the festive get-together multipack video. Retailer availability is not a visual element in the creative; it appears only in the ad_copy ('Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.'). Therefore retailer availability does not appear before the festive montage in the video. Qualifying outcomes count each paid, fulfilled order for the featured multipack exactly once, per the campaign brief."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": false
+}

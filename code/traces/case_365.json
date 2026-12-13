@@ -1,0 +1,391 @@
+{
+  "case_id": "case_365",
+  "request": {
+    "case_id": "case_365",
+    "campaign_id": "campaign_27",
+    "question": "Which additional spend can we actually use for retained orders containing a featured Creme Bar before the next operating cutoff? Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.",
+    "as_of": "2026-05-06",
+    "decision_deadline": "2026-05-10",
+    "budget_usd": "160",
+    "objective": "cost_per_outcome",
+    "success_event": "retained_order_with_featured_creme_bar",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "featured_bar_substitution_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_27"
+      },
+      "source_ids": [
+        "campaign_27"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_365",
+        "campaign_id": "campaign_27",
+        "as_of": "2026-05-06"
+      },
+      "source_ids": [
+        "ad-limit_296",
+        "ad-limit_297",
+        "ad-limit_298",
+        "ad-limit_299",
+        "ad_127",
+        "ad_128",
+        "ad_129",
+        "ad_130",
+        "ad_183",
+        "ad_208",
+        "ad_209",
+        "campaign_27",
+        "case_365",
+        "delivery_1662",
+        "delivery_1663",
+        "outcome-report_3494",
+        "outcome-report_3495",
+        "outcome-report_3496",
+        "outcome-report_3497",
+        "scope_877",
+        "scope_878",
+        "secondary-report_1731",
+        "secondary-report_1732"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_365",
+        "as_of": "2026-05-06"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_130",
+        "case_id": "case_365",
+        "as_of": "2026-05-06"
+      },
+      "source_ids": [
+        "ad_130"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_128",
+        "case_id": "case_365",
+        "as_of": "2026-05-06"
+      },
+      "source_ids": [
+        "ad_128"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_129",
+        "case_id": "case_365",
+        "as_of": "2026-05-06"
+      },
+      "source_ids": [
+        "ad_129"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_127",
+        "case_id": "case_365",
+        "as_of": "2026-05-06"
+      },
+      "source_ids": [
+        "ad_127"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_183",
+        "case_id": "case_365",
+        "as_of": "2026-05-06"
+      },
+      "source_ids": [
+        "ad_183"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_208",
+        "case_id": "case_365",
+        "as_of": "2026-05-06"
+      },
+      "source_ids": [
+        "ad_208"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_209",
+        "case_id": "case_365",
+        "as_of": "2026-05-06"
+      },
+      "source_ids": [
+        "ad_209"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_296",
+    "ad-limit_297",
+    "ad-limit_298",
+    "ad-limit_299",
+    "ad_127",
+    "ad_128",
+    "ad_129",
+    "ad_130",
+    "ad_183",
+    "ad_208",
+    "ad_209",
+    "campaign_27",
+    "case_365",
+    "delivery_1662",
+    "delivery_1663",
+    "outcome-report_3494",
+    "outcome-report_3495",
+    "outcome-report_3496",
+    "outcome-report_3497",
+    "scope_877",
+    "scope_878",
+    "secondary-report_1731",
+    "secondary-report_1732"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_365",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_127",
+            "scope": {
+              "scope_id": "scope_877"
+            },
+            "allocation_usd": 160.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_127",
+            "scope": {
+              "scope_id": "scope_877"
+            },
+            "spend_usd": 1609.58,
+            "qualifying_outcomes": 336,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.79,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "featured_bar_substitution_rate",
+              "value": 6.38,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 42,
+              "denominator": 658
+            }
+          },
+          {
+            "ad_variant_id": "ad_128",
+            "scope": {
+              "scope_id": "scope_878"
+            },
+            "spend_usd": 1609.58,
+            "qualifying_outcomes": 252,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.39,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "featured_bar_substitution_rate",
+              "value": 7.59,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 110,
+              "denominator": 1450
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "scope_877",
+            "detail": "Scope 877 (Northeast) is eligible with a max spend of 160 USD."
+          },
+          {
+            "source_id": "ad-limit_297",
+            "detail": "Ad 127 in scope 877 has an active limit of 160 USD."
+          },
+          {
+            "source_id": "ad-limit_299",
+            "detail": "Ad 128 in scope 878 has an active limit of 80 USD."
+          },
+          {
+            "source_id": "campaign_27",
+            "detail": "Total budget is 620 USD, testing allowance 310 USD."
+          }
+        ],
+        "rationale": "The objective is to minimize cost per outcome while maintaining a substitution rate <= 10%. Ad 127 (Northeast) has a lower cost per outcome (4.79 USD) compared to Ad 128 (Midwest, 6.39 USD). Both placements meet the secondary limit. Ad 127 has an active limit of 160 USD, which matches the remaining budget of 160 USD. Therefore, the entire budget is allocated to Ad 127 in scope 877. Ad 128 is not funded as the budget is exhausted by the more efficient Ad 127."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the most efficient placement (Ad 127) and allocates the full budget within the active limits and secondary metric constraints."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_365",
+      "prompt_tokens": 11508,
+      "completion_tokens": 914,
+      "latency_ms": 8257,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_365",
+      "prompt_tokens": 10510,
+      "completion_tokens": 51,
+      "latency_ms": 6652,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_365",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_877"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_877"
+        },
+        "spend_usd": 1609.58,
+        "qualifying_outcomes": 336,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 6.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 658
+        }
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_878"
+        },
+        "spend_usd": 1609.58,
+        "qualifying_outcomes": 252,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.39,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.59,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 110,
+          "denominator": 1450
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_877",
+        "detail": "Scope 877 (Northeast) is eligible with a max spend of 160 USD."
+      },
+      {
+        "source_id": "ad-limit_297",
+        "detail": "Ad 127 in scope 877 has an active limit of 160 USD."
+      },
+      {
+        "source_id": "ad-limit_299",
+        "detail": "Ad 128 in scope 878 has an active limit of 80 USD."
+      },
+      {
+        "source_id": "campaign_27",
+        "detail": "Total budget is 620 USD, testing allowance 310 USD."
+      }
+    ],
+    "rationale": "The objective is to minimize cost per outcome while maintaining a substitution rate <= 10%. Ad 127 (Northeast) has a lower cost per outcome (4.79 USD) compared to Ad 128 (Midwest, 6.39 USD). Both placements meet the secondary limit. Ad 127 has an active limit of 160 USD, which matches the remaining budget of 160 USD. Therefore, the entire budget is allocated to Ad 127 in scope 877. Ad 128 is not funded as the budget is exhausted by the more efficient Ad 127."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

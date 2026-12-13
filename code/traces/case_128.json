@@ -1,0 +1,487 @@
+{
+  "case_id": "case_128",
+  "request": {
+    "case_id": "case_128",
+    "campaign_id": "campaign_02",
+    "question": "Review the A/B report for net fulfilled featured Apple units. Can the team apply the proposed creative edit in Twin Cities before the next flight? Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+    "as_of": "2026-12-19",
+    "decision_deadline": "2026-12-22",
+    "budget_usd": "125",
+    "objective": "max_confirmed_outcomes",
+    "success_event": "net_fulfilled_featured_apple_unit",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "late_gift_fulfillment_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "6"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_02"
+      },
+      "source_ids": [
+        "campaign_02"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_128",
+        "campaign_id": "campaign_02",
+        "as_of": "2026-12-19"
+      },
+      "source_ids": [
+        "ab-test_128",
+        "ad_06",
+        "ad_07",
+        "ad_08",
+        "ad_09",
+        "ad_10",
+        "ad_11",
+        "ad_145",
+        "campaign_02",
+        "case_128",
+        "delivery_2024",
+        "delivery_2290",
+        "delivery_532",
+        "delivery_533",
+        "delivery_534",
+        "delivery_722",
+        "delivery_723",
+        "outcome-report_1045",
+        "outcome-report_1046",
+        "outcome-report_1047",
+        "outcome-report_1048",
+        "outcome-report_1119",
+        "outcome-report_1120",
+        "outcome-report_1121",
+        "outcome-report_1122",
+        "outcome-report_1123",
+        "outcome-report_1124",
+        "outcome-report_4252",
+        "outcome-report_4253",
+        "outcome-report_4809",
+        "outcome-report_4810",
+        "scope_133",
+        "scope_134",
+        "secondary-report_621",
+        "secondary-report_622",
+        "secondary-report_624"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_128",
+        "as_of": "2026-12-19"
+      },
+      "source_ids": [
+        "ab-test_128"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_08",
+        "case_id": "case_128",
+        "as_of": "2026-12-19"
+      },
+      "source_ids": [
+        "ad_08"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_09",
+        "case_id": "case_128",
+        "as_of": "2026-12-19"
+      },
+      "source_ids": [
+        "ad_09"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_06",
+        "case_id": "case_128",
+        "as_of": "2026-12-19"
+      },
+      "source_ids": [
+        "ad_06"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_11",
+        "case_id": "case_128",
+        "as_of": "2026-12-19"
+      },
+      "source_ids": [
+        "ad_11"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_07",
+        "case_id": "case_128",
+        "as_of": "2026-12-19"
+      },
+      "source_ids": [
+        "ad_07"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_10",
+        "case_id": "case_128",
+        "as_of": "2026-12-19"
+      },
+      "source_ids": [
+        "ad_10"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_145",
+        "case_id": "case_128",
+        "as_of": "2026-12-19"
+      },
+      "source_ids": [
+        "ad_145"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ab-test_128",
+    "ad_06",
+    "ad_07",
+    "ad_08",
+    "ad_09",
+    "ad_10",
+    "ad_11",
+    "ad_145",
+    "campaign_02",
+    "case_128",
+    "delivery_2024",
+    "delivery_2290",
+    "delivery_532",
+    "delivery_533",
+    "delivery_534",
+    "delivery_722",
+    "delivery_723",
+    "outcome-report_1045",
+    "outcome-report_1046",
+    "outcome-report_1047",
+    "outcome-report_1048",
+    "outcome-report_1119",
+    "outcome-report_1120",
+    "outcome-report_1121",
+    "outcome-report_1122",
+    "outcome-report_1123",
+    "outcome-report_1124",
+    "outcome-report_4252",
+    "outcome-report_4253",
+    "outcome-report_4809",
+    "outcome-report_4810",
+    "scope_133",
+    "scope_134",
+    "secondary-report_621",
+    "secondary-report_622",
+    "secondary-report_624"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [
+      "secondary-report_623"
+    ],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_128",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_09",
+            "scope": {
+              "scope_id": "scope_133"
+            },
+            "allocation_usd": 125.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_09",
+            "scope": {
+              "scope_id": "scope_133"
+            },
+            "spend_usd": 814.87,
+            "qualifying_outcomes": 91,
+            "primary": {
+              "name": "max_confirmed_outcomes",
+              "value": 91.0,
+              "unit": "count",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_fulfillment_rate",
+              "value": 5.49,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": true,
+              "numerator": 35,
+              "denominator": 637
+            }
+          },
+          {
+            "ad_variant_id": "ad_145",
+            "scope": {
+              "scope_id": "scope_133"
+            },
+            "spend_usd": 814.87,
+            "qualifying_outcomes": 154,
+            "primary": {
+              "name": "max_confirmed_outcomes",
+              "value": 154.0,
+              "unit": "count",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_fulfillment_rate",
+              "value": null,
+              "unit": "percent",
+              "status": "pending",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": null,
+              "numerator": null,
+              "denominator": 784
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_145",
+            "element": "ad copy opening",
+            "proposed_change": "Retain the new opening line in the Twin Cities market.",
+            "reference": "Check holiday pickup availability for this Apple Watch before you order.",
+            "reason": "The treatment (ad_145) shows a 69.23% lift in outcomes (154 vs 91) compared to the control (ad_09).",
+            "source_id": "ab-test_128"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_128",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "ad copy opening"
+            ],
+            "held_fixed": [
+              "audience",
+              "platform",
+              "placement",
+              "delivery dates",
+              "media asset",
+              "offer",
+              "CTA",
+              "total arm spend"
+            ],
+            "finding": "Arm B (ad_145) outperformed Arm A (ad_09) with 154 vs 91 outcomes, but Arm B's secondary metric is pending until 2026-12-23, which is past the decision deadline of 2026-12-22.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "ab-test_128",
+            "detail": "A/B test results showing outcome lift for ad_145 vs ad_09."
+          },
+          {
+            "source_id": "campaign_02",
+            "detail": "Decision deadline and secondary metric limit."
+          },
+          {
+            "source_id": "scope_133",
+            "detail": "Eligibility and budget cap for Twin Cities."
+          }
+        ],
+        "rationale": "The proposed creative edit (ad_145) shows a significant outcome lift (69.23%) over the control (ad_09). However, the secondary metric for ad_145 is pending and will not settle until 2026-12-23, which is after the 2026-12-22 decision deadline. Per safety guidelines, we cannot fund the pending variant. Therefore, we must continue to fund the control (ad_09) which has a confirmed secondary metric meeting the 6% limit. The team should not apply the edit in the Twin Cities until the secondary metric for ad_145 settles and confirms it meets the fulfillment guardrail."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies that the treatment variant (ad_145) cannot be deployed due to the pending secondary metric exceeding the decision deadline, and appropriately allocates the budget to the confirmed control variant (ad_09)."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_128",
+      "prompt_tokens": 13520,
+      "completion_tokens": 1180,
+      "latency_ms": 9855,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_128",
+      "prompt_tokens": 12738,
+      "completion_tokens": 67,
+      "latency_ms": 2775,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_128",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_133"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_133"
+        },
+        "spend_usd": 814.87,
+        "qualifying_outcomes": 91,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 91.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 5.49,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 637
+        }
+      },
+      {
+        "ad_variant_id": "ad_145",
+        "scope": {
+          "scope_id": "scope_133"
+        },
+        "spend_usd": 814.87,
+        "qualifying_outcomes": 154,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 154.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 784
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_145",
+        "element": "ad copy opening",
+        "proposed_change": "Retain the new opening line in the Twin Cities market.",
+        "reference": "Check holiday pickup availability for this Apple Watch before you order.",
+        "reason": "The treatment (ad_145) shows a 69.23% lift in outcomes (154 vs 91) compared to the control (ad_09).",
+        "source_id": "ab-test_128"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_128",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad copy opening"
+        ],
+        "held_fixed": [
+          "audience",
+          "platform",
+          "placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "CTA",
+          "total arm spend"
+        ],
+        "finding": "Arm B (ad_145) outperformed Arm A (ad_09) with 154 vs 91 outcomes, but Arm B's secondary metric is pending until 2026-12-23, which is past the decision deadline of 2026-12-22.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_128",
+        "detail": "A/B test results showing outcome lift for ad_145 vs ad_09."
+      },
+      {
+        "source_id": "campaign_02",
+        "detail": "Decision deadline and secondary metric limit."
+      },
+      {
+        "source_id": "scope_133",
+        "detail": "Eligibility and budget cap for Twin Cities."
+      }
+    ],
+    "rationale": "The proposed creative edit (ad_145) shows a significant outcome lift (69.23%) over the control (ad_09). However, the secondary metric for ad_145 is pending and will not settle until 2026-12-23, which is after the 2026-12-22 decision deadline. Per safety guidelines, we cannot fund the pending variant. Therefore, we must continue to fund the control (ad_09) which has a confirmed secondary metric meeting the 6% limit. The team should not apply the edit in the Twin Cities until the secondary metric for ad_145 settles and confirms it meets the fulfillment guardrail."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

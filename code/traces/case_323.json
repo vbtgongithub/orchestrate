@@ -1,0 +1,413 @@
+{
+  "case_id": "case_323",
+  "request": {
+    "case_id": "case_323",
+    "campaign_id": "campaign_01",
+    "question": "IKEA has $120 left for eligible New York City anchoring kit requests. The delivery dashboard has a newer result than the eligibility team’s signed seven-day reconciliation. The account counts one eligible request per household within seven days. For each delivery, the latest signed seven-day reconciliation available at the cutoff replaces earlier signed snapshots. A dashboard export marked operational can help explain demand. Which creative should get the money, and which reported counts support the plan? Count each eligible wall-anchoring kit request once, after fulfillment confirms it.",
+    "as_of": "2026-01-29",
+    "decision_deadline": "2026-02-01",
+    "budget_usd": "120",
+    "objective": "cost_per_outcome",
+    "success_event": "confirmed_eligible_kit_request",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "kit_eligibility_rejection_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "12"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_01"
+      },
+      "source_ids": [
+        "campaign_01"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_323",
+        "campaign_id": "campaign_01",
+        "as_of": "2026-01-29"
+      },
+      "source_ids": [
+        "ad_01",
+        "ad_02",
+        "ad_03",
+        "ad_04",
+        "ad_05",
+        "ad_143",
+        "ad_144",
+        "ad_212",
+        "ad_213",
+        "campaign_01",
+        "case_323",
+        "delivery_1061",
+        "delivery_1062",
+        "delivery_1063",
+        "outcome-report_2196",
+        "outcome-report_2197",
+        "outcome-report_2198",
+        "outcome-report_2199",
+        "outcome-report_2200",
+        "outcome-report_2201",
+        "outcome-report_2202",
+        "outcome-report_5211",
+        "scope_490",
+        "scope_491",
+        "secondary-report_1130",
+        "secondary-report_1131",
+        "secondary-report_1132"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_323",
+        "as_of": "2026-01-29"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_02",
+        "case_id": "case_323",
+        "as_of": "2026-01-29"
+      },
+      "source_ids": [
+        "ad_02"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_04",
+        "case_id": "case_323",
+        "as_of": "2026-01-29"
+      },
+      "source_ids": [
+        "ad_04"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_01",
+        "case_id": "case_323",
+        "as_of": "2026-01-29"
+      },
+      "source_ids": [
+        "ad_01"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_05",
+        "case_id": "case_323",
+        "as_of": "2026-01-29"
+      },
+      "source_ids": [
+        "ad_05"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_03",
+        "case_id": "case_323",
+        "as_of": "2026-01-29"
+      },
+      "source_ids": [
+        "ad_03"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_143",
+        "case_id": "case_323",
+        "as_of": "2026-01-29"
+      },
+      "source_ids": [
+        "ad_143"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_144",
+        "case_id": "case_323",
+        "as_of": "2026-01-29"
+      },
+      "source_ids": [
+        "ad_144"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_213",
+        "case_id": "case_323",
+        "as_of": "2026-01-29"
+      },
+      "source_ids": [
+        "ad_213"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_212",
+        "case_id": "case_323",
+        "as_of": "2026-01-29"
+      },
+      "source_ids": [
+        "ad_212"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_01",
+    "ad_02",
+    "ad_03",
+    "ad_04",
+    "ad_05",
+    "ad_143",
+    "ad_144",
+    "ad_212",
+    "ad_213",
+    "campaign_01",
+    "case_323",
+    "delivery_1061",
+    "delivery_1062",
+    "delivery_1063",
+    "outcome-report_2196",
+    "outcome-report_2197",
+    "outcome-report_2198",
+    "outcome-report_2199",
+    "outcome-report_2200",
+    "outcome-report_2201",
+    "outcome-report_2202",
+    "outcome-report_5211",
+    "scope_490",
+    "scope_491",
+    "secondary-report_1130",
+    "secondary-report_1131",
+    "secondary-report_1132"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_323",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_05",
+            "scope": {
+              "scope_id": "scope_490"
+            },
+            "allocation_usd": 120.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_05",
+            "scope": {
+              "scope_id": "scope_490"
+            },
+            "spend_usd": 111.83,
+            "qualifying_outcomes": 17,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.58,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "kit_eligibility_rejection_rate",
+              "value": 9.62,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 10,
+              "denominator": 104
+            }
+          },
+          {
+            "ad_variant_id": "ad_01",
+            "scope": {
+              "scope_id": "scope_490"
+            },
+            "spend_usd": 111.83,
+            "qualifying_outcomes": 13,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.6,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "kit_eligibility_rejection_rate",
+              "value": 9.3,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 12,
+              "denominator": 129
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "scope_490",
+            "detail": "Eligible scope for NYC with $120 max spend."
+          },
+          {
+            "source_id": "outcome-report_2199",
+            "detail": "Signed seven-day reconciliation for ad_05."
+          },
+          {
+            "source_id": "outcome-report_2200",
+            "detail": "Signed seven-day reconciliation for ad_01."
+          }
+        ],
+        "rationale": "Ad variant ad_05 is the clear winner for the NYC scope (scope_490) with a cost per outcome of $6.58 compared to $8.60 for ad_01. Both variants meet the secondary rejection rate limit of 12%. Ad_05 is allocated the full remaining $120 budget, as it is the most efficient performer and within the scope's max spend limit. Counts are based on the latest signed seven-day reconciliations (outcome-report_2199 for ad_05 and outcome-report_2200 for ad_01)."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the most efficient creative (ad_05) for the eligible NYC scope and adheres to all budget, eligibility, and secondary metric constraints."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_323",
+      "prompt_tokens": 11547,
+      "completion_tokens": 833,
+      "latency_ms": 8489,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_323",
+      "prompt_tokens": 10480,
+      "completion_tokens": 54,
+      "latency_ms": 7900,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_323",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_490"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_490"
+        },
+        "spend_usd": 111.83,
+        "qualifying_outcomes": 17,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.62,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 10,
+          "denominator": 104
+        }
+      },
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_490"
+        },
+        "spend_usd": 111.83,
+        "qualifying_outcomes": 13,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.3,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 129
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_490",
+        "detail": "Eligible scope for NYC with $120 max spend."
+      },
+      {
+        "source_id": "outcome-report_2199",
+        "detail": "Signed seven-day reconciliation for ad_05."
+      },
+      {
+        "source_id": "outcome-report_2200",
+        "detail": "Signed seven-day reconciliation for ad_01."
+      }
+    ],
+    "rationale": "Ad variant ad_05 is the clear winner for the NYC scope (scope_490) with a cost per outcome of $6.58 compared to $8.60 for ad_01. Both variants meet the secondary rejection rate limit of 12%. Ad_05 is allocated the full remaining $120 budget, as it is the most efficient performer and within the scope's max spend limit. Counts are based on the latest signed seven-day reconciliations (outcome-report_2199 for ad_05 and outcome-report_2200 for ad_01)."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

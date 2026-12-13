@@ -1,0 +1,391 @@
+{
+  "case_id": "case_545",
+  "request": {
+    "case_id": "case_545",
+    "campaign_id": "campaign_21",
+    "question": "Can we commit the last $130 today? The client needs fulfilled first app orders and wants a plan before the booking deadline. Require at least 9 confirmed outcomes before funding an unproven option. Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+    "as_of": "2026-10-14",
+    "decision_deadline": "2026-10-18",
+    "budget_usd": "130",
+    "objective": "cost_per_outcome",
+    "success_event": "fulfilled_first_app_order_from_new_install",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "seven_day_uninstall_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_21"
+      },
+      "source_ids": [
+        "campaign_21"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_545",
+        "campaign_id": "campaign_21",
+        "as_of": "2026-10-14"
+      },
+      "source_ids": [
+        "ad-limit_119",
+        "ad_100",
+        "ad_174",
+        "ad_97",
+        "ad_98",
+        "ad_99",
+        "campaign_21",
+        "case_545",
+        "delivery_1240",
+        "delivery_1241",
+        "outcome-report_2598",
+        "outcome-report_2599",
+        "outcome-report_2600",
+        "outcome-report_2601",
+        "scope_608",
+        "secondary-report_1309",
+        "secondary-report_1310"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_545",
+        "as_of": "2026-10-14"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_99",
+        "case_id": "case_545",
+        "as_of": "2026-10-14"
+      },
+      "source_ids": [
+        "ad_99"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_100",
+        "case_id": "case_545",
+        "as_of": "2026-10-14"
+      },
+      "source_ids": [
+        "ad_100"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_98",
+        "case_id": "case_545",
+        "as_of": "2026-10-14"
+      },
+      "source_ids": [
+        "ad_98"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_97",
+        "case_id": "case_545",
+        "as_of": "2026-10-14"
+      },
+      "source_ids": [
+        "ad_97"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_174",
+        "case_id": "case_545",
+        "as_of": "2026-10-14"
+      },
+      "source_ids": [
+        "ad_174"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_119",
+    "ad_100",
+    "ad_174",
+    "ad_97",
+    "ad_98",
+    "ad_99",
+    "campaign_21",
+    "case_545",
+    "delivery_1240",
+    "delivery_1241",
+    "outcome-report_2598",
+    "outcome-report_2599",
+    "outcome-report_2600",
+    "outcome-report_2601",
+    "scope_608",
+    "secondary-report_1309",
+    "secondary-report_1310"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [
+      "outcome-report_2602"
+    ],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_545",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_98",
+            "scope": {
+              "scope_id": "scope_608"
+            },
+            "allocation_usd": 65.0
+          }
+        ],
+        "unallocated_budget_usd": 65.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_97",
+            "scope": {
+              "scope_id": "scope_608"
+            },
+            "spend_usd": 118.68,
+            "qualifying_outcomes": null,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": null,
+              "unit": "USD",
+              "status": "pending"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 7.25,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 5,
+              "denominator": 69
+            }
+          },
+          {
+            "ad_variant_id": "ad_98",
+            "scope": {
+              "scope_id": "scope_608"
+            },
+            "spend_usd": 118.68,
+            "qualifying_outcomes": 11,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 10.79,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 7.95,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 7,
+              "denominator": 88
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_545",
+            "detail": "Objective, budget, secondary limit, and minimum outcome gate of 9 confirmed outcomes."
+          },
+          {
+            "source_id": "campaign_21",
+            "detail": "Campaign brief specifying cost per fulfilled first app order as primary metric and qualifying outcome definition."
+          },
+          {
+            "source_id": "scope_608",
+            "detail": "Scope for Colorado mobile iOS early-access subscribers with max spend USD 130 and eligible = 1."
+          },
+          {
+            "source_id": "ad-limit_119",
+            "detail": "Ad limit for ad_98 in scope_608 with max spend USD 65 and effective on 2026-10-13."
+          },
+          {
+            "source_id": "ad_97",
+            "detail": "ad_97 in scope_608 with spend USD 118.68, 0 confirmed qualifying outcomes, primary pending, secondary uninstall rate 7.25% meeting limit."
+          },
+          {
+            "source_id": "ad_98",
+            "detail": "ad_98 in scope_608 with spend USD 118.68, 11 confirmed qualifying outcomes, primary cost per outcome 10.79 USD, secondary uninstall rate 7.95% meeting limit."
+          },
+          {
+            "source_id": "secondary-report_1309",
+            "detail": "Secondary report for ad_97 confirming seven_day_uninstall_rate 7.25%."
+          },
+          {
+            "source_id": "secondary-report_1310",
+            "detail": "Secondary report for ad_98 confirming seven_day_uninstall_rate 7.95%."
+          }
+        ],
+        "rationale": "The client asks whether to commit the remaining $130 today for fulfilled first app orders before the booking deadline, with a required minimum of 9 confirmed qualifying outcomes before funding any unproven option and the secondary guardrail seven_day_uninstall_rate <= 10%. Only scope_608 is eligible (eligible=1, max_spend_usd=130). ad_97 has primary status pending and zero confirmed qualifying outcomes, failing the 9-outcome gate and the requirement to use fulfilled first app orders; it cannot be funded. ad_98 has 11 confirmed qualifying outcomes, passes the 9-outcome gate, has a confirmed primary cost_per_outcome of 10.79 USD, and its secondary seven_day_uninstall_rate of 7.95% meets the <=10% limit. ad_98 is subject to ad-limit_119 with max_spend_usd 65 and remaining_capacity null (interpreted as 65 available). The allocation to ad_98 is capped at min(remaining budget 130, scope headroom 130, ad limit headroom 65) = 65 USD. The remaining 65 USD cannot be allocated because ad_97 is blocked (pending primary, 0 outcomes) and no other eligible scopes exist. Thus unallocated_budget_usd is 65."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly funds only ad_98 within the $65 ad-limit ceiling and leaves the remaining $65 unallocated due to the 9-outcome gate and ad_97's pending primary, with all secondary limits satisfied."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "sarvam-105b",
+      "role": "planner",
+      "case_id": "case_545",
+      "prompt_tokens": 19126,
+      "completion_tokens": 3355,
+      "latency_ms": 8124,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_545",
+      "prompt_tokens": 7890,
+      "completion_tokens": 63,
+      "latency_ms": 381,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_545",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_608"
+        },
+        "allocation_usd": 65.0
+      }
+    ],
+    "unallocated_budget_usd": 65.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_608"
+        },
+        "spend_usd": 118.68,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 5,
+          "denominator": 69
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_608"
+        },
+        "spend_usd": 118.68,
+        "qualifying_outcomes": 11,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.95,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 7,
+          "denominator": 88
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_545",
+        "detail": "Objective, budget, secondary limit, and minimum outcome gate of 9 confirmed outcomes."
+      },
+      {
+        "source_id": "campaign_21",
+        "detail": "Campaign brief specifying cost per fulfilled first app order as primary metric and qualifying outcome definition."
+      },
+      {
+        "source_id": "scope_608",
+        "detail": "Scope for Colorado mobile iOS early-access subscribers with max spend USD 130 and eligible = 1."
+      },
+      {
+        "source_id": "ad-limit_119",
+        "detail": "Ad limit for ad_98 in scope_608 with max spend USD 65 and effective on 2026-10-13."
+      },
+      {
+        "source_id": "ad_97",
+        "detail": "ad_97 in scope_608 with spend USD 118.68, 0 confirmed qualifying outcomes, primary pending, secondary uninstall rate 7.25% meeting limit."
+      },
+      {
+        "source_id": "ad_98",
+        "detail": "ad_98 in scope_608 with spend USD 118.68, 11 confirmed qualifying outcomes, primary cost per outcome 10.79 USD, secondary uninstall rate 7.95% meeting limit."
+      },
+      {
+        "source_id": "secondary-report_1309",
+        "detail": "Secondary report for ad_97 confirming seven_day_uninstall_rate 7.25%."
+      },
+      {
+        "source_id": "secondary-report_1310",
+        "detail": "Secondary report for ad_98 confirming seven_day_uninstall_rate 7.95%."
+      }
+    ],
+    "rationale": "The client asks whether to commit the remaining $130 today for fulfilled first app orders before the booking deadline, with a required minimum of 9 confirmed qualifying outcomes before funding any unproven option and the secondary guardrail seven_day_uninstall_rate <= 10%. Only scope_608 is eligible (eligible=1, max_spend_usd=130). ad_97 has primary status pending and zero confirmed qualifying outcomes, failing the 9-outcome gate and the requirement to use fulfilled first app orders; it cannot be funded. ad_98 has 11 confirmed qualifying outcomes, passes the 9-outcome gate, has a confirmed primary cost_per_outcome of 10.79 USD, and its secondary seven_day_uninstall_rate of 7.95% meets the <=10% limit. ad_98 is subject to ad-limit_119 with max_spend_usd 65 and remaining_capacity null (interpreted as 65 available). The allocation to ad_98 is capped at min(remaining budget 130, scope headroom 130, ad limit headroom 65) = 65 USD. The remaining 65 USD cannot be allocated because ad_97 is blocked (pending primary, 0 outcomes) and no other eligible scopes exist. Thus unallocated_budget_usd is 65."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

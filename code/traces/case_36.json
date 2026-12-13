@@ -1,0 +1,530 @@
+{
+  "case_id": "case_36",
+  "request": {
+    "case_id": "case_36",
+    "campaign_id": "campaign_02",
+    "question": "We can run one more $125 block for Target. This request is to maximize the contribution from retained eligible units while preserving our service limit. Which product should lead? Calculate value using the signed contribution per qualifying unit for each product. The signed contribution terms published and effective on 2026-12-15 are $22 per qualifying unit for ad_09 and $25 for ad_11. These amounts already reflect returns and offer credits. Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+    "as_of": "2026-12-16",
+    "decision_deadline": "2026-12-19",
+    "budget_usd": "125",
+    "objective": "net_value",
+    "success_event": "net_fulfilled_featured_apple_unit",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "late_gift_fulfillment_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "6"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_02"
+      },
+      "source_ids": [
+        "campaign_02"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_36",
+        "campaign_id": "campaign_02",
+        "as_of": "2026-12-16"
+      },
+      "source_ids": [
+        "ad_06",
+        "ad_07",
+        "ad_08",
+        "ad_09",
+        "ad_10",
+        "ad_11",
+        "ad_145",
+        "campaign_02",
+        "case_36",
+        "delivery_2024",
+        "delivery_2290",
+        "delivery_2372",
+        "delivery_2373",
+        "delivery_722",
+        "delivery_723",
+        "outcome-report_1045",
+        "outcome-report_1046",
+        "outcome-report_1047",
+        "outcome-report_1048",
+        "outcome-report_4252",
+        "outcome-report_4253",
+        "outcome-report_4809",
+        "outcome-report_4810",
+        "outcome-report_4979",
+        "outcome-report_4980",
+        "outcome-report_4981",
+        "outcome-report_4982",
+        "scope_1379",
+        "secondary-report_2383",
+        "secondary-report_2384"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_36",
+        "as_of": "2026-12-16"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_08",
+        "case_id": "case_36",
+        "as_of": "2026-12-16"
+      },
+      "source_ids": [
+        "ad_08"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_09",
+        "case_id": "case_36",
+        "as_of": "2026-12-16"
+      },
+      "source_ids": [
+        "ad_09"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_06",
+        "case_id": "case_36",
+        "as_of": "2026-12-16"
+      },
+      "source_ids": [
+        "ad_06"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_11",
+        "case_id": "case_36",
+        "as_of": "2026-12-16"
+      },
+      "source_ids": [
+        "ad_11"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_07",
+        "case_id": "case_36",
+        "as_of": "2026-12-16"
+      },
+      "source_ids": [
+        "ad_07"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_10",
+        "case_id": "case_36",
+        "as_of": "2026-12-16"
+      },
+      "source_ids": [
+        "ad_10"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_145",
+        "case_id": "case_36",
+        "as_of": "2026-12-16"
+      },
+      "source_ids": [
+        "ad_145"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_06",
+    "ad_07",
+    "ad_08",
+    "ad_09",
+    "ad_10",
+    "ad_11",
+    "ad_145",
+    "campaign_02",
+    "case_36",
+    "delivery_2024",
+    "delivery_2290",
+    "delivery_2372",
+    "delivery_2373",
+    "delivery_722",
+    "delivery_723",
+    "outcome-report_1045",
+    "outcome-report_1046",
+    "outcome-report_1047",
+    "outcome-report_1048",
+    "outcome-report_4252",
+    "outcome-report_4253",
+    "outcome-report_4809",
+    "outcome-report_4810",
+    "outcome-report_4979",
+    "outcome-report_4980",
+    "outcome-report_4981",
+    "outcome-report_4982",
+    "scope_1379",
+    "secondary-report_2383",
+    "secondary-report_2384"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_36",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_11",
+            "scope": {
+              "scope_id": "scope_1379"
+            },
+            "allocation_usd": 125.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_11",
+            "scope": {
+              "scope_id": "scope_1379"
+            },
+            "spend_usd": 1340.64,
+            "qualifying_outcomes": 224,
+            "primary": {
+              "name": "net_value",
+              "value": 4259.36,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_fulfillment_rate",
+              "value": 3.85,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": true,
+              "numerator": 28,
+              "denominator": 728
+            }
+          },
+          {
+            "ad_variant_id": "ad_09",
+            "scope": {
+              "scope_id": "scope_1379"
+            },
+            "spend_usd": 1340.64,
+            "qualifying_outcomes": 280,
+            "primary": {
+              "name": "net_value",
+              "value": 4819.36,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_fulfillment_rate",
+              "value": 3.61,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": true,
+              "numerator": 42,
+              "denominator": 1162
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_36",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "scope_1379",
+            "detail": "Scope eligibility and max spend."
+          },
+          {
+            "source_id": "ad_09",
+            "detail": "Performance metrics and unit value for ad_09."
+          },
+          {
+            "source_id": "ad_11",
+            "detail": "Performance metrics and unit value for ad_11."
+          }
+        ],
+        "rationale": "To maximize net value, we evaluate the contribution per qualifying unit. ad_11 offers a higher signed contribution of $25 per unit compared to $22 for ad_09. Both variants meet the secondary limit of 6% late gift fulfillment rate (ad_11 at 3.85%, ad_09 at 3.61%). Given the objective to maximize net value, ad_11 is the superior choice for the $125 block. The full $125 is allocated to ad_11, leaving $0 unallocated."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The Planner incorrectly identified the product to lead by focusing only on the 'signed contribution per unit' ($25 vs $22) rather than the total net value contribution of the additional $125 spend. Based on historical performance, ad_09 has a higher conversion rate (280 outcomes / 1340.64 spend = ~0.208 outcomes/$) than ad_11 (224 outcomes / 1340.64 spend = ~0.167 outcomes/$).",
+            "suggested_fix": "Recalculate the expected net value for the $125 block using the historical conversion rate for each ad variant. ad_09's expected contribution is (125 * 0.208 * $22) = $572, while ad_11's is (125 * 0.167 * $25) = $521.75. Allocate the $125 to ad_09 instead."
+          }
+        ],
+        "summary": "The Planner failed to maximize net value by choosing the product with the higher per-unit contribution instead of the product with the higher historical conversion rate."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_36",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_09",
+            "scope": {
+              "scope_id": "scope_1379"
+            },
+            "allocation_usd": 125.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_09",
+            "scope": {
+              "scope_id": "scope_1379"
+            },
+            "spend_usd": 1340.64,
+            "qualifying_outcomes": 280,
+            "primary": {
+              "name": "net_value",
+              "value": 4819.36,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_fulfillment_rate",
+              "value": 3.61,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": true,
+              "numerator": 42,
+              "denominator": 1162
+            }
+          },
+          {
+            "ad_variant_id": "ad_11",
+            "scope": {
+              "scope_id": "scope_1379"
+            },
+            "spend_usd": 1340.64,
+            "qualifying_outcomes": 224,
+            "primary": {
+              "name": "net_value",
+              "value": 4259.36,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_fulfillment_rate",
+              "value": 3.85,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": true,
+              "numerator": 28,
+              "denominator": 728
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_36",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "scope_1379",
+            "detail": "Scope eligibility and max spend."
+          },
+          {
+            "source_id": "ad_09",
+            "detail": "Performance metrics and unit value for ad_09."
+          },
+          {
+            "source_id": "ad_11",
+            "detail": "Performance metrics and unit value for ad_11."
+          }
+        ],
+        "rationale": "To maximize net value, we calculate the expected contribution from the additional $125 block based on historical conversion rates. ad_09 has a conversion rate of ~0.2088 outcomes per dollar (280/1340.64), yielding an expected contribution of approximately $574.20 (125 * 0.2088 * $22). ad_11 has a conversion rate of ~0.1671 outcomes per dollar (224/1340.64), yielding an expected contribution of approximately $522.19 (125 * 0.1671 * $25). Both variants meet the secondary limit of 6% late gift fulfillment rate. ad_09 is the superior choice for the $125 block as it provides a higher projected net value."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies ad_09 as the optimal choice based on the provided unit values and historical conversion rates, adhering to all budget and secondary metric constraints."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_36",
+      "prompt_tokens": 12107,
+      "completion_tokens": 845,
+      "latency_ms": 6670,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_36",
+      "prompt_tokens": 11040,
+      "completion_tokens": 319,
+      "latency_ms": 3182,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_36",
+      "prompt_tokens": 12954,
+      "completion_tokens": 908,
+      "latency_ms": 2582,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_36",
+      "prompt_tokens": 11107,
+      "completion_tokens": 54,
+      "latency_ms": 1776,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_36",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_1379"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_1379"
+        },
+        "spend_usd": 1340.64,
+        "qualifying_outcomes": 280,
+        "primary": {
+          "name": "net_value",
+          "value": 4819.36,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.61,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 1162
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_1379"
+        },
+        "spend_usd": 1340.64,
+        "qualifying_outcomes": 224,
+        "primary": {
+          "name": "net_value",
+          "value": 4259.36,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.85,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 728
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_36",
+        "detail": "Objective, budget, and secondary limit."
+      },
+      {
+        "source_id": "scope_1379",
+        "detail": "Scope eligibility and max spend."
+      },
+      {
+        "source_id": "ad_09",
+        "detail": "Performance metrics and unit value for ad_09."
+      },
+      {
+        "source_id": "ad_11",
+        "detail": "Performance metrics and unit value for ad_11."
+      }
+    ],
+    "rationale": "To maximize net value, we calculate the expected contribution from the additional $125 block based on historical conversion rates. ad_09 has a conversion rate of ~0.2088 outcomes per dollar (280/1340.64), yielding an expected contribution of approximately $574.20 (125 * 0.2088 * $22). ad_11 has a conversion rate of ~0.1671 outcomes per dollar (224/1340.64), yielding an expected contribution of approximately $522.19 (125 * 0.1671 * $25). Both variants meet the secondary limit of 6% late gift fulfillment rate. ad_09 is the superior choice for the $125 block as it provides a higher projected net value."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

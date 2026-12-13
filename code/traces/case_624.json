@@ -1,0 +1,479 @@
+{
+  "case_id": "case_624",
+  "request": {
+    "case_id": "case_624",
+    "campaign_id": "campaign_25",
+    "question": "Where would the next spend be backed by the most efficient qualified delivery for retained Soundgear Clips orders? Explain which breakdown matters. Count paid, fulfilled Soundgear Clips orders that customers keep through the return window.",
+    "as_of": "2026-07-17",
+    "decision_deadline": "2026-07-20",
+    "budget_usd": "150",
+    "objective": "cost_per_outcome",
+    "success_event": "retained_eligible_soundgear_clips_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "eligible_soundgear_clips_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_25"
+      },
+      "source_ids": [
+        "campaign_25"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_624",
+        "campaign_id": "campaign_25",
+        "as_of": "2026-07-17"
+      },
+      "source_ids": [
+        "ad_117",
+        "ad_118",
+        "ad_119",
+        "ad_120",
+        "ad_121",
+        "ad_122",
+        "ad_181",
+        "ad_200",
+        "ad_201",
+        "campaign_25",
+        "case_624",
+        "delivery_1949",
+        "delivery_1950",
+        "delivery_1951",
+        "delivery_1952",
+        "delivery_1953",
+        "delivery_1954",
+        "delivery_2014",
+        "delivery_2203",
+        "delivery_746",
+        "delivery_747",
+        "delivery_748",
+        "delivery_749",
+        "outcome-report_1093",
+        "outcome-report_1094",
+        "outcome-report_1095",
+        "outcome-report_1096",
+        "outcome-report_1097",
+        "outcome-report_1098",
+        "outcome-report_1099",
+        "outcome-report_1100",
+        "outcome-report_4096",
+        "outcome-report_4097",
+        "outcome-report_4098",
+        "outcome-report_4099",
+        "outcome-report_4100",
+        "outcome-report_4101",
+        "outcome-report_4102",
+        "outcome-report_4103",
+        "outcome-report_4104",
+        "outcome-report_4105",
+        "outcome-report_4106",
+        "outcome-report_4107",
+        "outcome-report_4231",
+        "outcome-report_4232",
+        "outcome-report_4628",
+        "outcome-report_4629",
+        "scope_1074",
+        "scope_1075",
+        "scope_1076",
+        "secondary-report_2018",
+        "secondary-report_2019",
+        "secondary-report_2020",
+        "secondary-report_2021",
+        "secondary-report_2022",
+        "secondary-report_2023"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_624",
+        "as_of": "2026-07-17"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_121",
+        "case_id": "case_624",
+        "as_of": "2026-07-17"
+      },
+      "source_ids": [
+        "ad_121"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_118",
+        "case_id": "case_624",
+        "as_of": "2026-07-17"
+      },
+      "source_ids": [
+        "ad_118"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_120",
+        "case_id": "case_624",
+        "as_of": "2026-07-17"
+      },
+      "source_ids": [
+        "ad_120"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_122",
+        "case_id": "case_624",
+        "as_of": "2026-07-17"
+      },
+      "source_ids": [
+        "ad_122"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_117",
+        "case_id": "case_624",
+        "as_of": "2026-07-17"
+      },
+      "source_ids": [
+        "ad_117"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_119",
+        "case_id": "case_624",
+        "as_of": "2026-07-17"
+      },
+      "source_ids": [
+        "ad_119"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_181",
+        "case_id": "case_624",
+        "as_of": "2026-07-17"
+      },
+      "source_ids": [
+        "ad_181"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_200",
+        "case_id": "case_624",
+        "as_of": "2026-07-17"
+      },
+      "source_ids": [
+        "ad_200"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_201",
+        "case_id": "case_624",
+        "as_of": "2026-07-17"
+      },
+      "source_ids": [
+        "ad_201"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_117",
+    "ad_118",
+    "ad_119",
+    "ad_120",
+    "ad_121",
+    "ad_122",
+    "ad_181",
+    "ad_200",
+    "ad_201",
+    "campaign_25",
+    "case_624",
+    "delivery_1949",
+    "delivery_1950",
+    "delivery_1951",
+    "delivery_1952",
+    "delivery_1953",
+    "delivery_1954",
+    "delivery_2014",
+    "delivery_2203",
+    "delivery_746",
+    "delivery_747",
+    "delivery_748",
+    "delivery_749",
+    "outcome-report_1093",
+    "outcome-report_1094",
+    "outcome-report_1095",
+    "outcome-report_1096",
+    "outcome-report_1097",
+    "outcome-report_1098",
+    "outcome-report_1099",
+    "outcome-report_1100",
+    "outcome-report_4096",
+    "outcome-report_4097",
+    "outcome-report_4098",
+    "outcome-report_4099",
+    "outcome-report_4100",
+    "outcome-report_4101",
+    "outcome-report_4102",
+    "outcome-report_4103",
+    "outcome-report_4104",
+    "outcome-report_4105",
+    "outcome-report_4106",
+    "outcome-report_4107",
+    "outcome-report_4231",
+    "outcome-report_4232",
+    "outcome-report_4628",
+    "outcome-report_4629",
+    "scope_1074",
+    "scope_1075",
+    "scope_1076",
+    "secondary-report_2018",
+    "secondary-report_2019",
+    "secondary-report_2020",
+    "secondary-report_2021",
+    "secondary-report_2022",
+    "secondary-report_2023"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_624",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_117",
+            "scope": {
+              "scope_id": "scope_1074"
+            },
+            "allocation_usd": 150.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_117",
+            "scope": {
+              "scope_id": "scope_1074"
+            },
+            "spend_usd": 1059.12,
+            "qualifying_outcomes": 180,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.88,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_soundgear_clips_return_rate",
+              "value": 7.62,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 72,
+              "denominator": 945
+            }
+          },
+          {
+            "ad_variant_id": "ad_118",
+            "scope": {
+              "scope_id": "scope_1074"
+            },
+            "spend_usd": 1059.12,
+            "qualifying_outcomes": 84,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 12.61,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_soundgear_clips_return_rate",
+              "value": 8.24,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 84,
+              "denominator": 1020
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_624",
+            "detail": "Budget of $150 and objective to minimize cost per retained order."
+          },
+          {
+            "source_id": "scope_1074",
+            "detail": "Only eligible scope (California, Facebook Feed, Mobile, iOS, 18-24) with a max spend cap of $150."
+          },
+          {
+            "source_id": "ad_117",
+            "detail": "Performance metrics for ad_117 in scope_1074: 180 qualifying outcomes, $5.88 CPA, 7.62% return rate."
+          },
+          {
+            "source_id": "ad_118",
+            "detail": "Performance metrics for ad_118 in scope_1074: 84 qualifying outcomes, $12.61 CPA, 8.24% return rate."
+          }
+        ],
+        "rationale": "The objective is to minimize the cost per retained Soundgear Clips order while maintaining a return rate of 10% or less. The breakdown by ad variant within eligible scopes is the critical factor. Only scope_1074 is eligible for funding. Within this scope, ad_117 is the most efficient qualified delivery with a CPA of $5.88 and 180 qualifying outcomes, compared to ad_118's CPA of $12.61 and 84 qualifying outcomes. Both variants pass the secondary return rate limit (7.62% and 8.24% respectively). The full budget of $150 is allocated to ad_117, which aligns with the scope's $150 spend cap."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the most efficient eligible ad variant (ad_117) within the only eligible scope (scope_1074) and adheres to all budget and secondary metric constraints."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_624",
+      "prompt_tokens": 41626,
+      "completion_tokens": 1985,
+      "latency_ms": 111845,
+      "attempts": 3,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_624",
+      "prompt_tokens": 18274,
+      "completion_tokens": 62,
+      "latency_ms": 1097,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_624",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_1074"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_1074"
+        },
+        "spend_usd": 1059.12,
+        "qualifying_outcomes": 180,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 7.62,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 72,
+          "denominator": 945
+        }
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_1074"
+        },
+        "spend_usd": 1059.12,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 12.61,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 8.24,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 84,
+          "denominator": 1020
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_624",
+        "detail": "Budget of $150 and objective to minimize cost per retained order."
+      },
+      {
+        "source_id": "scope_1074",
+        "detail": "Only eligible scope (California, Facebook Feed, Mobile, iOS, 18-24) with a max spend cap of $150."
+      },
+      {
+        "source_id": "ad_117",
+        "detail": "Performance metrics for ad_117 in scope_1074: 180 qualifying outcomes, $5.88 CPA, 7.62% return rate."
+      },
+      {
+        "source_id": "ad_118",
+        "detail": "Performance metrics for ad_118 in scope_1074: 84 qualifying outcomes, $12.61 CPA, 8.24% return rate."
+      }
+    ],
+    "rationale": "The objective is to minimize the cost per retained Soundgear Clips order while maintaining a return rate of 10% or less. The breakdown by ad variant within eligible scopes is the critical factor. Only scope_1074 is eligible for funding. Within this scope, ad_117 is the most efficient qualified delivery with a CPA of $5.88 and 180 qualifying outcomes, compared to ad_118's CPA of $12.61 and 84 qualifying outcomes. Both variants pass the secondary return rate limit (7.62% and 8.24% respectively). The full budget of $150 is allocated to ad_117, which aligns with the scope's $150 spend cap."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

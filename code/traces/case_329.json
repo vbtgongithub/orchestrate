@@ -1,0 +1,374 @@
+{
+  "case_id": "case_329",
+  "request": {
+    "case_id": "case_329",
+    "campaign_id": "campaign_16",
+    "question": "The client asks why parlour directions taps and the final result disagree. Where should the next $150 go? Count one eligible paid parlour purchase per campaign code, verified by the store receipt.",
+    "as_of": "2026-05-21",
+    "decision_deadline": "2026-05-23",
+    "budget_usd": "150",
+    "objective": "cost_per_outcome",
+    "success_event": "verified_eligible_in_store_purchase",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "invalid_campaign_code_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_16"
+      },
+      "source_ids": [
+        "campaign_16"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_329",
+        "campaign_id": "campaign_16",
+        "as_of": "2026-05-21"
+      },
+      "source_ids": [
+        "ad_167",
+        "ad_188",
+        "ad_71",
+        "ad_72",
+        "ad_73",
+        "ad_74",
+        "campaign_16",
+        "case_329",
+        "delivery_1066",
+        "delivery_1067",
+        "delivery_1068",
+        "outcome-report_2208",
+        "outcome-report_2209",
+        "outcome-report_2210",
+        "outcome-report_2211",
+        "outcome-report_2213",
+        "outcome-report_2214",
+        "scope_493",
+        "scope_494",
+        "scope_495",
+        "secondary-report_1135",
+        "secondary-report_1136",
+        "secondary-report_1137"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_329",
+        "as_of": "2026-05-21"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_73",
+        "case_id": "case_329",
+        "as_of": "2026-05-21"
+      },
+      "source_ids": [
+        "ad_73"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_74",
+        "case_id": "case_329",
+        "as_of": "2026-05-21"
+      },
+      "source_ids": [
+        "ad_74"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_72",
+        "case_id": "case_329",
+        "as_of": "2026-05-21"
+      },
+      "source_ids": [
+        "ad_72"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_71",
+        "case_id": "case_329",
+        "as_of": "2026-05-21"
+      },
+      "source_ids": [
+        "ad_71"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_167",
+        "case_id": "case_329",
+        "as_of": "2026-05-21"
+      },
+      "source_ids": [
+        "ad_167"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_188",
+        "case_id": "case_329",
+        "as_of": "2026-05-21"
+      },
+      "source_ids": [
+        "ad_188"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74",
+    "campaign_16",
+    "case_329",
+    "delivery_1066",
+    "delivery_1067",
+    "delivery_1068",
+    "outcome-report_2208",
+    "outcome-report_2209",
+    "outcome-report_2210",
+    "outcome-report_2211",
+    "outcome-report_2213",
+    "outcome-report_2214",
+    "scope_493",
+    "scope_494",
+    "scope_495",
+    "secondary-report_1135",
+    "secondary-report_1136",
+    "secondary-report_1137"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [
+      "outcome-report_2212"
+    ],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_329",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_72",
+            "scope": {
+              "scope_id": "scope_493"
+            },
+            "allocation_usd": 150.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_72",
+            "scope": {
+              "scope_id": "scope_493"
+            },
+            "spend_usd": 335.76,
+            "qualifying_outcomes": 120,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.8,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "invalid_campaign_code_rate",
+              "value": 8.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 26,
+              "denominator": 325
+            }
+          },
+          {
+            "ad_variant_id": "ad_71",
+            "scope": {
+              "scope_id": "scope_494"
+            },
+            "spend_usd": 335.76,
+            "qualifying_outcomes": 84,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.0,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "invalid_campaign_code_rate",
+              "value": 6.67,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 30,
+              "denominator": 450
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "scope_493",
+            "detail": "Eligible scope in Parbhani with a remaining cap of 150 USD."
+          },
+          {
+            "source_id": "ad_72",
+            "detail": "Ad variant with lower cost per outcome (2.8 USD) compared to ad_71 (4.0 USD)."
+          },
+          {
+            "source_id": "outcome-report_2208",
+            "detail": "Discrepancy between parlour directions taps (325) and verified outcomes (120) is due to the conversion funnel from digital intent to in-store purchase."
+          }
+        ],
+        "rationale": "The discrepancy between parlour directions taps and verified outcomes is expected as the former measures digital intent (clicks/taps) while the latter measures the final conversion (in-store purchase). Ad_72 (Parbhani) is the most efficient performer with a cost per outcome of 2.8 USD, well within the 10% invalid campaign code rate limit. Ad_71 (Nashik) is less efficient at 4.0 USD per outcome. Therefore, the entire 150 USD budget is allocated to the Parbhani scope (scope_493) to maximize outcomes."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the performance leader and addresses the funnel discrepancy, with all allocations within scope caps and budget constraints."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_329",
+      "prompt_tokens": 10364,
+      "completion_tokens": 861,
+      "latency_ms": 24954,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_329",
+      "prompt_tokens": 9326,
+      "completion_tokens": 45,
+      "latency_ms": 2988,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_329",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_493"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_493"
+        },
+        "spend_usd": 335.76,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 26,
+          "denominator": 325
+        }
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_494"
+        },
+        "spend_usd": 335.76,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 450
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_493",
+        "detail": "Eligible scope in Parbhani with a remaining cap of 150 USD."
+      },
+      {
+        "source_id": "ad_72",
+        "detail": "Ad variant with lower cost per outcome (2.8 USD) compared to ad_71 (4.0 USD)."
+      },
+      {
+        "source_id": "outcome-report_2208",
+        "detail": "Discrepancy between parlour directions taps (325) and verified outcomes (120) is due to the conversion funnel from digital intent to in-store purchase."
+      }
+    ],
+    "rationale": "The discrepancy between parlour directions taps and verified outcomes is expected as the former measures digital intent (clicks/taps) while the latter measures the final conversion (in-store purchase). Ad_72 (Parbhani) is the most efficient performer with a cost per outcome of 2.8 USD, well within the 10% invalid campaign code rate limit. Ad_71 (Nashik) is less efficient at 4.0 USD per outcome. Therefore, the entire 150 USD budget is allocated to the Parbhani scope (scope_493) to maximize outcomes."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

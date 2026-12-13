@@ -1,0 +1,420 @@
+{
+  "case_id": "case_168",
+  "request": {
+    "case_id": "case_168",
+    "campaign_id": "campaign_06",
+    "question": "The client asks whether to revise the next creative after a disappointing launch for households with four active lines and completed ports. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_28 only if the current cohort has a settled count of zero. Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.",
+    "as_of": "2026-03-11",
+    "decision_deadline": "2026-03-15",
+    "budget_usd": "145",
+    "objective": "cost_per_outcome",
+    "success_event": "four_distinct_lines_active_and_ports_complete",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "number_transfer_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_06"
+      },
+      "source_ids": [
+        "campaign_06"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_168",
+        "campaign_id": "campaign_06",
+        "as_of": "2026-03-11"
+      },
+      "source_ids": [
+        "ad-limit_87",
+        "ad_151",
+        "ad_152",
+        "ad_196",
+        "ad_197",
+        "ad_28",
+        "ad_29",
+        "ad_30",
+        "ad_31",
+        "campaign_06",
+        "case_168",
+        "delivery_929",
+        "delivery_930",
+        "delivery_931",
+        "outcome-report_1891",
+        "outcome-report_1892",
+        "outcome-report_1893",
+        "outcome-report_1894",
+        "outcome-report_1895",
+        "outcome-report_1896",
+        "outcome-report_1897",
+        "outcome-report_1898",
+        "scope_404",
+        "scope_405",
+        "secondary-report_1000",
+        "secondary-report_998",
+        "secondary-report_999"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_168",
+        "as_of": "2026-03-11"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_28",
+        "case_id": "case_168",
+        "as_of": "2026-03-11"
+      },
+      "source_ids": [
+        "ad_28"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_30",
+        "case_id": "case_168",
+        "as_of": "2026-03-11"
+      },
+      "source_ids": [
+        "ad_30"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_29",
+        "case_id": "case_168",
+        "as_of": "2026-03-11"
+      },
+      "source_ids": [
+        "ad_29"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_31",
+        "case_id": "case_168",
+        "as_of": "2026-03-11"
+      },
+      "source_ids": [
+        "ad_31"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_151",
+        "case_id": "case_168",
+        "as_of": "2026-03-11"
+      },
+      "source_ids": [
+        "ad_151"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_152",
+        "case_id": "case_168",
+        "as_of": "2026-03-11"
+      },
+      "source_ids": [
+        "ad_152"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_196",
+        "case_id": "case_168",
+        "as_of": "2026-03-11"
+      },
+      "source_ids": [
+        "ad_196"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_197",
+        "case_id": "case_168",
+        "as_of": "2026-03-11"
+      },
+      "source_ids": [
+        "ad_197"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_87",
+    "ad_151",
+    "ad_152",
+    "ad_196",
+    "ad_197",
+    "ad_28",
+    "ad_29",
+    "ad_30",
+    "ad_31",
+    "campaign_06",
+    "case_168",
+    "delivery_929",
+    "delivery_930",
+    "delivery_931",
+    "outcome-report_1891",
+    "outcome-report_1892",
+    "outcome-report_1893",
+    "outcome-report_1894",
+    "outcome-report_1895",
+    "outcome-report_1896",
+    "outcome-report_1897",
+    "outcome-report_1898",
+    "scope_404",
+    "scope_405",
+    "secondary-report_1000",
+    "secondary-report_998",
+    "secondary-report_999"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_168",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_29",
+            "scope": {
+              "scope_id": "scope_404"
+            },
+            "allocation_usd": 72.0
+          }
+        ],
+        "unallocated_budget_usd": 73.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_29",
+            "scope": {
+              "scope_id": "scope_404"
+            },
+            "spend_usd": 558.95,
+            "qualifying_outcomes": 60,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 9.32,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "number_transfer_failure_rate",
+              "value": 7.55,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 24,
+              "denominator": 318
+            }
+          },
+          {
+            "ad_variant_id": "ad_28",
+            "scope": {
+              "scope_id": "scope_404"
+            },
+            "spend_usd": 470.7,
+            "qualifying_outcomes": 0,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": null,
+              "unit": "USD",
+              "status": "unavailable"
+            },
+            "secondary": {
+              "name": "number_transfer_failure_rate",
+              "value": 7.87,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 20,
+              "denominator": 254
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_28",
+            "element": "new creative concept",
+            "proposed_change": "Develop a new creative concept for ad_28 as the current static image has failed to generate any qualifying outcomes despite 254 switch starts.",
+            "reference": "ad_28",
+            "reason": "The current cohort for ad_28 has a settled count of zero qualifying outcomes, meeting the criteria for a follow-up creative test.",
+            "source_id": "ad_28"
+          }
+        ],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "campaign_06",
+            "detail": "Objective, success criteria, and testing allowance."
+          },
+          {
+            "source_id": "ad_28",
+            "detail": "Confirmed zero qualifying outcomes for ad_28 in scope_404."
+          },
+          {
+            "source_id": "ad-limit_87",
+            "detail": "Remaining capacity for ad_29 in scope_404."
+          }
+        ],
+        "rationale": "Ad_29 is the only fundable, performing asset in the eligible scope (scope_404) with a confirmed cost per outcome of $9.32 and a passing secondary failure rate of 7.55%. Ad_28 is currently ineligible for funding due to a lack of primary outcomes (zero qualifying outcomes). Per the account note, because ad_28 has a settled count of zero, a follow-up creative test is recommended. We have allocated the full remaining capacity of $72 to ad_29. The remaining $73 of the $145 budget is left unallocated as no other eligible, passing placements are available."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the only fundable placement, adheres to budget constraints, and follows the specific instruction to recommend a creative test for ad_28 due to zero outcomes."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_168",
+      "prompt_tokens": 12233,
+      "completion_tokens": 958,
+      "latency_ms": 4189,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_168",
+      "prompt_tokens": 11262,
+      "completion_tokens": 57,
+      "latency_ms": 1315,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_168",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_404"
+        },
+        "allocation_usd": 72.0
+      }
+    ],
+    "unallocated_budget_usd": 73.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_404"
+        },
+        "spend_usd": 558.95,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.32,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 318
+        }
+      },
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_404"
+        },
+        "spend_usd": 470.7,
+        "qualifying_outcomes": 0,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.87,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 254
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_28",
+        "element": "new creative concept",
+        "proposed_change": "Develop a new creative concept for ad_28 as the current static image has failed to generate any qualifying outcomes despite 254 switch starts.",
+        "reference": "ad_28",
+        "reason": "The current cohort for ad_28 has a settled count of zero qualifying outcomes, meeting the criteria for a follow-up creative test.",
+        "source_id": "ad_28"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "campaign_06",
+        "detail": "Objective, success criteria, and testing allowance."
+      },
+      {
+        "source_id": "ad_28",
+        "detail": "Confirmed zero qualifying outcomes for ad_28 in scope_404."
+      },
+      {
+        "source_id": "ad-limit_87",
+        "detail": "Remaining capacity for ad_29 in scope_404."
+      }
+    ],
+    "rationale": "Ad_29 is the only fundable, performing asset in the eligible scope (scope_404) with a confirmed cost per outcome of $9.32 and a passing secondary failure rate of 7.55%. Ad_28 is currently ineligible for funding due to a lack of primary outcomes (zero qualifying outcomes). Per the account note, because ad_28 has a settled count of zero, a follow-up creative test is recommended. We have allocated the full remaining capacity of $72 to ad_29. The remaining $73 of the $145 budget is left unallocated as no other eligible, passing placements are available."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

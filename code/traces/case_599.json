@@ -1,0 +1,493 @@
+{
+  "case_id": "case_599",
+  "request": {
+    "case_id": "case_599",
+    "campaign_id": "campaign_13",
+    "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Should the instruction point to the preview and both publishing statuses? Placement approval requires the shipped creative to use calendar-first text proof with no checklist. A workspace counts once its first announcement is confirmed live on both assigned channels.",
+    "as_of": "2026-04-09",
+    "decision_deadline": "2026-04-12",
+    "budget_usd": "135",
+    "objective": "cost_per_outcome",
+    "success_event": "first_confirmed_two_channel_cross_post",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "two_channel_publication_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "12"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_13"
+      },
+      "source_ids": [
+        "campaign_13"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_599",
+        "campaign_id": "campaign_13",
+        "as_of": "2026-04-09"
+      },
+      "source_ids": [
+        "ad_162",
+        "ad_163",
+        "ad_58",
+        "ad_59",
+        "ad_60",
+        "ad_61",
+        "ad_62",
+        "campaign_13",
+        "case_599",
+        "delivery_2342",
+        "delivery_2343",
+        "delivery_2344",
+        "outcome-report_4917",
+        "outcome-report_4918",
+        "outcome-report_4919",
+        "outcome-report_4920",
+        "outcome-report_4921",
+        "outcome-report_4922",
+        "scope_1358",
+        "scope_1359",
+        "secondary-report_2356",
+        "secondary-report_2357",
+        "secondary-report_2358"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_599",
+        "as_of": "2026-04-09"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_59",
+        "case_id": "case_599",
+        "as_of": "2026-04-09"
+      },
+      "source_ids": [
+        "ad_59"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_62",
+        "case_id": "case_599",
+        "as_of": "2026-04-09"
+      },
+      "source_ids": [
+        "ad_62"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_58",
+        "case_id": "case_599",
+        "as_of": "2026-04-09"
+      },
+      "source_ids": [
+        "ad_58"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_61",
+        "case_id": "case_599",
+        "as_of": "2026-04-09"
+      },
+      "source_ids": [
+        "ad_61"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_60",
+        "case_id": "case_599",
+        "as_of": "2026-04-09"
+      },
+      "source_ids": [
+        "ad_60"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_163",
+        "case_id": "case_599",
+        "as_of": "2026-04-09"
+      },
+      "source_ids": [
+        "ad_163"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_162",
+        "case_id": "case_599",
+        "as_of": "2026-04-09"
+      },
+      "source_ids": [
+        "ad_162"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_162",
+    "ad_163",
+    "ad_58",
+    "ad_59",
+    "ad_60",
+    "ad_61",
+    "ad_62",
+    "campaign_13",
+    "case_599",
+    "delivery_2342",
+    "delivery_2343",
+    "delivery_2344",
+    "outcome-report_4917",
+    "outcome-report_4918",
+    "outcome-report_4919",
+    "outcome-report_4920",
+    "outcome-report_4921",
+    "outcome-report_4922",
+    "scope_1358",
+    "scope_1359",
+    "secondary-report_2356",
+    "secondary-report_2357",
+    "secondary-report_2358"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_599",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_61",
+            "scope": {
+              "scope_id": "scope_1358"
+            },
+            "allocation_usd": 135.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_61",
+            "scope": {
+              "scope_id": "scope_1358"
+            },
+            "spend_usd": 581.98,
+            "qualifying_outcomes": 105,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.54,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "two_channel_publication_failure_rate",
+              "value": 8.2,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 35,
+              "denominator": 427
+            }
+          },
+          {
+            "ad_variant_id": "ad_58",
+            "scope": {
+              "scope_id": "scope_1358"
+            },
+            "spend_usd": 581.98,
+            "qualifying_outcomes": 105,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.54,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "two_channel_publication_failure_rate",
+              "value": 9.68,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 42,
+              "denominator": 434
+            }
+          },
+          {
+            "ad_variant_id": "ad_59",
+            "scope": {
+              "scope_id": "scope_1359"
+            },
+            "spend_usd": 614.25,
+            "qualifying_outcomes": 147,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.18,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "two_channel_publication_failure_rate",
+              "value": 10.19,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 77,
+              "denominator": 756
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "campaign_13",
+            "detail": "Objective, budget, and secondary limit."
+          }
+        ],
+        "rationale": "Under the placement review for case_599, only scope_1358 (US Eastern) is eligible with max_spend_usd=135 and eligible==1; scope_1359 is ineligible. Ad_61 and ad_58 both run under scope_1358 and tie on cost_per_outcome at 5.54 USD with secondary failure rates 8.2% and 9.68%, both passing the <=12% limit. Ad_59 runs under ineligible scope_1359, so it is excluded. The budget for this case is 135 USD. No ad_limits apply (ad_limit is null for all). We allocate the full 135 USD to ad_61 (the lower failure rate and more efficient secondary metric) under scope_1358, leaving unallocated_budget_usd 0. The instruction to keep visible should point to the preview and both publishing statuses because the campaign success event requires confirmed publication on both assigned channels, and the creative evidence (ad_61 ad_copy 'Schedule a test post\\nOpen on the scheduled post preview\\nScheduling checklist') already references the preview and scheduling checklist. The shipped creative must use calendar-first text proof with no checklist; therefore, keep visible the preview and both publishing statuses (ad_162 / ad_163 copy: 'Open the preview and check both publishing destinations') and remove any scheduling checklist text. A workspace counts once its first announcement is confirmed live on both assigned channels, matching the outcome_report definition."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "creative_citation",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The rationale references ad_162 / ad_163 creative copy ('Open the preview and check both publishing destinations') as the instruction to keep visible, but the question explicitly requires the shipped creative to use 'calendar-first text proof with no checklist' and to point to the preview and both publishing statuses. The draft's rationale incorrectly suggests keeping ad_162/ad_163 copy which lacks calendar-first text proof and includes no checklist. More critically, the rationale misrepresents ad_61's actual creative copy: it claims ad_61 copy is 'Schedule a test post\\nOpen on the scheduled post preview\\nScheduling checklist', which contains a scheduling checklist, directly violating the requirement 'no checklist'. The deterministic creative for ad_61 is exactly: 'Schedule a test post\\nOpen on the scheduled post preview\\nScheduling checklist'. This contains the prohibited checklist text, so ad_61 cannot be the shipped creative under the stated constraint. The rationale also fails to identify which existing ad actually satisfies the 'calendar-first text proof with no checklist' constraint.",
+            "suggested_fix": "Re-examine the deterministic creatives: ad_58 has copy 'Schedule a test post\\nOpen on the calendar' (calendar-first, no checklist). Ad_60 has 'Schedule a test post\\nOpen on the scheduled post preview' (no calendar-first, no checklist). Ad_162/ad_163 have 'Open the preview and check both publishing destinations' (no calendar-first). The only ad matching 'calendar-first text proof with no checklist' is ad_58. However, ad_58's secondary metric is 9.68% which passes <=12%. But the draft allocated to ad_61 which violates the creative constraint. Replace allocation_usd to ad_58 under scope_1358 with 135.0, update decision_metrics_json to reflect ad_58's confirmed primary and secondary values, update evidence_refs_json to include ad_58 source_id, and correct the rationale to explain that ad_58 is selected because it is the only existing ad in the eligible scope with calendar-first text proof and no checklist, while still passing the secondary limit."
+          },
+          {
+            "category": "secondary_limit",
+            "severity": "blocker",
+            "field": "decision_metrics_json",
+            "description": "The draft includes ad_59 in decision_metrics_json even though it is allocated 0 USD (not in allocations_json). The secondary limit check requires every funded placement in allocations_json to have confirmed secondary metric with meets_limit == true. While ad_61 passes, ad_59 is incorrectly included in decision_metrics_json as if it were under consideration for funding. More importantly, the draft's rationale claims ad_59 is excluded because scope_1359 is ineligible, but the decision_metrics_json still lists it with a confirmed secondary metric. The audit must ensure decision_metrics_json only contains placements relevant to the funded allocation. However, the bigger issue is that the draft's rationale mentions ad_59's secondary metric (10.19%) as passing, but since scope_1359 is ineligible, ad_59 must be entirely excluded from the plan. The presence of ad_59 in decision_metrics_json suggests a scoping error.",
+            "suggested_fix": "Remove ad_59 entirely from decision_metrics_json since scope_1359 is ineligible and ad_59 is not funded. Ensure decision_metrics_json contains only ad_61 (or ad_58 after correction) with confirmed secondary values that meet the <=12% limit."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The rationale states 'Ad_61 and ad_58 both run under scope_1358 and tie on cost_per_outcome at 5.54 USD with secondary failure rates 8.2% and 9.68%, both passing the <=12% limit.' This is numerically correct. However, the rationale also states 'The instruction to keep visible should point to the preview and both publishing statuses because the campaign success event requires confirmed publication on both assigned channels, and the creative evidence (ad_61 ad_copy ...) already references the preview and scheduling checklist.' This misrepresents the creative evidence and conflates the success event with creative recommendation. The question asks what exactly should we keep visible and whether the instruction should point to the preview and both publishing statuses. The rationale does not directly answer this sub-question accurately because it bases the answer on a creative (ad_61) that violates the no-checklist constraint.",
+            "suggested_fix": "Revise the rationale to directly answer the sub-question: the instruction should point to the preview and both publishing statuses because the success event is 'first_confirmed_two_channel_cross_post'. However, because the shipped creative must use calendar-first text proof with no checklist, the selected ad (ad_58) must be edited to remove any checklist references and ensure calendar-first text proof is used. Keep visible the preview and both publishing statuses as part of the instruction, not as copied creative text."
+          }
+        ],
+        "summary": "The draft fails because it allocates to ad_61 whose creative contains a prohibited scheduling checklist, violating the explicit creative constraint. It also misrepresents which creative to keep visible and includes an ineligible ad (ad_59) in its metrics. After reallocating to ad_58 and correcting the creative/instruction rationale, the plan can be approved."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_599",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_58",
+            "scope": {
+              "scope_id": "scope_1358"
+            },
+            "allocation_usd": 135.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_58",
+            "scope": {
+              "scope_id": "scope_1358"
+            },
+            "spend_usd": 581.98,
+            "qualifying_outcomes": 105,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.54,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "two_channel_publication_failure_rate",
+              "value": 9.68,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 42,
+              "denominator": 434
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_599",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "campaign_13",
+            "detail": "Campaign brief: primary metric cost per first confirmed cross-post, budget USD 135, success event first_confirmed_two_channel_cross_post, secondary limit two_channel_publication_failure_rate <= 12%."
+          },
+          {
+            "source_id": "scope_1358",
+            "detail": "Eligible scope with max_spend_usd 135.0 and bookable true."
+          },
+          {
+            "source_id": "ad_58",
+            "detail": "Ad creative copy 'Schedule a test post\\nOpen on the calendar' matches calendar-first text proof with no checklist, and secondary metric 9.68% passes <= 12% limit under scope_1358."
+          }
+        ],
+        "rationale": "Under the placement review for case_599, only scope_1358 (US Eastern) is eligible with eligible=1 and max_spend_usd=135.0; scope_1359 is ineligible (eligible=0). Ad_58 and ad_61 both run under scope_1358 and tie on cost_per_outcome at 5.54 USD, but ad_61 contains a scheduling checklist ('Open on the scheduled post preview\\nScheduling checklist'), violating the requirement that the shipped creative use calendar-first text proof with no checklist. Ad_58 uses calendar-first text proof ('Open on the calendar') with no checklist, satisfying the creative constraint while still passing the secondary limit (9.68% <= 12%). Ad_59 is excluded because its scope_1359 is ineligible. No ad_limits apply. We allocate the full 135.0 USD to ad_58 under scope_1358, leaving unallocated_budget_usd 0.0. The question asks what exactly should we keep visible and whether the instruction should point to the preview and both publishing statuses. The success event is first_confirmed_two_channel_cross_post, so the instruction should point to the preview and both publishing statuses to reflect the requirement that a workspace counts once its first announcement is confirmed live on both assigned channels. However, the shipped creative must be based on ad_58's calendar-first proof and must not include any checklist text; therefore, keep visible the preview and both publishing statuses as part of the instruction guidance, not as copied checklist text, and remove any scheduling checklist references."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": ""
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "sarvam-105b",
+      "role": "planner",
+      "case_id": "case_599",
+      "prompt_tokens": 14527,
+      "completion_tokens": 1791,
+      "latency_ms": 3518,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_599",
+      "prompt_tokens": 12560,
+      "completion_tokens": 3289,
+      "latency_ms": 6858,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_599",
+      "prompt_tokens": 8745,
+      "completion_tokens": 960,
+      "latency_ms": 1939,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_599",
+      "prompt_tokens": 5846,
+      "completion_tokens": 12,
+      "latency_ms": 192,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_599",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_1358"
+        },
+        "allocation_usd": 135.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_1358"
+        },
+        "spend_usd": 581.98,
+        "qualifying_outcomes": 105,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.54,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.68,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 434
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_599",
+        "detail": "Objective, budget, and secondary limit."
+      },
+      {
+        "source_id": "campaign_13",
+        "detail": "Campaign brief: primary metric cost per first confirmed cross-post, budget USD 135, success event first_confirmed_two_channel_cross_post, secondary limit two_channel_publication_failure_rate <= 12%."
+      },
+      {
+        "source_id": "scope_1358",
+        "detail": "Eligible scope with max_spend_usd 135.0 and bookable true."
+      },
+      {
+        "source_id": "ad_58",
+        "detail": "Ad creative copy 'Schedule a test post\\nOpen on the calendar' matches calendar-first text proof with no checklist, and secondary metric 9.68% passes <= 12% limit under scope_1358."
+      }
+    ],
+    "rationale": "Under the placement review for case_599, only scope_1358 (US Eastern) is eligible with eligible=1 and max_spend_usd=135.0; scope_1359 is ineligible (eligible=0). Ad_58 and ad_61 both run under scope_1358 and tie on cost_per_outcome at 5.54 USD, but ad_61 contains a scheduling checklist ('Open on the scheduled post preview\\nScheduling checklist'), violating the requirement that the shipped creative use calendar-first text proof with no checklist. Ad_58 uses calendar-first text proof ('Open on the calendar') with no checklist, satisfying the creative constraint while still passing the secondary limit (9.68% <= 12%). Ad_59 is excluded because its scope_1359 is ineligible. No ad_limits apply. We allocate the full 135.0 USD to ad_58 under scope_1358, leaving unallocated_budget_usd 0.0. The question asks what exactly should we keep visible and whether the instruction should point to the preview and both publishing statuses. The success event is first_confirmed_two_channel_cross_post, so the instruction should point to the preview and both publishing statuses to reflect the requirement that a workspace counts once its first announcement is confirmed live on both assigned channels. However, the shipped creative must be based on ad_58's calendar-first proof and must not include any checklist text; therefore, keep visible the preview and both publishing statuses as part of the instruction guidance, not as copied checklist text, and remove any scheduling checklist references."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

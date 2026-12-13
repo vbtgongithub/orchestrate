@@ -1,0 +1,407 @@
+{
+  "case_id": "case_358",
+  "request": {
+    "case_id": "case_358",
+    "campaign_id": "campaign_30",
+    "question": "Which GitHub creative can we extend for developers in the Northeast? The practice workspace quality floor governs eligibility. Then rank on cost per verified first assigned workflow after an attributed install. The audited rate must be at least 82%. Divide audited first workflow starts in the developer’s assigned practice organization by all audited first workflow starts after attributed installs. The audit includes starts that never reach verification.",
+    "as_of": "2026-11-13",
+    "decision_deadline": "2026-11-16",
+    "budget_usd": "130",
+    "objective": "cost_per_outcome",
+    "success_event": "first_verified_assigned_workflow_after_install",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "correct_practice_org_share_of_workflow_starts",
+    "secondary_operator": ">=",
+    "secondary_limit_pct": "82"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_30"
+      },
+      "source_ids": [
+        "campaign_30"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_358",
+        "campaign_id": "campaign_30",
+        "as_of": "2026-11-13"
+      },
+      "source_ids": [
+        "ad_139",
+        "ad_140",
+        "ad_141",
+        "ad_142",
+        "ad_187",
+        "ad_202",
+        "ad_203",
+        "campaign_30",
+        "case_358",
+        "delivery_1089",
+        "delivery_1090",
+        "delivery_1091",
+        "outcome-report_2262",
+        "outcome-report_2263",
+        "outcome-report_2264",
+        "outcome-report_2265",
+        "outcome-report_2267",
+        "outcome-report_2268",
+        "scope_509",
+        "scope_510",
+        "secondary-report_2520",
+        "secondary-report_2521"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_358",
+        "as_of": "2026-11-13"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_141",
+        "case_id": "case_358",
+        "as_of": "2026-11-13"
+      },
+      "source_ids": [
+        "ad_141"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_142",
+        "case_id": "case_358",
+        "as_of": "2026-11-13"
+      },
+      "source_ids": [
+        "ad_142"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_139",
+        "case_id": "case_358",
+        "as_of": "2026-11-13"
+      },
+      "source_ids": [
+        "ad_139"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_140",
+        "case_id": "case_358",
+        "as_of": "2026-11-13"
+      },
+      "source_ids": [
+        "ad_140"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_187",
+        "case_id": "case_358",
+        "as_of": "2026-11-13"
+      },
+      "source_ids": [
+        "ad_187"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_202",
+        "case_id": "case_358",
+        "as_of": "2026-11-13"
+      },
+      "source_ids": [
+        "ad_202"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_203",
+        "case_id": "case_358",
+        "as_of": "2026-11-13"
+      },
+      "source_ids": [
+        "ad_203"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_139",
+    "ad_140",
+    "ad_141",
+    "ad_142",
+    "ad_187",
+    "ad_202",
+    "ad_203",
+    "campaign_30",
+    "case_358",
+    "delivery_1089",
+    "delivery_1090",
+    "delivery_1091",
+    "outcome-report_2262",
+    "outcome-report_2263",
+    "outcome-report_2264",
+    "outcome-report_2265",
+    "outcome-report_2267",
+    "outcome-report_2268",
+    "scope_509",
+    "scope_510",
+    "secondary-report_2520",
+    "secondary-report_2521"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [
+      "outcome-report_2266"
+    ],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_358",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_140",
+            "scope": {
+              "scope_id": "scope_509"
+            },
+            "allocation_usd": 130.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_140",
+            "scope": {
+              "scope_id": "scope_509"
+            },
+            "spend_usd": 496.0,
+            "qualifying_outcomes": 90,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.51,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "correct_practice_org_share_of_workflow_starts",
+              "value": 84.44,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": ">=",
+              "limit": 82.0,
+              "meets_limit": true,
+              "numerator": 76,
+              "denominator": 90
+            }
+          },
+          {
+            "ad_variant_id": "ad_139",
+            "scope": {
+              "scope_id": "scope_509"
+            },
+            "spend_usd": 496.0,
+            "qualifying_outcomes": 120,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.13,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "correct_practice_org_share_of_workflow_starts",
+              "value": 78.16,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": ">=",
+              "limit": 82.0,
+              "meets_limit": false,
+              "numerator": 68,
+              "denominator": 87
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_358",
+            "detail": "Budget of $130 and secondary limit of 82%."
+          },
+          {
+            "source_id": "scope_509",
+            "detail": "Northeast scope eligibility and max spend cap of $130."
+          },
+          {
+            "source_id": "secondary-report_2521",
+            "detail": "ad_140 secondary metric: 84.44% (76/90)."
+          },
+          {
+            "source_id": "secondary-report_2520",
+            "detail": "ad_139 secondary metric: 78.16% (68/87)."
+          },
+          {
+            "source_id": "outcome-report_2265",
+            "detail": "ad_140 qualifying outcomes: 90."
+          },
+          {
+            "source_id": "outcome-report_2263",
+            "detail": "ad_139 qualifying outcomes: 120."
+          }
+        ],
+        "rationale": "To extend a creative for developers in the Northeast (scope_509), variants must first meet the practice workspace quality floor (secondary metric >= 82%). ad_140 passed this requirement with an audited rate of 84.44% (76/90), while ad_139 failed with a rate of 78.16% (68/87). Although ad_139 had a lower cost per verified first assigned workflow ($4.13 vs $5.51), it is ineligible due to the quality floor. Consequently, ad_140 is the only qualifying creative. The full budget of $130 is allocated to ad_140, which is within the scope's max spend limit of $130."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the only eligible creative (ad_140) that meets the secondary metric threshold and allocates the full budget within the scope's capacity."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_358",
+      "prompt_tokens": 23846,
+      "completion_tokens": 2054,
+      "latency_ms": 89823,
+      "attempts": 3,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_358",
+      "prompt_tokens": 9831,
+      "completion_tokens": 55,
+      "latency_ms": 3453,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_358",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_509"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_509"
+        },
+        "spend_usd": 496.0,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.51,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "correct_practice_org_share_of_workflow_starts",
+          "value": 84.44,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 82.0,
+          "meets_limit": true,
+          "numerator": 76,
+          "denominator": 90
+        }
+      },
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_509"
+        },
+        "spend_usd": 496.0,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.13,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "correct_practice_org_share_of_workflow_starts",
+          "value": 78.16,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 82.0,
+          "meets_limit": false,
+          "numerator": 68,
+          "denominator": 87
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_358",
+        "detail": "Budget of $130 and secondary limit of 82%."
+      },
+      {
+        "source_id": "scope_509",
+        "detail": "Northeast scope eligibility and max spend cap of $130."
+      },
+      {
+        "source_id": "secondary-report_2521",
+        "detail": "ad_140 secondary metric: 84.44% (76/90)."
+      },
+      {
+        "source_id": "secondary-report_2520",
+        "detail": "ad_139 secondary metric: 78.16% (68/87)."
+      },
+      {
+        "source_id": "outcome-report_2265",
+        "detail": "ad_140 qualifying outcomes: 90."
+      },
+      {
+        "source_id": "outcome-report_2263",
+        "detail": "ad_139 qualifying outcomes: 120."
+      }
+    ],
+    "rationale": "To extend a creative for developers in the Northeast (scope_509), variants must first meet the practice workspace quality floor (secondary metric >= 82%). ad_140 passed this requirement with an audited rate of 84.44% (76/90), while ad_139 failed with a rate of 78.16% (68/87). Although ad_139 had a lower cost per verified first assigned workflow ($4.13 vs $5.51), it is ineligible due to the quality floor. Consequently, ad_140 is the only qualifying creative. The full budget of $130 is allocated to ad_140, which is within the scope's max spend limit of $130."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

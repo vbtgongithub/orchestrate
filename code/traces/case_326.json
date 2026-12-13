@@ -1,0 +1,391 @@
+{
+  "case_id": "case_326",
+  "request": {
+    "case_id": "case_326",
+    "campaign_id": "campaign_13",
+    "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Should the instruction point to the preview and both publishing statuses? Placement approval requires the shipped creative to use scheduled-post preview wording with checklist. A workspace counts once its first announcement is confirmed live on both assigned channels.",
+    "as_of": "2026-04-09",
+    "decision_deadline": "2026-04-12",
+    "budget_usd": "135",
+    "objective": "cost_per_outcome",
+    "success_event": "first_confirmed_two_channel_cross_post",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "two_channel_publication_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "12"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_13"
+      },
+      "source_ids": [
+        "campaign_13"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_326",
+        "campaign_id": "campaign_13",
+        "as_of": "2026-04-09"
+      },
+      "source_ids": [
+        "ad_162",
+        "ad_163",
+        "ad_58",
+        "ad_59",
+        "ad_60",
+        "ad_61",
+        "ad_62",
+        "campaign_13",
+        "case_326",
+        "delivery_2181",
+        "delivery_2182",
+        "delivery_2183",
+        "outcome-report_4581",
+        "outcome-report_4582",
+        "outcome-report_4583",
+        "outcome-report_4584",
+        "outcome-report_4585",
+        "outcome-report_4586",
+        "scope_1240",
+        "scope_1241",
+        "secondary-report_2218",
+        "secondary-report_2219",
+        "secondary-report_2220"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_326",
+        "as_of": "2026-04-09"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_59",
+        "case_id": "case_326",
+        "as_of": "2026-04-09"
+      },
+      "source_ids": [
+        "ad_59"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_62",
+        "case_id": "case_326",
+        "as_of": "2026-04-09"
+      },
+      "source_ids": [
+        "ad_62"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_58",
+        "case_id": "case_326",
+        "as_of": "2026-04-09"
+      },
+      "source_ids": [
+        "ad_58"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_61",
+        "case_id": "case_326",
+        "as_of": "2026-04-09"
+      },
+      "source_ids": [
+        "ad_61"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_60",
+        "case_id": "case_326",
+        "as_of": "2026-04-09"
+      },
+      "source_ids": [
+        "ad_60"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_163",
+        "case_id": "case_326",
+        "as_of": "2026-04-09"
+      },
+      "source_ids": [
+        "ad_163"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_162",
+        "case_id": "case_326",
+        "as_of": "2026-04-09"
+      },
+      "source_ids": [
+        "ad_162"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_162",
+    "ad_163",
+    "ad_58",
+    "ad_59",
+    "ad_60",
+    "ad_61",
+    "ad_62",
+    "campaign_13",
+    "case_326",
+    "delivery_2181",
+    "delivery_2182",
+    "delivery_2183",
+    "outcome-report_4581",
+    "outcome-report_4582",
+    "outcome-report_4583",
+    "outcome-report_4584",
+    "outcome-report_4585",
+    "outcome-report_4586",
+    "scope_1240",
+    "scope_1241",
+    "secondary-report_2218",
+    "secondary-report_2219",
+    "secondary-report_2220"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_326",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_61",
+            "scope": {
+              "scope_id": "scope_1240"
+            },
+            "allocation_usd": 135.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_61",
+            "scope": {
+              "scope_id": "scope_1240"
+            },
+            "spend_usd": 216.54,
+            "qualifying_outcomes": 45,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.81,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "two_channel_publication_failure_rate",
+              "value": 8.2,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 15,
+              "denominator": 183
+            }
+          },
+          {
+            "ad_variant_id": "ad_58",
+            "scope": {
+              "scope_id": "scope_1240"
+            },
+            "spend_usd": 216.54,
+            "qualifying_outcomes": 45,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.81,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "two_channel_publication_failure_rate",
+              "value": 9.68,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 18,
+              "denominator": 186
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_326",
+            "detail": "Budget of 135 USD, secondary limit of 12% failure rate, and placement review requirements."
+          },
+          {
+            "source_id": "ad_61",
+            "detail": "Creative copy contains 'Open on the scheduled post preview' and 'Scheduling checklist'."
+          },
+          {
+            "source_id": "ad_58",
+            "detail": "Creative copy lacks preview wording and checklist."
+          },
+          {
+            "source_id": "scope_1240",
+            "detail": "Eligible scope with max spend of 135 USD."
+          }
+        ],
+        "rationale": "Ad_61 is the only existing ad that satisfies the placement review requirement to use 'scheduled-post preview wording with checklist' (Copy: 'Open on the scheduled post preview' and 'Scheduling checklist'). While ad_58 has an identical CPA of 4.81 USD and also passes the secondary failure rate limit (9.68% <= 12%), it fails the creative requirement. Ad_61 passes the secondary limit with a failure rate of 8.2%. The full budget of 135 USD is allocated to ad_61 in scope_1240, which is the only eligible scope. Regarding the instruction, the current winning creative (ad_61) points to the preview and the checklist; it does not explicitly mention 'both publishing statuses' in the copy, but it is the only ad that meets the mandatory 'preview + checklist' criteria for approval."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies ad_61 as the only eligible creative meeting the specific placement review requirements and allocates the full budget accordingly."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_326",
+      "prompt_tokens": 15826,
+      "completion_tokens": 1872,
+      "latency_ms": 88048,
+      "attempts": 3,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_326",
+      "prompt_tokens": 5694,
+      "completion_tokens": 48,
+      "latency_ms": 2637,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_326",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_1240"
+        },
+        "allocation_usd": 135.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_1240"
+        },
+        "spend_usd": 216.54,
+        "qualifying_outcomes": 45,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.81,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 8.2,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 15,
+          "denominator": 183
+        }
+      },
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_1240"
+        },
+        "spend_usd": 216.54,
+        "qualifying_outcomes": 45,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.81,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.68,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 186
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_326",
+        "detail": "Budget of 135 USD, secondary limit of 12% failure rate, and placement review requirements."
+      },
+      {
+        "source_id": "ad_61",
+        "detail": "Creative copy contains 'Open on the scheduled post preview' and 'Scheduling checklist'."
+      },
+      {
+        "source_id": "ad_58",
+        "detail": "Creative copy lacks preview wording and checklist."
+      },
+      {
+        "source_id": "scope_1240",
+        "detail": "Eligible scope with max spend of 135 USD."
+      }
+    ],
+    "rationale": "Ad_61 is the only existing ad that satisfies the placement review requirement to use 'scheduled-post preview wording with checklist' (Copy: 'Open on the scheduled post preview' and 'Scheduling checklist'). While ad_58 has an identical CPA of 4.81 USD and also passes the secondary failure rate limit (9.68% <= 12%), it fails the creative requirement. Ad_61 passes the secondary limit with a failure rate of 8.2%. The full budget of 135 USD is allocated to ad_61 in scope_1240, which is the only eligible scope. Regarding the instruction, the current winning creative (ad_61) points to the preview and the checklist; it does not explicitly mention 'both publishing statuses' in the copy, but it is the only ad that meets the mandatory 'preview + checklist' criteria for approval."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

@@ -1,0 +1,548 @@
+{
+  "case_id": "case_446",
+  "request": {
+    "case_id": "case_446",
+    "campaign_id": "campaign_22",
+    "question": "CHAGEE wants to know whether a larger product crop helps people place and collect an oolong tiramisu drink order. Design a test for the next pickup flight. Use the mature evidence to fund the approved rollout placements in Los Angeles and Orange County up to their applicable caps. Assess a separate test slot in Los Angeles using the balance after those rollout allocations. A useful comparison requires at least $27 of media per arm. Specify the comparison, what would justify switching, and whether the budget and any stated review date support it. Count a paid order for a featured tiramisu drink once it is fulfilled and count each order ID once.",
+    "as_of": "2026-07-22",
+    "decision_deadline": "2026-07-24",
+    "budget_usd": "176",
+    "objective": "cost_per_outcome",
+    "success_event": "fulfilled_paid_featured_tiramisu_drink_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "paid_pickup_cancellation_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_22"
+      },
+      "source_ids": [
+        "campaign_22"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_446",
+        "campaign_id": "campaign_22",
+        "as_of": "2026-07-22"
+      },
+      "source_ids": [
+        "ad-limit_63",
+        "ad-limit_64",
+        "ad_101",
+        "ad_102",
+        "ad_103",
+        "ad_104",
+        "ad_105",
+        "ad_106",
+        "ad_175",
+        "ad_176",
+        "campaign_22",
+        "case_446",
+        "delivery_740",
+        "delivery_741",
+        "delivery_804",
+        "delivery_805",
+        "delivery_806",
+        "outcome-report_1081",
+        "outcome-report_1082",
+        "outcome-report_1083",
+        "outcome-report_1084",
+        "outcome-report_1607",
+        "outcome-report_1608",
+        "outcome-report_1609",
+        "outcome-report_1610",
+        "outcome-report_1611",
+        "outcome-report_1612",
+        "scope_323",
+        "scope_324",
+        "secondary-report_873",
+        "secondary-report_874",
+        "secondary-report_875"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_446",
+        "as_of": "2026-07-22"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_104",
+        "case_id": "case_446",
+        "as_of": "2026-07-22"
+      },
+      "source_ids": [
+        "ad_104"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_106",
+        "case_id": "case_446",
+        "as_of": "2026-07-22"
+      },
+      "source_ids": [
+        "ad_106"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_105",
+        "case_id": "case_446",
+        "as_of": "2026-07-22"
+      },
+      "source_ids": [
+        "ad_105"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_101",
+        "case_id": "case_446",
+        "as_of": "2026-07-22"
+      },
+      "source_ids": [
+        "ad_101"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_102",
+        "case_id": "case_446",
+        "as_of": "2026-07-22"
+      },
+      "source_ids": [
+        "ad_102"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_103",
+        "case_id": "case_446",
+        "as_of": "2026-07-22"
+      },
+      "source_ids": [
+        "ad_103"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_175",
+        "case_id": "case_446",
+        "as_of": "2026-07-22"
+      },
+      "source_ids": [
+        "ad_175"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_176",
+        "case_id": "case_446",
+        "as_of": "2026-07-22"
+      },
+      "source_ids": [
+        "ad_176"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_63",
+    "ad-limit_64",
+    "ad_101",
+    "ad_102",
+    "ad_103",
+    "ad_104",
+    "ad_105",
+    "ad_106",
+    "ad_175",
+    "ad_176",
+    "campaign_22",
+    "case_446",
+    "delivery_740",
+    "delivery_741",
+    "delivery_804",
+    "delivery_805",
+    "delivery_806",
+    "outcome-report_1081",
+    "outcome-report_1082",
+    "outcome-report_1083",
+    "outcome-report_1084",
+    "outcome-report_1607",
+    "outcome-report_1608",
+    "outcome-report_1609",
+    "outcome-report_1610",
+    "outcome-report_1611",
+    "outcome-report_1612",
+    "scope_323",
+    "scope_324",
+    "secondary-report_873",
+    "secondary-report_874",
+    "secondary-report_875"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [
+      "ad-limit_65"
+    ],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_446",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_102",
+            "scope": {
+              "scope_id": "scope_323"
+            },
+            "allocation_usd": 51.0
+          },
+          {
+            "ad_variant_id": "ad_101",
+            "scope": {
+              "scope_id": "scope_324"
+            },
+            "allocation_usd": 71.0
+          }
+        ],
+        "unallocated_budget_usd": 54.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_102",
+            "scope": {
+              "scope_id": "scope_323"
+            },
+            "spend_usd": 106.0,
+            "qualifying_outcomes": 21,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.05,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "paid_pickup_cancellation_rate",
+              "value": 4.17,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 2,
+              "denominator": 48
+            }
+          },
+          {
+            "ad_variant_id": "ad_101",
+            "scope": {
+              "scope_id": "scope_324"
+            },
+            "spend_usd": 106.0,
+            "qualifying_outcomes": 15,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.07,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "paid_pickup_cancellation_rate",
+              "value": 6.67,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 3,
+              "denominator": 45
+            }
+          },
+          {
+            "ad_variant_id": "ad_101",
+            "scope": {
+              "scope_id": "scope_323"
+            },
+            "spend_usd": 106.0,
+            "qualifying_outcomes": 28,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.79,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "paid_pickup_cancellation_rate",
+              "value": 10.71,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": false,
+              "numerator": 6,
+              "denominator": 56
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": null,
+            "element": "product crop",
+            "proposed_change": "Increase the visual crop of the tiramisu drink to emphasize the layered texture and cocoa dusting.",
+            "reference": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+            "reason": "Testing whether a larger product crop improves order placement and collection rates.",
+            "source_id": "campaign_22"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "A: Current product crop",
+              "B: Larger product crop"
+            ],
+            "varied": [
+              "product crop size"
+            ],
+            "held_fixed": [
+              "audience",
+              "placement",
+              "offer",
+              "CTA",
+              "copy",
+              "spend ($27 per arm)"
+            ],
+            "finding": null,
+            "decision_rule": "Lower cost per fulfilled order and cancellation rate <= 8%.",
+            "estimated_cost_usd": 54.0,
+            "available_for_test_usd": 54.0,
+            "fits_budget": true,
+            "fits_deadline": true
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "scope_323",
+            "detail": "Eligible scope in Los Angeles with $86 cap and $51 ad limit for ad_102."
+          },
+          {
+            "source_id": "scope_324",
+            "detail": "Eligible scope in Orange County with $71 cap."
+          },
+          {
+            "source_id": "ad-limit_64",
+            "detail": "Active ad limit for ad_102 in scope_323."
+          }
+        ],
+        "rationale": "Allocated $51 to ad_102 in Los Angeles (full ad limit) and $71 to ad_101 in Orange County (full scope cap). ad_101 in Los Angeles was excluded due to failing the secondary cancellation rate limit (10.71% > 8%). The remaining $54 budget is fully allocated to a proposed A/B test in Los Angeles comparing product crop sizes, meeting the $27/arm minimum requirement. The test is budget-feasible and can be reviewed before the July 24 deadline."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly allocates budget to eligible placements, respects all caps and secondary limits, and proposes a budget-compliant A/B test for the remaining funds."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_446",
+      "prompt_tokens": 16834,
+      "completion_tokens": 1396,
+      "latency_ms": 4431,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_446",
+      "prompt_tokens": 16132,
+      "completion_tokens": 53,
+      "latency_ms": 1261,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_446",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_323"
+        },
+        "allocation_usd": 51.0
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_324"
+        },
+        "allocation_usd": 71.0
+      }
+    ],
+    "unallocated_budget_usd": 54.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_323"
+        },
+        "spend_usd": 106.0,
+        "qualifying_outcomes": 21,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.05,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 4.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 2,
+          "denominator": 48
+        }
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_324"
+        },
+        "spend_usd": 106.0,
+        "qualifying_outcomes": 15,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 45
+        }
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_323"
+        },
+        "spend_usd": 106.0,
+        "qualifying_outcomes": 28,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 10.71,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": false,
+          "numerator": 6,
+          "denominator": 56
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "product crop",
+        "proposed_change": "Increase the visual crop of the tiramisu drink to emphasize the layered texture and cocoa dusting.",
+        "reference": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+        "reason": "Testing whether a larger product crop improves order placement and collection rates.",
+        "source_id": "campaign_22"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current product crop",
+          "B: Larger product crop"
+        ],
+        "varied": [
+          "product crop size"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA",
+          "copy",
+          "spend ($27 per arm)"
+        ],
+        "finding": null,
+        "decision_rule": "Lower cost per fulfilled order and cancellation rate <= 8%.",
+        "estimated_cost_usd": 54.0,
+        "available_for_test_usd": 54.0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_323",
+        "detail": "Eligible scope in Los Angeles with $86 cap and $51 ad limit for ad_102."
+      },
+      {
+        "source_id": "scope_324",
+        "detail": "Eligible scope in Orange County with $71 cap."
+      },
+      {
+        "source_id": "ad-limit_64",
+        "detail": "Active ad limit for ad_102 in scope_323."
+      }
+    ],
+    "rationale": "Allocated $51 to ad_102 in Los Angeles (full ad limit) and $71 to ad_101 in Orange County (full scope cap). ad_101 in Los Angeles was excluded due to failing the secondary cancellation rate limit (10.71% > 8%). The remaining $54 budget is fully allocated to a proposed A/B test in Los Angeles comparing product crop sizes, meeting the $27/arm minimum requirement. The test is budget-feasible and can be reviewed before the July 24 deadline."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

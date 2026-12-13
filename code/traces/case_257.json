@@ -1,0 +1,388 @@
+{
+  "case_id": "case_257",
+  "request": {
+    "case_id": "case_257",
+    "campaign_id": "campaign_14",
+    "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Would explaining the first session more plainly improve verified opens? Placement approval requires the shipped creative to use Battle Royale first-session explainer. Count one eligible first app open following a new install attributed to the ad.",
+    "as_of": "2026-09-17",
+    "decision_deadline": "2026-09-19",
+    "budget_usd": "140",
+    "objective": "cost_per_outcome",
+    "success_event": "eligible_attributed_first_app_open",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "install_eligibility_rejection_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "5"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_14"
+      },
+      "source_ids": [
+        "campaign_14"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_257",
+        "campaign_id": "campaign_14",
+        "as_of": "2026-09-17"
+      },
+      "source_ids": [
+        "ad_164",
+        "ad_165",
+        "ad_63",
+        "ad_64",
+        "ad_65",
+        "ad_66",
+        "campaign_14",
+        "case_257",
+        "delivery_2116",
+        "delivery_2117",
+        "delivery_2118",
+        "outcome-report_4444",
+        "outcome-report_4445",
+        "outcome-report_4446",
+        "outcome-report_4447",
+        "outcome-report_4448",
+        "outcome-report_4449",
+        "scope_1192",
+        "scope_1193",
+        "secondary-report_2164",
+        "secondary-report_2165",
+        "secondary-report_2166"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_257",
+        "as_of": "2026-09-17"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_66",
+        "case_id": "case_257",
+        "as_of": "2026-09-17"
+      },
+      "source_ids": [
+        "ad_66"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_65",
+        "case_id": "case_257",
+        "as_of": "2026-09-17"
+      },
+      "source_ids": [
+        "ad_65"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_64",
+        "case_id": "case_257",
+        "as_of": "2026-09-17"
+      },
+      "source_ids": [
+        "ad_64"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_63",
+        "case_id": "case_257",
+        "as_of": "2026-09-17"
+      },
+      "source_ids": [
+        "ad_63"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_165",
+        "case_id": "case_257",
+        "as_of": "2026-09-17"
+      },
+      "source_ids": [
+        "ad_165"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_164",
+        "case_id": "case_257",
+        "as_of": "2026-09-17"
+      },
+      "source_ids": [
+        "ad_164"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_164",
+    "ad_165",
+    "ad_63",
+    "ad_64",
+    "ad_65",
+    "ad_66",
+    "campaign_14",
+    "case_257",
+    "delivery_2116",
+    "delivery_2117",
+    "delivery_2118",
+    "outcome-report_4444",
+    "outcome-report_4445",
+    "outcome-report_4446",
+    "outcome-report_4447",
+    "outcome-report_4448",
+    "outcome-report_4449",
+    "scope_1192",
+    "scope_1193",
+    "secondary-report_2164",
+    "secondary-report_2165",
+    "secondary-report_2166"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_257",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_63",
+            "scope": {
+              "scope_id": "scope_1192"
+            },
+            "allocation_usd": 140.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_63",
+            "scope": {
+              "scope_id": "scope_1192"
+            },
+            "spend_usd": 604.38,
+            "qualifying_outcomes": 78,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.75,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "install_eligibility_rejection_rate",
+              "value": 1.67,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 5.0,
+              "meets_limit": true,
+              "numerator": 6,
+              "denominator": 360
+            }
+          },
+          {
+            "ad_variant_id": "ad_64",
+            "scope": {
+              "scope_id": "scope_1192"
+            },
+            "spend_usd": 604.38,
+            "qualifying_outcomes": 78,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.75,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "install_eligibility_rejection_rate",
+              "value": 2.27,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 5.0,
+              "meets_limit": true,
+              "numerator": 6,
+              "denominator": 264
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_63",
+            "element": "ad_copy",
+            "proposed_change": "Explicitly describe the first session experience (e.g., 'Join a lobby, draft your lineup, and compete in real-time') to clarify the 'Battle Royale' format.",
+            "reference": "Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.",
+            "reason": "The current copy is vague, which may contribute to user confusion despite the ad meeting the secondary rejection rate limit.",
+            "source_id": "ad_63"
+          }
+        ],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "scope_1192",
+            "detail": "Only scope eligible for funding."
+          },
+          {
+            "source_id": "ad_63",
+            "detail": "Ad uses Battle Royale creative and meets secondary limit."
+          },
+          {
+            "source_id": "ad_64",
+            "detail": "Ad uses football season creative and meets secondary limit."
+          }
+        ],
+        "rationale": "Ad 63 is selected for the full $140 allocation because it aligns with the 'Battle Royale' creative requirement. Both ad 63 and ad 64 have identical primary performance (CPA $7.75) and both meet the secondary rejection rate limit (<5%). Ad 63 is prioritized as it directly addresses the campaign's focus on the Battle Royale format. Explaining the first session more plainly in the copy is recommended to improve user clarity and potentially increase verified opens, as the current copy is descriptive but lacks specific functional detail."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the eligible scope and the ad variant that aligns with the required 'Battle Royale' creative, while adhering to all budget and performance constraints."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_257",
+      "prompt_tokens": 12678,
+      "completion_tokens": 949,
+      "latency_ms": 3073,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_257",
+      "prompt_tokens": 11698,
+      "completion_tokens": 53,
+      "latency_ms": 3061,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_257",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_1192"
+        },
+        "allocation_usd": 140.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_1192"
+        },
+        "spend_usd": 604.38,
+        "qualifying_outcomes": 78,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 1.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 360
+        }
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_1192"
+        },
+        "spend_usd": 604.38,
+        "qualifying_outcomes": 78,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.27,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 264
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_63",
+        "element": "ad_copy",
+        "proposed_change": "Explicitly describe the first session experience (e.g., 'Join a lobby, draft your lineup, and compete in real-time') to clarify the 'Battle Royale' format.",
+        "reference": "Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.",
+        "reason": "The current copy is vague, which may contribute to user confusion despite the ad meeting the secondary rejection rate limit.",
+        "source_id": "ad_63"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_1192",
+        "detail": "Only scope eligible for funding."
+      },
+      {
+        "source_id": "ad_63",
+        "detail": "Ad uses Battle Royale creative and meets secondary limit."
+      },
+      {
+        "source_id": "ad_64",
+        "detail": "Ad uses football season creative and meets secondary limit."
+      }
+    ],
+    "rationale": "Ad 63 is selected for the full $140 allocation because it aligns with the 'Battle Royale' creative requirement. Both ad 63 and ad 64 have identical primary performance (CPA $7.75) and both meet the secondary rejection rate limit (<5%). Ad 63 is prioritized as it directly addresses the campaign's focus on the Battle Royale format. Explaining the first session more plainly in the copy is recommended to improve user clarity and potentially increase verified opens, as the current copy is descriptive but lacks specific functional detail."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

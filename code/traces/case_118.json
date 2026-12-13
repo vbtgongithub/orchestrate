@@ -1,0 +1,382 @@
+{
+  "case_id": "case_118",
+  "request": {
+    "case_id": "case_118",
+    "campaign_id": "campaign_08",
+    "question": "Can we commit the last $155 today? The client needs first completed eligible trade-in estimates and wants a plan before the booking deadline. Require at least 8 confirmed outcomes before funding an unproven option. Count the first completed trade-in estimate for a supported device and condition.",
+    "as_of": "2026-11-04",
+    "decision_deadline": "2026-11-08",
+    "budget_usd": "155",
+    "objective": "cost_per_outcome",
+    "success_event": "first_completed_eligible_trade_in_estimate",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "invalid_estimate_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_08"
+      },
+      "source_ids": [
+        "campaign_08"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_118",
+        "campaign_id": "campaign_08",
+        "as_of": "2026-11-04"
+      },
+      "source_ids": [
+        "ad-limit_81",
+        "ad_154",
+        "ad_155",
+        "ad_214",
+        "ad_215",
+        "ad_37",
+        "ad_38",
+        "ad_39",
+        "ad_40",
+        "campaign_08",
+        "case_118",
+        "delivery_885",
+        "delivery_886",
+        "outcome-report_1790",
+        "outcome-report_1791",
+        "outcome-report_1792",
+        "outcome-report_1793",
+        "scope_376",
+        "secondary-report_954",
+        "secondary-report_955"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_118",
+        "as_of": "2026-11-04"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_37",
+        "case_id": "case_118",
+        "as_of": "2026-11-04"
+      },
+      "source_ids": [
+        "ad_37"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_40",
+        "case_id": "case_118",
+        "as_of": "2026-11-04"
+      },
+      "source_ids": [
+        "ad_40"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_38",
+        "case_id": "case_118",
+        "as_of": "2026-11-04"
+      },
+      "source_ids": [
+        "ad_38"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_39",
+        "case_id": "case_118",
+        "as_of": "2026-11-04"
+      },
+      "source_ids": [
+        "ad_39"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_154",
+        "case_id": "case_118",
+        "as_of": "2026-11-04"
+      },
+      "source_ids": [
+        "ad_154"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_155",
+        "case_id": "case_118",
+        "as_of": "2026-11-04"
+      },
+      "source_ids": [
+        "ad_155"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_214",
+        "case_id": "case_118",
+        "as_of": "2026-11-04"
+      },
+      "source_ids": [
+        "ad_214"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_215",
+        "case_id": "case_118",
+        "as_of": "2026-11-04"
+      },
+      "source_ids": [
+        "ad_215"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_81",
+    "ad_154",
+    "ad_155",
+    "ad_214",
+    "ad_215",
+    "ad_37",
+    "ad_38",
+    "ad_39",
+    "ad_40",
+    "campaign_08",
+    "case_118",
+    "delivery_885",
+    "delivery_886",
+    "outcome-report_1790",
+    "outcome-report_1791",
+    "outcome-report_1792",
+    "outcome-report_1793",
+    "scope_376",
+    "secondary-report_954",
+    "secondary-report_955"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [
+      "outcome-report_1794"
+    ],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_118",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_38",
+            "scope": {
+              "scope_id": "scope_376"
+            },
+            "allocation_usd": 77.0
+          }
+        ],
+        "unallocated_budget_usd": 78.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_38",
+            "scope": {
+              "scope_id": "scope_376"
+            },
+            "spend_usd": 103.95,
+            "qualifying_outcomes": 10,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 10.39,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "invalid_estimate_rate",
+              "value": 5.49,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 5,
+              "denominator": 91
+            }
+          },
+          {
+            "ad_variant_id": "ad_37",
+            "scope": {
+              "scope_id": "scope_376"
+            },
+            "spend_usd": 103.95,
+            "qualifying_outcomes": null,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": null,
+              "unit": "USD",
+              "status": "pending"
+            },
+            "secondary": {
+              "name": "invalid_estimate_rate",
+              "value": 6.19,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 6,
+              "denominator": 97
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "ad-limit_81",
+            "detail": "Ad 38 has a remaining capacity of 77 USD."
+          },
+          {
+            "source_id": "campaign_08",
+            "detail": "Requires 8 confirmed outcomes for unproven options; ad_37 is pending primary metrics."
+          }
+        ],
+        "rationale": "We can allocate 77 USD to ad_38, which is the only eligible, confirmed-performance placement with remaining capacity (ad-limit_81). Ad_37 is excluded from funding because its primary metric (cost_per_outcome) is pending, failing the requirement for 8 confirmed outcomes. The remaining 78 USD of the 155 USD budget cannot be allocated because ad_38 is capped by its ad limit and ad_37 is not yet eligible for funding."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the only fundable ad variant (ad_38) within its capacity limit and adheres to the requirement of 8 confirmed outcomes by excluding the pending ad_37."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_118",
+      "prompt_tokens": 9771,
+      "completion_tokens": 755,
+      "latency_ms": 4576,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_118",
+      "prompt_tokens": 8642,
+      "completion_tokens": 61,
+      "latency_ms": 6093,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_118",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_376"
+        },
+        "allocation_usd": 77.0
+      }
+    ],
+    "unallocated_budget_usd": 78.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_376"
+        },
+        "spend_usd": 103.95,
+        "qualifying_outcomes": 10,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.39,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 5.49,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 5,
+          "denominator": 91
+        }
+      },
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_376"
+        },
+        "spend_usd": 103.95,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 6.19,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 97
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_81",
+        "detail": "Ad 38 has a remaining capacity of 77 USD."
+      },
+      {
+        "source_id": "campaign_08",
+        "detail": "Requires 8 confirmed outcomes for unproven options; ad_37 is pending primary metrics."
+      }
+    ],
+    "rationale": "We can allocate 77 USD to ad_38, which is the only eligible, confirmed-performance placement with remaining capacity (ad-limit_81). Ad_37 is excluded from funding because its primary metric (cost_per_outcome) is pending, failing the requirement for 8 confirmed outcomes. The remaining 78 USD of the 155 USD budget cannot be allocated because ad_38 is capped by its ad limit and ad_37 is not yet eligible for funding."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

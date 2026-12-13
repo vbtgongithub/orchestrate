@@ -1,0 +1,492 @@
+{
+  "case_id": "case_514",
+  "request": {
+    "case_id": "case_514",
+    "campaign_id": "campaign_20",
+    "question": "Which additional spend can we actually use for retained eligible Air Monarch IV orders before the next operating cutoff? An Air Monarch IV order counts once it is paid for, fulfilled, and kept through the return window.",
+    "as_of": "2026-09-24",
+    "decision_deadline": "2026-09-27",
+    "budget_usd": "125",
+    "objective": "cost_per_outcome",
+    "success_event": "retained_eligible_air_monarch_iv_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "eligible_air_monarch_iv_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_20"
+      },
+      "source_ids": [
+        "campaign_20"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_514",
+        "campaign_id": "campaign_20",
+        "as_of": "2026-09-24"
+      },
+      "source_ids": [
+        "ad-limit_400",
+        "ad-limit_401",
+        "ad-limit_402",
+        "ad-limit_403",
+        "ad_173",
+        "ad_218",
+        "ad_219",
+        "ad_92",
+        "ad_93",
+        "ad_94",
+        "ad_95",
+        "ad_96",
+        "campaign_20",
+        "case_514",
+        "delivery_1812",
+        "delivery_1813",
+        "delivery_1977",
+        "delivery_2225",
+        "delivery_738",
+        "delivery_739",
+        "outcome-report_1077",
+        "outcome-report_1078",
+        "outcome-report_1079",
+        "outcome-report_1080",
+        "outcome-report_3806",
+        "outcome-report_3807",
+        "outcome-report_3808",
+        "outcome-report_3809",
+        "outcome-report_4154",
+        "outcome-report_4155",
+        "outcome-report_4676",
+        "outcome-report_4677",
+        "scope_982",
+        "scope_983",
+        "secondary-report_1881",
+        "secondary-report_1882"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_514",
+        "as_of": "2026-09-24"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_95",
+        "case_id": "case_514",
+        "as_of": "2026-09-24"
+      },
+      "source_ids": [
+        "ad_95"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_94",
+        "case_id": "case_514",
+        "as_of": "2026-09-24"
+      },
+      "source_ids": [
+        "ad_94"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_96",
+        "case_id": "case_514",
+        "as_of": "2026-09-24"
+      },
+      "source_ids": [
+        "ad_96"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_92",
+        "case_id": "case_514",
+        "as_of": "2026-09-24"
+      },
+      "source_ids": [
+        "ad_92"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_93",
+        "case_id": "case_514",
+        "as_of": "2026-09-24"
+      },
+      "source_ids": [
+        "ad_93"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_173",
+        "case_id": "case_514",
+        "as_of": "2026-09-24"
+      },
+      "source_ids": [
+        "ad_173"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_219",
+        "case_id": "case_514",
+        "as_of": "2026-09-24"
+      },
+      "source_ids": [
+        "ad_219"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_218",
+        "case_id": "case_514",
+        "as_of": "2026-09-24"
+      },
+      "source_ids": [
+        "ad_218"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_400",
+    "ad-limit_401",
+    "ad-limit_402",
+    "ad-limit_403",
+    "ad_173",
+    "ad_218",
+    "ad_219",
+    "ad_92",
+    "ad_93",
+    "ad_94",
+    "ad_95",
+    "ad_96",
+    "campaign_20",
+    "case_514",
+    "delivery_1812",
+    "delivery_1813",
+    "delivery_1977",
+    "delivery_2225",
+    "delivery_738",
+    "delivery_739",
+    "outcome-report_1077",
+    "outcome-report_1078",
+    "outcome-report_1079",
+    "outcome-report_1080",
+    "outcome-report_3806",
+    "outcome-report_3807",
+    "outcome-report_3808",
+    "outcome-report_3809",
+    "outcome-report_4154",
+    "outcome-report_4155",
+    "outcome-report_4676",
+    "outcome-report_4677",
+    "scope_982",
+    "scope_983",
+    "secondary-report_1881",
+    "secondary-report_1882"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_514",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_93",
+            "scope": {
+              "scope_id": "scope_983"
+            },
+            "allocation_usd": 62.0
+          }
+        ],
+        "unallocated_budget_usd": 63.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_92",
+            "scope": {
+              "scope_id": "scope_982"
+            },
+            "spend_usd": 811.25,
+            "qualifying_outcomes": 198,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.1,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_air_monarch_iv_return_rate",
+              "value": 7.41,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 66,
+              "denominator": 891
+            }
+          },
+          {
+            "ad_variant_id": "ad_93",
+            "scope": {
+              "scope_id": "scope_983"
+            },
+            "spend_usd": 811.25,
+            "qualifying_outcomes": 132,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.15,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_air_monarch_iv_return_rate",
+              "value": 7.64,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 72,
+              "denominator": 942
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_514",
+            "detail": "Objective is cost_per_outcome, budget is 125 USD, secondary limit is eligible_air_monarch_iv_return_rate <= 10%."
+          },
+          {
+            "source_id": "campaign_20",
+            "detail": "Brand Nike, headline Sell the Air Monarch IV on and off the field, qualifying outcome is one Air Monarch IV order paid, fulfilled and retained after the exercise return window."
+          },
+          {
+            "source_id": "scope_982",
+            "detail": "Eligible scope with max_spend_usd null and ad_limit ad-limit_401 remaining_capacity 0, making it unbookable."
+          },
+          {
+            "source_id": "scope_983",
+            "detail": "Eligible scope with max_spend_usd 80.0 and ad_limit ad-limit_403 max_spend_usd 62.0 remaining_capacity null, fundable up to 62.0."
+          },
+          {
+            "source_id": "ad-limit_401",
+            "detail": "Active ad limit for ad_92 in scope_982 with remaining_capacity 0, blocking all additional spend."
+          },
+          {
+            "source_id": "ad-limit_403",
+            "detail": "Active ad limit for ad_93 in scope_983 with max_spend_usd 62.0 and remaining_capacity null, fundable up to 62.0."
+          },
+          {
+            "source_id": "outcome-report_3806",
+            "detail": "Outcome report for scope_982 air_monarch_order_placed count 891."
+          },
+          {
+            "source_id": "outcome-report_3807",
+            "detail": "Outcome report for scope_982 qualifying outcomes 198."
+          },
+          {
+            "source_id": "outcome-report_3808",
+            "detail": "Outcome report for scope_983 air_monarch_order_placed count 942."
+          },
+          {
+            "source_id": "outcome-report_3809",
+            "detail": "Outcome report for scope_983 qualifying outcomes 132."
+          },
+          {
+            "source_id": "secondary-report_1881",
+            "detail": "Secondary report for scope_982 eligible_air_monarch_iv_return_rate 7.41% with numerator 66 and denominator 891."
+          },
+          {
+            "source_id": "secondary-report_1882",
+            "detail": "Secondary report for scope_983 eligible_air_monarch_iv_return_rate 7.64% with numerator 72 and denominator 942."
+          }
+        ],
+        "rationale": "The question asks which additional spend can be used for retained eligible Air Monarch IV orders before the next operating cutoff. The budget available for this decision is 125 USD. Objective is cost_per_outcome. The only eligible, passing placements are ad_92 in scope_982 and ad_93 in scope_983. ad_92 has an active ad limit (ad-limit_401) with remaining_capacity 0, so it cannot receive additional spend. ad_93 in scope_983 has an ad limit (ad-limit_403) with max_spend_usd 62.0 and no reported remaining_capacity, but the scope max_spend_usd is 80.0. The fundable amount is min(125, 80, 62) = 62.0. After allocating 62.0 to ad_93, unallocated budget is 125 - 62 = 63.0. Both placements meet the secondary limit (return rate <= 10%). The primary metric cost_per_outcome is minimized by ad_92 at 4.10 USD, but it is blocked by the ad limit. ad_93 at 6.15 USD is the only available option. No creative recommendations or comparisons are requested. Peer rows are ineligible and excluded."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly allocates the full 125 USD budget to the sole eligible and passing bookable placement (ad_93 in scope_983) at 62.0 USD, leaving 63.0 USD unallocated, with all numbers grounded in the deterministic tool outputs and no as-of violations."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "sarvam-105b",
+      "role": "planner",
+      "case_id": "case_514",
+      "prompt_tokens": 12127,
+      "completion_tokens": 1604,
+      "latency_ms": 4237,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_514",
+      "prompt_tokens": 25761,
+      "completion_tokens": 1955,
+      "latency_ms": 7775,
+      "attempts": 2,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_514",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_983"
+        },
+        "allocation_usd": 62.0
+      }
+    ],
+    "unallocated_budget_usd": 63.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_982"
+        },
+        "spend_usd": 811.25,
+        "qualifying_outcomes": 198,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 66,
+          "denominator": 891
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_983"
+        },
+        "spend_usd": 811.25,
+        "qualifying_outcomes": 132,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.64,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 72,
+          "denominator": 942
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_514",
+        "detail": "Objective is cost_per_outcome, budget is 125 USD, secondary limit is eligible_air_monarch_iv_return_rate <= 10%."
+      },
+      {
+        "source_id": "campaign_20",
+        "detail": "Brand Nike, headline Sell the Air Monarch IV on and off the field, qualifying outcome is one Air Monarch IV order paid, fulfilled and retained after the exercise return window."
+      },
+      {
+        "source_id": "scope_982",
+        "detail": "Eligible scope with max_spend_usd null and ad_limit ad-limit_401 remaining_capacity 0, making it unbookable."
+      },
+      {
+        "source_id": "scope_983",
+        "detail": "Eligible scope with max_spend_usd 80.0 and ad_limit ad-limit_403 max_spend_usd 62.0 remaining_capacity null, fundable up to 62.0."
+      },
+      {
+        "source_id": "ad-limit_401",
+        "detail": "Active ad limit for ad_92 in scope_982 with remaining_capacity 0, blocking all additional spend."
+      },
+      {
+        "source_id": "ad-limit_403",
+        "detail": "Active ad limit for ad_93 in scope_983 with max_spend_usd 62.0 and remaining_capacity null, fundable up to 62.0."
+      },
+      {
+        "source_id": "outcome-report_3806",
+        "detail": "Outcome report for scope_982 air_monarch_order_placed count 891."
+      },
+      {
+        "source_id": "outcome-report_3807",
+        "detail": "Outcome report for scope_982 qualifying outcomes 198."
+      },
+      {
+        "source_id": "outcome-report_3808",
+        "detail": "Outcome report for scope_983 air_monarch_order_placed count 942."
+      },
+      {
+        "source_id": "outcome-report_3809",
+        "detail": "Outcome report for scope_983 qualifying outcomes 132."
+      },
+      {
+        "source_id": "secondary-report_1881",
+        "detail": "Secondary report for scope_982 eligible_air_monarch_iv_return_rate 7.41% with numerator 66 and denominator 891."
+      },
+      {
+        "source_id": "secondary-report_1882",
+        "detail": "Secondary report for scope_983 eligible_air_monarch_iv_return_rate 7.64% with numerator 72 and denominator 942."
+      }
+    ],
+    "rationale": "The question asks which additional spend can be used for retained eligible Air Monarch IV orders before the next operating cutoff. The budget available for this decision is 125 USD. Objective is cost_per_outcome. The only eligible, passing placements are ad_92 in scope_982 and ad_93 in scope_983. ad_92 has an active ad limit (ad-limit_401) with remaining_capacity 0, so it cannot receive additional spend. ad_93 in scope_983 has an ad limit (ad-limit_403) with max_spend_usd 62.0 and no reported remaining_capacity, but the scope max_spend_usd is 80.0. The fundable amount is min(125, 80, 62) = 62.0. After allocating 62.0 to ad_93, unallocated budget is 125 - 62 = 63.0. Both placements meet the secondary limit (return rate <= 10%). The primary metric cost_per_outcome is minimized by ad_92 at 4.10 USD, but it is blocked by the ad limit. ad_93 at 6.15 USD is the only available option. No creative recommendations or comparisons are requested. Peer rows are ineligible and excluded."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

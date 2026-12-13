@@ -1,0 +1,359 @@
+{
+  "case_id": "case_227",
+  "request": {
+    "case_id": "case_227",
+    "campaign_id": "campaign_26",
+    "question": "Can we commit the last $155 today? The client needs net contribution from retained Coastal Collection orders and wants a plan before the booking deadline. Require at least 10 confirmed outcomes before funding an unproven option. Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+    "as_of": "2026-06-17",
+    "decision_deadline": "2026-06-20",
+    "budget_usd": "155",
+    "objective": "net_value",
+    "success_event": "retained_eligible_coastal_collection_order",
+    "outcome_value_usd": "42.0",
+    "incentive_cost_usd": "",
+    "secondary_metric": "coastal_collection_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_26"
+      },
+      "source_ids": [
+        "campaign_26"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_227",
+        "campaign_id": "campaign_26",
+        "as_of": "2026-06-17"
+      },
+      "source_ids": [
+        "ad-limit_92",
+        "ad_123",
+        "ad_124",
+        "ad_125",
+        "ad_126",
+        "ad_182",
+        "campaign_26",
+        "case_227",
+        "delivery_975",
+        "delivery_976",
+        "outcome-report_1997",
+        "outcome-report_1998",
+        "outcome-report_1999",
+        "outcome-report_2000",
+        "scope_435",
+        "secondary-report_1044",
+        "secondary-report_1045"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_227",
+        "as_of": "2026-06-17"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_123",
+        "case_id": "case_227",
+        "as_of": "2026-06-17"
+      },
+      "source_ids": [
+        "ad_123"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_125",
+        "case_id": "case_227",
+        "as_of": "2026-06-17"
+      },
+      "source_ids": [
+        "ad_125"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_124",
+        "case_id": "case_227",
+        "as_of": "2026-06-17"
+      },
+      "source_ids": [
+        "ad_124"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_126",
+        "case_id": "case_227",
+        "as_of": "2026-06-17"
+      },
+      "source_ids": [
+        "ad_126"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_182",
+        "case_id": "case_227",
+        "as_of": "2026-06-17"
+      },
+      "source_ids": [
+        "ad_182"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_92",
+    "ad_123",
+    "ad_124",
+    "ad_125",
+    "ad_126",
+    "ad_182",
+    "campaign_26",
+    "case_227",
+    "delivery_975",
+    "delivery_976",
+    "outcome-report_1997",
+    "outcome-report_1998",
+    "outcome-report_1999",
+    "outcome-report_2000",
+    "scope_435",
+    "secondary-report_1044",
+    "secondary-report_1045"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [
+      "outcome-report_2001"
+    ],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_227",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_124",
+            "scope": {
+              "scope_id": "scope_435"
+            },
+            "allocation_usd": 77.0
+          }
+        ],
+        "unallocated_budget_usd": 78.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_124",
+            "scope": {
+              "scope_id": "scope_435"
+            },
+            "spend_usd": 94.21,
+            "qualifying_outcomes": 12,
+            "primary": {
+              "name": "net_value",
+              "value": 409.79,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "coastal_collection_return_rate",
+              "value": 5.83,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 6,
+              "denominator": 103
+            }
+          },
+          {
+            "ad_variant_id": "ad_123",
+            "scope": {
+              "scope_id": "scope_435"
+            },
+            "spend_usd": 94.21,
+            "qualifying_outcomes": null,
+            "primary": {
+              "name": "net_value",
+              "value": null,
+              "unit": "USD",
+              "status": "pending"
+            },
+            "secondary": {
+              "name": "coastal_collection_return_rate",
+              "value": 5.56,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 6,
+              "denominator": 108
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "ad-limit_92",
+            "detail": "Limits ad_124 to a maximum spend of 77 USD."
+          },
+          {
+            "source_id": "campaign_26",
+            "detail": "Objective is net contribution; requires 10+ confirmed outcomes for unproven options."
+          },
+          {
+            "source_id": "outcome-report_1999",
+            "detail": "Confirms 12 outcomes for ad_124."
+          },
+          {
+            "source_id": "outcome-report_2000",
+            "detail": "Outcome count for ad_123 is pending/unconfirmed."
+          }
+        ],
+        "rationale": "We can allocate 77 USD to ad_124, which is the maximum remaining capacity under the current ad limit (ad-limit_92). Ad_124 is the only proven option with 12 confirmed outcomes (exceeding the 10-outcome threshold) and a return rate of 5.83%, which meets the 8% limit. Ad_123 is excluded from funding because its primary net value metric is pending and it has not met the 10-confirmed-outcome threshold. The remaining 78 USD cannot be allocated to ad_124 due to the ad limit, and no other eligible, proven options exist."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the only fundable, proven ad variant (ad_124) and adheres to the budget, ad limit, and outcome threshold constraints."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_227",
+      "prompt_tokens": 8920,
+      "completion_tokens": 883,
+      "latency_ms": 3567,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_227",
+      "prompt_tokens": 7893,
+      "completion_tokens": 55,
+      "latency_ms": 1582,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_227",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_435"
+        },
+        "allocation_usd": 77.0
+      }
+    ],
+    "unallocated_budget_usd": 78.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_435"
+        },
+        "spend_usd": 94.21,
+        "qualifying_outcomes": 12,
+        "primary": {
+          "name": "net_value",
+          "value": 409.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.83,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 103
+        }
+      },
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_435"
+        },
+        "spend_usd": 94.21,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 108
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_92",
+        "detail": "Limits ad_124 to a maximum spend of 77 USD."
+      },
+      {
+        "source_id": "campaign_26",
+        "detail": "Objective is net contribution; requires 10+ confirmed outcomes for unproven options."
+      },
+      {
+        "source_id": "outcome-report_1999",
+        "detail": "Confirms 12 outcomes for ad_124."
+      },
+      {
+        "source_id": "outcome-report_2000",
+        "detail": "Outcome count for ad_123 is pending/unconfirmed."
+      }
+    ],
+    "rationale": "We can allocate 77 USD to ad_124, which is the maximum remaining capacity under the current ad limit (ad-limit_92). Ad_124 is the only proven option with 12 confirmed outcomes (exceeding the 10-outcome threshold) and a return rate of 5.83%, which meets the 8% limit. Ad_123 is excluded from funding because its primary net value metric is pending and it has not met the 10-confirmed-outcome threshold. The remaining 78 USD cannot be allocated to ad_124 due to the ad limit, and no other eligible, proven options exist."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

@@ -1,0 +1,427 @@
+{
+  "case_id": "case_212",
+  "request": {
+    "case_id": "case_212",
+    "campaign_id": "campaign_26",
+    "question": "The latest performance deck credits one creative for net contribution from retained Coastal Collection orders. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+    "as_of": "2026-06-18",
+    "decision_deadline": "2026-06-21",
+    "budget_usd": "155",
+    "objective": "net_value",
+    "success_event": "retained_eligible_coastal_collection_order",
+    "outcome_value_usd": "42.0",
+    "incentive_cost_usd": "",
+    "secondary_metric": "coastal_collection_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_26"
+      },
+      "source_ids": [
+        "campaign_26"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_212",
+        "campaign_id": "campaign_26",
+        "as_of": "2026-06-18"
+      },
+      "source_ids": [
+        "ad-limit_216",
+        "ad-limit_217",
+        "ad_123",
+        "ad_124",
+        "ad_125",
+        "ad_126",
+        "ad_182",
+        "campaign_26",
+        "case_212",
+        "delivery_1496",
+        "delivery_1497",
+        "delivery_1498",
+        "outcome-report_3146",
+        "outcome-report_3147",
+        "outcome-report_3148",
+        "outcome-report_3149",
+        "outcome-report_3150",
+        "outcome-report_3151",
+        "outcome-report_3152",
+        "scope_772",
+        "scope_773",
+        "secondary-report_1565",
+        "secondary-report_1566",
+        "secondary-report_1567"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_212",
+        "as_of": "2026-06-18"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_123",
+        "case_id": "case_212",
+        "as_of": "2026-06-18"
+      },
+      "source_ids": [
+        "ad_123"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_125",
+        "case_id": "case_212",
+        "as_of": "2026-06-18"
+      },
+      "source_ids": [
+        "ad_125"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_124",
+        "case_id": "case_212",
+        "as_of": "2026-06-18"
+      },
+      "source_ids": [
+        "ad_124"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_126",
+        "case_id": "case_212",
+        "as_of": "2026-06-18"
+      },
+      "source_ids": [
+        "ad_126"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_182",
+        "case_id": "case_212",
+        "as_of": "2026-06-18"
+      },
+      "source_ids": [
+        "ad_182"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_216",
+    "ad-limit_217",
+    "ad_123",
+    "ad_124",
+    "ad_125",
+    "ad_126",
+    "ad_182",
+    "campaign_26",
+    "case_212",
+    "delivery_1496",
+    "delivery_1497",
+    "delivery_1498",
+    "outcome-report_3146",
+    "outcome-report_3147",
+    "outcome-report_3148",
+    "outcome-report_3149",
+    "outcome-report_3150",
+    "outcome-report_3151",
+    "outcome-report_3152",
+    "scope_772",
+    "scope_773",
+    "secondary-report_1565",
+    "secondary-report_1566",
+    "secondary-report_1567"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_212",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_123",
+            "scope": {
+              "scope_id": "scope_772"
+            },
+            "allocation_usd": 77.0
+          },
+          {
+            "ad_variant_id": "ad_124",
+            "scope": {
+              "scope_id": "scope_773"
+            },
+            "allocation_usd": 35.0
+          }
+        ],
+        "unallocated_budget_usd": 43.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_123",
+            "scope": {
+              "scope_id": "scope_772"
+            },
+            "spend_usd": 1233.76,
+            "qualifying_outcomes": 176,
+            "primary": {
+              "name": "net_value",
+              "value": 6158.24,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "coastal_collection_return_rate",
+              "value": 6.25,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 66,
+              "denominator": 1056
+            }
+          },
+          {
+            "ad_variant_id": "ad_124",
+            "scope": {
+              "scope_id": "scope_772"
+            },
+            "spend_usd": 1233.76,
+            "qualifying_outcomes": 110,
+            "primary": {
+              "name": "net_value",
+              "value": 3386.24,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "coastal_collection_return_rate",
+              "value": 5.56,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 42,
+              "denominator": 756
+            }
+          },
+          {
+            "ad_variant_id": "ad_124",
+            "scope": {
+              "scope_id": "scope_773"
+            },
+            "spend_usd": 1310.87,
+            "qualifying_outcomes": 77,
+            "primary": {
+              "name": "net_value",
+              "value": 1923.13,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "coastal_collection_return_rate",
+              "value": 4.55,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 33,
+              "denominator": 726
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_212",
+            "detail": "Objective is net_value, secondary limit is 8% return rate."
+          },
+          {
+            "source_id": "ad_123",
+            "detail": "Highest net value performer in New York (scope_772)."
+          },
+          {
+            "source_id": "ad_124",
+            "detail": "Only eligible performer in Massachusetts (scope_773)."
+          }
+        ],
+        "rationale": "Ad 123 is the top performer for net value in New York (scope_772) and meets the return rate guardrail (6.25% <= 8%). Ad 124 is the only eligible performer in Massachusetts (scope_773) and also meets the guardrail (4.55% <= 8%). We have allocated the full remaining capacity for these scopes (77 USD for scope_772 and 35 USD for scope_773). The remaining 43 USD is unallocated as all eligible, passing placements have reached their scope caps."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the top-performing creative (ad_123) for New York and the only eligible performer for Massachusetts (ad_124), respects all scope caps, and adheres to the secondary return rate guardrail."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_212",
+      "prompt_tokens": 9839,
+      "completion_tokens": 1109,
+      "latency_ms": 3975,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_212",
+      "prompt_tokens": 8940,
+      "completion_tokens": 70,
+      "latency_ms": 1326,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_212",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_772"
+        },
+        "allocation_usd": 77.0
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_773"
+        },
+        "allocation_usd": 35.0
+      }
+    ],
+    "unallocated_budget_usd": 43.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_772"
+        },
+        "spend_usd": 1233.76,
+        "qualifying_outcomes": 176,
+        "primary": {
+          "name": "net_value",
+          "value": 6158.24,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 66,
+          "denominator": 1056
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_772"
+        },
+        "spend_usd": 1233.76,
+        "qualifying_outcomes": 110,
+        "primary": {
+          "name": "net_value",
+          "value": 3386.24,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 756
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_773"
+        },
+        "spend_usd": 1310.87,
+        "qualifying_outcomes": 77,
+        "primary": {
+          "name": "net_value",
+          "value": 1923.13,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 4.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 33,
+          "denominator": 726
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_212",
+        "detail": "Objective is net_value, secondary limit is 8% return rate."
+      },
+      {
+        "source_id": "ad_123",
+        "detail": "Highest net value performer in New York (scope_772)."
+      },
+      {
+        "source_id": "ad_124",
+        "detail": "Only eligible performer in Massachusetts (scope_773)."
+      }
+    ],
+    "rationale": "Ad 123 is the top performer for net value in New York (scope_772) and meets the return rate guardrail (6.25% <= 8%). Ad 124 is the only eligible performer in Massachusetts (scope_773) and also meets the guardrail (4.55% <= 8%). We have allocated the full remaining capacity for these scopes (77 USD for scope_772 and 35 USD for scope_773). The remaining 43 USD is unallocated as all eligible, passing placements have reached their scope caps."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

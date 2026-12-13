@@ -1,0 +1,408 @@
+{
+  "case_id": "case_59",
+  "request": {
+    "case_id": "case_59",
+    "campaign_id": "campaign_22",
+    "question": "CHAGEE has one Los Angeles pickup placement and finance now cares about contribution from the whole pickup basket. Use the signed contribution terms for each ad and choose the better economic booking inside the cancellation ceiling. Count each paid featured tiramisu drink order once, after fulfillment. The reservations are full-budget alternatives. Use at most one and leave the budget unallocated if neither offers positive net value. For each, project whole qualifying outcomes by multiplying its reservation price by historical outcomes per historical ad dollar and rounding down. Use the signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution. Use the settled historical secondary rate to check eligibility.",
+    "as_of": "2026-07-24",
+    "decision_deadline": "2026-07-26",
+    "budget_usd": "135",
+    "objective": "net_value",
+    "success_event": "fulfilled_paid_featured_tiramisu_drink_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "0.55",
+    "secondary_metric": "paid_pickup_cancellation_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_22"
+      },
+      "source_ids": [
+        "campaign_22"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_59",
+        "campaign_id": "campaign_22",
+        "as_of": "2026-07-24"
+      },
+      "source_ids": [
+        "ad-limit_737",
+        "ad-limit_739",
+        "ad_101",
+        "ad_102",
+        "ad_103",
+        "ad_104",
+        "ad_105",
+        "ad_106",
+        "ad_175",
+        "ad_176",
+        "campaign_22",
+        "case_59",
+        "delivery_740",
+        "delivery_741",
+        "delivery_831",
+        "delivery_832",
+        "delivery_833",
+        "outcome-report_1081",
+        "outcome-report_1082",
+        "outcome-report_1083",
+        "outcome-report_1084",
+        "outcome-report_1665",
+        "outcome-report_1666",
+        "outcome-report_1667",
+        "outcome-report_1668",
+        "outcome-report_1670",
+        "outcome-report_1671",
+        "scope_340",
+        "scope_341",
+        "secondary-report_900",
+        "secondary-report_901",
+        "secondary-report_902"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_59",
+        "as_of": "2026-07-24"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_104",
+        "case_id": "case_59",
+        "as_of": "2026-07-24"
+      },
+      "source_ids": [
+        "ad_104"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_106",
+        "case_id": "case_59",
+        "as_of": "2026-07-24"
+      },
+      "source_ids": [
+        "ad_106"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_105",
+        "case_id": "case_59",
+        "as_of": "2026-07-24"
+      },
+      "source_ids": [
+        "ad_105"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_101",
+        "case_id": "case_59",
+        "as_of": "2026-07-24"
+      },
+      "source_ids": [
+        "ad_101"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_102",
+        "case_id": "case_59",
+        "as_of": "2026-07-24"
+      },
+      "source_ids": [
+        "ad_102"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_103",
+        "case_id": "case_59",
+        "as_of": "2026-07-24"
+      },
+      "source_ids": [
+        "ad_103"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_175",
+        "case_id": "case_59",
+        "as_of": "2026-07-24"
+      },
+      "source_ids": [
+        "ad_175"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_176",
+        "case_id": "case_59",
+        "as_of": "2026-07-24"
+      },
+      "source_ids": [
+        "ad_176"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_737",
+    "ad-limit_739",
+    "ad_101",
+    "ad_102",
+    "ad_103",
+    "ad_104",
+    "ad_105",
+    "ad_106",
+    "ad_175",
+    "ad_176",
+    "campaign_22",
+    "case_59",
+    "delivery_740",
+    "delivery_741",
+    "delivery_831",
+    "delivery_832",
+    "delivery_833",
+    "outcome-report_1081",
+    "outcome-report_1082",
+    "outcome-report_1083",
+    "outcome-report_1084",
+    "outcome-report_1665",
+    "outcome-report_1666",
+    "outcome-report_1667",
+    "outcome-report_1668",
+    "outcome-report_1670",
+    "outcome-report_1671",
+    "scope_340",
+    "scope_341",
+    "secondary-report_900",
+    "secondary-report_901",
+    "secondary-report_902"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [
+      "outcome-report_1669"
+    ],
+    "secondary_reports": [],
+    "ad_limits": [
+      "ad-limit_738"
+    ],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_59",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_101",
+            "scope": {
+              "scope_id": "scope_340"
+            },
+            "allocation_usd": 135.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_101",
+            "scope": {
+              "scope_id": "scope_340"
+            },
+            "spend_usd": 1024.2,
+            "qualifying_outcomes": 160,
+            "primary": {
+              "name": "net_value",
+              "value": 359.8,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "paid_pickup_cancellation_rate",
+              "value": 6.19,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 60,
+              "denominator": 970
+            }
+          },
+          {
+            "ad_variant_id": "ad_102",
+            "scope": {
+              "scope_id": "scope_340"
+            },
+            "spend_usd": 1024.2,
+            "qualifying_outcomes": 220,
+            "primary": {
+              "name": "net_value",
+              "value": 240.8,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "paid_pickup_cancellation_rate",
+              "value": 5.88,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 47,
+              "denominator": 799
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "ad-limit_737",
+            "detail": "Signed finance terms for ad_101: $9.20 contribution per order."
+          },
+          {
+            "source_id": "ad-limit_739",
+            "detail": "Signed finance terms for ad_102: $6.30 contribution per order."
+          }
+        ],
+        "rationale": "Both ad_101 and ad_102 are eligible and meet the cancellation rate limit of 8%. For ad_101, projected outcomes = floor(135 / 1024.2 * 160) = 21. Net value = (21 * ($9.20 - $0.55)) - $135 = $46.65. For ad_102, projected outcomes = floor(135 / 1024.2 * 220) = 28. Net value = (28 * ($6.30 - $0.55)) - $135 = $26.00. Ad_101 provides higher net value ($46.65 vs $26.00) and is selected for the full $135 budget."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly calculates projected outcomes and net value for both eligible ads, identifies ad_101 as the superior economic choice, and adheres to all budget and secondary metric constraints."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_59",
+      "prompt_tokens": 17380,
+      "completion_tokens": 867,
+      "latency_ms": 185214,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_59",
+      "prompt_tokens": 16361,
+      "completion_tokens": 58,
+      "latency_ms": 3412,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_59",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_340"
+        },
+        "allocation_usd": 135.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_340"
+        },
+        "spend_usd": 1024.2,
+        "qualifying_outcomes": 160,
+        "primary": {
+          "name": "net_value",
+          "value": 359.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 6.19,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 970
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_340"
+        },
+        "spend_usd": 1024.2,
+        "qualifying_outcomes": 220,
+        "primary": {
+          "name": "net_value",
+          "value": 240.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 47,
+          "denominator": 799
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_737",
+        "detail": "Signed finance terms for ad_101: $9.20 contribution per order."
+      },
+      {
+        "source_id": "ad-limit_739",
+        "detail": "Signed finance terms for ad_102: $6.30 contribution per order."
+      }
+    ],
+    "rationale": "Both ad_101 and ad_102 are eligible and meet the cancellation rate limit of 8%. For ad_101, projected outcomes = floor(135 / 1024.2 * 160) = 21. Net value = (21 * ($9.20 - $0.55)) - $135 = $46.65. For ad_102, projected outcomes = floor(135 / 1024.2 * 220) = 28. Net value = (28 * ($6.30 - $0.55)) - $135 = $26.00. Ad_101 provides higher net value ($46.65 vs $26.00) and is selected for the full $135 budget."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

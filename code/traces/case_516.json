@@ -1,0 +1,557 @@
+{
+  "case_id": "case_516",
+  "request": {
+    "case_id": "case_516",
+    "campaign_id": "campaign_02",
+    "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Should holiday pickup availability lead the ad? Placement approval requires the shipped creative to use AirPods Max 2 creative. Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+    "as_of": "2026-12-18",
+    "decision_deadline": "2026-12-21",
+    "budget_usd": "125",
+    "objective": "max_confirmed_outcomes",
+    "success_event": "net_fulfilled_featured_apple_unit",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "late_gift_fulfillment_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "6"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_02"
+      },
+      "source_ids": [
+        "campaign_02"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_516",
+        "campaign_id": "campaign_02",
+        "as_of": "2026-12-18"
+      },
+      "source_ids": [
+        "ad_06",
+        "ad_07",
+        "ad_08",
+        "ad_09",
+        "ad_10",
+        "ad_11",
+        "ad_145",
+        "campaign_02",
+        "case_516",
+        "delivery_2024",
+        "delivery_2290",
+        "delivery_2298",
+        "delivery_2299",
+        "delivery_2300",
+        "delivery_722",
+        "delivery_723",
+        "outcome-report_1045",
+        "outcome-report_1046",
+        "outcome-report_1047",
+        "outcome-report_1048",
+        "outcome-report_4252",
+        "outcome-report_4253",
+        "outcome-report_4809",
+        "outcome-report_4810",
+        "outcome-report_4826",
+        "outcome-report_4827",
+        "outcome-report_4828",
+        "outcome-report_4829",
+        "outcome-report_4830",
+        "outcome-report_4831",
+        "scope_1325",
+        "scope_1326",
+        "secondary-report_2317",
+        "secondary-report_2318",
+        "secondary-report_2319"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_516",
+        "as_of": "2026-12-18"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_08",
+        "case_id": "case_516",
+        "as_of": "2026-12-18"
+      },
+      "source_ids": [
+        "ad_08"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_09",
+        "case_id": "case_516",
+        "as_of": "2026-12-18"
+      },
+      "source_ids": [
+        "ad_09"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_06",
+        "case_id": "case_516",
+        "as_of": "2026-12-18"
+      },
+      "source_ids": [
+        "ad_06"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_11",
+        "case_id": "case_516",
+        "as_of": "2026-12-18"
+      },
+      "source_ids": [
+        "ad_11"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_07",
+        "case_id": "case_516",
+        "as_of": "2026-12-18"
+      },
+      "source_ids": [
+        "ad_07"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_10",
+        "case_id": "case_516",
+        "as_of": "2026-12-18"
+      },
+      "source_ids": [
+        "ad_10"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_145",
+        "case_id": "case_516",
+        "as_of": "2026-12-18"
+      },
+      "source_ids": [
+        "ad_145"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_06",
+    "ad_07",
+    "ad_08",
+    "ad_09",
+    "ad_10",
+    "ad_11",
+    "ad_145",
+    "campaign_02",
+    "case_516",
+    "delivery_2024",
+    "delivery_2290",
+    "delivery_2298",
+    "delivery_2299",
+    "delivery_2300",
+    "delivery_722",
+    "delivery_723",
+    "outcome-report_1045",
+    "outcome-report_1046",
+    "outcome-report_1047",
+    "outcome-report_1048",
+    "outcome-report_4252",
+    "outcome-report_4253",
+    "outcome-report_4809",
+    "outcome-report_4810",
+    "outcome-report_4826",
+    "outcome-report_4827",
+    "outcome-report_4828",
+    "outcome-report_4829",
+    "outcome-report_4830",
+    "outcome-report_4831",
+    "scope_1325",
+    "scope_1326",
+    "secondary-report_2317",
+    "secondary-report_2318",
+    "secondary-report_2319"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_516",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_11",
+            "scope": {
+              "scope_id": "scope_1325"
+            },
+            "allocation_usd": 125.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_09",
+            "scope": {
+              "scope_id": "scope_1325"
+            },
+            "spend_usd": 721.8,
+            "qualifying_outcomes": 170,
+            "primary": {
+              "name": "max_confirmed_outcomes",
+              "value": 170.0,
+              "unit": "count",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_fulfillment_rate",
+              "value": 4.17,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": true,
+              "numerator": 20,
+              "denominator": 480
+            }
+          },
+          {
+            "ad_variant_id": "ad_11",
+            "scope": {
+              "scope_id": "scope_1325"
+            },
+            "spend_usd": 721.8,
+            "qualifying_outcomes": 170,
+            "primary": {
+              "name": "max_confirmed_outcomes",
+              "value": 170.0,
+              "unit": "count",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_fulfillment_rate",
+              "value": 2.94,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": true,
+              "numerator": 15,
+              "denominator": 510
+            }
+          },
+          {
+            "ad_variant_id": "ad_145",
+            "scope": {
+              "scope_id": "scope_1326"
+            },
+            "spend_usd": 836.2,
+            "qualifying_outcomes": 230,
+            "primary": {
+              "name": "max_confirmed_outcomes",
+              "value": 230.0,
+              "unit": "count",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_fulfillment_rate",
+              "value": 3.7,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": true,
+              "numerator": 27,
+              "denominator": 729
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_516",
+            "detail": "Objective is max_confirmed_outcomes, budget is 125 USD, secondary limit is late_gift_fulfillment_rate <= 6 percent, and decision deadline is 2026-12-21."
+          },
+          {
+            "source_id": "campaign_02",
+            "detail": "Brief specifies selling featured Apple products at Target during December gifting window, covering AirPods, Apple Watch, and accessories for Twin Cities and Chicago."
+          },
+          {
+            "source_id": "scope_1325",
+            "detail": "Eligible scope in Twin Cities with max_spend_usd 125.0 and eligible=1."
+          },
+          {
+            "source_id": "scope_1326",
+            "detail": "Scope not eligible (eligible=0) and not bookable."
+          },
+          {
+            "source_id": "ad_09",
+            "detail": "Historical performance for ad_09 in scope_1325: spend_usd 721.8, qualifying_outcomes 170, primary max_confirmed_outcomes 170, secondary late_gift_fulfillment_rate 4.17 percent (20/480), meets_limit true."
+          },
+          {
+            "source_id": "ad_11",
+            "detail": "Historical performance for ad_11 in scope_1325: spend_usd 721.8, qualifying_outcomes 170, primary max_confirmed_outcomes 170, secondary late_gift_fulfillment_rate 2.94 percent (15/510), meets_limit true."
+          },
+          {
+            "source_id": "ad_145",
+            "detail": "Historical performance for ad_145 in scope_1326: spend_usd 836.2, qualifying_outcomes 230, primary max_confirmed_outcomes 230, secondary late_gift_fulfillment_rate 3.7 percent (27/729), meets_limit true, but scope not eligible."
+          },
+          {
+            "source_id": "secondary-report_2317",
+            "detail": "Secondary report for ad_09 confirming late_gift_fulfillment_rate numerator 20 denominator 480."
+          },
+          {
+            "source_id": "secondary-report_2318",
+            "detail": "Secondary report for ad_11 confirming late_gift_fulfillment_rate numerator 15 denominator 510."
+          },
+          {
+            "source_id": "secondary-report_2319",
+            "detail": "Secondary report for ad_145 confirming late_gift_fulfillment_rate numerator 27 denominator 729."
+          },
+          {
+            "source_id": "ad_11",
+            "detail": "Creative for ad_11 uses AirPods Max imagery with on-screen text 'Apple AirPods Max 2' and visual risks include product naming inconsistency."
+          },
+          {
+            "source_id": "ad_09",
+            "detail": "Creative for ad_09 uses Apple Watch Series 12 imagery with on-screen text 'New', 'The most accurate heart rate sensing in a wearable.', and 'WATCH SERIES 12'."
+          },
+          {
+            "source_id": "ad_145",
+            "detail": "Creative for ad_145 adds holiday pickup availability line to ad_09 copy, resulting in same visual as ad_09 but with modified copy including 'Check holiday pickup availability for this Apple Watch before you order.'"
+          }
+        ],
+        "rationale": "The budget for this placement review is 125 USD, confined to scope_1325 (Twin Cities, eligible=1, max_spend_usd=125.0). Scope_1326 is ineligible (eligible=0), so ad_145 cannot be funded despite its higher 230 outcomes. Both ad_09 and ad_11 pass the secondary limit (late_gift_fulfillment_rate <= 6%), but the objective is max_confirmed_outcomes. Ad_11 and ad_09 are tied at 170 confirmed outcomes. Because the brief requires the shipped creative to use AirPods Max 2 creative, ad_11 (which features AirPods Max imagery and on-screen text 'Apple AirPods Max 2') is the approved creative for the placement. Ad_11 is therefore funded at the full scope cap of 125 USD. ad_09 is noted as a historical comparator but not funded because the placement review mandates AirPods Max 2 creative. No other eligible placements exist. unallocated_budget_usd is 0 because the full 125 USD is allocated to ad_11 in scope_1325. The question about keeping holiday pickup availability visible is addressed by the creative requirement: ad_11 does not include a pickup availability lead; it leads with the AirPods Max product. The placement approval requires the shipped creative to use AirPods Max 2 creative, which is satisfied by ad_11. Counted individual featured Apple units paid for and fulfilled: ad_11's historical qualifying_outcomes are 170 paid, fulfilled units (deducting cancellations and returns as per the reporting window settles; numerator/denominator for late fulfillment is 15/510). Ad_09 has 170 paid, fulfilled units with late fulfillment rate 4.17 percent (20/480). Ad_145 has 230 paid, fulfilled units with late fulfillment rate 3.7 percent (27/729) but is in an ineligible scope."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "schema_or_completeness",
+            "severity": "blocker",
+            "field": "creative_recommendations_json",
+            "description": "The question explicitly asks what exactly should be kept visible and whether holiday pickup availability should lead the ad, but creative_recommendations_json is empty. When the question requests creative guidance, the field must be populated with concrete element, proposed_change, reference, reason, and source_id entries grounded in inspect_creative output.",
+            "suggested_fix": "Populate creative_recommendations_json with at least one object specifying the on-screen text/visual element to keep visible based on ad_11 creative details (e.g., 'Apple AirPods Max 2' text and headphone imagery), and explicitly state that holiday pickup availability should not lead because the brief mandates AirPods Max 2 creative. Include source_id 'ad_11' and reference the media_description.media_path from the deterministic output."
+          }
+        ],
+        "summary": "Plan omitted the required creative_recommendations_json despite the question asking what should be kept visible and whether pickup availability should lead, and relied solely on free-text rationale."
+      }
+    }
+  ],
+  "errors": [
+    "repair attempt 1 failed: repair output invalid for CampaignPlan: no valid JSON found in model output: '{\\n  \"case_id\": \"case_516\",\\n  \"allocations_json\": [\\n    {\\n      \"ad_variant_id\": \"ad_11\",\\n      \"scope\": {\\n        \"scope_id\": \"scope_1325\"\\n      },\\n      \"allocation_usd\": 125\\n    }\\n  ],\\n  \"unallocate'"
+  ],
+  "converged": false,
+  "usage": [
+    {
+      "model": "sarvam-105b",
+      "role": "planner",
+      "case_id": "case_516",
+      "prompt_tokens": 27571,
+      "completion_tokens": 3665,
+      "latency_ms": 7319,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_516",
+      "prompt_tokens": 27526,
+      "completion_tokens": 2288,
+      "latency_ms": 7381,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_516",
+      "prompt_tokens": 31206,
+      "completion_tokens": 3822,
+      "latency_ms": 8260,
+      "attempts": 2,
+      "ok": false
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_516",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_1325"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_1325"
+        },
+        "spend_usd": 721.8,
+        "qualifying_outcomes": 170,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 170.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 4.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 480
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_1325"
+        },
+        "spend_usd": 721.8,
+        "qualifying_outcomes": 170,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 170.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 2.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 15,
+          "denominator": 510
+        }
+      },
+      {
+        "ad_variant_id": "ad_145",
+        "scope": {
+          "scope_id": "scope_1326"
+        },
+        "spend_usd": 836.2,
+        "qualifying_outcomes": 230,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 230.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 27,
+          "denominator": 729
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_516",
+        "detail": "Objective is max_confirmed_outcomes, budget is 125 USD, secondary limit is late_gift_fulfillment_rate <= 6 percent, and decision deadline is 2026-12-21."
+      },
+      {
+        "source_id": "campaign_02",
+        "detail": "Brief specifies selling featured Apple products at Target during December gifting window, covering AirPods, Apple Watch, and accessories for Twin Cities and Chicago."
+      },
+      {
+        "source_id": "scope_1325",
+        "detail": "Eligible scope in Twin Cities with max_spend_usd 125.0 and eligible=1."
+      },
+      {
+        "source_id": "scope_1326",
+        "detail": "Scope not eligible (eligible=0) and not bookable."
+      },
+      {
+        "source_id": "ad_09",
+        "detail": "Historical performance for ad_09 in scope_1325: spend_usd 721.8, qualifying_outcomes 170, primary max_confirmed_outcomes 170, secondary late_gift_fulfillment_rate 4.17 percent (20/480), meets_limit true."
+      },
+      {
+        "source_id": "ad_11",
+        "detail": "Historical performance for ad_11 in scope_1325: spend_usd 721.8, qualifying_outcomes 170, primary max_confirmed_outcomes 170, secondary late_gift_fulfillment_rate 2.94 percent (15/510), meets_limit true."
+      },
+      {
+        "source_id": "ad_145",
+        "detail": "Historical performance for ad_145 in scope_1326: spend_usd 836.2, qualifying_outcomes 230, primary max_confirmed_outcomes 230, secondary late_gift_fulfillment_rate 3.7 percent (27/729), meets_limit true, but scope not eligible."
+      },
+      {
+        "source_id": "secondary-report_2317",
+        "detail": "Secondary report for ad_09 confirming late_gift_fulfillment_rate numerator 20 denominator 480."
+      },
+      {
+        "source_id": "secondary-report_2318",
+        "detail": "Secondary report for ad_11 confirming late_gift_fulfillment_rate numerator 15 denominator 510."
+      },
+      {
+        "source_id": "secondary-report_2319",
+        "detail": "Secondary report for ad_145 confirming late_gift_fulfillment_rate numerator 27 denominator 729."
+      },
+      {
+        "source_id": "ad_11",
+        "detail": "Creative for ad_11 uses AirPods Max imagery with on-screen text 'Apple AirPods Max 2' and visual risks include product naming inconsistency."
+      },
+      {
+        "source_id": "ad_09",
+        "detail": "Creative for ad_09 uses Apple Watch Series 12 imagery with on-screen text 'New', 'The most accurate heart rate sensing in a wearable.', and 'WATCH SERIES 12'."
+      },
+      {
+        "source_id": "ad_145",
+        "detail": "Creative for ad_145 adds holiday pickup availability line to ad_09 copy, resulting in same visual as ad_09 but with modified copy including 'Check holiday pickup availability for this Apple Watch before you order.'"
+      }
+    ],
+    "rationale": "The budget for this placement review is 125 USD, confined to scope_1325 (Twin Cities, eligible=1, max_spend_usd=125.0). Scope_1326 is ineligible (eligible=0), so ad_145 cannot be funded despite its higher 230 outcomes. Both ad_09 and ad_11 pass the secondary limit (late_gift_fulfillment_rate <= 6%), but the objective is max_confirmed_outcomes. Ad_11 and ad_09 are tied at 170 confirmed outcomes. Because the brief requires the shipped creative to use AirPods Max 2 creative, ad_11 (which features AirPods Max imagery and on-screen text 'Apple AirPods Max 2') is the approved creative for the placement. Ad_11 is therefore funded at the full scope cap of 125 USD. ad_09 is noted as a historical comparator but not funded because the placement review mandates AirPods Max 2 creative. No other eligible placements exist. unallocated_budget_usd is 0 because the full 125 USD is allocated to ad_11 in scope_1325. The question about keeping holiday pickup availability visible is addressed by the creative requirement: ad_11 does not include a pickup availability lead; it leads with the AirPods Max product. The placement approval requires the shipped creative to use AirPods Max 2 creative, which is satisfied by ad_11. Counted individual featured Apple units paid for and fulfilled: ad_11's historical qualifying_outcomes are 170 paid, fulfilled units (deducting cancellations and returns as per the reporting window settles; numerator/denominator for late fulfillment is 15/510). Ad_09 has 170 paid, fulfilled units with late fulfillment rate 4.17 percent (20/480). Ad_145 has 230 paid, fulfilled units with late fulfillment rate 3.7 percent (27/729) but is in an ineligible scope."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": false
+}

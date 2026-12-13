@@ -1,0 +1,494 @@
+{
+  "case_id": "case_465",
+  "request": {
+    "case_id": "case_465",
+    "campaign_id": "campaign_08",
+    "question": "How should we split $155 across the two approved markets for first completed eligible trade-in estimates? Say whether the proposed creative comparison should affect today’s spend. The draft creative question is ‘would a more explicit model check avoid low-quality starts?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count the first completed trade-in estimate for a supported device and condition.",
+    "as_of": "2026-11-04",
+    "decision_deadline": "2026-11-08",
+    "budget_usd": "155",
+    "objective": "cost_per_outcome",
+    "success_event": "first_completed_eligible_trade_in_estimate",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "invalid_estimate_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_08"
+      },
+      "source_ids": [
+        "campaign_08"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_465",
+        "campaign_id": "campaign_08",
+        "as_of": "2026-11-04"
+      },
+      "source_ids": [
+        "ad-limit_585",
+        "ad-limit_586",
+        "ad-limit_587",
+        "ad-limit_588",
+        "ad_154",
+        "ad_155",
+        "ad_214",
+        "ad_215",
+        "ad_37",
+        "ad_38",
+        "ad_39",
+        "ad_40",
+        "campaign_08",
+        "case_465",
+        "delivery_2438",
+        "delivery_2439",
+        "delivery_2440",
+        "outcome-report_5111",
+        "outcome-report_5112",
+        "outcome-report_5113",
+        "outcome-report_5114",
+        "outcome-report_5115",
+        "outcome-report_5116",
+        "scope_1431",
+        "scope_1432",
+        "secondary-report_2449",
+        "secondary-report_2450",
+        "secondary-report_2451"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_465",
+        "as_of": "2026-11-04"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_37",
+        "case_id": "case_465",
+        "as_of": "2026-11-04"
+      },
+      "source_ids": [
+        "ad_37"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_40",
+        "case_id": "case_465",
+        "as_of": "2026-11-04"
+      },
+      "source_ids": [
+        "ad_40"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_38",
+        "case_id": "case_465",
+        "as_of": "2026-11-04"
+      },
+      "source_ids": [
+        "ad_38"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_39",
+        "case_id": "case_465",
+        "as_of": "2026-11-04"
+      },
+      "source_ids": [
+        "ad_39"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_154",
+        "case_id": "case_465",
+        "as_of": "2026-11-04"
+      },
+      "source_ids": [
+        "ad_154"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_155",
+        "case_id": "case_465",
+        "as_of": "2026-11-04"
+      },
+      "source_ids": [
+        "ad_155"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_214",
+        "case_id": "case_465",
+        "as_of": "2026-11-04"
+      },
+      "source_ids": [
+        "ad_214"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_215",
+        "case_id": "case_465",
+        "as_of": "2026-11-04"
+      },
+      "source_ids": [
+        "ad_215"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_585",
+    "ad-limit_586",
+    "ad-limit_587",
+    "ad-limit_588",
+    "ad_154",
+    "ad_155",
+    "ad_214",
+    "ad_215",
+    "ad_37",
+    "ad_38",
+    "ad_39",
+    "ad_40",
+    "campaign_08",
+    "case_465",
+    "delivery_2438",
+    "delivery_2439",
+    "delivery_2440",
+    "outcome-report_5111",
+    "outcome-report_5112",
+    "outcome-report_5113",
+    "outcome-report_5114",
+    "outcome-report_5115",
+    "outcome-report_5116",
+    "scope_1431",
+    "scope_1432",
+    "secondary-report_2449",
+    "secondary-report_2450",
+    "secondary-report_2451"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_465",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_37",
+            "scope": {
+              "scope_id": "scope_1431"
+            },
+            "allocation_usd": 57.0
+          },
+          {
+            "ad_variant_id": "ad_38",
+            "scope": {
+              "scope_id": "scope_1432"
+            },
+            "allocation_usd": 88.0
+          }
+        ],
+        "unallocated_budget_usd": 10.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_37",
+            "scope": {
+              "scope_id": "scope_1431"
+            },
+            "spend_usd": 1336.8,
+            "qualifying_outcomes": 190,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.04,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "invalid_estimate_rate",
+              "value": 6.25,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 40,
+              "denominator": 640
+            }
+          },
+          {
+            "ad_variant_id": "ad_38",
+            "scope": {
+              "scope_id": "scope_1432"
+            },
+            "spend_usd": 1336.8,
+            "qualifying_outcomes": 120,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 11.14,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "invalid_estimate_rate",
+              "value": 5.59,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 72,
+              "denominator": 1288
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "A: current ad copy (implicit model check)",
+              "B: ad copy with explicit model check prompt"
+            ],
+            "varied": [
+              "copy explicitness of trade-in model qualification check"
+            ],
+            "held_fixed": [
+              "audience, placement, offer, CTA, spend per arm"
+            ],
+            "finding": null,
+            "decision_rule": "After both arms settle (by 2026-11-08), adopt arm B if invalid_estimate_rate <= 8% and cost_per_outcome < 7.04 USD; else retain arm A.",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": 10.0,
+            "fits_budget": null,
+            "fits_deadline": true
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_465",
+            "detail": "Campaign case ID, objective cost_per_outcome, budget 155, two markets California and New York."
+          },
+          {
+            "source_id": "scope_1431",
+            "detail": "California scope eligible 1, max_spend_usd 155, ad_37 fundable 57, secondary invalid_estimate_rate 6.25% passes 8% limit."
+          },
+          {
+            "source_id": "scope_1432",
+            "detail": "New York scope eligible 1, ad_38 fundable 88, secondary invalid_estimate_rate 5.59% passes 8% limit."
+          },
+          {
+            "source_id": "ad_37",
+            "detail": "CPA 7.04 USD, qualifying_outcomes 190, secondary meets limit, ad_limit max_fundable_usd 57."
+          },
+          {
+            "source_id": "ad_38",
+            "detail": "CPA 11.14 USD, qualifying_outcomes 120, secondary meets limit, ad_limit max_fundable_usd 88."
+          },
+          {
+            "source_id": "brief",
+            "detail": "Primary metric cost per completed eligible trade-in estimate, qualifying outcome first completed estimate for supported device and condition."
+          }
+        ],
+        "rationale": "Split $155 across two markets: ad_37 (California, scope_1431) funded at 57 USD (max_fundable_usd, CPA 7.04, secondary 6.25% <= 8%), ad_38 (New York, scope_1432) funded at 88 USD (max_fundable_usd, CPA 11.14, secondary 5.59% <= 8%). Total allocated 145, unallocated 10. No other eligible, passing placements exist (ad_154 fails secondary limit). Primary CPA minimized by funding lower CPA ad_37 first. Proposed creative comparison (explicit model check vs implicit) is pending approval; per deterministic rules, today's spend is based on confirmed secondary metrics only, so comparison does not affect current allocations. Once settled, if arm B improves CPA while keeping invalid_estimate_rate <= 8%, it could future allocations. First completed eligible trade-in estimates: ad_37 190, ad_38 120, total 310 across both markets. Decision deadline 2026-11-08 is 4 days from as_of 2026-11-04; secondary metrics settle in 3 days, so test feasible within deadline if approved."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [
+        "WARN evidence_refs_json cites unknown source brief"
+      ],
+      "critic": {
+        "approved": true,
+        "issues": [
+          {
+            "category": "schema_or_completeness",
+            "severity": "warning",
+            "field": "evidence_refs_json",
+            "description": "source_id 'brief' cited in evidence_refs_json does not match a real ID in tool outputs; the campaign brief has source_id 'campaign_08'.",
+            "suggested_fix": "Change source_id in evidence_refs_json from 'brief' to 'campaign_08' or remove the entry, as the brief data is already captured under the campaign_08 reference."
+          }
+        ],
+        "summary": "The plan correctly allocates $57 to ad_37 (California, scope_1431) and $88 to ad_38 (New York, scope_1432), totaling $145 with $10 unallocated; all funded placements have confirmed secondary metrics meeting the <=8% invalid_estimate_rate limit; budget math is exact (57+88+10=155); no as_of cutoff, eligibility, or numeric grounding violations; the proposed creative comparison is properly marked pending and will not affect today's spend based on confirmed secondary metrics. Minor warning: evidence_refs_json references source_id 'brief' which is not a verified ID in the deterministic outputs."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "role": "planner",
+      "case_id": "case_465",
+      "prompt_tokens": 23095,
+      "completion_tokens": 19194,
+      "latency_ms": 143727,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "role": "critic",
+      "case_id": "case_465",
+      "prompt_tokens": 21120,
+      "completion_tokens": 14301,
+      "latency_ms": 120665,
+      "attempts": 2,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_465",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_1431"
+        },
+        "allocation_usd": 57.0
+      },
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_1432"
+        },
+        "allocation_usd": 88.0
+      }
+    ],
+    "unallocated_budget_usd": 10.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_1431"
+        },
+        "spend_usd": 1336.8,
+        "qualifying_outcomes": 190,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 640
+        }
+      },
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_1432"
+        },
+        "spend_usd": 1336.8,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.14,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 5.59,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 72,
+          "denominator": 1288
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: current ad copy (implicit model check)",
+          "B: ad copy with explicit model check prompt"
+        ],
+        "varied": [
+          "copy explicitness of trade-in model qualification check"
+        ],
+        "held_fixed": [
+          "audience, placement, offer, CTA, spend per arm"
+        ],
+        "finding": null,
+        "decision_rule": "After both arms settle (by 2026-11-08), adopt arm B if invalid_estimate_rate <= 8% and cost_per_outcome < 7.04 USD; else retain arm A.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": 10.0,
+        "fits_budget": null,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_465",
+        "detail": "Campaign case ID, objective cost_per_outcome, budget 155, two markets California and New York."
+      },
+      {
+        "source_id": "scope_1431",
+        "detail": "California scope eligible 1, max_spend_usd 155, ad_37 fundable 57, secondary invalid_estimate_rate 6.25% passes 8% limit."
+      },
+      {
+        "source_id": "scope_1432",
+        "detail": "New York scope eligible 1, ad_38 fundable 88, secondary invalid_estimate_rate 5.59% passes 8% limit."
+      },
+      {
+        "source_id": "ad_37",
+        "detail": "CPA 7.04 USD, qualifying_outcomes 190, secondary meets limit, ad_limit max_fundable_usd 57."
+      },
+      {
+        "source_id": "ad_38",
+        "detail": "CPA 11.14 USD, qualifying_outcomes 120, secondary meets limit, ad_limit max_fundable_usd 88."
+      },
+      {
+        "source_id": "brief",
+        "detail": "Primary metric cost per completed eligible trade-in estimate, qualifying outcome first completed estimate for supported device and condition."
+      }
+    ],
+    "rationale": "Split $155 across two markets: ad_37 (California, scope_1431) funded at 57 USD (max_fundable_usd, CPA 7.04, secondary 6.25% <= 8%), ad_38 (New York, scope_1432) funded at 88 USD (max_fundable_usd, CPA 11.14, secondary 5.59% <= 8%). Total allocated 145, unallocated 10. No other eligible, passing placements exist (ad_154 fails secondary limit). Primary CPA minimized by funding lower CPA ad_37 first. Proposed creative comparison (explicit model check vs implicit) is pending approval; per deterministic rules, today's spend is based on confirmed secondary metrics only, so comparison does not affect current allocations. Once settled, if arm B improves CPA while keeping invalid_estimate_rate <= 8%, it could future allocations. First completed eligible trade-in estimates: ad_37 190, ad_38 120, total 310 across both markets. Decision deadline 2026-11-08 is 4 days from as_of 2026-11-04; secondary metrics settle in 3 days, so test feasible within deadline if approved."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

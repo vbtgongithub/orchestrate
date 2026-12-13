@@ -1,0 +1,636 @@
+{
+  "case_id": "case_464",
+  "request": {
+    "case_id": "case_464",
+    "campaign_id": "campaign_02",
+    "question": "Where would the next spend be backed by the most efficient qualified delivery for net fulfilled featured Apple units? Explain which breakdown matters. Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+    "as_of": "2026-12-19",
+    "decision_deadline": "2026-12-22",
+    "budget_usd": "125",
+    "objective": "max_confirmed_outcomes",
+    "success_event": "net_fulfilled_featured_apple_unit",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "late_gift_fulfillment_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "6"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_02"
+      },
+      "source_ids": [
+        "campaign_02"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_464",
+        "campaign_id": "campaign_02",
+        "as_of": "2026-12-19"
+      },
+      "source_ids": [
+        "ad_06",
+        "ad_07",
+        "ad_08",
+        "ad_09",
+        "ad_10",
+        "ad_11",
+        "ad_145",
+        "campaign_02",
+        "case_464",
+        "delivery_1756",
+        "delivery_1757",
+        "delivery_1758",
+        "delivery_1759",
+        "delivery_1760",
+        "delivery_1761",
+        "delivery_2024",
+        "delivery_2290",
+        "delivery_722",
+        "delivery_723",
+        "outcome-report_1045",
+        "outcome-report_1046",
+        "outcome-report_1047",
+        "outcome-report_1048",
+        "outcome-report_3690",
+        "outcome-report_3691",
+        "outcome-report_3692",
+        "outcome-report_3693",
+        "outcome-report_3694",
+        "outcome-report_3695",
+        "outcome-report_3696",
+        "outcome-report_3697",
+        "outcome-report_3698",
+        "outcome-report_3699",
+        "outcome-report_3700",
+        "outcome-report_3701",
+        "outcome-report_4252",
+        "outcome-report_4253",
+        "outcome-report_4809",
+        "outcome-report_4810",
+        "scope_942",
+        "scope_943",
+        "scope_944",
+        "secondary-report_1825",
+        "secondary-report_1826",
+        "secondary-report_1827",
+        "secondary-report_1828",
+        "secondary-report_1829",
+        "secondary-report_1830"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_464",
+        "as_of": "2026-12-19"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_08",
+        "case_id": "case_464",
+        "as_of": "2026-12-19"
+      },
+      "source_ids": [
+        "ad_08"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_09",
+        "case_id": "case_464",
+        "as_of": "2026-12-19"
+      },
+      "source_ids": [
+        "ad_09"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_06",
+        "case_id": "case_464",
+        "as_of": "2026-12-19"
+      },
+      "source_ids": [
+        "ad_06"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_11",
+        "case_id": "case_464",
+        "as_of": "2026-12-19"
+      },
+      "source_ids": [
+        "ad_11"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_07",
+        "case_id": "case_464",
+        "as_of": "2026-12-19"
+      },
+      "source_ids": [
+        "ad_07"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_10",
+        "case_id": "case_464",
+        "as_of": "2026-12-19"
+      },
+      "source_ids": [
+        "ad_10"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_145",
+        "case_id": "case_464",
+        "as_of": "2026-12-19"
+      },
+      "source_ids": [
+        "ad_145"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_06",
+    "ad_07",
+    "ad_08",
+    "ad_09",
+    "ad_10",
+    "ad_11",
+    "ad_145",
+    "campaign_02",
+    "case_464",
+    "delivery_1756",
+    "delivery_1757",
+    "delivery_1758",
+    "delivery_1759",
+    "delivery_1760",
+    "delivery_1761",
+    "delivery_2024",
+    "delivery_2290",
+    "delivery_722",
+    "delivery_723",
+    "outcome-report_1045",
+    "outcome-report_1046",
+    "outcome-report_1047",
+    "outcome-report_1048",
+    "outcome-report_3690",
+    "outcome-report_3691",
+    "outcome-report_3692",
+    "outcome-report_3693",
+    "outcome-report_3694",
+    "outcome-report_3695",
+    "outcome-report_3696",
+    "outcome-report_3697",
+    "outcome-report_3698",
+    "outcome-report_3699",
+    "outcome-report_3700",
+    "outcome-report_3701",
+    "outcome-report_4252",
+    "outcome-report_4253",
+    "outcome-report_4809",
+    "outcome-report_4810",
+    "scope_942",
+    "scope_943",
+    "scope_944",
+    "secondary-report_1825",
+    "secondary-report_1826",
+    "secondary-report_1827",
+    "secondary-report_1828",
+    "secondary-report_1829",
+    "secondary-report_1830"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_464",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_11",
+            "scope": {
+              "scope_id": "scope_943"
+            },
+            "allocation_usd": 125.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_11",
+            "scope": {
+              "scope_id": "scope_943"
+            },
+            "spend_usd": 388.4,
+            "qualifying_outcomes": 92,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.22,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_fulfillment_rate",
+              "value": 3.33,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": true,
+              "numerator": 12,
+              "denominator": 360
+            }
+          },
+          {
+            "ad_variant_id": "ad_09",
+            "scope": {
+              "scope_id": "scope_943"
+            },
+            "spend_usd": 388.4,
+            "qualifying_outcomes": 40,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 9.71,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_fulfillment_rate",
+              "value": 3.47,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": true,
+              "numerator": 15,
+              "denominator": 432
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_464",
+            "detail": "Case identifier for planning exercise."
+          },
+          {
+            "source_id": "campaign_02",
+            "detail": "Budget $125, objective max_confirmed_outcomes, secondary limit <=6.0% late_gift_fulfillment_rate."
+          },
+          {
+            "source_id": "scope_943",
+            "detail": "Eligible Twin Cities Facebook mobile iOS scope, max_spend_usd=125.0, bookable=true."
+          },
+          {
+            "source_id": "ad_11",
+            "detail": "AirPods Max ad variant, most efficient CPA (4.22 USD/outcome), 92 net fulfilled outcomes, secondary 3.33% <= 6.0%."
+          },
+          {
+            "source_id": "ad_09",
+            "detail": "Apple Watch ad variant, less efficient CPA (9.71 USD/outcome), 40 net fulfilled outcomes, secondary 3.47% <= 6.0%."
+          },
+          {
+            "source_id": "secondary-report_1828",
+            "detail": "late_gift_fulfillment_rate=3.33% (12/360) for ad_11/scope_943, meets <=6.0% limit."
+          },
+          {
+            "source_id": "secondary-report_1827",
+            "detail": "late_gift_fulfillment_rate=3.47% (15/432) for ad_09/scope_943, meets <=6.0% limit."
+          },
+          {
+            "source_id": "outcome-report_3697",
+            "detail": "qualifying_outcomes=92 net fulfilled featured Apple units for ad_11/scope_943."
+          },
+          {
+            "source_id": "outcome-report_3695",
+            "detail": "qualifying_outcomes=40 net fulfilled featured Apple units for ad_09/scope_943."
+          }
+        ],
+        "rationale": "Selected ad_11/scope_943 for the $125 allocation as it delivers the lowest cost per outcome (4.22 USD/outcome) among all eligible placements that pass the secondary late_gift_fulfillment_rate guardrail (<=6.0%). ad_09/scope_943 is also eligible and passing (3.47% <= 6.0%) but less efficient at 9.71 USD/outcome. Both have confirmed net fulfilled featured Apple units: ad_11=92, ad_09=40 (with cancellations/returns deducted per Target order lines). The $125 budget fully allocates to ad_11/scope_943 per its max_fundable_usd of 125.0 and scope_943's max_spend_usd cap. The secondary breakdown (late fulfillment rate) passes for both placements at 3.33% and 3.47% respectively, so the primary CPA breakdown drives the allocation decision. Unallocated budget is $0."
+      },
+      "verifier_passed": false,
+      "verifier_issues": [
+        "ERROR ('ad_11', 'scope_943') primary.value 4.22 but evidence says 92",
+        "ERROR ('ad_09', 'scope_943') primary.value 9.71 but evidence says 40"
+      ],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "decision_metrics_json[0].primary.value",
+            "description": "primary.value for ad_11/scope_943 is 4.22 (cost_per_outcome), but the evidence row ad_11/scope_943 reports qualifying_outcomes=92 under the primary metric max_confirmed_outcomes. This misaligns with the campaign objective max_confirmed_outcomes.",
+            "suggested_fix": "Set primary.name to 'qualifying_outcomes' and primary.value to 92 for the ad_11/scope_943 entry, ensuring the primary metric reflects the confirmed outcome count as required by the objective."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "decision_metrics_json[1].primary.value",
+            "description": "primary.value for ad_09/scope_943 is 9.71 (cost_per_outcome), but the evidence row ad_09/scope_943 reports qualifying_outcomes=40 under the primary metric max_confirmed_outcomes. This misaligns with the campaign objective max_confirmed_outcomes.",
+            "suggested_fix": "Set primary.name to 'qualifying_outcomes' and primary.value to 40 for the ad_09/scope_943 entry, ensuring the primary metric reflects the confirmed outcome count as required by the objective."
+          }
+        ],
+        "summary": "Plan rejected: two numeric grounding blockers where decision_metrics_json primary.value conflicts with evidence qualifying_outcomes counts, violating the max_confirmed_outcomes objective."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_464",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_11",
+            "scope": {
+              "scope_id": "scope_943"
+            },
+            "allocation_usd": 125.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_11",
+            "scope": {
+              "scope_id": "scope_943"
+            },
+            "spend_usd": 388.4,
+            "qualifying_outcomes": 92,
+            "primary": {
+              "name": "qualifying_outcomes",
+              "value": 92.0,
+              "unit": "count",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_fulfillment_rate",
+              "value": 3.33,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": true,
+              "numerator": 12,
+              "denominator": 360
+            }
+          },
+          {
+            "ad_variant_id": "ad_09",
+            "scope": {
+              "scope_id": "scope_943"
+            },
+            "spend_usd": 388.4,
+            "qualifying_outcomes": 40,
+            "primary": {
+              "name": "qualifying_outcomes",
+              "value": 40.0,
+              "unit": "count",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_fulfillment_rate",
+              "value": 3.47,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": true,
+              "numerator": 15,
+              "denominator": 432
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_464",
+            "detail": "Case identifier for planning exercise."
+          },
+          {
+            "source_id": "campaign_02",
+            "detail": "Budget $125, objective max_confirmed_outcomes, secondary limit <=6.0% late_gift_fulfillment_rate."
+          },
+          {
+            "source_id": "scope_943",
+            "detail": "Eligible Twin Cities Facebook mobile iOS scope, max_spend_usd=125.0, bookable=true."
+          },
+          {
+            "source_id": "ad_11",
+            "detail": "AirPods Max ad variant with 92 qualifying outcomes, 3.33% late fulfillment rate, 4.22 USD/outcome CPA."
+          },
+          {
+            "source_id": "ad_09",
+            "detail": "Apple Watch ad variant with 40 qualifying outcomes, 3.47% late fulfillment rate, 9.71 USD/outcome CPA."
+          },
+          {
+            "source_id": "secondary-report_1828",
+            "detail": "late_gift_fulfillment_rate=3.33% (12/360) for ad_11/scope_943, meets <=6.0% limit."
+          },
+          {
+            "source_id": "secondary-report_1827",
+            "detail": "late_gift_fulfillment_rate=3.47% (15/432) for ad_09/scope_943, meets <=6.0% limit."
+          },
+          {
+            "source_id": "outcome-report_3697",
+            "detail": "qualifying_outcomes=92 net fulfilled featured Apple units for ad_11/scope_943."
+          },
+          {
+            "source_id": "outcome-report_3695",
+            "detail": "qualifying_outcomes=40 net fulfilled featured Apple units for ad_09/scope_943."
+          }
+        ],
+        "rationale": "The campaign objective is max_confirmed_outcomes (net fulfilled featured Apple units). Two eligible placements exist in scope_943 (eligible=1, max_spend_usd=125.0): ad_11/scope_943 (AirPods Max) and ad_09/scope_943 (Apple Watch). Both pass the secondary guardrail of late_gift_fulfillment_rate <= 6.0% (ad_11: 3.33% = 12/360; ad_09: 3.47% = 15/432). ad_11/scope_943 delivers 92 qualifying outcomes at 4.22 USD/outcome, while ad_09/scope_943 delivers 40 qualifying outcomes at 9.71 USD/outcome. ad_11/scope_943 is strictly more efficient on the primary cost-per-outcome breakdown and yields more than double the net fulfilled featured Apple units. Both placements are eligible, bookable, and pass the secondary limit, so the primary efficiency breakdown (cost per outcome) drives the allocation decision. The $125 budget is allocated entirely to ad_11/scope_943 per its max_fundable_usd of 125.0 and scope_943's max_spend_usd cap. Unallocated budget is $0. Individual net fulfilled featured Apple units counted (with canceled or returned units deducted per Target order lines): ad_11/scope_943 = 92; ad_09/scope_943 = 40."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly allocates the full $125 budget to ad_11/scope_943 (AirPods Max) as the most efficient qualified delivery for net fulfilled featured Apple units at 4.22 USD/outcome, strictly outperforming ad_09/scope_943 at 9.71 USD/outcome. All secondary constraints (late_gift_fulfillment_rate <= 6.0%) are satisfied by the funded placement. Budget math checks out (125.0 + 0.0 = 125.0). Eligibility, caps, and numeric grounding all verified against deterministic tool outputs."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "role": "planner",
+      "case_id": "case_464",
+      "prompt_tokens": 14453,
+      "completion_tokens": 18998,
+      "latency_ms": 247805,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "role": "critic",
+      "case_id": "case_464",
+      "prompt_tokens": 13938,
+      "completion_tokens": 9405,
+      "latency_ms": 73312,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "role": "repair",
+      "case_id": "case_464",
+      "prompt_tokens": 15850,
+      "completion_tokens": 13556,
+      "latency_ms": 106114,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "role": "critic",
+      "case_id": "case_464",
+      "prompt_tokens": 13997,
+      "completion_tokens": 10150,
+      "latency_ms": 77871,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_464",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_943"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_943"
+        },
+        "spend_usd": 388.4,
+        "qualifying_outcomes": 92,
+        "primary": {
+          "name": "qualifying_outcomes",
+          "value": 92.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 360
+        }
+      },
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_943"
+        },
+        "spend_usd": 388.4,
+        "qualifying_outcomes": 40,
+        "primary": {
+          "name": "qualifying_outcomes",
+          "value": 40.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.47,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 15,
+          "denominator": 432
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_464",
+        "detail": "Case identifier for planning exercise."
+      },
+      {
+        "source_id": "campaign_02",
+        "detail": "Budget $125, objective max_confirmed_outcomes, secondary limit <=6.0% late_gift_fulfillment_rate."
+      },
+      {
+        "source_id": "scope_943",
+        "detail": "Eligible Twin Cities Facebook mobile iOS scope, max_spend_usd=125.0, bookable=true."
+      },
+      {
+        "source_id": "ad_11",
+        "detail": "AirPods Max ad variant with 92 qualifying outcomes, 3.33% late fulfillment rate, 4.22 USD/outcome CPA."
+      },
+      {
+        "source_id": "ad_09",
+        "detail": "Apple Watch ad variant with 40 qualifying outcomes, 3.47% late fulfillment rate, 9.71 USD/outcome CPA."
+      },
+      {
+        "source_id": "secondary-report_1828",
+        "detail": "late_gift_fulfillment_rate=3.33% (12/360) for ad_11/scope_943, meets <=6.0% limit."
+      },
+      {
+        "source_id": "secondary-report_1827",
+        "detail": "late_gift_fulfillment_rate=3.47% (15/432) for ad_09/scope_943, meets <=6.0% limit."
+      },
+      {
+        "source_id": "outcome-report_3697",
+        "detail": "qualifying_outcomes=92 net fulfilled featured Apple units for ad_11/scope_943."
+      },
+      {
+        "source_id": "outcome-report_3695",
+        "detail": "qualifying_outcomes=40 net fulfilled featured Apple units for ad_09/scope_943."
+      }
+    ],
+    "rationale": "The campaign objective is max_confirmed_outcomes (net fulfilled featured Apple units). Two eligible placements exist in scope_943 (eligible=1, max_spend_usd=125.0): ad_11/scope_943 (AirPods Max) and ad_09/scope_943 (Apple Watch). Both pass the secondary guardrail of late_gift_fulfillment_rate <= 6.0% (ad_11: 3.33% = 12/360; ad_09: 3.47% = 15/432). ad_11/scope_943 delivers 92 qualifying outcomes at 4.22 USD/outcome, while ad_09/scope_943 delivers 40 qualifying outcomes at 9.71 USD/outcome. ad_11/scope_943 is strictly more efficient on the primary cost-per-outcome breakdown and yields more than double the net fulfilled featured Apple units. Both placements are eligible, bookable, and pass the secondary limit, so the primary efficiency breakdown (cost per outcome) drives the allocation decision. The $125 budget is allocated entirely to ad_11/scope_943 per its max_fundable_usd of 125.0 and scope_943's max_spend_usd cap. Unallocated budget is $0. Individual net fulfilled featured Apple units counted (with canceled or returned units deducted per Target order lines): ad_11/scope_943 = 92; ad_09/scope_943 = 40."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

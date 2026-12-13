@@ -1,0 +1,655 @@
+{
+  "case_id": "case_165",
+  "request": {
+    "case_id": "case_165",
+    "campaign_id": "campaign_29",
+    "question": "The client has $125 left. How many dollars can go into next week’s budget to support first submitted reviews of passing agent changes, and how would you test the second variant later? The shared cap covers ad_135 and ad_136 together. The shared cap published and effective on 2026-09-29 was $133. The shared cap published and effective on 2026-10-05 is $125. The draft creative question is ‘should the ad show a passing test result before the demo preview?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Credit one review per eligible developer once the assigned change passes the tests and they submit the review.",
+    "as_of": "2026-10-06",
+    "decision_deadline": "2026-10-09",
+    "budget_usd": "125",
+    "objective": "cost_per_outcome",
+    "success_event": "first_submitted_review_of_passing_agent_change",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "first_exercise_test_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "12"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_29"
+      },
+      "source_ids": [
+        "campaign_29"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_165",
+        "campaign_id": "campaign_29",
+        "as_of": "2026-10-06"
+      },
+      "source_ids": [
+        "ad-limit_501",
+        "ad-limit_502",
+        "ad-limit_503",
+        "ad-limit_504",
+        "ad_135",
+        "ad_136",
+        "ad_137",
+        "ad_138",
+        "ad_185",
+        "ad_186",
+        "ad_206",
+        "ad_207",
+        "campaign_29",
+        "case_165",
+        "delivery_2385",
+        "delivery_2386",
+        "outcome-report_5005",
+        "outcome-report_5006",
+        "outcome-report_5007",
+        "outcome-report_5008",
+        "scope_1388",
+        "scope_1389",
+        "secondary-report_2396",
+        "secondary-report_2397"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_165",
+        "as_of": "2026-10-06"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_136",
+        "case_id": "case_165",
+        "as_of": "2026-10-06"
+      },
+      "source_ids": [
+        "ad_136"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_138",
+        "case_id": "case_165",
+        "as_of": "2026-10-06"
+      },
+      "source_ids": [
+        "ad_138"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_137",
+        "case_id": "case_165",
+        "as_of": "2026-10-06"
+      },
+      "source_ids": [
+        "ad_137"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_135",
+        "case_id": "case_165",
+        "as_of": "2026-10-06"
+      },
+      "source_ids": [
+        "ad_135"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_186",
+        "case_id": "case_165",
+        "as_of": "2026-10-06"
+      },
+      "source_ids": [
+        "ad_186"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_185",
+        "case_id": "case_165",
+        "as_of": "2026-10-06"
+      },
+      "source_ids": [
+        "ad_185"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_206",
+        "case_id": "case_165",
+        "as_of": "2026-10-06"
+      },
+      "source_ids": [
+        "ad_206"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_207",
+        "case_id": "case_165",
+        "as_of": "2026-10-06"
+      },
+      "source_ids": [
+        "ad_207"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_501",
+    "ad-limit_502",
+    "ad-limit_503",
+    "ad-limit_504",
+    "ad_135",
+    "ad_136",
+    "ad_137",
+    "ad_138",
+    "ad_185",
+    "ad_186",
+    "ad_206",
+    "ad_207",
+    "campaign_29",
+    "case_165",
+    "delivery_2385",
+    "delivery_2386",
+    "outcome-report_5005",
+    "outcome-report_5006",
+    "outcome-report_5007",
+    "outcome-report_5008",
+    "scope_1388",
+    "scope_1389",
+    "secondary-report_2396",
+    "secondary-report_2397"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_165",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_135",
+            "scope": {
+              "scope_id": "scope_1388"
+            },
+            "allocation_usd": 72.0
+          },
+          {
+            "ad_variant_id": "ad_136",
+            "scope": {
+              "scope_id": "scope_1389"
+            },
+            "allocation_usd": 53.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_135",
+            "scope": {
+              "scope_id": "scope_1388"
+            },
+            "spend_usd": 438.06,
+            "qualifying_outcomes": 96,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.56,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_exercise_test_failure_rate",
+              "value": 9.09,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 46,
+              "denominator": 506
+            }
+          },
+          {
+            "ad_variant_id": "ad_136",
+            "scope": {
+              "scope_id": "scope_1389"
+            },
+            "spend_usd": 438.06,
+            "qualifying_outcomes": 60,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.3,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_exercise_test_failure_rate",
+              "value": 10.47,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 27,
+              "denominator": 258
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_136",
+            "element": "visual opening",
+            "proposed_change": "Incorporate a clear product UI demo of the starter repository exercise early in the video to address the lack of visual CTA and product context.",
+            "reference": "N/A",
+            "reason": "The current creative (ad_136) lacks a clear visual CTA or product interface, which is identified as a potential risk for conversion effectiveness.",
+            "source_id": "ad_136"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "A: Current ad_136 (testimonial focus)",
+              "B: Modified ad_136 (with product UI demo preview)"
+            ],
+            "varied": [
+              "Visual content (adding product UI demo)"
+            ],
+            "held_fixed": [
+              "Audience",
+              "Placement",
+              "Offer",
+              "CTA",
+              "Ad copy"
+            ],
+            "finding": null,
+            "decision_rule": "Improvement in cost_per_outcome while maintaining first_exercise_test_failure_rate <= 12%.",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_165",
+            "detail": "Budget of $125 and secondary limit of 12%."
+          },
+          {
+            "source_id": "ad-limit_502",
+            "detail": "Active limit for ad_135 in scope_1388 is $72."
+          },
+          {
+            "source_id": "ad-limit_503",
+            "detail": "Active limit for ad_136 in scope_1389 is $53."
+          }
+        ],
+        "rationale": "The total budget of $125 is fully allocated to the two currently active, passing placements. ad_135 (Northeast) is allocated $72 (its current ad limit), and ad_136 (West Coast) is allocated $53 (its current ad limit). Both placements meet the secondary failure rate limit of 12%. No budget remains for next week's rollout or testing. The proposed test for ad_136 aims to address the lack of product UI demonstration identified in the creative inspection, which may improve conversion efficiency."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "unallocated_budget_usd",
+            "description": "The planner claims $0 remains, but the sum of allocations (72 + 53 = 125) equals the budget of $125. However, the prompt asks how many dollars can go into next week's budget. The current allocations are for the *current* active limits (effective 2026-10-05). The planner failed to identify that the next week's budget (effective 2026-10-10) for ad_135 is $125, and the current budget is fully exhausted by the current limits.",
+            "suggested_fix": "Clarify that the current $125 budget is fully exhausted by the current active limits ($72 + $53), leaving $0 for the current period, and note that the next week's budget for ad_135 is $125."
+          },
+          {
+            "category": "test_feasibility",
+            "severity": "blocker",
+            "field": "comparisons_json",
+            "description": "The proposed test for ad_136 lacks estimated_cost_usd, available_for_test_usd, and budget/deadline feasibility checks.",
+            "suggested_fix": "Calculate the estimated cost for the test (media minimums) and compare against the available budget (which is currently $0, making the test infeasible until the next budget cycle)."
+          }
+        ],
+        "summary": "The plan incorrectly states the budget status and fails to provide the required feasibility analysis for the proposed test."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_165",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_135",
+            "scope": {
+              "scope_id": "scope_1388"
+            },
+            "allocation_usd": 72.0
+          },
+          {
+            "ad_variant_id": "ad_136",
+            "scope": {
+              "scope_id": "scope_1389"
+            },
+            "allocation_usd": 53.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_135",
+            "scope": {
+              "scope_id": "scope_1388"
+            },
+            "spend_usd": 438.06,
+            "qualifying_outcomes": 96,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.56,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_exercise_test_failure_rate",
+              "value": 9.09,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 46,
+              "denominator": 506
+            }
+          },
+          {
+            "ad_variant_id": "ad_136",
+            "scope": {
+              "scope_id": "scope_1389"
+            },
+            "spend_usd": 438.06,
+            "qualifying_outcomes": 60,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.3,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_exercise_test_failure_rate",
+              "value": 10.47,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 27,
+              "denominator": 258
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_136",
+            "element": "visual opening",
+            "proposed_change": "Incorporate a clear product UI demo of the starter repository exercise early in the video to address the lack of visual CTA and product context.",
+            "reference": "N/A",
+            "reason": "The current creative (ad_136) lacks a clear visual CTA or product interface, which is identified as a potential risk for conversion effectiveness.",
+            "source_id": "ad_136"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "A: Current ad_136 (testimonial focus)",
+              "B: Modified ad_136 (with product UI demo preview)"
+            ],
+            "varied": [
+              "Visual content (adding product UI demo)"
+            ],
+            "held_fixed": [
+              "Audience",
+              "Placement",
+              "Offer",
+              "CTA",
+              "Ad copy"
+            ],
+            "finding": null,
+            "decision_rule": "Improvement in cost_per_outcome while maintaining first_exercise_test_failure_rate <= 12%.",
+            "estimated_cost_usd": 53.0,
+            "available_for_test_usd": 0.0,
+            "fits_budget": false,
+            "fits_deadline": false
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_165",
+            "detail": "Budget of $125 and secondary limit of 12%."
+          },
+          {
+            "source_id": "ad-limit_502",
+            "detail": "Active limit for ad_135 in scope_1388 is $72."
+          },
+          {
+            "source_id": "ad-limit_503",
+            "detail": "Active limit for ad_136 in scope_1389 is $53."
+          },
+          {
+            "source_id": "ad-limit_504",
+            "detail": "Next week's budget for ad_135 is $125 effective 2026-10-10."
+          }
+        ],
+        "rationale": "The current $125 budget is fully exhausted by the active limits for ad_135 ($72) and ad_136 ($53), leaving $0 for the current period. No dollars can be allocated to next week's budget from the current $125. For the next cycle starting 2026-10-10, ad_135 has an upcoming limit of $125. The proposed test for ad_136 is currently infeasible as there is no unallocated budget available for testing; it should be prioritized once the next budget cycle begins."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies that the current $125 budget is fully consumed by active ad limits, leaving no room for immediate testing, and accurately references the upcoming $125 limit for ad_135."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_165",
+      "prompt_tokens": 10542,
+      "completion_tokens": 1183,
+      "latency_ms": 4040,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_165",
+      "prompt_tokens": 9750,
+      "completion_tokens": 398,
+      "latency_ms": 3921,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_165",
+      "prompt_tokens": 11729,
+      "completion_tokens": 1296,
+      "latency_ms": 4585,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_165",
+      "prompt_tokens": 9811,
+      "completion_tokens": 66,
+      "latency_ms": 4067,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_165",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_1388"
+        },
+        "allocation_usd": 72.0
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_1389"
+        },
+        "allocation_usd": 53.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_1388"
+        },
+        "spend_usd": 438.06,
+        "qualifying_outcomes": 96,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.56,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 46,
+          "denominator": 506
+        }
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_1389"
+        },
+        "spend_usd": 438.06,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.3,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.47,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 27,
+          "denominator": 258
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_136",
+        "element": "visual opening",
+        "proposed_change": "Incorporate a clear product UI demo of the starter repository exercise early in the video to address the lack of visual CTA and product context.",
+        "reference": "N/A",
+        "reason": "The current creative (ad_136) lacks a clear visual CTA or product interface, which is identified as a potential risk for conversion effectiveness.",
+        "source_id": "ad_136"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current ad_136 (testimonial focus)",
+          "B: Modified ad_136 (with product UI demo preview)"
+        ],
+        "varied": [
+          "Visual content (adding product UI demo)"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Placement",
+          "Offer",
+          "CTA",
+          "Ad copy"
+        ],
+        "finding": null,
+        "decision_rule": "Improvement in cost_per_outcome while maintaining first_exercise_test_failure_rate <= 12%.",
+        "estimated_cost_usd": 53.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": false
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_165",
+        "detail": "Budget of $125 and secondary limit of 12%."
+      },
+      {
+        "source_id": "ad-limit_502",
+        "detail": "Active limit for ad_135 in scope_1388 is $72."
+      },
+      {
+        "source_id": "ad-limit_503",
+        "detail": "Active limit for ad_136 in scope_1389 is $53."
+      },
+      {
+        "source_id": "ad-limit_504",
+        "detail": "Next week's budget for ad_135 is $125 effective 2026-10-10."
+      }
+    ],
+    "rationale": "The current $125 budget is fully exhausted by the active limits for ad_135 ($72) and ad_136 ($53), leaving $0 for the current period. No dollars can be allocated to next week's budget from the current $125. For the next cycle starting 2026-10-10, ad_135 has an upcoming limit of $125. The proposed test for ad_136 is currently infeasible as there is no unallocated budget available for testing; it should be prioritized once the next budget cycle begins."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

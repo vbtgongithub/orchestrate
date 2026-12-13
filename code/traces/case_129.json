@@ -1,0 +1,390 @@
+{
+  "case_id": "case_129",
+  "request": {
+    "case_id": "case_129",
+    "campaign_id": "campaign_05",
+    "question": "Can we commit the last $140 today? The client needs unique intended PDF downloads and wants a plan before the booking deadline. Require at least 9 confirmed outcomes before funding an unproven option. Credit one download per eligible person when delivery of the guide advertised to them is confirmed.",
+    "as_of": "2026-02-18",
+    "decision_deadline": "2026-02-21",
+    "budget_usd": "140",
+    "objective": "cost_per_outcome",
+    "success_event": "unique_confirmed_intended_guide_download",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "failed_guide_delivery_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_05"
+      },
+      "source_ids": [
+        "campaign_05"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_129",
+        "campaign_id": "campaign_05",
+        "as_of": "2026-02-18"
+      },
+      "source_ids": [
+        "ad-limit_84",
+        "ad_149",
+        "ad_150",
+        "ad_210",
+        "ad_211",
+        "ad_24",
+        "ad_25",
+        "ad_26",
+        "ad_27",
+        "campaign_05",
+        "case_129",
+        "delivery_896",
+        "delivery_897",
+        "outcome-report_1817",
+        "outcome-report_1818",
+        "outcome-report_1819",
+        "outcome-report_1820",
+        "scope_383",
+        "secondary-report_965",
+        "secondary-report_966"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_129",
+        "as_of": "2026-02-18"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_25",
+        "case_id": "case_129",
+        "as_of": "2026-02-18"
+      },
+      "source_ids": [
+        "ad_25"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_27",
+        "case_id": "case_129",
+        "as_of": "2026-02-18"
+      },
+      "source_ids": [
+        "ad_27"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_24",
+        "case_id": "case_129",
+        "as_of": "2026-02-18"
+      },
+      "source_ids": [
+        "ad_24"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_26",
+        "case_id": "case_129",
+        "as_of": "2026-02-18"
+      },
+      "source_ids": [
+        "ad_26"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_150",
+        "case_id": "case_129",
+        "as_of": "2026-02-18"
+      },
+      "source_ids": [
+        "ad_150"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_149",
+        "case_id": "case_129",
+        "as_of": "2026-02-18"
+      },
+      "source_ids": [
+        "ad_149"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_211",
+        "case_id": "case_129",
+        "as_of": "2026-02-18"
+      },
+      "source_ids": [
+        "ad_211"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_210",
+        "case_id": "case_129",
+        "as_of": "2026-02-18"
+      },
+      "source_ids": [
+        "ad_210"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_84",
+    "ad_149",
+    "ad_150",
+    "ad_210",
+    "ad_211",
+    "ad_24",
+    "ad_25",
+    "ad_26",
+    "ad_27",
+    "campaign_05",
+    "case_129",
+    "delivery_896",
+    "delivery_897",
+    "outcome-report_1817",
+    "outcome-report_1818",
+    "outcome-report_1819",
+    "outcome-report_1820",
+    "scope_383",
+    "secondary-report_965",
+    "secondary-report_966"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [
+      "outcome-report_1821"
+    ],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_129",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_25",
+            "scope": {
+              "scope_id": "scope_383"
+            },
+            "allocation_usd": 31.73
+          }
+        ],
+        "unallocated_budget_usd": 108.27,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_25",
+            "scope": {
+              "scope_id": "scope_383"
+            },
+            "spend_usd": 108.27,
+            "qualifying_outcomes": 11,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 9.84,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "failed_guide_delivery_rate",
+              "value": 5.83,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 6,
+              "denominator": 103
+            }
+          },
+          {
+            "ad_variant_id": "ad_24",
+            "scope": {
+              "scope_id": "scope_383"
+            },
+            "spend_usd": 108.27,
+            "qualifying_outcomes": null,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": null,
+              "unit": "USD",
+              "status": "pending"
+            },
+            "secondary": {
+              "name": "failed_guide_delivery_rate",
+              "value": 5.83,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 7,
+              "denominator": 120
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_129",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "ad-limit_84",
+            "detail": "Ad limit for ad_25 in scope_383 restricts total spend to 70 USD."
+          },
+          {
+            "source_id": "outcome-report_1819",
+            "detail": "Confirmed 11 outcomes for ad_25."
+          }
+        ],
+        "rationale": "The client requested to commit the remaining $140. Ad_25 is the only eligible, passing, and fundable option with 11 confirmed outcomes (meeting the 9-outcome threshold). Ad_25 has a total spend limit of $70.00; with $108.27 already spent, it has reached its capacity. Ad_24 is currently pending primary outcome confirmation and cannot be funded per the requirement for 9 confirmed outcomes. Consequently, no further budget can be allocated to these placements. The remaining $108.27 is left unallocated."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies that no further budget can be allocated because the only fundable ad (ad_25) has reached its capacity and the alternative (ad_24) does not meet the confirmed outcome threshold."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_129",
+      "prompt_tokens": 11464,
+      "completion_tokens": 825,
+      "latency_ms": 3610,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_129",
+      "prompt_tokens": 10388,
+      "completion_tokens": 66,
+      "latency_ms": 2916,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_129",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_383"
+        },
+        "allocation_usd": 31.73
+      }
+    ],
+    "unallocated_budget_usd": 108.27,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_383"
+        },
+        "spend_usd": 108.27,
+        "qualifying_outcomes": 11,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.84,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.83,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 103
+        }
+      },
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_383"
+        },
+        "spend_usd": 108.27,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.83,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 7,
+          "denominator": 120
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_129",
+        "detail": "Objective, budget, and secondary limit."
+      },
+      {
+        "source_id": "ad-limit_84",
+        "detail": "Ad limit for ad_25 in scope_383 restricts total spend to 70 USD."
+      },
+      {
+        "source_id": "outcome-report_1819",
+        "detail": "Confirmed 11 outcomes for ad_25."
+      }
+    ],
+    "rationale": "The client requested to commit the remaining $140. Ad_25 is the only eligible, passing, and fundable option with 11 confirmed outcomes (meeting the 9-outcome threshold). Ad_25 has a total spend limit of $70.00; with $108.27 already spent, it has reached its capacity. Ad_24 is currently pending primary outcome confirmation and cannot be funded per the requirement for 9 confirmed outcomes. Consequently, no further budget can be allocated to these placements. The remaining $108.27 is left unallocated."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

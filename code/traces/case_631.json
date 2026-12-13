@@ -1,0 +1,453 @@
+{
+  "case_id": "case_631",
+  "request": {
+    "case_id": "case_631",
+    "campaign_id": "campaign_21",
+    "question": "How should we split $130 across the two approved markets for fulfilled first app orders? Say whether the proposed creative comparison should affect today’s spend. The draft creative question is ‘does moving the first-order cue earlier reduce low-intent installs?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+    "as_of": "2026-10-14",
+    "decision_deadline": "2026-10-18",
+    "budget_usd": "130",
+    "objective": "cost_per_outcome",
+    "success_event": "fulfilled_first_app_order_from_new_install",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "seven_day_uninstall_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_21"
+      },
+      "source_ids": [
+        "campaign_21"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_631",
+        "campaign_id": "campaign_21",
+        "as_of": "2026-10-14"
+      },
+      "source_ids": [
+        "ad-limit_621",
+        "ad-limit_622",
+        "ad-limit_623",
+        "ad-limit_624",
+        "ad_100",
+        "ad_174",
+        "ad_97",
+        "ad_98",
+        "ad_99",
+        "campaign_21",
+        "case_631",
+        "delivery_2465",
+        "delivery_2466",
+        "delivery_2467",
+        "outcome-report_5165",
+        "outcome-report_5166",
+        "outcome-report_5167",
+        "outcome-report_5168",
+        "outcome-report_5169",
+        "outcome-report_5170",
+        "scope_1451",
+        "scope_1452",
+        "secondary-report_2476",
+        "secondary-report_2477",
+        "secondary-report_2478"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_631",
+        "as_of": "2026-10-14"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_99",
+        "case_id": "case_631",
+        "as_of": "2026-10-14"
+      },
+      "source_ids": [
+        "ad_99"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_100",
+        "case_id": "case_631",
+        "as_of": "2026-10-14"
+      },
+      "source_ids": [
+        "ad_100"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_98",
+        "case_id": "case_631",
+        "as_of": "2026-10-14"
+      },
+      "source_ids": [
+        "ad_98"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_97",
+        "case_id": "case_631",
+        "as_of": "2026-10-14"
+      },
+      "source_ids": [
+        "ad_97"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_174",
+        "case_id": "case_631",
+        "as_of": "2026-10-14"
+      },
+      "source_ids": [
+        "ad_174"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_621",
+    "ad-limit_622",
+    "ad-limit_623",
+    "ad-limit_624",
+    "ad_100",
+    "ad_174",
+    "ad_97",
+    "ad_98",
+    "ad_99",
+    "campaign_21",
+    "case_631",
+    "delivery_2465",
+    "delivery_2466",
+    "delivery_2467",
+    "outcome-report_5165",
+    "outcome-report_5166",
+    "outcome-report_5167",
+    "outcome-report_5168",
+    "outcome-report_5169",
+    "outcome-report_5170",
+    "scope_1451",
+    "scope_1452",
+    "secondary-report_2476",
+    "secondary-report_2477",
+    "secondary-report_2478"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_631",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_97",
+            "scope": {
+              "scope_id": "scope_1451"
+            },
+            "allocation_usd": 80.0
+          },
+          {
+            "ad_variant_id": "ad_98",
+            "scope": {
+              "scope_id": "scope_1452"
+            },
+            "allocation_usd": 50.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_97",
+            "scope": {
+              "scope_id": "scope_1451"
+            },
+            "spend_usd": 642.6,
+            "qualifying_outcomes": 120,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.36,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 7.69,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 18,
+              "denominator": 234
+            }
+          },
+          {
+            "ad_variant_id": "ad_99",
+            "scope": {
+              "scope_id": "scope_1451"
+            },
+            "spend_usd": 642.6,
+            "qualifying_outcomes": 168,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.83,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 15.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": false,
+              "numerator": 60,
+              "denominator": 400,
+              "max_numerator_within_limit": 40
+            }
+          },
+          {
+            "ad_variant_id": "ad_98",
+            "scope": {
+              "scope_id": "scope_1452"
+            },
+            "spend_usd": 642.6,
+            "qualifying_outcomes": 78,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.24,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_test",
+              "value": 6.76,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 30,
+              "denominator": 444,
+              "max_numerator_within_limit": 44
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "campaign_21",
+            "detail": "Objective, budget, and secondary limit."
+          }
+        ],
+        "rationale": "With a $130 budget, objective cost_per_outcome, and secondary limit seven_day_uninstall_rate <= 10%, I first ranked eligible passing placements by cost_per_outcome ascending. ad_97 in scope_1451 (Colorado) has the best confirmed CPA at $5.36 and passes the uninstall limit (7.69% <= 10%) with 120 qualifying outcomes. Its active ad limit caps fundable spend at $80.00 (ad-limit_622, effective 2026-10-13, reported 2026-10-13). ad_98 in scope_1452 (Texas) also passes the uninstall limit (6.76% <= 10%) with 78 outcomes at $8.24 CPA; its scope max is $110 and active ad limit caps fundable spend at $75.00 (ad-limit_623). ad_99 in scope_1451 fails the secondary limit (15.0% > 10%), so it cannot be funded regardless of cheaper CPA. After funding ad_97 at $80, $50 remains. The next best passing placement is ad_98 with $50 allocated (within its $75 ad limit and $110 scope cap). Total allocated = $130, leaving $0 unallocated. The proposed creative comparison (does moving the first-order cue earlier reduce low-intent installs?) is awaiting approval and has no settled results as of 2026-10-14, so it does not affect today’s spend. I did not include any creative recommendations because the request did not ask for a creative edit or test idea beyond the proposed comparison, and no video segments were provided."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [
+        "WARN ('ad_98', 'scope_1452') secondary name seven_day_uninstall_test differs from request metric seven_day_uninstall_rate"
+      ],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "secondary_limit",
+            "severity": "blocker",
+            "field": "decision_metrics_json['ad_98']",
+            "description": "The decision_metrics_json entry for ad_98 uses secondary metric name 'seven_day_uninstall_test' instead of the requested 'seven_day_uninstall_rate'. This mislabels the secondary metric and could imply an ungrounded or fabricated metric.",
+            "suggested_fix": "Change the secondary name to 'seven_day_uninstall_rate' and align the numerator/denominator/limit/meets_limit values with the deterministic ad_98 row (value 6.76, numerator 30, denominator 444, limit 10.0, meets_limit true)."
+          },
+          {
+            "category": "schema_or_completeness",
+            "severity": "blocker",
+            "field": "decision_metrics_json",
+            "description": "The decision_metrics_json includes ad_99 even though it is not funded and fails the secondary limit; while not strictly a schema violation, including an unfunded failing variant in decision_metrics_json without clear purpose violates completeness and can mislead downstream verification. More critically, the evidence_refs_json only references campaign_21 and does not cite the specific outcome-report_5167 or secondary-report_2477 needed to ground ad_98, and the rationale omits the scope_cap_usd check for ad_98 (scope max 110, allocated 50 <= 110 is fine, but the rationale should explicitly confirm it).",
+            "suggested_fix": "Remove ad_99 from decision_metrics_json and ensure evidence_refs_json includes the specific source_ids for the funded placements (e.g., ad_97, ad_98, outcome-report_5166, outcome-report_5168, secondary-report_2476, secondary-report_2477) and that rationale explicitly confirms scope_cap_usd and ad_limit headroom."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "unallocated_budget_usd / allocations_json",
+            "description": "The plan allocates $80 to ad_97 and $50 to ad_98, summing to $130, but ad_98's active ad limit remaining_capacity is null, meaning the full $75 is fundable. However, the rationale claims the next best passing placement is ad_98 with $50 allocated within its $75 ad limit. The problem is that ad_98's scope_cap_usd is 110, which is fine, but the plan leaves $0 unallocated while the testing_allowance is $370 and there is no explicit rule preventing full allocation. More importantly, the request asks to split $130 across the two approved markets; the plan does so ($80 + $50). Yet, the verify_plan already flagged a warning about the secondary name mismatch. The real blocker is that decision_metrics_json includes ad_99 (failing) and uses wrong secondary name for ad_98, which means the plan's data layer is corrupted.",
+            "suggested_fix": "Clean decision_metrics_json to include only funded placements with correct metric names and correct data. Ensure allocations sum to budget and unallocated is 0.0."
+          }
+        ],
+        "summary": "The draft plan contains data-layer corruption in decision_metrics_json (wrong secondary metric name for ad_98 and inclusion of unfunded ad_99), violating secondary_limit and schema completeness, so it must be rejected."
+      }
+    }
+  ],
+  "errors": [
+    "repair attempt 1 failed: repair output invalid for CampaignPlan: 2 validation errors for CampaignPlan\ncomparisons_json.0.varied\n  Input should be a valid list [type=list_type, input_value='first-order cue placemen...e (earlier vs. current)', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.10/v/list_type\ncomparisons_json.0.held_fixed\n  Input should be a valid list [type=list_type, input_value='audience (mobile shopper...and per-arm equal spend', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.10/v/list_type"
+  ],
+  "converged": false,
+  "usage": [
+    {
+      "model": "sarvam-105b",
+      "role": "planner",
+      "case_id": "case_631",
+      "prompt_tokens": 9585,
+      "completion_tokens": 1308,
+      "latency_ms": 3216,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_631",
+      "prompt_tokens": 8938,
+      "completion_tokens": 866,
+      "latency_ms": 2653,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_631",
+      "prompt_tokens": 22857,
+      "completion_tokens": 1637,
+      "latency_ms": 3699,
+      "attempts": 2,
+      "ok": false
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_631",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_1451"
+        },
+        "allocation_usd": 80.0
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_1452"
+        },
+        "allocation_usd": 50.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_1451"
+        },
+        "spend_usd": 642.6,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.36,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 234
+        }
+      },
+      {
+        "ad_variant_id": "ad_99",
+        "scope": {
+          "scope_id": "scope_1451"
+        },
+        "spend_usd": 642.6,
+        "qualifying_outcomes": 168,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.83,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 15.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false,
+          "numerator": 60,
+          "denominator": 400,
+          "max_numerator_within_limit": 40
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_1452"
+        },
+        "spend_usd": 642.6,
+        "qualifying_outcomes": 78,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.24,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_test",
+          "value": 6.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 444,
+          "max_numerator_within_limit": 44
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "campaign_21",
+        "detail": "Objective, budget, and secondary limit."
+      }
+    ],
+    "rationale": "With a $130 budget, objective cost_per_outcome, and secondary limit seven_day_uninstall_rate <= 10%, I first ranked eligible passing placements by cost_per_outcome ascending. ad_97 in scope_1451 (Colorado) has the best confirmed CPA at $5.36 and passes the uninstall limit (7.69% <= 10%) with 120 qualifying outcomes. Its active ad limit caps fundable spend at $80.00 (ad-limit_622, effective 2026-10-13, reported 2026-10-13). ad_98 in scope_1452 (Texas) also passes the uninstall limit (6.76% <= 10%) with 78 outcomes at $8.24 CPA; its scope max is $110 and active ad limit caps fundable spend at $75.00 (ad-limit_623). ad_99 in scope_1451 fails the secondary limit (15.0% > 10%), so it cannot be funded regardless of cheaper CPA. After funding ad_97 at $80, $50 remains. The next best passing placement is ad_98 with $50 allocated (within its $75 ad limit and $110 scope cap). Total allocated = $130, leaving $0 unallocated. The proposed creative comparison (does moving the first-order cue earlier reduce low-intent installs?) is awaiting approval and has no settled results as of 2026-10-14, so it does not affect today’s spend. I did not include any creative recommendations because the request did not ask for a creative edit or test idea beyond the proposed comparison, and no video segments were provided."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": false
+}

@@ -1,0 +1,422 @@
+{
+  "case_id": "case_208",
+  "request": {
+    "case_id": "case_208",
+    "campaign_id": "campaign_06",
+    "question": "Where would the next spend be backed by the most efficient qualified delivery for households with four active lines and completed ports? Explain which breakdown matters. Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.",
+    "as_of": "2026-03-14",
+    "decision_deadline": "2026-03-18",
+    "budget_usd": "145",
+    "objective": "cost_per_outcome",
+    "success_event": "four_distinct_lines_active_and_ports_complete",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "number_transfer_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_06"
+      },
+      "source_ids": [
+        "campaign_06"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_208",
+        "campaign_id": "campaign_06",
+        "as_of": "2026-03-14"
+      },
+      "source_ids": [
+        "ad_151",
+        "ad_152",
+        "ad_196",
+        "ad_197",
+        "ad_28",
+        "ad_29",
+        "ad_30",
+        "ad_31",
+        "campaign_06",
+        "case_208",
+        "delivery_1484",
+        "delivery_1485",
+        "delivery_1486",
+        "delivery_1487",
+        "delivery_1488",
+        "delivery_1489",
+        "outcome-report_3122",
+        "outcome-report_3123",
+        "outcome-report_3124",
+        "outcome-report_3125",
+        "outcome-report_3126",
+        "outcome-report_3127",
+        "outcome-report_3128",
+        "outcome-report_3129",
+        "outcome-report_3130",
+        "outcome-report_3131",
+        "outcome-report_3132",
+        "outcome-report_3133",
+        "scope_766",
+        "scope_767",
+        "scope_768",
+        "secondary-report_1553",
+        "secondary-report_1554",
+        "secondary-report_1555",
+        "secondary-report_1556",
+        "secondary-report_1557",
+        "secondary-report_1558"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_208",
+        "as_of": "2026-03-14"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_28",
+        "case_id": "case_208",
+        "as_of": "2026-03-14"
+      },
+      "source_ids": [
+        "ad_28"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_30",
+        "case_id": "case_208",
+        "as_of": "2026-03-14"
+      },
+      "source_ids": [
+        "ad_30"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_29",
+        "case_id": "case_208",
+        "as_of": "2026-03-14"
+      },
+      "source_ids": [
+        "ad_29"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_31",
+        "case_id": "case_208",
+        "as_of": "2026-03-14"
+      },
+      "source_ids": [
+        "ad_31"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_151",
+        "case_id": "case_208",
+        "as_of": "2026-03-14"
+      },
+      "source_ids": [
+        "ad_151"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_152",
+        "case_id": "case_208",
+        "as_of": "2026-03-14"
+      },
+      "source_ids": [
+        "ad_152"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_196",
+        "case_id": "case_208",
+        "as_of": "2026-03-14"
+      },
+      "source_ids": [
+        "ad_196"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_197",
+        "case_id": "case_208",
+        "as_of": "2026-03-14"
+      },
+      "source_ids": [
+        "ad_197"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_151",
+    "ad_152",
+    "ad_196",
+    "ad_197",
+    "ad_28",
+    "ad_29",
+    "ad_30",
+    "ad_31",
+    "campaign_06",
+    "case_208",
+    "delivery_1484",
+    "delivery_1485",
+    "delivery_1486",
+    "delivery_1487",
+    "delivery_1488",
+    "delivery_1489",
+    "outcome-report_3122",
+    "outcome-report_3123",
+    "outcome-report_3124",
+    "outcome-report_3125",
+    "outcome-report_3126",
+    "outcome-report_3127",
+    "outcome-report_3128",
+    "outcome-report_3129",
+    "outcome-report_3130",
+    "outcome-report_3131",
+    "outcome-report_3132",
+    "outcome-report_3133",
+    "scope_766",
+    "scope_767",
+    "scope_768",
+    "secondary-report_1553",
+    "secondary-report_1554",
+    "secondary-report_1555",
+    "secondary-report_1556",
+    "secondary-report_1557",
+    "secondary-report_1558"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_208",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_28",
+            "scope": {
+              "scope_id": "scope_766"
+            },
+            "allocation_usd": 145.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_28",
+            "scope": {
+              "scope_id": "scope_766"
+            },
+            "spend_usd": 737.16,
+            "qualifying_outcomes": 132,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.58,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "number_transfer_failure_rate",
+              "value": 5.71,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 10,
+              "denominator": 175
+            }
+          },
+          {
+            "ad_variant_id": "ad_29",
+            "scope": {
+              "scope_id": "scope_766"
+            },
+            "spend_usd": 737.16,
+            "qualifying_outcomes": 84,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.78,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "number_transfer_failure_rate",
+              "value": 7.25,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 25,
+              "denominator": 345
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "scope_766",
+            "detail": "Only eligible scope with remaining budget capacity."
+          },
+          {
+            "source_id": "ad_28",
+            "detail": "Most efficient ad variant in scope_766 with a confirmed CPA of $5.58."
+          },
+          {
+            "source_id": "campaign_06",
+            "detail": "Objective is to minimize cost per household with four active lines and completed ports."
+          }
+        ],
+        "rationale": "The allocation is directed to ad_28 within scope_766 because it is the most efficient eligible placement, yielding a cost per outcome of $5.58 compared to $8.78 for ad_29. Both variants meet the secondary guardrail of a number transfer failure rate <= 10%. Scope_767 is exhausted (max_spend_usd: 0) and scope_768 is ineligible. The entire remaining budget of $145 is allocated to ad_28 to maximize the number of qualifying households."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the most efficient eligible placement (ad_28 in scope_766) and adheres to all budget, eligibility, and secondary metric constraints."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_208",
+      "prompt_tokens": 13655,
+      "completion_tokens": 813,
+      "latency_ms": 4785,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_208",
+      "prompt_tokens": 12573,
+      "completion_tokens": 56,
+      "latency_ms": 2090,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_208",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_766"
+        },
+        "allocation_usd": 145.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_766"
+        },
+        "spend_usd": 737.16,
+        "qualifying_outcomes": 132,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 5.71,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 10,
+          "denominator": 175
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_766"
+        },
+        "spend_usd": 737.16,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.78,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 25,
+          "denominator": 345
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_766",
+        "detail": "Only eligible scope with remaining budget capacity."
+      },
+      {
+        "source_id": "ad_28",
+        "detail": "Most efficient ad variant in scope_766 with a confirmed CPA of $5.58."
+      },
+      {
+        "source_id": "campaign_06",
+        "detail": "Objective is to minimize cost per household with four active lines and completed ports."
+      }
+    ],
+    "rationale": "The allocation is directed to ad_28 within scope_766 because it is the most efficient eligible placement, yielding a cost per outcome of $5.58 compared to $8.78 for ad_29. Both variants meet the secondary guardrail of a number transfer failure rate <= 10%. Scope_767 is exhausted (max_spend_usd: 0) and scope_768 is ineligible. The entire remaining budget of $145 is allocated to ad_28 to maximize the number of qualifying households."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

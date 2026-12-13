@@ -1,0 +1,391 @@
+{
+  "case_id": "case_303",
+  "request": {
+    "case_id": "case_303",
+    "campaign_id": "campaign_07",
+    "question": "Product wants to show DailyObjects shoppers the color choices before the fit detail. With the Mumbai slot in the current placement note, can we use the existing gallery or only the in-hand shot? Give the amount and which cards should survive a refresh. A kept eligible paid and fulfilled Stack Leatherette order is one success.",
+    "as_of": "2026-05-15",
+    "decision_deadline": "2026-05-17",
+    "budget_usd": "150",
+    "objective": "cost_per_outcome",
+    "success_event": "retained_eligible_stack_case_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "eligible_case_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_07"
+      },
+      "source_ids": [
+        "campaign_07"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_303",
+        "campaign_id": "campaign_07",
+        "as_of": "2026-05-15"
+      },
+      "source_ids": [
+        "ad-limit_667",
+        "ad-limit_668",
+        "ad-limit_670",
+        "ad-limit_671",
+        "ad_153",
+        "ad_32",
+        "ad_33",
+        "ad_34",
+        "ad_35",
+        "ad_36",
+        "campaign_07",
+        "case_303",
+        "delivery_2160",
+        "delivery_2161",
+        "delivery_2162",
+        "outcome-report_4537",
+        "outcome-report_4538",
+        "outcome-report_4539",
+        "outcome-report_4540",
+        "outcome-report_4541",
+        "outcome-report_4542",
+        "scope_1225",
+        "scope_1226",
+        "secondary-report_2200",
+        "secondary-report_2201",
+        "secondary-report_2202"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_303",
+        "as_of": "2026-05-15"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_36",
+        "case_id": "case_303",
+        "as_of": "2026-05-15"
+      },
+      "source_ids": [
+        "ad_36"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_32",
+        "case_id": "case_303",
+        "as_of": "2026-05-15"
+      },
+      "source_ids": [
+        "ad_32"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_35",
+        "case_id": "case_303",
+        "as_of": "2026-05-15"
+      },
+      "source_ids": [
+        "ad_35"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_34",
+        "case_id": "case_303",
+        "as_of": "2026-05-15"
+      },
+      "source_ids": [
+        "ad_34"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_33",
+        "case_id": "case_303",
+        "as_of": "2026-05-15"
+      },
+      "source_ids": [
+        "ad_33"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_153",
+        "case_id": "case_303",
+        "as_of": "2026-05-15"
+      },
+      "source_ids": [
+        "ad_153"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_667",
+    "ad-limit_668",
+    "ad-limit_670",
+    "ad-limit_671",
+    "ad_153",
+    "ad_32",
+    "ad_33",
+    "ad_34",
+    "ad_35",
+    "ad_36",
+    "campaign_07",
+    "case_303",
+    "delivery_2160",
+    "delivery_2161",
+    "delivery_2162",
+    "outcome-report_4537",
+    "outcome-report_4538",
+    "outcome-report_4539",
+    "outcome-report_4540",
+    "outcome-report_4541",
+    "outcome-report_4542",
+    "scope_1225",
+    "scope_1226",
+    "secondary-report_2200",
+    "secondary-report_2201",
+    "secondary-report_2202"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [
+      "ad-limit_669",
+      "ad-limit_672"
+    ],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_303",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_34",
+            "scope": {
+              "scope_id": "scope_1225"
+            },
+            "allocation_usd": 150.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_34",
+            "scope": {
+              "scope_id": "scope_1225"
+            },
+            "spend_usd": 495.46,
+            "qualifying_outcomes": 112,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.42,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_case_return_rate",
+              "value": 7.55,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 28,
+              "denominator": 371
+            }
+          },
+          {
+            "ad_variant_id": "ad_33",
+            "scope": {
+              "scope_id": "scope_1225"
+            },
+            "spend_usd": 495.46,
+            "qualifying_outcomes": 112,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.42,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_case_return_rate",
+              "value": 8.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 28,
+              "denominator": 350
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_34",
+            "element": "carousel gallery",
+            "proposed_change": "Use the full Stack Leatherette gallery as signed in the placement inventory, starting with the color-choice card and ending with the dark-red in-hand frame.",
+            "reference": "ad-limit_671",
+            "reason": "The current booking for Mumbai (scope_1225) explicitly requires the full gallery to be used, starting with color choices and ending with the in-hand shot. A stand-alone tile is not permitted.",
+            "source_id": "ad-limit_671"
+          }
+        ],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "ad-limit_671",
+            "detail": "Specifies the requirement for the full gallery and the specific sequence of cards (color choices first, in-hand shot last) for Mumbai."
+          },
+          {
+            "source_id": "scope_1225",
+            "detail": "Confirms Mumbai scope eligibility and the USD 150 max spend."
+          }
+        ],
+        "rationale": "The Mumbai placement (scope_1225) is restricted by ad-limit_671, which mandates the use of the full Stack Leatherette gallery, starting with the color-choice card and ending with the dark-red in-hand frame. Stand-alone tiles are prohibited. Both ad_33 and ad_34 are eligible and meet the secondary return rate limit (7.55% and 8.0% respectively, both < 10%). Since ad_34 has a slightly lower return rate (7.55% vs 8.0%) and identical cost per outcome, it is the preferred choice. The full budget of USD 150 is allocated to ad_34 to maximize performance within the scope cap."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the mandatory creative requirements for the Mumbai placement and allocates the full budget to the higher-performing ad variant (ad_34) while adhering to all constraints."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_303",
+      "prompt_tokens": 20705,
+      "completion_tokens": 995,
+      "latency_ms": 4193,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_303",
+      "prompt_tokens": 19782,
+      "completion_tokens": 58,
+      "latency_ms": 2046,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_303",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_1225"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_1225"
+        },
+        "spend_usd": 495.46,
+        "qualifying_outcomes": 112,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.42,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 371
+        }
+      },
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_1225"
+        },
+        "spend_usd": 495.46,
+        "qualifying_outcomes": 112,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.42,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 350
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_34",
+        "element": "carousel gallery",
+        "proposed_change": "Use the full Stack Leatherette gallery as signed in the placement inventory, starting with the color-choice card and ending with the dark-red in-hand frame.",
+        "reference": "ad-limit_671",
+        "reason": "The current booking for Mumbai (scope_1225) explicitly requires the full gallery to be used, starting with color choices and ending with the in-hand shot. A stand-alone tile is not permitted.",
+        "source_id": "ad-limit_671"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_671",
+        "detail": "Specifies the requirement for the full gallery and the specific sequence of cards (color choices first, in-hand shot last) for Mumbai."
+      },
+      {
+        "source_id": "scope_1225",
+        "detail": "Confirms Mumbai scope eligibility and the USD 150 max spend."
+      }
+    ],
+    "rationale": "The Mumbai placement (scope_1225) is restricted by ad-limit_671, which mandates the use of the full Stack Leatherette gallery, starting with the color-choice card and ending with the dark-red in-hand frame. Stand-alone tiles are prohibited. Both ad_33 and ad_34 are eligible and meet the secondary return rate limit (7.55% and 8.0% respectively, both < 10%). Since ad_34 has a slightly lower return rate (7.55% vs 8.0%) and identical cost per outcome, it is the preferred choice. The full budget of USD 150 is allocated to ad_34 to maximize performance within the scope cap."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

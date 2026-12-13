@@ -1,0 +1,507 @@
+{
+  "case_id": "case_127",
+  "request": {
+    "case_id": "case_127",
+    "campaign_id": "campaign_06",
+    "question": "AT&T needs a Dallas–Fort Worth four-line placement after the inventory handoff. Compare what the two delivered cuts actually show, reconcile the account terms, and decide what to reserve. Explain the historical result and design a useful next test. Credit one household after four eligible lines are active and the required transfers finish within seven days of the ad click. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
+    "as_of": "2026-03-13",
+    "decision_deadline": "2026-03-17",
+    "budget_usd": "145",
+    "objective": "cost_per_outcome",
+    "success_event": "four_distinct_lines_active_and_ports_complete",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "number_transfer_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_06"
+      },
+      "source_ids": [
+        "campaign_06"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_127",
+        "campaign_id": "campaign_06",
+        "as_of": "2026-03-13"
+      },
+      "source_ids": [
+        "ab-test_127",
+        "ad-limit_791",
+        "ad-limit_793",
+        "ad-limit_795",
+        "ad-limit_796",
+        "ad_151",
+        "ad_152",
+        "ad_196",
+        "ad_197",
+        "ad_28",
+        "ad_29",
+        "ad_30",
+        "ad_31",
+        "campaign_06",
+        "case_127",
+        "delivery_2018",
+        "delivery_2019",
+        "delivery_2020",
+        "outcome-report_4239",
+        "outcome-report_4240",
+        "outcome-report_4241",
+        "outcome-report_4242",
+        "outcome-report_4243",
+        "outcome-report_4244",
+        "outcome-report_5226",
+        "outcome-report_5227",
+        "scope_1122",
+        "scope_1123",
+        "secondary-report_2080",
+        "secondary-report_2081",
+        "secondary-report_2082",
+        "video-segment_531",
+        "video-segment_532",
+        "video-segment_533",
+        "video-segment_534",
+        "video-segment_535",
+        "video-segment_536"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_127",
+        "as_of": "2026-03-13"
+      },
+      "source_ids": [
+        "ab-test_127"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_28",
+        "case_id": "case_127",
+        "as_of": "2026-03-13"
+      },
+      "source_ids": [
+        "ad_28"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_30",
+        "case_id": "case_127",
+        "as_of": "2026-03-13"
+      },
+      "source_ids": [
+        "ad_30"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_29",
+        "case_id": "case_127",
+        "as_of": "2026-03-13"
+      },
+      "source_ids": [
+        "ad_29"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_31",
+        "case_id": "case_127",
+        "as_of": "2026-03-13"
+      },
+      "source_ids": [
+        "ad_31"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_151",
+        "case_id": "case_127",
+        "as_of": "2026-03-13"
+      },
+      "source_ids": [
+        "ad_151"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_152",
+        "case_id": "case_127",
+        "as_of": "2026-03-13"
+      },
+      "source_ids": [
+        "ad_152"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_196",
+        "case_id": "case_127",
+        "as_of": "2026-03-13"
+      },
+      "source_ids": [
+        "ad_196"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_197",
+        "case_id": "case_127",
+        "as_of": "2026-03-13"
+      },
+      "source_ids": [
+        "ad_197"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ab-test_127",
+    "ad-limit_791",
+    "ad-limit_793",
+    "ad-limit_795",
+    "ad-limit_796",
+    "ad_151",
+    "ad_152",
+    "ad_196",
+    "ad_197",
+    "ad_28",
+    "ad_29",
+    "ad_30",
+    "ad_31",
+    "campaign_06",
+    "case_127",
+    "delivery_2018",
+    "delivery_2019",
+    "delivery_2020",
+    "outcome-report_4239",
+    "outcome-report_4240",
+    "outcome-report_4241",
+    "outcome-report_4242",
+    "outcome-report_4243",
+    "outcome-report_4244",
+    "outcome-report_5226",
+    "outcome-report_5227",
+    "scope_1122",
+    "scope_1123",
+    "secondary-report_2080",
+    "secondary-report_2081",
+    "secondary-report_2082",
+    "video-segment_531",
+    "video-segment_532",
+    "video-segment_533",
+    "video-segment_534",
+    "video-segment_535",
+    "video-segment_536"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [
+      "ad-limit_792",
+      "ad-limit_794"
+    ],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_127",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_197",
+            "scope": {
+              "scope_id": "scope_1122"
+            },
+            "allocation_usd": 145.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_197",
+            "scope": {
+              "scope_id": "scope_1122"
+            },
+            "spend_usd": 599.76,
+            "qualifying_outcomes": 26,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 23.07,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "number_transfer_failure_rate",
+              "value": 6.45,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 24,
+              "denominator": 372
+            }
+          },
+          {
+            "ad_variant_id": "ad_196",
+            "scope": {
+              "scope_id": "scope_1122"
+            },
+            "spend_usd": 599.76,
+            "qualifying_outcomes": 19,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 31.57,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "number_transfer_failure_rate",
+              "value": 7.35,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 25,
+              "denominator": 340
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_197",
+            "element": "CTA",
+            "proposed_change": "Test a more direct CTA like 'Switch & Save' instead of 'Shop Now' to capitalize on the high-performing final segment.",
+            "reference": "00:10.323–00:11.6",
+            "reason": "The final segment (00:10.323–00:11.6) of ad_197 shows the highest CTA click rate (0.68 per 100 starts) in the pilot, suggesting users are highly engaged at the point of offer disclosure.",
+            "source_id": "video-segment_536"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_127",
+            "arms": [
+              "arm_01 (ad_196)",
+              "arm_02 (ad_197)"
+            ],
+            "varied": [
+              "CTA",
+              "Presentation"
+            ],
+            "held_fixed": [
+              "Audience",
+              "Placement",
+              "Delivery dates",
+              "Offer",
+              "Destination"
+            ],
+            "finding": "ad_197 outperformed ad_196 with a 36.84% lift in qualifying outcomes (26 vs 19) and a lower cost per outcome ($23.07 vs $31.57). Both variants met the <10% transfer failure rate guardrail.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "ab-test_127",
+            "detail": "Pilot results comparing ad_196 and ad_197 in Dallas–Fort Worth."
+          },
+          {
+            "source_id": "ad-limit_796",
+            "detail": "Confirms ad_197 is eligible for the $145 budget in scope_1122."
+          },
+          {
+            "source_id": "video-segment_536",
+            "detail": "Highest CTA click rate segment for ad_197."
+          }
+        ],
+        "rationale": "The pilot (ab-test_127) confirms ad_197 is the superior performer in Dallas–Fort Worth, delivering 26 outcomes at $23.07 CPA compared to ad_196's 19 outcomes at $31.57 CPA. Both variants passed the <10% transfer failure rate guardrail. Per the trafficking handoff, ad_197 is eligible for the full $145 budget in scope_1122. I have allocated the entire $145 to ad_197. A follow-up test is proposed to optimize the CTA, as the final video segment shows high engagement but room for conversion improvement."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [
+        "WARN ab-test_127 lists arms ['arm_01 (ad_196)', 'arm_02 (ad_197)'] not recorded in the test"
+      ],
+      "critic": {
+        "approved": true,
+        "issues": [
+          {
+            "category": "comparison_logic",
+            "severity": "warning",
+            "field": "comparisons_json",
+            "description": "The arms list in comparisons_json uses descriptive strings instead of the exact arm IDs ('arm_01', 'arm_02') defined in the ab_tests tool output.",
+            "suggested_fix": "Update the arms field in comparisons_json to use the exact IDs: ['arm_01', 'arm_02']."
+          }
+        ],
+        "summary": "The plan correctly identifies the winning variant (ad_197) based on performance metrics and allocates the full budget within the scope limit, though the comparison arm IDs should be more precise."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_127",
+      "prompt_tokens": 17003,
+      "completion_tokens": 1252,
+      "latency_ms": 43557,
+      "attempts": 6,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_127",
+      "prompt_tokens": 16335,
+      "completion_tokens": 176,
+      "latency_ms": 4438,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_127",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_197",
+        "scope": {
+          "scope_id": "scope_1122"
+        },
+        "allocation_usd": 145.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_197",
+        "scope": {
+          "scope_id": "scope_1122"
+        },
+        "spend_usd": 599.76,
+        "qualifying_outcomes": 26,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 23.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 6.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 372
+        }
+      },
+      {
+        "ad_variant_id": "ad_196",
+        "scope": {
+          "scope_id": "scope_1122"
+        },
+        "spend_usd": 599.76,
+        "qualifying_outcomes": 19,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 31.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 25,
+          "denominator": 340
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_197",
+        "element": "CTA",
+        "proposed_change": "Test a more direct CTA like 'Switch & Save' instead of 'Shop Now' to capitalize on the high-performing final segment.",
+        "reference": "00:10.323–00:11.6",
+        "reason": "The final segment (00:10.323–00:11.6) of ad_197 shows the highest CTA click rate (0.68 per 100 starts) in the pilot, suggesting users are highly engaged at the point of offer disclosure.",
+        "source_id": "video-segment_536"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_127",
+        "arms": [
+          "arm_01 (ad_196)",
+          "arm_02 (ad_197)"
+        ],
+        "varied": [
+          "CTA",
+          "Presentation"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Placement",
+          "Delivery dates",
+          "Offer",
+          "Destination"
+        ],
+        "finding": "ad_197 outperformed ad_196 with a 36.84% lift in qualifying outcomes (26 vs 19) and a lower cost per outcome ($23.07 vs $31.57). Both variants met the <10% transfer failure rate guardrail.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_127",
+        "detail": "Pilot results comparing ad_196 and ad_197 in Dallas–Fort Worth."
+      },
+      {
+        "source_id": "ad-limit_796",
+        "detail": "Confirms ad_197 is eligible for the $145 budget in scope_1122."
+      },
+      {
+        "source_id": "video-segment_536",
+        "detail": "Highest CTA click rate segment for ad_197."
+      }
+    ],
+    "rationale": "The pilot (ab-test_127) confirms ad_197 is the superior performer in Dallas–Fort Worth, delivering 26 outcomes at $23.07 CPA compared to ad_196's 19 outcomes at $31.57 CPA. Both variants passed the <10% transfer failure rate guardrail. Per the trafficking handoff, ad_197 is eligible for the full $145 budget in scope_1122. I have allocated the entire $145 to ad_197. A follow-up test is proposed to optimize the CTA, as the final video segment shows high engagement but room for conversion improvement."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

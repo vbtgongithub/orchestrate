@@ -1,0 +1,357 @@
+{
+  "case_id": "case_360",
+  "request": {
+    "case_id": "case_360",
+    "campaign_id": "campaign_15",
+    "question": "Which creative earns the next $145 when the client is optimizing for fulfilled featured multipack orders and caps the stock-related cancellation rate at 8%? Count each paid order for the featured multipack once it is fulfilled.",
+    "as_of": "2026-12-20",
+    "decision_deadline": "2026-12-23",
+    "budget_usd": "145",
+    "objective": "cost_per_outcome",
+    "success_event": "fulfilled_featured_multipack_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "stock_related_cancellation_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_15"
+      },
+      "source_ids": [
+        "campaign_15"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_360",
+        "campaign_id": "campaign_15",
+        "as_of": "2026-12-20"
+      },
+      "source_ids": [
+        "ad_166",
+        "ad_67",
+        "ad_68",
+        "ad_69",
+        "ad_70",
+        "campaign_15",
+        "case_360",
+        "delivery_1092",
+        "delivery_1093",
+        "delivery_1094",
+        "outcome-report_2269",
+        "outcome-report_2270",
+        "outcome-report_2271",
+        "outcome-report_2272",
+        "outcome-report_2273",
+        "outcome-report_2274",
+        "scope_511",
+        "scope_512",
+        "secondary-report_1161",
+        "secondary-report_1162",
+        "secondary-report_1163"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_360",
+        "as_of": "2026-12-20"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_67",
+        "case_id": "case_360",
+        "as_of": "2026-12-20"
+      },
+      "source_ids": [
+        "ad_67"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_70",
+        "case_id": "case_360",
+        "as_of": "2026-12-20"
+      },
+      "source_ids": [
+        "ad_70"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_68",
+        "case_id": "case_360",
+        "as_of": "2026-12-20"
+      },
+      "source_ids": [
+        "ad_68"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_69",
+        "case_id": "case_360",
+        "as_of": "2026-12-20"
+      },
+      "source_ids": [
+        "ad_69"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_166",
+        "case_id": "case_360",
+        "as_of": "2026-12-20"
+      },
+      "source_ids": [
+        "ad_166"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_166",
+    "ad_67",
+    "ad_68",
+    "ad_69",
+    "ad_70",
+    "campaign_15",
+    "case_360",
+    "delivery_1092",
+    "delivery_1093",
+    "delivery_1094",
+    "outcome-report_2269",
+    "outcome-report_2270",
+    "outcome-report_2271",
+    "outcome-report_2272",
+    "outcome-report_2273",
+    "outcome-report_2274",
+    "scope_511",
+    "scope_512",
+    "secondary-report_1161",
+    "secondary-report_1162",
+    "secondary-report_1163"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_360",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_68",
+            "scope": {
+              "scope_id": "scope_511"
+            },
+            "allocation_usd": 145.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_68",
+            "scope": {
+              "scope_id": "scope_511"
+            },
+            "spend_usd": 786.76,
+            "qualifying_outcomes": 247,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.19,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "stock_related_cancellation_rate",
+              "value": 6.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 39,
+              "denominator": 650
+            }
+          },
+          {
+            "ad_variant_id": "ad_67",
+            "scope": {
+              "scope_id": "scope_511"
+            },
+            "spend_usd": 786.76,
+            "qualifying_outcomes": 312,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.52,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "stock_related_cancellation_rate",
+              "value": 9.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": false,
+              "numerator": 72,
+              "denominator": 800
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "campaign_15",
+            "detail": "Objective is cost per fulfilled multipack order with a stock-related cancellation rate limit of 8%."
+          },
+          {
+            "source_id": "ad_68",
+            "detail": "Ad variant 68 is the only eligible, passing creative in scope 511."
+          },
+          {
+            "source_id": "ad_67",
+            "detail": "Ad variant 67 failed the secondary limit (9% > 8%)."
+          }
+        ],
+        "rationale": "Ad variant 68 is the only eligible and passing creative for the Greater London scope (scope_511). Ad variant 67, while having a lower cost per outcome, failed the secondary guardrail (9% cancellation rate vs 8% limit). Therefore, the entire $145 budget is allocated to ad_68."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the only eligible and passing creative (ad_68) that meets the secondary cancellation rate limit, and allocates the full budget accordingly."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_360",
+      "prompt_tokens": 9359,
+      "completion_tokens": 783,
+      "latency_ms": 3754,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_360",
+      "prompt_tokens": 8242,
+      "completion_tokens": 53,
+      "latency_ms": 5875,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_360",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_511"
+        },
+        "allocation_usd": 145.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_511"
+        },
+        "spend_usd": 786.76,
+        "qualifying_outcomes": 247,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 6.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 39,
+          "denominator": 650
+        }
+      },
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_511"
+        },
+        "spend_usd": 786.76,
+        "qualifying_outcomes": 312,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.52,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 9.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": false,
+          "numerator": 72,
+          "denominator": 800
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "campaign_15",
+        "detail": "Objective is cost per fulfilled multipack order with a stock-related cancellation rate limit of 8%."
+      },
+      {
+        "source_id": "ad_68",
+        "detail": "Ad variant 68 is the only eligible, passing creative in scope 511."
+      },
+      {
+        "source_id": "ad_67",
+        "detail": "Ad variant 67 failed the secondary limit (9% > 8%)."
+      }
+    ],
+    "rationale": "Ad variant 68 is the only eligible and passing creative for the Greater London scope (scope_511). Ad variant 67, while having a lower cost per outcome, failed the secondary guardrail (9% cancellation rate vs 8% limit). Therefore, the entire $145 budget is allocated to ad_68."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

@@ -1,0 +1,486 @@
+{
+  "case_id": "case_551",
+  "request": {
+    "case_id": "case_551",
+    "campaign_id": "campaign_29",
+    "question": "Which creative earns the next $125 when the client is optimizing for first submitted reviews of passing agent changes and caps the first exercise test failure rate at 12%? Credit one review per eligible developer once the assigned change passes the tests and they submit the review.",
+    "as_of": "2026-10-10",
+    "decision_deadline": "2026-10-13",
+    "budget_usd": "125",
+    "objective": "cost_per_outcome",
+    "success_event": "first_submitted_review_of_passing_agent_change",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "first_exercise_test_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "12"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_29"
+      },
+      "source_ids": [
+        "campaign_29"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_551",
+        "campaign_id": "campaign_29",
+        "as_of": "2026-10-10"
+      },
+      "source_ids": [
+        "ad_135",
+        "ad_136",
+        "ad_137",
+        "ad_138",
+        "ad_185",
+        "ad_186",
+        "ad_206",
+        "ad_207",
+        "campaign_29",
+        "case_551",
+        "delivery_1248",
+        "delivery_1249",
+        "delivery_1250",
+        "outcome-report_2617",
+        "outcome-report_2618",
+        "outcome-report_2619",
+        "outcome-report_2620",
+        "outcome-report_2621",
+        "outcome-report_2622",
+        "scope_613",
+        "scope_614",
+        "secondary-report_1317",
+        "secondary-report_1318",
+        "secondary-report_1319"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_551",
+        "as_of": "2026-10-10"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_136",
+        "case_id": "case_551",
+        "as_of": "2026-10-10"
+      },
+      "source_ids": [
+        "ad_136"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_138",
+        "case_id": "case_551",
+        "as_of": "2026-10-10"
+      },
+      "source_ids": [
+        "ad_138"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_137",
+        "case_id": "case_551",
+        "as_of": "2026-10-10"
+      },
+      "source_ids": [
+        "ad_137"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_135",
+        "case_id": "case_551",
+        "as_of": "2026-10-10"
+      },
+      "source_ids": [
+        "ad_135"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_186",
+        "case_id": "case_551",
+        "as_of": "2026-10-10"
+      },
+      "source_ids": [
+        "ad_186"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_185",
+        "case_id": "case_551",
+        "as_of": "2026-10-10"
+      },
+      "source_ids": [
+        "ad_185"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_206",
+        "case_id": "case_551",
+        "as_of": "2026-10-10"
+      },
+      "source_ids": [
+        "ad_206"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_207",
+        "case_id": "case_551",
+        "as_of": "2026-10-10"
+      },
+      "source_ids": [
+        "ad_207"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_135",
+    "ad_136",
+    "ad_137",
+    "ad_138",
+    "ad_185",
+    "ad_186",
+    "ad_206",
+    "ad_207",
+    "campaign_29",
+    "case_551",
+    "delivery_1248",
+    "delivery_1249",
+    "delivery_1250",
+    "outcome-report_2617",
+    "outcome-report_2618",
+    "outcome-report_2619",
+    "outcome-report_2620",
+    "outcome-report_2621",
+    "outcome-report_2622",
+    "scope_613",
+    "scope_614",
+    "secondary-report_1317",
+    "secondary-report_1318",
+    "secondary-report_1319"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_551",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_136",
+            "scope": {
+              "scope_id": "scope_613"
+            },
+            "allocation_usd": 125.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_135",
+            "scope": {
+              "scope_id": "scope_613"
+            },
+            "spend_usd": 307.74,
+            "qualifying_outcomes": 66,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.66,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_exercise_test_failure_rate",
+              "value": 13.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": false,
+              "numerator": 26,
+              "denominator": 200
+            }
+          },
+          {
+            "ad_variant_id": "ad_136",
+            "scope": {
+              "scope_id": "scope_613"
+            },
+            "spend_usd": 307.74,
+            "qualifying_outcomes": 51,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.03,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_exercise_test_failure_rate",
+              "value": 10.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 26,
+              "denominator": 260
+            }
+          },
+          {
+            "ad_variant_id": "ad_135",
+            "scope": {
+              "scope_id": "scope_614"
+            },
+            "spend_usd": 384.66,
+            "qualifying_outcomes": 84,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.58,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_exercise_test_failure_rate",
+              "value": 11.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 33,
+              "denominator": 300
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_551",
+            "detail": "Objective, budget, secondary limit, and success event."
+          },
+          {
+            "source_id": "campaign_29",
+            "detail": "Campaign brief with brand, regions, and budget."
+          },
+          {
+            "source_id": "scope_613",
+            "detail": "Eligible scope for US Northeast with max_spend_usd 125.0."
+          },
+          {
+            "source_id": "scope_614",
+            "detail": "Scope not eligible, blocked."
+          },
+          {
+            "source_id": "ad_135",
+            "detail": "Historical spend 307.74 and secondary failure rate 13.0% > 12% limit."
+          },
+          {
+            "source_id": "ad_136",
+            "detail": "Historical cost per outcome 6.03 USD with secondary failure rate 10.0% <= 12%; eligible and passing."
+          },
+          {
+            "source_id": "ad_135",
+            "detail": "Historical cost per outcome 4.58 USD with secondary failure rate 11.0% <= 12%; blocked because scope_614 is not eligible."
+          },
+          {
+            "source_id": "secondary-report_1318",
+            "detail": "Secondary metric for ad_136 confirming 10.0% failure rate with numerator 26 denominator 260."
+          }
+        ],
+        "rationale": "The client asks which creative earns the next $125 for first submitted reviews of passing agent changes, optimizing for cost per outcome and capping first exercise test failure rate at <=12%. Scope_613 (Northeast) is eligible with max_spend_usd 125.0. scope_614 is not eligible. Among ad_135 and ad_136 in scope_613, ad_135 has a confirmed secondary failure rate of 13.0% with meets_limit false, so it cannot be funded. ad_136 has a confirmed secondary failure rate of 10.0% with meets_limit true, is eligible, and satisfies the cap. It is the only passing, eligible placement in scope_613. Its scope cap is 125.0 and there is no active ad limit, so the full $125 allocation fits. ad_135 in scope_614 has a better historical cost per outcome (4.58 vs 6.03) but is blocked because scope_614 is not eligible. Therefore ad_136 in scope_613 receives the full $125 allocation. Unallocated budget is 0."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly funds ad_136 in scope_613 for the full $125 because it is the only eligible, secondary-limit-passing placement, properly excludes ineligible scope_614, and balances the budget with zero unallocated."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "sarvam-105b",
+      "role": "planner",
+      "case_id": "case_551",
+      "prompt_tokens": 21437,
+      "completion_tokens": 1633,
+      "latency_ms": 3643,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_551",
+      "prompt_tokens": 9766,
+      "completion_tokens": 66,
+      "latency_ms": 437,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_551",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_613"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_613"
+        },
+        "spend_usd": 307.74,
+        "qualifying_outcomes": 66,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.66,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 13.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": false,
+          "numerator": 26,
+          "denominator": 200
+        }
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_613"
+        },
+        "spend_usd": 307.74,
+        "qualifying_outcomes": 51,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.03,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 26,
+          "denominator": 260
+        }
+      },
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_614"
+        },
+        "spend_usd": 384.66,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 11.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 33,
+          "denominator": 300
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_551",
+        "detail": "Objective, budget, secondary limit, and success event."
+      },
+      {
+        "source_id": "campaign_29",
+        "detail": "Campaign brief with brand, regions, and budget."
+      },
+      {
+        "source_id": "scope_613",
+        "detail": "Eligible scope for US Northeast with max_spend_usd 125.0."
+      },
+      {
+        "source_id": "scope_614",
+        "detail": "Scope not eligible, blocked."
+      },
+      {
+        "source_id": "ad_135",
+        "detail": "Historical spend 307.74 and secondary failure rate 13.0% > 12% limit."
+      },
+      {
+        "source_id": "ad_136",
+        "detail": "Historical cost per outcome 6.03 USD with secondary failure rate 10.0% <= 12%; eligible and passing."
+      },
+      {
+        "source_id": "ad_135",
+        "detail": "Historical cost per outcome 4.58 USD with secondary failure rate 11.0% <= 12%; blocked because scope_614 is not eligible."
+      },
+      {
+        "source_id": "secondary-report_1318",
+        "detail": "Secondary metric for ad_136 confirming 10.0% failure rate with numerator 26 denominator 260."
+      }
+    ],
+    "rationale": "The client asks which creative earns the next $125 for first submitted reviews of passing agent changes, optimizing for cost per outcome and capping first exercise test failure rate at <=12%. Scope_613 (Northeast) is eligible with max_spend_usd 125.0. scope_614 is not eligible. Among ad_135 and ad_136 in scope_613, ad_135 has a confirmed secondary failure rate of 13.0% with meets_limit false, so it cannot be funded. ad_136 has a confirmed secondary failure rate of 10.0% with meets_limit true, is eligible, and satisfies the cap. It is the only passing, eligible placement in scope_613. Its scope cap is 125.0 and there is no active ad limit, so the full $125 allocation fits. ad_135 in scope_614 has a better historical cost per outcome (4.58 vs 6.03) but is blocked because scope_614 is not eligible. Therefore ad_136 in scope_613 receives the full $125 allocation. Unallocated budget is 0."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

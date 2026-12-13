@@ -1,0 +1,778 @@
+{
+  "case_id": "case_528",
+  "request": {
+    "case_id": "case_528",
+    "campaign_id": "campaign_21",
+    "question": "Review the A/B report for fulfilled first app orders. Can the team apply the proposed creative edit in Colorado before the next flight? Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+    "as_of": "2026-10-17",
+    "decision_deadline": "2026-10-21",
+    "budget_usd": "130",
+    "objective": "cost_per_outcome",
+    "success_event": "fulfilled_first_app_order_from_new_install",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "seven_day_uninstall_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_21"
+      },
+      "source_ids": [
+        "campaign_21"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_528",
+        "campaign_id": "campaign_21",
+        "as_of": "2026-10-17"
+      },
+      "source_ids": [
+        "ab-test_528",
+        "ad_100",
+        "ad_174",
+        "ad_97",
+        "ad_98",
+        "ad_99",
+        "campaign_21",
+        "case_528",
+        "delivery_651",
+        "delivery_652",
+        "delivery_653",
+        "outcome-report_1357",
+        "outcome-report_1358",
+        "outcome-report_1359",
+        "outcome-report_1360",
+        "outcome-report_1361",
+        "outcome-report_1362",
+        "scope_211",
+        "scope_212",
+        "secondary-report_745",
+        "secondary-report_746",
+        "secondary-report_747"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_528",
+        "as_of": "2026-10-17"
+      },
+      "source_ids": [
+        "ab-test_528"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_99",
+        "case_id": "case_528",
+        "as_of": "2026-10-17"
+      },
+      "source_ids": [
+        "ad_99"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_100",
+        "case_id": "case_528",
+        "as_of": "2026-10-17"
+      },
+      "source_ids": [
+        "ad_100"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_98",
+        "case_id": "case_528",
+        "as_of": "2026-10-17"
+      },
+      "source_ids": [
+        "ad_98"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_97",
+        "case_id": "case_528",
+        "as_of": "2026-10-17"
+      },
+      "source_ids": [
+        "ad_97"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_174",
+        "case_id": "case_528",
+        "as_of": "2026-10-17"
+      },
+      "source_ids": [
+        "ad_174"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ab-test_528",
+    "ad_100",
+    "ad_174",
+    "ad_97",
+    "ad_98",
+    "ad_99",
+    "campaign_21",
+    "case_528",
+    "delivery_651",
+    "delivery_652",
+    "delivery_653",
+    "outcome-report_1357",
+    "outcome-report_1358",
+    "outcome-report_1359",
+    "outcome-report_1360",
+    "outcome-report_1361",
+    "outcome-report_1362",
+    "scope_211",
+    "scope_212",
+    "secondary-report_745",
+    "secondary-report_746",
+    "secondary-report_747"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_528",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_174",
+            "scope": {
+              "scope_id": "scope_211"
+            },
+            "allocation_usd": 130.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_97",
+            "scope": {
+              "scope_id": "scope_211"
+            },
+            "spend_usd": 486.92,
+            "qualifying_outcomes": 84,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.8,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 9.47,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 63,
+              "denominator": 665,
+              "max_numerator_within_limit": 66
+            }
+          },
+          {
+            "ad_variant_id": "ad_174",
+            "scope": {
+              "scope_id": "scope_211"
+            },
+            "spend_usd": 486.92,
+            "qualifying_outcomes": 147,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.31,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 8.85,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 70,
+              "denominator": 791,
+              "max_numerator_within_limit": 79
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_174",
+            "element": "opening line of the ad copy",
+            "proposed_change": "Keep the opening line introduced in Arm B ('Check the PUMA app for products you can order during the drop.') and replace the second sentence with the original Arm A opening ('Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.') to test whether the first-order framing outperforms the drop-product framing.",
+            "reference": "Arm B caption: 'Check the PUMA app for products you can order during the drop.' (AB test arm_02)",
+            "reason": "Arm B significantly outperformed Arm A in qualifying outcomes (147 vs 84, 75% lift) while both passed the seven-day uninstall guardrail (8.85% vs 9.47%), suggesting the opening line drives early-access intent and installs. The proposed hybrid retains the high-performing drop-product opening and layers in first-order language to optimize for the primary metric (cost per fulfilled first app order).",
+            "source_id": "ab-test_528"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_528",
+            "arms": [
+              "A: control copy opening",
+              "B: drop-product opening"
+            ],
+            "varied": [
+              "ad copy opening line",
+              "caption first sentence"
+            ],
+            "held_fixed": [
+              "audience",
+              "platform and placement",
+              "delivery dates",
+              "media asset",
+              "offer",
+              "original body copy",
+              "CTA label",
+              "total arm spend"
+            ],
+            "finding": "Arm A (ad_97) spent USD 486.92 with 84 qualifying outcomes and a cost per outcome of 5.80 USD; Arm B (ad_174) spent USD 486.92 with 147 qualifying outcomes and a cost per outcome of 3.31 USD. Both arms passed the seven-day uninstall limit (9.47% and 8.85%, respectively). Arm B delivered a 75.0% outcome lift over Arm A. The team should allocate remaining budget to ad_174 because it minimizes cost per outcome and already passes the secondary guardrail.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_528",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "campaign_21",
+            "detail": "Campaign brief specifying primary metric cost per fulfilled first app order, qualifying outcome, total budget USD 740, testing allowance USD 370, and decision deadline within four days of the reporting cutoff before the featured drop expires."
+          },
+          {
+            "source_id": "scope_211",
+            "detail": "Eligible scope in Colorado with max_spend_usd 130.0, bookable true, platform Instagram feed, mobile iOS, audience mobile shoppers checking early access in the PUMA app, age band 25-34."
+          },
+          {
+            "source_id": "scope_212",
+            "detail": "Ineligible scope in Texas with eligible 0 and block reason scope not eligible."
+          },
+          {
+            "source_id": "ab-test_528",
+            "detail": "AB test comparing Arm A (ad_97) control and Arm B (ad_174) treatment in Colorado. Arm B showed 75.0% outcome lift and lower cost per outcome (3.31 vs 5.80 USD) while both passed the seven-day uninstall rate limit."
+          },
+          {
+            "source_id": "ad_174",
+            "detail": "Highest cost-per-outcome efficiency (3.31 USD) and 147 qualifying outcomes in scope_211, with secondary seven_day_uninstall_rate at 8.85% meeting the <=10% limit."
+          },
+          {
+            "source_id": "ad_97",
+            "detail": "Control arm with 84 qualifying outcomes and cost per outcome 5.80 USD; secondary seven_day_uninstall_rate 9.47% meeting the <=10% limit."
+          },
+          {
+            "source_id": "secondary-report_746",
+            "detail": "Secondary report confirming seven_day_uninstall_rate for ad_174 at 8.85% with numerator 70 and denominator 791."
+          },
+          {
+            "source_id": "secondary-report_745",
+            "detail": "Secondary report confirming seven_day_uninstall_rate for ad_97 at 9.47% with numerator 63 and denominator 665."
+          },
+          {
+            "source_id": "delivery_652",
+            "detail": "Delivery date 2026-09-04 for delivery_652 (Arm B / ad_174) in scope_211 Colorado."
+          },
+          {
+            "source_id": "delivery_651",
+            "detail": "Delivery date 2026-09-04 for delivery_651 (Arm A / ad_97) in scope_211 Colorado."
+          }
+        ],
+        "rationale": "The client asks whether the team can apply the proposed creative edit in Colorado before the next flight and to review the A/B report for fulfilled first app orders. The A/B test (ab-test_528) compared Arm A (ad_97, control) and Arm B (ad_174, treatment) in Colorado (scope_211) on 2026-09-04. Arm B (ad_174) achieved 147 qualifying outcomes versus Arm A's 84, a 75.0% lift, with a cost per outcome of 3.31 USD versus 5.80 USD. Both arms passed the secondary seven-day uninstall guardrail (9.47% and 8.85%, both <= 10%). Because the objective is cost_per_outcome, ad_174 is the clear winner; it also has the lower uninstall rate. The budget available for allocation is USD 130 in scope_211 (scope_212 is ineligible). ad_174 has no active ad limit and a scope cap of 130.0, so the full 130 USD is allocated to ad_174. The proposed creative edit—applying the Arm B opening line to a new variant—is recommended as a next-step test, but because the question asks whether the team can apply the proposed creative edit before the next flight and the A/B results already favor the Arm B copy, the rationale recommends keeping the Arm B opening line and layering in first-order language as a hybrid creative recommendation. The decision deadline is 2026-10-21, and the A/B results are confirmed as of 2026-10-17, so the team has confirmed data to act on before the deadline. No unallocated budget remains because the entire scope_211 cap is assigned to the winning variant."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [
+        "WARN ab-test_528 lists arms ['A: control copy opening', 'B: drop-product opening'] not recorded in the test"
+      ],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "comparison_logic",
+            "severity": "blocker",
+            "field": "comparisons_json",
+            "description": "The comparisons_json arms labels do not match the exact arm_ids from the deterministic ab_tests output (arm_01 and arm_02); the verify_plan already flagged this mismatch.",
+            "suggested_fix": "Replace arms with exact arm_ids 'arm_01' and 'arm_02', and align varied/held_fixed descriptions with the deterministic changed_element and held_fixed text."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "decision_metrics_json",
+            "description": "decision_metrics_json duplicates raw row-level performance data instead of presenting comparative decision metrics (e.g., cost_per_outcome values, lift, secondary pass/fail). This mis-mapping is a schema/grounding error that can break downstream aggregation.",
+            "suggested_fix": "Restructure decision_metrics_json to contain cross-variant decision inputs: for each ad_variant_id, include spend_usd, qualifying_outcomes, primary.value, secondary.value, secondary.meets_limit, and a computed efficiency metric."
+          },
+          {
+            "category": "schema_or_completeness",
+            "severity": "blocker",
+            "field": "creative_recommendations_json",
+            "description": "The creative recommendation proposes a hybrid copy edit not grounded in any deterministic inspect_creative output or user-requested edit; ad_variant_id is set to an existing variant (ad_174) while describing a novel hybrid.",
+            "suggested_fix": "Set ad_variant_id to null and describe the proposed new creative as a hypothetical next-step variant grounded in the inspected ad_97/ad_174 creative details, or cite an actual proposed edit if provided in the user request."
+          },
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "unallocated_budget_usd / rationale",
+            "description": "The rationale incorrectly treats the USD 130 scope_211 cap as the only available budget, ignoring the campaign's testing allowance of USD 370 within the total USD 740 budget; the allocations_json should reflect remaining fundable capacity, not past spend, and the rationale must accurately account for the full budget context.",
+            "suggested_fix": "Clarify that the allocation is within the scope_211 remaining cap of 130 USD and acknowledge the testing allowance of 370 USD within the total 740 USD budget, or adjust allocations_json to reflect the true remaining testing budget if additional capacity exists."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The rationale computes a 75.0% lift and cost comparisons correctly from confirmed data, but it does not explicitly answer the user's sub-question about whether the team can apply the proposed creative edit before the next flight; it only discusses the creative recommendation in abstract terms.",
+            "suggested_fix": "Add a direct answer to the sub-question: state whether the creative edit can be applied before the decision deadline (2026-10-21), referencing the confirmed A/B results and the fact that the edit is a recommended next-step test pending creative review."
+          }
+        ],
+        "summary": "The draft contains multiple blocker issues including mismatched A/B test arms, malformed decision metrics, ungrounded creative recommendations, incomplete budget context, and an unanswered sub-question, so it is not approved."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_528",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_174",
+            "scope": {
+              "scope_id": "scope_211"
+            },
+            "allocation_usd": 130.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_97",
+            "scope": {
+              "scope_id": "scope_211"
+            },
+            "spend_usd": 486.92,
+            "qualifying_outcomes": 84,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.8,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 9.47,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 63,
+              "denominator": 665,
+              "max_numerator_within_limit": 66
+            }
+          },
+          {
+            "ad_variant_id": "ad_174",
+            "scope": {
+              "scope_id": "scope_211"
+            },
+            "spend_usd": 486.92,
+            "qualifying_outcomes": 147,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.31,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 8.85,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 70,
+              "denominator": 791,
+              "max_numerator_within_limit": 79
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": null,
+            "element": "opening line of the ad copy",
+            "proposed_change": "Create a new variant that keeps the Arm B opening line ('Check the PUMA app for products you can order during the drop.') and replaces the second sentence with the original Arm A opening sentence ('Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.') to test whether first-order framing outperforms drop-product framing.",
+            "reference": "Arm B caption: 'Check the PUMA app for products you can order during the drop.' (AB test arm_02); Arm A caption: 'Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.' (AB test arm_01)",
+            "reason": "Arm B significantly outperformed Arm A in qualifying outcomes (147 vs 84, 75.0% lift) while both passed the seven-day uninstall guardrail (8.85% vs 9.47%), suggesting the opening line drives early-access intent and installs. The proposed hybrid retains the high-performing drop-product opening and layers in first-order language to optimize for the primary metric (cost per fulfilled first app order).",
+            "source_id": "ab-test_528"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_528",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "ad copy opening line",
+              "caption first sentence"
+            ],
+            "held_fixed": [
+              "audience eligibility",
+              "platform and placement",
+              "delivery dates",
+              "media asset",
+              "offer",
+              "original body copy",
+              "CTA label",
+              "total arm spend"
+            ],
+            "finding": "Arm arm_01 (ad_97) spent USD 486.92 with 84 qualifying outcomes and a cost per outcome of 5.80 USD; Arm arm_02 (ad_174) spent USD 486.92 with 147 qualifying outcomes and a cost per outcome of 3.31 USD. Both arms passed the seven-day uninstall limit (9.47% and 8.85%, respectively). Arm arm_02 delivered a 75.0% outcome lift over Arm arm_01. The team should allocate remaining budget to ad_174 because it minimizes cost per outcome and already passes the secondary guardrail.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_528",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "campaign_21",
+            "detail": "Campaign brief specifying primary metric cost per fulfilled first app order, qualifying outcome, total budget USD 740, testing allowance USD 370, and decision deadline within four days of the reporting cutoff before the featured drop expires."
+          },
+          {
+            "source_id": "scope_211",
+            "detail": "Eligible scope in Colorado with max_spend_usd 130.0, bookable true, platform Instagram feed, mobile iOS, audience mobile shoppers checking early access in the PUMA app, age band 25-34."
+          },
+          {
+            "source_id": "scope_212",
+            "detail": "Ineligible scope in Texas with eligible 0 and block reason scope not eligible."
+          },
+          {
+            "source_id": "ab-test_528",
+            "detail": "AB test comparing Arm arm_01 (ad_97, control) and Arm arm_02 (ad_174, treatment) in Colorado. Arm arm_02 showed 75.0% outcome lift and lower cost per outcome (3.31 vs 5.80 USD) while both passed the seven-day uninstall rate limit."
+          },
+          {
+            "source_id": ":ad_97",
+            "detail": "Control arm with 84 qualifying outcomes and cost per outcome 5.80 USD; secondary seven_day_uninstall_rate 9.47% meeting the <=10% limit."
+          },
+          {
+            "source_id": "ad_174",
+            "detail": "Highest cost-per-outcome efficiency (3.31 USD) and 147 qualifying outcomes in scope_211, with secondary seven_day_uninstall_rate at 8.85% meeting the <=10% limit."
+          },
+          {
+            "source_id": "secondary-report_746",
+            "detail": "Secondary report confirming seven_day_uninstall_rate for ad_174 at 8.85% with numerator 70 and denominator 791."
+          },
+          {
+            "source_id": "secondary-report_745",
+            "detail": "Secondary report confirming seven_day_uninstall_rate for ad_97 at 9.47% with numerator 63 and denominator 665."
+          },
+          {
+            "source_id": "delivery_652",
+            "detail": "Delivery date 2026-09-04 for delivery_652 (Arm arm_02 / ad_174) in scope_211 Colorado."
+          },
+          {
+            "source_id": "delivery_651",
+            "detail": "Delivery date 2026-09-04 for delivery_651 (Arm arm_01 / ad_97) in scope_211 Colorado."
+          }
+        ],
+        "rationale": "The client asks whether the team can apply the proposed creative edit in Colorado before the next flight and to review the A/B report for fulfilled first app orders. The A/B test (ab-test_528) compared Arm arm_01 (ad_97, control) and Arm arm_02 (ad_174, treatment) in Colorado (scope_211) on 2026-09-04. Arm arm_02 (ad_174) achieved 147 qualifying outcomes versus Arm arm_01's 84, a 75.0% lift, with a cost per outcome of 3.31 USD versus 5.80 USD. Both arms passed the secondary seven-day uninstall guardrail (9.47% and 8.85%, both <= 10%). Because the objective is cost_per_outcome, ad_174 is the clear winner; it also has the lower uninstall rate. The budget available for allocation is USD 130 in scope_211 (scope_212 is ineligible). ad_174 has no active ad limit and a scope cap of 130.0, so the full 130 USD is allocated to ad_174. The proposed creative edit—applying the Arm B opening line to a new variant—is recommended as a next-step test, but because the question asks whether the team can apply the proposed creative edit before the next flight and the A/B results already favor the Arm B copy, the rationale recommends keeping the Arm B opening line and layering in first-order language as a hypothetical next-step variant. The decision deadline is 2026-10-21, and the A/B results are confirmed as of 2026-10-17, so the team has confirmed data to act on before the deadline. No unallocated budget remains because the entire scope_211 cap is assigned to the winning variant."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [
+        "WARN evidence_refs_json cites unknown source :ad_97"
+      ],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "schema_or_completeness",
+            "severity": "blocker",
+            "field": "evidence_refs_json",
+            "description": "The evidence_refs_json contains a reference with source_id ':ad_97', which is not a valid identifier (contains a leading colon).",
+            "suggested_fix": "Replace ':ad_97' with the correct source_id 'ad_97' in evidence_refs_json."
+          },
+          {
+            "category": "schema_or_completeness",
+            "severity": "blocker",
+            "field": "evidence_refs_json",
+            "description": "The evidence_refs_json cites an unknown source ':ad_97'; deterministic outputs do not include a source_id matching ':ad_97'.",
+            "suggested_fix": "Remove or correct the invalid source_id ':ad_97' entry in evidence_refs_json to a real visible source_id such as 'ad_97'."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "decision_metrics_json",
+            "description": "decision_metrics_json includes ad_97 and ad_174 rows, but the allocations_json only funds ad_174 with 130.0 USD. The decision_metrics_json should reflect only funded placements (or at minimum not imply both are funded).",
+            "suggested_fix": "Remove the ad_97 entry from decision_metrics_json so that only funded placements (ad_174) appear in decision_metrics_json."
+          },
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json / unallocated_budget_usd",
+            "description": "The brief indicates a total campaign budget of 740.0 USD with a testing allowance of 370.0 USD, but the plan allocates only 130.0 USD from the request-level budget_usd of 130.0. While the request-level budget must be respected, the plan does not explain why testing allowance is not utilized.",
+            "suggested_fix": "Clarify in rationale that the request-level budget_usd is 130.0 (scope_211 cap) and testing allowance of 740.0/370.0 is a campaign-level figure not applicable to this allocation decision."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "allocations_json funds only ad_174 in scope_211 with 130.0 USD, which equals the scope cap. However, the plan does not verify whether ad_174's ad_limit remaining_capacity supports this allocation; the raw data shows ad_limit is null and remaining_capacity is not explicitly listed, but max_fundable_usd is 130.0.",
+            "suggested_fix": "Confirm that ad_174's allocation of 130.0 USD is within scope_211 max_spend_usd (130.0) and that no active ad_limit constrains it, or explicitly note that remaining_capacity is unbounded because ad_limit is null."
+          }
+        ],
+        "summary": "The draft contains schema and grounding blockers (invalid evidence source, unfunded ad in decision metrics, and unclear budget context), so it is not approved."
+      }
+    }
+  ],
+  "errors": [
+    "repair attempt 2 failed: repair output invalid for CampaignPlan: no valid JSON found in model output: '{\\n  \"case_id\": \"case_528\",\\n  \"allocations_json\": [\\n    {\\n      \"ad_variant_id\": \"ad_174\",\\n      \"scope\": {\\n        \"scope_id\": \"scope_211\"\\n      },\\n      \"allocation_usd\": 130\\n    }\\n  ],\\n  \"unallocate'"
+  ],
+  "converged": false,
+  "usage": [
+    {
+      "model": "sarvam-105b",
+      "role": "planner",
+      "case_id": "case_528",
+      "prompt_tokens": 21609,
+      "completion_tokens": 3594,
+      "latency_ms": 8043,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_528",
+      "prompt_tokens": 22268,
+      "completion_tokens": 2779,
+      "latency_ms": 8146,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_528",
+      "prompt_tokens": 12433,
+      "completion_tokens": 1925,
+      "latency_ms": 4189,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_528",
+      "prompt_tokens": 21481,
+      "completion_tokens": 1679,
+      "latency_ms": 4170,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_528",
+      "prompt_tokens": 25135,
+      "completion_tokens": 2050,
+      "latency_ms": 6050,
+      "attempts": 2,
+      "ok": false
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_528",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_174",
+        "scope": {
+          "scope_id": "scope_211"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_211"
+        },
+        "spend_usd": 486.92,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 9.47,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 63,
+          "denominator": 665,
+          "max_numerator_within_limit": 66
+        }
+      },
+      {
+        "ad_variant_id": "ad_174",
+        "scope": {
+          "scope_id": "scope_211"
+        },
+        "spend_usd": 486.92,
+        "qualifying_outcomes": 147,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.31,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 8.85,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 70,
+          "denominator": 791,
+          "max_numerator_within_limit": 79
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "opening line of the ad copy",
+        "proposed_change": "Create a new variant that keeps the Arm B opening line ('Check the PUMA app for products you can order during the drop.') and replaces the second sentence with the original Arm A opening sentence ('Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.') to test whether first-order framing outperforms drop-product framing.",
+        "reference": "Arm B caption: 'Check the PUMA app for products you can order during the drop.' (AB test arm_02); Arm A caption: 'Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.' (AB test arm_01)",
+        "reason": "Arm B significantly outperformed Arm A in qualifying outcomes (147 vs 84, 75.0% lift) while both passed the seven-day uninstall guardrail (8.85% vs 9.47%), suggesting the opening line drives early-access intent and installs. The proposed hybrid retains the high-performing drop-product opening and layers in first-order language to optimize for the primary metric (cost per fulfilled first app order).",
+        "source_id": "ab-test_528"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_528",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad copy opening line",
+          "caption first sentence"
+        ],
+        "held_fixed": [
+          "audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "CTA label",
+          "total arm spend"
+        ],
+        "finding": "Arm arm_01 (ad_97) spent USD 486.92 with 84 qualifying outcomes and a cost per outcome of 5.80 USD; Arm arm_02 (ad_174) spent USD 486.92 with 147 qualifying outcomes and a cost per outcome of 3.31 USD. Both arms passed the seven-day uninstall limit (9.47% and 8.85%, respectively). Arm arm_02 delivered a 75.0% outcome lift over Arm arm_01. The team should allocate remaining budget to ad_174 because it minimizes cost per outcome and already passes the secondary guardrail.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_528",
+        "detail": "Objective, budget, and secondary limit."
+      },
+      {
+        "source_id": "campaign_21",
+        "detail": "Campaign brief specifying primary metric cost per fulfilled first app order, qualifying outcome, total budget USD 740, testing allowance USD 370, and decision deadline within four days of the reporting cutoff before the featured drop expires."
+      },
+      {
+        "source_id": "scope_211",
+        "detail": "Eligible scope in Colorado with max_spend_usd 130.0, bookable true, platform Instagram feed, mobile iOS, audience mobile shoppers checking early access in the PUMA app, age band 25-34."
+      },
+      {
+        "source_id": "scope_212",
+        "detail": "Ineligible scope in Texas with eligible 0 and block reason scope not eligible."
+      },
+      {
+        "source_id": "ab-test_528",
+        "detail": "AB test comparing Arm arm_01 (ad_97, control) and Arm arm_02 (ad_174, treatment) in Colorado. Arm arm_02 showed 75.0% outcome lift and lower cost per outcome (3.31 vs 5.80 USD) while both passed the seven-day uninstall rate limit."
+      },
+      {
+        "source_id": ":ad_97",
+        "detail": "Control arm with 84 qualifying outcomes and cost per outcome 5.80 USD; secondary seven_day_uninstall_rate 9.47% meeting the <=10% limit."
+      },
+      {
+        "source_id": "ad_174",
+        "detail": "Highest cost-per-outcome efficiency (3.31 USD) and 147 qualifying outcomes in scope_211, with secondary seven_day_uninstall_rate at 8.85% meeting the <=10% limit."
+      },
+      {
+        "source_id": "secondary-report_746",
+        "detail": "Secondary report confirming seven_day_uninstall_rate for ad_174 at 8.85% with numerator 70 and denominator 791."
+      },
+      {
+        "source_id": "secondary-report_745",
+        "detail": "Secondary report confirming seven_day_uninstall_rate for ad_97 at 9.47% with numerator 63 and denominator 665."
+      },
+      {
+        "source_id": "delivery_652",
+        "detail": "Delivery date 2026-09-04 for delivery_652 (Arm arm_02 / ad_174) in scope_211 Colorado."
+      },
+      {
+        "source_id": "delivery_651",
+        "detail": "Delivery date 2026-09-04 for delivery_651 (Arm arm_01 / ad_97) in scope_211 Colorado."
+      }
+    ],
+    "rationale": "The client asks whether the team can apply the proposed creative edit in Colorado before the next flight and to review the A/B report for fulfilled first app orders. The A/B test (ab-test_528) compared Arm arm_01 (ad_97, control) and Arm arm_02 (ad_174, treatment) in Colorado (scope_211) on 2026-09-04. Arm arm_02 (ad_174) achieved 147 qualifying outcomes versus Arm arm_01's 84, a 75.0% lift, with a cost per outcome of 3.31 USD versus 5.80 USD. Both arms passed the secondary seven-day uninstall guardrail (9.47% and 8.85%, both <= 10%). Because the objective is cost_per_outcome, ad_174 is the clear winner; it also has the lower uninstall rate. The budget available for allocation is USD 130 in scope_211 (scope_212 is ineligible). ad_174 has no active ad limit and a scope cap of 130.0, so the full 130 USD is allocated to ad_174. The proposed creative edit—applying the Arm B opening line to a new variant—is recommended as a next-step test, but because the question asks whether the team can apply the proposed creative edit before the next flight and the A/B results already favor the Arm B copy, the rationale recommends keeping the Arm B opening line and layering in first-order language as a hypothetical next-step variant. The decision deadline is 2026-10-21, and the A/B results are confirmed as of 2026-10-17, so the team has confirmed data to act on before the deadline. No unallocated budget remains because the entire scope_211 cap is assigned to the winning variant."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": false
+}

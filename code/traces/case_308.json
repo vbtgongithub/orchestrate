@@ -1,0 +1,365 @@
+{
+  "case_id": "case_308",
+  "request": {
+    "case_id": "case_308",
+    "campaign_id": "campaign_28",
+    "question": "For the upcoming Texas sandbox enrollment, the account team wants the highest total verified first publications from one of the offered LinkedIn blocks. Check the failure ceiling and compare the whole bookings. Credit the first verified sandbox campaign publication once per eligible organization. Book at most one complete block at its signed amount. No partial blocks. For each block, divide its quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from that same delivery. Round the projected count down to a whole outcome. Use the settled historical secondary rate to check eligibility.",
+    "as_of": "2026-08-27",
+    "decision_deadline": "2026-08-30",
+    "budget_usd": "120",
+    "objective": "max_confirmed_outcomes",
+    "success_event": "verified_first_sandbox_campaign_published",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "first_sandbox_publish_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_28"
+      },
+      "source_ids": [
+        "campaign_28"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_308",
+        "campaign_id": "campaign_28",
+        "as_of": "2026-08-27"
+      },
+      "source_ids": [
+        "ad-limit_734",
+        "ad-limit_735",
+        "ad-limit_736",
+        "ad_131",
+        "ad_132",
+        "ad_133",
+        "ad_134",
+        "ad_184",
+        "campaign_28",
+        "case_308",
+        "delivery_1048",
+        "delivery_1049",
+        "delivery_1050",
+        "outcome-report_2167",
+        "outcome-report_2168",
+        "outcome-report_2169",
+        "outcome-report_2170",
+        "outcome-report_2171",
+        "outcome-report_2172",
+        "outcome-report_2173",
+        "scope_482",
+        "scope_483",
+        "secondary-report_1117",
+        "secondary-report_1118",
+        "secondary-report_1119"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_308",
+        "as_of": "2026-08-27"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_132",
+        "case_id": "case_308",
+        "as_of": "2026-08-27"
+      },
+      "source_ids": [
+        "ad_132"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_133",
+        "case_id": "case_308",
+        "as_of": "2026-08-27"
+      },
+      "source_ids": [
+        "ad_133"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_134",
+        "case_id": "case_308",
+        "as_of": "2026-08-27"
+      },
+      "source_ids": [
+        "ad_134"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_131",
+        "case_id": "case_308",
+        "as_of": "2026-08-27"
+      },
+      "source_ids": [
+        "ad_131"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_184",
+        "case_id": "case_308",
+        "as_of": "2026-08-27"
+      },
+      "source_ids": [
+        "ad_184"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_734",
+    "ad-limit_735",
+    "ad-limit_736",
+    "ad_131",
+    "ad_132",
+    "ad_133",
+    "ad_134",
+    "ad_184",
+    "campaign_28",
+    "case_308",
+    "delivery_1048",
+    "delivery_1049",
+    "delivery_1050",
+    "outcome-report_2167",
+    "outcome-report_2168",
+    "outcome-report_2169",
+    "outcome-report_2170",
+    "outcome-report_2171",
+    "outcome-report_2172",
+    "outcome-report_2173",
+    "scope_482",
+    "scope_483",
+    "secondary-report_1117",
+    "secondary-report_1118",
+    "secondary-report_1119"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_308",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_132",
+            "scope": {
+              "scope_id": "scope_482"
+            },
+            "allocation_usd": 55.0
+          }
+        ],
+        "unallocated_budget_usd": 65.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_132",
+            "scope": {
+              "scope_id": "scope_482"
+            },
+            "spend_usd": 617.33,
+            "qualifying_outcomes": 98,
+            "primary": {
+              "name": "max_confirmed_outcomes",
+              "value": 15.0,
+              "unit": "count",
+              "status": "projected"
+            },
+            "secondary": {
+              "name": "first_sandbox_publish_failure_rate",
+              "value": 7.04,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 30,
+              "denominator": 426
+            }
+          },
+          {
+            "ad_variant_id": "ad_131",
+            "scope": {
+              "scope_id": "scope_482"
+            },
+            "spend_usd": 617.33,
+            "qualifying_outcomes": 70,
+            "primary": {
+              "name": "max_confirmed_outcomes",
+              "value": 12.0,
+              "unit": "count",
+              "status": "projected"
+            },
+            "secondary": {
+              "name": "first_sandbox_publish_failure_rate",
+              "value": 7.92,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 16,
+              "denominator": 202
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "ad-limit_736",
+            "detail": "Indivisible booking for ad_132 at $55."
+          },
+          {
+            "source_id": "ad-limit_734",
+            "detail": "Indivisible booking for ad_131 at $112."
+          },
+          {
+            "source_id": "scope_482",
+            "detail": "Texas sandbox scope eligibility and $120 cap."
+          }
+        ],
+        "rationale": "The objective is to maximize verified first publications. Ad_132 projects 15 outcomes (floor(55/617.33 * 98) = 15) and Ad_131 projects 12 outcomes (floor(112/617.33 * 70) = 12). Both pass the 10% failure rate limit. Ad_132 is the superior choice for total outcomes. Ad_132 is booked at its full $55 block price. Ad_131 is not booked because the remaining budget ($65) is insufficient to cover its $112 indivisible block requirement. No partial blocks are permitted."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the highest-performing block, performs the required projection math, respects the indivisible block constraints, and adheres to the budget and eligibility requirements."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_308",
+      "prompt_tokens": 9904,
+      "completion_tokens": 862,
+      "latency_ms": 3035,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_308",
+      "prompt_tokens": 8871,
+      "completion_tokens": 54,
+      "latency_ms": 3066,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_308",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_482"
+        },
+        "allocation_usd": 55.0
+      }
+    ],
+    "unallocated_budget_usd": 65.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_482"
+        },
+        "spend_usd": 617.33,
+        "qualifying_outcomes": 98,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 15.0,
+          "unit": "count",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.04,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 426
+        }
+      },
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_482"
+        },
+        "spend_usd": 617.33,
+        "qualifying_outcomes": 70,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 12.0,
+          "unit": "count",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.92,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 202
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_736",
+        "detail": "Indivisible booking for ad_132 at $55."
+      },
+      {
+        "source_id": "ad-limit_734",
+        "detail": "Indivisible booking for ad_131 at $112."
+      },
+      {
+        "source_id": "scope_482",
+        "detail": "Texas sandbox scope eligibility and $120 cap."
+      }
+    ],
+    "rationale": "The objective is to maximize verified first publications. Ad_132 projects 15 outcomes (floor(55/617.33 * 98) = 15) and Ad_131 projects 12 outcomes (floor(112/617.33 * 70) = 12). Both pass the 10% failure rate limit. Ad_132 is the superior choice for total outcomes. Ad_132 is booked at its full $55 block price. Ad_131 is not booked because the remaining budget ($65) is insufficient to cover its $112 indivisible block requirement. No partial blocks are permitted."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

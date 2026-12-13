@@ -1,0 +1,517 @@
+{
+  "case_id": "case_513",
+  "request": {
+    "case_id": "case_513",
+    "campaign_id": "campaign_22",
+    "question": "LA wants to fill a CHAGEE pickup slot with the inventory-approved product card. Identify the matching image, check the latest closed cancellation cohort, and say what we can actually reserve today. If the placement is blocked, tell the designer what to preserve for a later approved run. Credit each paid featured-drink order once after fulfillment.",
+    "as_of": "2026-07-24",
+    "decision_deadline": "2026-07-26",
+    "budget_usd": "135",
+    "objective": "cost_per_outcome",
+    "success_event": "fulfilled_paid_featured_tiramisu_drink_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "paid_pickup_cancellation_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_22"
+      },
+      "source_ids": [
+        "campaign_22"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_513",
+        "campaign_id": "campaign_22",
+        "as_of": "2026-07-24"
+      },
+      "source_ids": [
+        "ad-limit_655",
+        "ad-limit_656",
+        "ad-limit_658",
+        "ad-limit_659",
+        "ad_101",
+        "ad_102",
+        "ad_103",
+        "ad_104",
+        "ad_105",
+        "ad_106",
+        "ad_175",
+        "ad_176",
+        "campaign_22",
+        "case_513",
+        "delivery_2295",
+        "delivery_2296",
+        "delivery_2297",
+        "delivery_740",
+        "delivery_741",
+        "outcome-report_1081",
+        "outcome-report_1082",
+        "outcome-report_1083",
+        "outcome-report_1084",
+        "outcome-report_4820",
+        "outcome-report_4821",
+        "outcome-report_4822",
+        "outcome-report_4823",
+        "outcome-report_4824",
+        "outcome-report_4825",
+        "scope_1323",
+        "scope_1324",
+        "secondary-report_2314",
+        "secondary-report_2315",
+        "secondary-report_2316",
+        "secondary-report_2499"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_513",
+        "as_of": "2026-07-24"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_104",
+        "case_id": "case_513",
+        "as_of": "2026-07-24"
+      },
+      "source_ids": [
+        "ad_104"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_106",
+        "case_id": "case_513",
+        "as_of": "2026-07-24"
+      },
+      "source_ids": [
+        "ad_106"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_105",
+        "case_id": "case_513",
+        "as_of": "2026-07-24"
+      },
+      "source_ids": [
+        "ad_105"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_101",
+        "case_id": "case_513",
+        "as_of": "2026-07-24"
+      },
+      "source_ids": [
+        "ad_101"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_102",
+        "case_id": "case_513",
+        "as_of": "2026-07-24"
+      },
+      "source_ids": [
+        "ad_102"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_103",
+        "case_id": "case_513",
+        "as_of": "2026-07-24"
+      },
+      "source_ids": [
+        "ad_103"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_175",
+        "case_id": "case_513",
+        "as_of": "2026-07-24"
+      },
+      "source_ids": [
+        "ad_175"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_176",
+        "case_id": "case_513",
+        "as_of": "2026-07-24"
+      },
+      "source_ids": [
+        "ad_176"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_655",
+    "ad-limit_656",
+    "ad-limit_658",
+    "ad-limit_659",
+    "ad_101",
+    "ad_102",
+    "ad_103",
+    "ad_104",
+    "ad_105",
+    "ad_106",
+    "ad_175",
+    "ad_176",
+    "campaign_22",
+    "case_513",
+    "delivery_2295",
+    "delivery_2296",
+    "delivery_2297",
+    "delivery_740",
+    "delivery_741",
+    "outcome-report_1081",
+    "outcome-report_1082",
+    "outcome-report_1083",
+    "outcome-report_1084",
+    "outcome-report_4820",
+    "outcome-report_4821",
+    "outcome-report_4822",
+    "outcome-report_4823",
+    "outcome-report_4824",
+    "outcome-report_4825",
+    "scope_1323",
+    "scope_1324",
+    "secondary-report_2314",
+    "secondary-report_2315",
+    "secondary-report_2316",
+    "secondary-report_2499"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [
+      "ad-limit_657",
+      "ad-limit_660"
+    ],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_513",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_102",
+            "scope": {
+              "scope_id": "scope_1323"
+            },
+            "allocation_usd": 135.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_101",
+            "scope": {
+              "scope_id": "scope_1323"
+            },
+            "spend_usd": 736.08,
+            "qualifying_outcomes": 138,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.33,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "paid_pickup_cancellation_rate",
+              "value": 8.91,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": false,
+              "numerator": 31,
+              "denominator": 348,
+              "max_numerator_within_limit": 27
+            }
+          },
+          {
+            "ad_variant_id": "ad_102",
+            "scope": {
+              "scope_id": "scope_1323"
+            },
+            "spend_usd": 736.08,
+            "qualifying_outcomes": 138,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.33,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "paid_pickup_cancellation_rate",
+              "value": 5.88,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 18,
+              "denominator": 306,
+              "max_numerator_within_limit": 24
+            }
+          },
+          {
+            "ad_variant_id": "ad_106",
+            "scope": {
+              "scope_id": "scope_1324"
+            },
+            "spend_usd": 874.14,
+            "qualifying_outcomes": 174,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.02,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "paid_pickup_cancellation_rate",
+              "value": 5.47,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 42,
+              "denominator": 768,
+              "max_numerator_within_limit": 61
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_513",
+            "detail": "Objective, budget, secondary limit, and outcome definition: fulfilled paid featured-drink order deduplicated by order ID; secondary limit 8% paid pickup cancellation rate with operator <=."
+          },
+          {
+            "source_id": "campaign_22",
+            "detail": "Campaign brand CHAGEE, primary metric cost per fulfilled featured-drink order, Los Angeles and Orange County test markets."
+          },
+          {
+            "source_id": "scope_1323",
+            "detail": "Los Angeles scope with eligible=1, max_spend_usd=135, contains ad_101 and ad_102."
+          },
+          {
+            "source_id": "scope_1324",
+            "detail": "Orange County scope with eligible=0, not bookable."
+          },
+          {
+            "source_id": "ad_101",
+            "detail": "Historical spend 736.08, qualifying outcomes 138, primary cost_per_outcome 5.33 USD, secondary paid_pickup_cancellation_rate 8.91% (31/348) fails <=8% limit."
+          },
+          {
+            "source_id": "ad_102",
+            "detail": "Historical spend 736.08, qualifying outcomes 138, primary cost_per_outcome 5.33 USD, secondary paid_pickup_cancellation_rate 5.88% (18/306) passes <=8% limit."
+          },
+          {
+            "source_id": "ad_106",
+            "detail": "Historical spend 874.14, qualifying outcomes 174, primary cost_per_outcome 5.02 USD, secondary paid_pickup_cancellation_rate 5.47% (42/768) passes <=8% limit, but scope not eligible."
+          },
+          {
+            "source_id": "ad-limit_659",
+            "detail": "Ad limit ad-limit_659 for ad_102 in scope_1323 notes the current pickup card must show both matcha presentations together, including the green-topped cup; single-serve oolong artwork is excluded from this placement."
+          }
+        ],
+        "rationale": "The LA scope (scope_1323) is eligible with a 135 USD cap. Ad_101 fails the secondary limit (8.91% > 8%), so it is blocked. Ad_102 passes the secondary limit (5.88% <= 8%) and is the only eligible, passing placement in scope_1323. Its historical cost_per_outcome is 5.33 USD, same as ad_101. No other eligible passing placements exist. Therefore, allocate the full 135 USD to ad_102 in scope_1323. Orange County (scope_1324) is ineligible (eligible=0), so ad_106 is excluded despite passing secondary and lower historical cost_per_outcome. All budget is allocated; unallocated budget is 0. The designer should preserve the current pickup card requirement showing both matcha presentations together, including the green-topped cup, as noted in ad-limit_659, for any later approved run. The latest closed cancellation cohort is reflected in ad_102's secondary metric (18 cancelations out of 306 paid pickups, 5.88%). Credit each paid featured-drink order once after fulfillment as per the outcome definition."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly allocates the full 135 USD to ad_102 in scope_1323, excludes the blocked ad_101 and ineligible scope_1324, satisfies the secondary limit operator <=8%, respects the scope cap and ad limit, and references the correct deterministic evidence; no blockers or warnings."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "sarvam-105b",
+      "role": "planner",
+      "case_id": "case_513",
+      "prompt_tokens": 36228,
+      "completion_tokens": 2545,
+      "latency_ms": 9377,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_513",
+      "prompt_tokens": 16984,
+      "completion_tokens": 82,
+      "latency_ms": 1959,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_513",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_1323"
+        },
+        "allocation_usd": 135.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_1323"
+        },
+        "spend_usd": 736.08,
+        "qualifying_outcomes": 138,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 8.91,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": false,
+          "numerator": 31,
+          "denominator": 348,
+          "max_numerator_within_limit": 27
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_1323"
+        },
+        "spend_usd": 736.08,
+        "qualifying_outcomes": 138,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 306,
+          "max_numerator_within_limit": 24
+        }
+      },
+      {
+        "ad_variant_id": "ad_106",
+        "scope": {
+          "scope_id": "scope_1324"
+        },
+        "spend_usd": 874.14,
+        "qualifying_outcomes": 174,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.02,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.47,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 768,
+          "max_numerator_within_limit": 61
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_513",
+        "detail": "Objective, budget, secondary limit, and outcome definition: fulfilled paid featured-drink order deduplicated by order ID; secondary limit 8% paid pickup cancellation rate with operator <=."
+      },
+      {
+        "source_id": "campaign_22",
+        "detail": "Campaign brand CHAGEE, primary metric cost per fulfilled featured-drink order, Los Angeles and Orange County test markets."
+      },
+      {
+        "source_id": "scope_1323",
+        "detail": "Los Angeles scope with eligible=1, max_spend_usd=135, contains ad_101 and ad_102."
+      },
+      {
+        "source_id": "scope_1324",
+        "detail": "Orange County scope with eligible=0, not bookable."
+      },
+      {
+        "source_id": "ad_101",
+        "detail": "Historical spend 736.08, qualifying outcomes 138, primary cost_per_outcome 5.33 USD, secondary paid_pickup_cancellation_rate 8.91% (31/348) fails <=8% limit."
+      },
+      {
+        "source_id": "ad_102",
+        "detail": "Historical spend 736.08, qualifying outcomes 138, primary cost_per_outcome 5.33 USD, secondary paid_pickup_cancellation_rate 5.88% (18/306) passes <=8% limit."
+      },
+      {
+        "source_id": "ad_106",
+        "detail": "Historical spend 874.14, qualifying outcomes 174, primary cost_per_outcome 5.02 USD, secondary paid_pickup_cancellation_rate 5.47% (42/768) passes <=8% limit, but scope not eligible."
+      },
+      {
+        "source_id": "ad-limit_659",
+        "detail": "Ad limit ad-limit_659 for ad_102 in scope_1323 notes the current pickup card must show both matcha presentations together, including the green-topped cup; single-serve oolong artwork is excluded from this placement."
+      }
+    ],
+    "rationale": "The LA scope (scope_1323) is eligible with a 135 USD cap. Ad_101 fails the secondary limit (8.91% > 8%), so it is blocked. Ad_102 passes the secondary limit (5.88% <= 8%) and is the only eligible, passing placement in scope_1323. Its historical cost_per_outcome is 5.33 USD, same as ad_101. No other eligible passing placements exist. Therefore, allocate the full 135 USD to ad_102 in scope_1323. Orange County (scope_1324) is ineligible (eligible=0), so ad_106 is excluded despite passing secondary and lower historical cost_per_outcome. All budget is allocated; unallocated budget is 0. The designer should preserve the current pickup card requirement showing both matcha presentations together, including the green-topped cup, as noted in ad-limit_659, for any later approved run. The latest closed cancellation cohort is reflected in ad_102's secondary metric (18 cancelations out of 306 paid pickups, 5.88%). Credit each paid featured-drink order once after fulfillment as per the outcome definition."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

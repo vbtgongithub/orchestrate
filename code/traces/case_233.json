@@ -1,0 +1,963 @@
+{
+  "case_id": "case_233",
+  "request": {
+    "case_id": "case_233",
+    "campaign_id": "campaign_06",
+    "question": "AT&T is seeing interest from households that may have fewer than four eligible phones. Recommend a test that could qualify them earlier. Use the mature evidence to fund the approved rollout placements in Dallas–Fort Worth and Houston up to their applicable caps. Assess a separate test slot in Dallas–Fort Worth using the balance after those rollout allocations. A useful comparison requires at least $32 of media per arm. Specify the comparison, what would justify switching, and whether the budget and any stated review date support it. Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.",
+    "as_of": "2026-03-11",
+    "decision_deadline": "2026-03-15",
+    "budget_usd": "215",
+    "objective": "cost_per_outcome",
+    "success_event": "four_distinct_lines_active_and_ports_complete",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "number_transfer_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_06"
+      },
+      "source_ids": [
+        "campaign_06"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_233",
+        "campaign_id": "campaign_06",
+        "as_of": "2026-03-11"
+      },
+      "source_ids": [
+        "ad-limit_30",
+        "ad-limit_31",
+        "ad_151",
+        "ad_152",
+        "ad_196",
+        "ad_197",
+        "ad_28",
+        "ad_29",
+        "ad_30",
+        "ad_31",
+        "campaign_06",
+        "case_233",
+        "delivery_771",
+        "delivery_772",
+        "delivery_773",
+        "outcome-report_1541",
+        "outcome-report_1542",
+        "outcome-report_1543",
+        "outcome-report_1544",
+        "outcome-report_1545",
+        "outcome-report_1546",
+        "scope_301",
+        "scope_302",
+        "secondary-report_840",
+        "secondary-report_841",
+        "secondary-report_842"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_233",
+        "as_of": "2026-03-11"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_28",
+        "case_id": "case_233",
+        "as_of": "2026-03-11"
+      },
+      "source_ids": [
+        "ad_28"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_30",
+        "case_id": "case_233",
+        "as_of": "2026-03-11"
+      },
+      "source_ids": [
+        "ad_30"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_29",
+        "case_id": "case_233",
+        "as_of": "2026-03-11"
+      },
+      "source_ids": [
+        "ad_29"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_31",
+        "case_id": "case_233",
+        "as_of": "2026-03-11"
+      },
+      "source_ids": [
+        "ad_31"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_151",
+        "case_id": "case_233",
+        "as_of": "2026-03-11"
+      },
+      "source_ids": [
+        "ad_151"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_152",
+        "case_id": "case_233",
+        "as_of": "2026-03-11"
+      },
+      "source_ids": [
+        "ad_152"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_196",
+        "case_id": "case_233",
+        "as_of": "2026-03-11"
+      },
+      "source_ids": [
+        "ad_196"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_197",
+        "case_id": "case_233",
+        "as_of": "2026-03-11"
+      },
+      "source_ids": [
+        "ad_197"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_30",
+    "ad-limit_31",
+    "ad_151",
+    "ad_152",
+    "ad_196",
+    "ad_197",
+    "ad_28",
+    "ad_29",
+    "ad_30",
+    "ad_31",
+    "campaign_06",
+    "case_233",
+    "delivery_771",
+    "delivery_772",
+    "delivery_773",
+    "outcome-report_1541",
+    "outcome-report_1542",
+    "outcome-report_1543",
+    "outcome-report_1544",
+    "outcome-report_1545",
+    "outcome-report_1546",
+    "scope_301",
+    "scope_302",
+    "secondary-report_840",
+    "secondary-report_841",
+    "secondary-report_842"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [
+      "ad-limit_32"
+    ],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_233",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_28",
+            "scope": {
+              "scope_id": "scope_301"
+            },
+            "allocation_usd": 3.0
+          },
+          {
+            "ad_variant_id": "ad_29",
+            "scope": {
+              "scope_id": "scope_302"
+            },
+            "allocation_usd": 75.0
+          }
+        ],
+        "unallocated_budget_usd": 137.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_28",
+            "scope": {
+              "scope_id": "scope_301"
+            },
+            "spend_usd": 93.0,
+            "qualifying_outcomes": 26,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.58,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "number_transfer_failure_rate",
+              "value": 7.55,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 4,
+              "denominator": 53
+            }
+          },
+          {
+            "ad_variant_id": "ad_29",
+            "scope": {
+              "scope_id": "scope_301"
+            },
+            "spend_usd": 93.0,
+            "qualifying_outcomes": 33,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.82,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "number_transfer_failure_rate",
+              "value": 13.11,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": false,
+              "numerator": 8,
+              "denominator": 61
+            }
+          },
+          {
+            "ad_variant_id": "ad_29",
+            "scope": {
+              "scope_id": "scope_302"
+            },
+            "spend_usd": 93.0,
+            "qualifying_outcomes": 21,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.43,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "number_transfer_failure_rate",
+              "value": 7.84,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 4,
+              "denominator": 51
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_29",
+            "element": "ad_copy",
+            "proposed_change": "Test a variant that explicitly prompts users to verify eligibility for households with fewer than four lines, or clarifies the 'four-line' requirement earlier in the funnel.",
+            "reference": "Moving four lines to AT&T? Check which of your household's unlocked phones work with the offer before you switch.",
+            "reason": "Ad 29 has a lower CPA than Ad 28 but failed the secondary limit; testing copy that filters for eligibility could improve the transfer failure rate.",
+            "source_id": "ad_29"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "A: Current eligibility copy",
+              "B: Eligibility check for <4 lines"
+            ],
+            "varied": [
+              "ad copy focusing on household eligibility verification"
+            ],
+            "held_fixed": [
+              "audience",
+              "placement",
+              "offer",
+              "CTA",
+              "equal per-arm spend of $32"
+            ],
+            "finding": null,
+            "decision_rule": "Switch to B if it achieves a lower cost per outcome while maintaining a number transfer failure rate <= 10%.",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": true,
+            "fits_deadline": true
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "scope_301",
+            "detail": "Dallas–Fort Worth scope cap and ad_28 limit."
+          },
+          {
+            "source_id": "scope_302",
+            "detail": "Houston scope cap."
+          },
+          {
+            "source_id": "ad_28",
+            "detail": "Confirmed performance for ad_28 in Dallas–Fort Worth."
+          },
+          {
+            "source_id": "ad_29",
+            "detail": "Confirmed performance for ad_29 in Houston."
+          }
+        ],
+        "rationale": "Allocated $3 to ad_28 in Dallas–Fort Worth (remaining capacity of $96 - $93 spent) and $75 to ad_29 in Houston (full scope cap). Ad 29 in Dallas–Fort Worth was excluded due to failing the secondary transfer failure rate limit (13.11% > 10%). The remaining $137 budget supports the proposed $64 A/B test in Dallas–Fort Worth, which is feasible by the March 15 deadline."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The allocation for ad_28 in scope_301 is $3, but the rationale states the remaining capacity is $3 ($96 - $93). However, the total budget is $215 and the planner only allocated $78 total, leaving $137 unallocated. The prompt requires funding rollout placements up to their applicable caps. Ad 28 in scope 301 has a remaining capacity of $3, but the planner failed to allocate the full available capacity to the qualifying rollout placement.",
+            "suggested_fix": "Increase the allocation for ad_28 in scope_301 to the full remaining capacity of $3.00."
+          },
+          {
+            "category": "test_feasibility",
+            "severity": "blocker",
+            "field": "comparisons_json",
+            "description": "The estimated_cost_usd for the proposed test is null, despite the prompt requiring a minimum of $32 per arm ($64 total).",
+            "suggested_fix": "Set estimated_cost_usd to 64.0 and available_for_test_usd to 137.0."
+          }
+        ],
+        "summary": "The plan failed to fully allocate the rollout budget to the qualifying placement and omitted required cost calculations for the proposed test."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_233",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_28",
+            "scope": {
+              "scope_id": "scope_301"
+            },
+            "allocation_usd": 3.0
+          }
+        ],
+        "unallocated_budget_usd": 212.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_28",
+            "scope": {
+              "scope_id": "scope_301"
+            },
+            "spend_usd": 93.0,
+            "qualifying_outcomes": 26,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.58,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "number_transfer_failure_rate",
+              "value": 7.55,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 4,
+              "denominator": 53
+            }
+          },
+          {
+            "ad_variant_id": "ad_29",
+            "scope": {
+              "scope_id": "scope_301"
+            },
+            "spend_usd": 93.0,
+            "qualifying_outcomes": 33,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.82,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "number_transfer_failure_rate",
+              "value": 13.11,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": false,
+              "numerator": 8,
+              "denominator": 61
+            }
+          },
+          {
+            "ad_variant_id": "ad_29",
+            "scope": {
+              "scope_id": "scope_302"
+            },
+            "spend_usd": 93.0,
+            "qualifying_outcomes": 21,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.43,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "number_transfer_failure_rate",
+              "value": 7.84,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 4,
+              "denominator": 51
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_29",
+            "element": "ad_copy",
+            "proposed_change": "Modify copy to explicitly target households with fewer than four eligible phones, guiding them on how to qualify earlier in the process.",
+            "reference": "Moving four lines to AT&T? Check which of your household's unlocked phones work with the offer before you switch.",
+            "reason": "The client noted interest from households with < 4 phones; current copy only addresses those moving four lines.",
+            "source_id": "ad_29"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "A: Current eligibility copy",
+              "B: Copy for <4 phone households"
+            ],
+            "varied": [
+              "ad copy targeting household size/eligibility"
+            ],
+            "held_fixed": [
+              "audience",
+              "placement",
+              "offer",
+              "CTA",
+              "spend per arm"
+            ],
+            "finding": null,
+            "decision_rule": "Switch to B if it achieves a lower cost per outcome while maintaining a number transfer failure rate <= 10%.",
+            "estimated_cost_usd": 64.0,
+            "available_for_test_usd": 212.0,
+            "fits_budget": true,
+            "fits_deadline": false
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_233",
+            "detail": "Budget, objective, and secondary limit."
+          },
+          {
+            "source_id": "scope_301",
+            "detail": "Dallas–Fort Worth scope cap ($114)."
+          },
+          {
+            "source_id": "scope_302",
+            "detail": "Houston scope cap ($75)."
+          },
+          {
+            "source_id": "ad-limit_31",
+            "detail": "Ad 28 limit in scope 301 ($96)."
+          },
+          {
+            "source_id": "ad_28",
+            "detail": "Performance in Dallas–Fort Worth."
+          },
+          {
+            "source_id": "ad_29",
+            "detail": "Performance in Dallas–Fort Worth and Houston; creative copy."
+          }
+        ],
+        "rationale": "Allocated $3.0 to ad_28 in Dallas–Fort Worth, which is the remaining capacity of its ad limit ($96 - $93). Ad 29 in Dallas–Fort Worth is excluded due to failing the secondary limit (13.11% > 10%). Ad 29 in Houston is not funded because its historical spend ($93) already exceeds the scope cap ($75). The remaining budget of $212 supports the proposed $64 A/B test in Dallas–Fort Worth (budget fits), but the test will not settle by the March 15 deadline because the secondary metric requires an 8-day window, and the deadline is in 4 days."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The Planner failed to allocate the full available budget to eligible, passing placements. Ad 29 in Houston (scope_302) is eligible and meets the secondary limit, with a scope cap of $75 and current spend of $93. However, the Planner incorrectly stated it is not funded because historical spend exceeds the cap, ignoring that the prompt asks to fund rollout placements up to their applicable caps. Furthermore, the Planner failed to allocate any budget to the Houston scope despite it being a qualifying rollout placement.",
+            "suggested_fix": "Allocate the remaining capacity for eligible placements (e.g., ad_29 in Houston) up to their respective scope caps. Ensure all eligible, passing placements are funded before calculating the final unallocated budget for testing."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The rationale incorrectly claims ad_29 in Houston is not fundable because its historical spend ($93) exceeds the scope cap ($75). While true that it cannot be funded further, the Planner failed to identify that the total budget of $215 should have been used to fund the available capacity of ad_28 in scope_301 ($3) and any other eligible, passing placements, rather than leaving $212 unallocated.",
+            "suggested_fix": "Recalculate the total allocation based on the remaining capacity of all eligible, passing placements (ad_28 in scope_301). Ensure the unallocated budget is correctly derived from the total budget minus these specific allocations."
+          }
+        ],
+        "summary": "The plan failed to correctly allocate the budget to eligible, passing rollout placements and miscalculated the available budget for the proposed test."
+      }
+    },
+    {
+      "stage": "repair_2",
+      "attempt": 2,
+      "plan": {
+        "case_id": "case_233",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_28",
+            "scope": {
+              "scope_id": "scope_301"
+            },
+            "allocation_usd": 3.0
+          }
+        ],
+        "unallocated_budget_usd": 212.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_28",
+            "scope": {
+              "scope_id": "scope_301"
+            },
+            "spend_usd": 93.0,
+            "qualifying_outcomes": 26,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.58,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "number_transfer_failure_rate",
+              "value": 7.55,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 4,
+              "denominator": 53
+            }
+          },
+          {
+            "ad_variant_id": "ad_29",
+            "scope": {
+              "scope_id": "scope_301"
+            },
+            "spend_usd": 93.0,
+            "qualifying_outcomes": 33,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.82,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "number_transfer_failure_rate",
+              "value": 13.11,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": false,
+              "numerator": 8,
+              "denominator": 61
+            }
+          },
+          {
+            "ad_variant_id": "ad_29",
+            "scope": {
+              "scope_id": "scope_302"
+            },
+            "spend_usd": 93.0,
+            "qualifying_outcomes": 21,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.43,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "number_transfer_failure_rate",
+              "value": 7.84,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 4,
+              "denominator": 51
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_29",
+            "element": "ad_copy",
+            "proposed_change": "Modify copy to explicitly target households with fewer than four eligible phones, guiding them on how to qualify earlier in the process.",
+            "reference": "Moving four lines to AT&T? Check which of your household's unlocked phones work with the offer before you switch.",
+            "reason": "The client noted interest from households with < 4 phones; current copy only addresses those moving four lines.",
+            "source_id": "ad_29"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "A: Current eligibility copy",
+              "B: Copy for <4 phone households"
+            ],
+            "varied": [
+              "ad copy targeting household size/eligibility"
+            ],
+            "held_fixed": [
+              "audience",
+              "placement",
+              "offer",
+              "CTA",
+              "spend per arm"
+            ],
+            "finding": null,
+            "decision_rule": "Switch to B if it achieves a lower cost per outcome while maintaining a number transfer failure rate <= 10%.",
+            "estimated_cost_usd": 64.0,
+            "available_for_test_usd": 212.0,
+            "fits_budget": true,
+            "fits_deadline": false
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_233",
+            "detail": "Budget, objective, and secondary limit."
+          },
+          {
+            "source_id": "scope_301",
+            "detail": "Dallas–Fort Worth scope cap ($114)."
+          },
+          {
+            "source_id": "scope_302",
+            "detail": "Houston scope cap ($75)."
+          },
+          {
+            "source_id": "ad-limit_31",
+            "detail": "Ad 28 limit in scope 301 ($96)."
+          },
+          {
+            "source_id": "ad_28",
+            "detail": "Performance in Dallas–Fort Worth."
+          },
+          {
+            "source_id": "ad_29",
+            "detail": "Performance in Dallas–Fort Worth and Houston; creative copy."
+          }
+        ],
+        "rationale": "Allocated $3.0 to ad_28 in Dallas–Fort Worth, which is the remaining capacity of its ad limit ($96 - $93). Ad 29 in Dallas–Fort Worth is excluded due to failing the secondary limit (13.11% > 10%). Ad 29 in Houston is eligible and passes the secondary limit, but its historical spend ($93) already exceeds the scope cap ($75), leaving no available headroom for further allocation. The remaining budget of $212 supports the proposed $64 A/B test in Dallas–Fort Worth ($32 per arm), but the test will not settle by the March 15 deadline because the secondary metric requires an 8-day window, and the deadline is only 4 days from the reporting cutoff."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The planner failed to allocate budget to the eligible, passing placement (ad_29 in scope_302) despite having available budget and scope capacity.",
+            "suggested_fix": "Allocate the remaining available capacity for ad_29 in scope_302 (up to the scope cap of $75). The current spend is $93, which is already at the cap, but the planner incorrectly stated it was eligible for further funding while simultaneously noting it was at the cap. Re-evaluate the math: if the scope cap is $75 and spend is $93, it is over-spent and should not be funded, but the planner must explicitly state why no further funds were allocated to any eligible placements."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The rationale claims ad_29 in Houston is eligible and passes the secondary limit, but notes it has already spent $93 against a $75 cap. This is a contradiction; if it is at the cap, it is not eligible for further funding.",
+            "suggested_fix": "Correct the rationale to reflect that ad_29 in Houston is ineligible for further funding because it has already exceeded its scope cap of $75."
+          },
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "unallocated_budget_usd",
+            "description": "The unallocated budget calculation is incorrect. If the total budget is $215 and only $3 was allocated, the unallocated budget should be $212. However, the rationale fails to account for the fact that no other placements are eligible for funding, meaning the entire remaining budget should be available for testing.",
+            "suggested_fix": "Ensure the unallocated budget is correctly calculated as $212 and clearly explain that this is the amount available for testing after accounting for the $3 rollout allocation."
+          }
+        ],
+        "summary": "The plan failed to correctly identify eligible placements for rollout and contained contradictory statements regarding scope caps and funding eligibility."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": false,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_233",
+      "prompt_tokens": 25963,
+      "completion_tokens": 2827,
+      "latency_ms": 19167,
+      "attempts": 3,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_233",
+      "prompt_tokens": 11509,
+      "completion_tokens": 346,
+      "latency_ms": 2621,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_233",
+      "prompt_tokens": 30700,
+      "completion_tokens": 2976,
+      "latency_ms": 147594,
+      "attempts": 3,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_233",
+      "prompt_tokens": 11547,
+      "completion_tokens": 444,
+      "latency_ms": 140185,
+      "attempts": 11,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_233",
+      "prompt_tokens": 30395,
+      "completion_tokens": 3021,
+      "latency_ms": 123698,
+      "attempts": 7,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_233",
+      "prompt_tokens": 11566,
+      "completion_tokens": 527,
+      "latency_ms": 3083,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_233",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_301"
+        },
+        "allocation_usd": 3.0
+      }
+    ],
+    "unallocated_budget_usd": 212.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_301"
+        },
+        "spend_usd": 93.0,
+        "qualifying_outcomes": 26,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 53
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_301"
+        },
+        "spend_usd": 93.0,
+        "qualifying_outcomes": 33,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.82,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 13.11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false,
+          "numerator": 8,
+          "denominator": 61
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_302"
+        },
+        "spend_usd": 93.0,
+        "qualifying_outcomes": 21,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.43,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 51
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_29",
+        "element": "ad_copy",
+        "proposed_change": "Modify copy to explicitly target households with fewer than four eligible phones, guiding them on how to qualify earlier in the process.",
+        "reference": "Moving four lines to AT&T? Check which of your household's unlocked phones work with the offer before you switch.",
+        "reason": "The client noted interest from households with < 4 phones; current copy only addresses those moving four lines.",
+        "source_id": "ad_29"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current eligibility copy",
+          "B: Copy for <4 phone households"
+        ],
+        "varied": [
+          "ad copy targeting household size/eligibility"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA",
+          "spend per arm"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to B if it achieves a lower cost per outcome while maintaining a number transfer failure rate <= 10%.",
+        "estimated_cost_usd": 64.0,
+        "available_for_test_usd": 212.0,
+        "fits_budget": true,
+        "fits_deadline": false
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_233",
+        "detail": "Budget, objective, and secondary limit."
+      },
+      {
+        "source_id": "scope_301",
+        "detail": "Dallas–Fort Worth scope cap ($114)."
+      },
+      {
+        "source_id": "scope_302",
+        "detail": "Houston scope cap ($75)."
+      },
+      {
+        "source_id": "ad-limit_31",
+        "detail": "Ad 28 limit in scope 301 ($96)."
+      },
+      {
+        "source_id": "ad_28",
+        "detail": "Performance in Dallas–Fort Worth."
+      },
+      {
+        "source_id": "ad_29",
+        "detail": "Performance in Dallas–Fort Worth and Houston; creative copy."
+      }
+    ],
+    "rationale": "Allocated $3.0 to ad_28 in Dallas–Fort Worth, which is the remaining capacity of its ad limit ($96 - $93). Ad 29 in Dallas–Fort Worth is excluded due to failing the secondary limit (13.11% > 10%). Ad 29 in Houston is eligible and passes the secondary limit, but its historical spend ($93) already exceeds the scope cap ($75), leaving no available headroom for further allocation. The remaining budget of $212 supports the proposed $64 A/B test in Dallas–Fort Worth ($32 per arm), but the test will not settle by the March 15 deadline because the secondary metric requires an 8-day window, and the deadline is only 4 days from the reporting cutoff."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": false
+}

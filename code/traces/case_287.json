@@ -1,0 +1,382 @@
+{
+  "case_id": "case_287",
+  "request": {
+    "case_id": "case_287",
+    "campaign_id": "campaign_16",
+    "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for receipt-verified eligible in-store purchases? Use delivery_2151 as the reference extract for this review. Count one eligible paid parlour purchase per campaign code, verified by the store receipt.",
+    "as_of": "2026-05-23",
+    "decision_deadline": "2026-05-25",
+    "budget_usd": "150",
+    "objective": "cost_per_outcome",
+    "success_event": "verified_eligible_in_store_purchase",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "invalid_campaign_code_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_16"
+      },
+      "source_ids": [
+        "campaign_16"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_287",
+        "campaign_id": "campaign_16",
+        "as_of": "2026-05-23"
+      },
+      "source_ids": [
+        "ad_167",
+        "ad_188",
+        "ad_71",
+        "ad_72",
+        "ad_73",
+        "ad_74",
+        "campaign_16",
+        "case_287",
+        "delivery_2148",
+        "delivery_2149",
+        "delivery_2150",
+        "delivery_2151",
+        "outcome-report_4510",
+        "outcome-report_4511",
+        "outcome-report_4512",
+        "outcome-report_4513",
+        "outcome-report_4514",
+        "outcome-report_4515",
+        "outcome-report_4516",
+        "outcome-report_4517",
+        "outcome-report_4518",
+        "scope_1215",
+        "scope_1216",
+        "scope_1217",
+        "scope_1218",
+        "secondary-report_2191",
+        "secondary-report_2192",
+        "secondary-report_2193"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_287",
+        "as_of": "2026-05-23"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_73",
+        "case_id": "case_287",
+        "as_of": "2026-05-23"
+      },
+      "source_ids": [
+        "ad_73"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_74",
+        "case_id": "case_287",
+        "as_of": "2026-05-23"
+      },
+      "source_ids": [
+        "ad_74"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_72",
+        "case_id": "case_287",
+        "as_of": "2026-05-23"
+      },
+      "source_ids": [
+        "ad_72"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_71",
+        "case_id": "case_287",
+        "as_of": "2026-05-23"
+      },
+      "source_ids": [
+        "ad_71"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_167",
+        "case_id": "case_287",
+        "as_of": "2026-05-23"
+      },
+      "source_ids": [
+        "ad_167"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_188",
+        "case_id": "case_287",
+        "as_of": "2026-05-23"
+      },
+      "source_ids": [
+        "ad_188"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74",
+    "campaign_16",
+    "case_287",
+    "delivery_2148",
+    "delivery_2149",
+    "delivery_2150",
+    "delivery_2151",
+    "outcome-report_4510",
+    "outcome-report_4511",
+    "outcome-report_4512",
+    "outcome-report_4513",
+    "outcome-report_4514",
+    "outcome-report_4515",
+    "outcome-report_4516",
+    "outcome-report_4517",
+    "outcome-report_4518",
+    "scope_1215",
+    "scope_1216",
+    "scope_1217",
+    "scope_1218",
+    "secondary-report_2191",
+    "secondary-report_2192",
+    "secondary-report_2193"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_287",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_72",
+            "scope": {
+              "scope_id": "scope_1216"
+            },
+            "allocation_usd": 150.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_72",
+            "scope": {
+              "scope_id": "scope_1216"
+            },
+            "spend_usd": 331.12,
+            "qualifying_outcomes": 60,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.52,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "invalid_campaign_code_rate",
+              "value": 7.5,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 12,
+              "denominator": 160
+            }
+          },
+          {
+            "ad_variant_id": "ad_71",
+            "scope": {
+              "scope_id": "scope_1217"
+            },
+            "spend_usd": 331.12,
+            "qualifying_outcomes": 44,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.53,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "invalid_campaign_code_rate",
+              "value": 7.69,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 19,
+              "denominator": 247
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "delivery_2151",
+            "detail": "Reference extract for Parbhani performance review."
+          },
+          {
+            "source_id": "scope_1216",
+            "detail": "Eligible scope in Parbhani with $150 cap."
+          },
+          {
+            "source_id": "scope_1217",
+            "detail": "Eligible scope in Nashik with $150 cap."
+          }
+        ],
+        "rationale": "The past campaign report (delivery_2151) for Parbhani is not a usable benchmark as it lacks primary and secondary metrics (status: unavailable). For current spending, we prioritize the most cost-efficient eligible scope. Scope 1216 (Parbhani) has a CPA of $5.52, which is more efficient than Scope 1217 (Nashik) at $7.53. Both scopes meet the secondary limit of <=10% invalid campaign code rate. We allocate the full $150 budget to Scope 1216, exhausting its cap. No budget remains for Scope 1217."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the eligible scopes, respects the budget and caps, and accurately assesses the benchmark status of the provided delivery reference."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_287",
+      "prompt_tokens": 11118,
+      "completion_tokens": 837,
+      "latency_ms": 6623,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_287",
+      "prompt_tokens": 10056,
+      "completion_tokens": 48,
+      "latency_ms": 1843,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_287",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_1216"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_1216"
+        },
+        "spend_usd": 331.12,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.52,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 7.5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 160
+        }
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1217"
+        },
+        "spend_usd": 331.12,
+        "qualifying_outcomes": 44,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.53,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 19,
+          "denominator": 247
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "delivery_2151",
+        "detail": "Reference extract for Parbhani performance review."
+      },
+      {
+        "source_id": "scope_1216",
+        "detail": "Eligible scope in Parbhani with $150 cap."
+      },
+      {
+        "source_id": "scope_1217",
+        "detail": "Eligible scope in Nashik with $150 cap."
+      }
+    ],
+    "rationale": "The past campaign report (delivery_2151) for Parbhani is not a usable benchmark as it lacks primary and secondary metrics (status: unavailable). For current spending, we prioritize the most cost-efficient eligible scope. Scope 1216 (Parbhani) has a CPA of $5.52, which is more efficient than Scope 1217 (Nashik) at $7.53. Both scopes meet the secondary limit of <=10% invalid campaign code rate. We allocate the full $150 budget to Scope 1216, exhausting its cap. No budget remains for Scope 1217."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

@@ -1,0 +1,645 @@
+{
+  "case_id": "case_488",
+  "request": {
+    "case_id": "case_488",
+    "campaign_id": "campaign_17",
+    "question": "Which additional spend can we actually use for attended eligible Kangoo E-Tech test drives before the next operating cutoff? Count one attended Kangoo E-Tech test drive in the featured trim per eligible business.",
+    "as_of": "2026-04-23",
+    "decision_deadline": "2026-04-27",
+    "budget_usd": "155",
+    "objective": "cost_per_outcome",
+    "success_event": "attended_eligible_kangoo_e_tech_test_drive",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "dealer_no_show_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "18"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_17"
+      },
+      "source_ids": [
+        "campaign_17"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_488",
+        "campaign_id": "campaign_17",
+        "as_of": "2026-04-23"
+      },
+      "source_ids": [
+        "ad-limit_382",
+        "ad-limit_383",
+        "ad-limit_384",
+        "ad-limit_385",
+        "ad_168",
+        "ad_169",
+        "ad_75",
+        "ad_76",
+        "ad_77",
+        "ad_78",
+        "ad_79",
+        "ad_80",
+        "campaign_17",
+        "case_488",
+        "delivery_1779",
+        "delivery_1780",
+        "delivery_2211",
+        "delivery_730",
+        "delivery_731",
+        "delivery_732",
+        "delivery_733",
+        "outcome-report_1061",
+        "outcome-report_1062",
+        "outcome-report_1063",
+        "outcome-report_1064",
+        "outcome-report_1065",
+        "outcome-report_1066",
+        "outcome-report_1067",
+        "outcome-report_1068",
+        "outcome-report_3737",
+        "outcome-report_3738",
+        "outcome-report_3739",
+        "outcome-report_3740",
+        "outcome-report_4646",
+        "outcome-report_4647",
+        "scope_961",
+        "scope_962",
+        "secondary-report_1848",
+        "secondary-report_1849"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_488",
+        "as_of": "2026-04-23"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_79",
+        "case_id": "case_488",
+        "as_of": "2026-04-23"
+      },
+      "source_ids": [
+        "ad_79"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_75",
+        "case_id": "case_488",
+        "as_of": "2026-04-23"
+      },
+      "source_ids": [
+        "ad_75"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_77",
+        "case_id": "case_488",
+        "as_of": "2026-04-23"
+      },
+      "source_ids": [
+        "ad_77"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_78",
+        "case_id": "case_488",
+        "as_of": "2026-04-23"
+      },
+      "source_ids": [
+        "ad_78"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_76",
+        "case_id": "case_488",
+        "as_of": "2026-04-23"
+      },
+      "source_ids": [
+        "ad_76"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_80",
+        "case_id": "case_488",
+        "as_of": "2026-04-23"
+      },
+      "source_ids": [
+        "ad_80"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_168",
+        "case_id": "case_488",
+        "as_of": "2026-04-23"
+      },
+      "source_ids": [
+        "ad_168"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_169",
+        "case_id": "case_488",
+        "as_of": "2026-04-23"
+      },
+      "source_ids": [
+        "ad_169"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_382",
+    "ad-limit_383",
+    "ad-limit_384",
+    "ad-limit_385",
+    "ad_168",
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "ad_77",
+    "ad_78",
+    "ad_79",
+    "ad_80",
+    "campaign_17",
+    "case_488",
+    "delivery_1779",
+    "delivery_1780",
+    "delivery_2211",
+    "delivery_730",
+    "delivery_731",
+    "delivery_732",
+    "delivery_733",
+    "outcome-report_1061",
+    "outcome-report_1062",
+    "outcome-report_1063",
+    "outcome-report_1064",
+    "outcome-report_1065",
+    "outcome-report_1066",
+    "outcome-report_1067",
+    "outcome-report_1068",
+    "outcome-report_3737",
+    "outcome-report_3738",
+    "outcome-report_3739",
+    "outcome-report_3740",
+    "outcome-report_4646",
+    "outcome-report_4647",
+    "scope_961",
+    "scope_962",
+    "secondary-report_1848",
+    "secondary-report_1849"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_488",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_75",
+            "scope": {
+              "scope_id": "scope_961"
+            },
+            "allocation_usd": 155.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_75",
+            "scope": {
+              "scope_id": "scope_961"
+            },
+            "spend_usd": 283.92,
+            "qualifying_outcomes": 88,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.23,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "dealer_no_show_rate",
+              "value": 15.62,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 18.0,
+              "meets_limit": true,
+              "numerator": 55,
+              "denominator": 352
+            }
+          },
+          {
+            "ad_variant_id": "ad_76",
+            "scope": {
+              "scope_id": "scope_962"
+            },
+            "spend_usd": 283.92,
+            "qualifying_outcomes": 64,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.44,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "dealer_no_show_rate",
+              "value": 15.07,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 18.0,
+              "meets_limit": true,
+              "numerator": 44,
+              "denominator": 292
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_488",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "campaign_17",
+            "detail": "Budget and testing allowance."
+          },
+          {
+            "source_id": "scope_961",
+            "detail": "Eligible scope with max_spend_usd 155.0 and active ad limit ad-limit_383."
+          },
+          {
+            "source_id": "scope_962",
+            "detail": "Eligible scope with max_spend_usd 130.0 and active ad limit ad-limit_385 max_spend_usd 77.0."
+          },
+          {
+            "source_id": "ad-limit_383",
+            "detail": "Active ad limit for ad_75 in scope_961 effective 2026-04-22 reported 2026-04-22 remaining_capacity null."
+          },
+          {
+            "source_id": "ad-limit_385",
+            "detail": "Active ad limit for ad_76 in scope_962 effective 2026-04-22 reported 2026-04-22 max_spend_usd 77.0 remaining_capacity null."
+          },
+          {
+            "source_id": "ad_75",
+            "detail": "Historical spend 283.92 and 88 qualifying outcomes for scope_961."
+          },
+          {
+            "source_id": "ad_76",
+            "detail": "Historical spend 283.92 and 64 qualifying outcomes for scope_962."
+          },
+          {
+            "source_id": "secondary-report_1848",
+            "detail": "Secondary report for ad_75 showing dealer_no_show_rate 15.62 percent with numerator 55 and denominator 352 limit 18 percent."
+          },
+          {
+            "source_id": "secondary-report_1849",
+            "detail": "Secondary report for ad_76 showing dealer_no_show_rate 15.07 percent with numerator 44 and denominator 292 limit 18 percent."
+          }
+        ],
+        "rationale": "Objective is cost_per_outcome. Primary metric favors ad_75 in scope_961 at $3.23 per outcome vs ad_76 in scope_962 at $4.44 per outcome. Both secondary metrics meet the <=18% dealer_no_show_rate limit (15.62% and 15.07%). The question asks which additional spend can be used before the next operating cutoff. The available budget is 155 USD. Scope_961 (Greater London) has max_spend_usd 155.0 and active ad limit ad-limit_383 with no remaining_capacity reported (null), but max_fundable_usd is 155.0 and fundable is true. Scope_962 (West Midlands) has max_spend_usd 130.0 but ad_limit max_spend_usd 77.0 and no remaining_capacity reported (null), so max_fundable_usd is 77.0. Because the primary objective is cost_per_outcome and ad_75 has the lower cost per outcome, allocate the full 155 USD to ad_75 in scope_961. Scope_962 is more expensive per outcome and its ad_limit caps at 77.0, but since the budget is only 155 and scope_961 can take the full amount, we allocate 155 to ad_75. Unallocated budget is 0. The next operating cutoff is before the next dealer appointment release on 2026-04-28 (upcoming_ad_limit ad-limit_384 for scope_961)."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The sum of allocation_usd (155.0) does not equal the requested budget_usd (155.0) in a way that accounts for the true fundable capacity; moreover, the draft ignores the eligible, passing, fundable placement scope_962/ad_76 which has scope headroom (130.0 - 283.92 is negative, but its ad_limit remaining_capacity is null with max_fundable_usd 77.0 and fundable true). More critically, the draft allocates 155.0 to ad_75 whose ad_limit remaining_capacity is null and max_fundable_usd is 155.0, yet the historical spend is already 283.92, meaning the scope_cap_usd is 155.0 and the ad has already exceeded its scope cap. The max_fundable_usd of 155.0 appears to reflect the scope cap, but since 283.92 > 155.0, this placement cannot actually receive an additional 155.0 without violating the scope cap. The planner should recognize that ad_75 is already over its scope_cap_usd (155.0) and therefore has no remaining fundable capacity, while ad_76 is fundable up to its ad_limit max_spend_usd (77.0) within scope_962 max_spend_usd (130.0). With a 155 budget and no other qualifying placements, the only valid allocation is 0 or to respect caps properly.",
+            "suggested_fix": "Reduce allocations_json to respect actual remaining capacity: ad_75 in scope_961 has already spent 283.92 against a scope_cap_usd of 155.0, so it cannot receive additional funds. The only fundable placement with remaining capacity is ad_76 in scope_962, limited to max_spend_usd 77.0 (ad_limit) within scope_max_spend_usd 130.0. Allocate up to 77.0 to ad_76, set unallocated_budget_usd to 155 - 77 = 78.0, or explicitly justify zero allocation if no placement has positive remaining headroom."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The draft allocates 155.0 to ad_75 in scope_961, but the ad_limit for ad_75 (ad-limit_383) shows remaining_capacity: null and the scope_cap_usd is 155.0. The historical spend of 283.92 already exceeds this cap. Funding another 155.0 would double-count or violate the scope cap. Additionally, scope_962/ad_76 is eligible, fundable, and has a passing secondary metric, yet the draft leaves it unfunded even though it has ad_limit headroom up to 77.0. This creates an unnecessary unallocation when a qualifying placement still has headroom.",
+            "suggested_fix": "Do not allocate to ad_75 because it has already exceeded its scope_cap_usd of 155.0. Allocate up to the ad_limit max of 77.0 to ad_76 in scope_962, and set unallocated_budget_usd to 78.0 (155 - 77). Verify that allocation_usd <= remaining_capacity (null treated as max_spend_usd for active limits) and <= scope.max_spend_usd."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "decision_metrics_json",
+            "description": "The decision_metrics_json includes ad_76 with spend_usd 283.92 and qualifying_outcomes 64, but these values appear in the historical rows rather than representing additional spend. The question asks for additional spend before the next operating cutoff, yet the draft reuses historical spend figures as if they were the allocation amounts. The allocation_usd for ad_75 is 155.0, but the decision_metrics_json still lists spend_usd 283.92 for both variants, which is inconsistent with the allocation.",
+            "suggested_fix": "decision_metrics_json should reflect the planned additional allocation, not historical spend. If no additional spend is allocated to ad_75, remove it or set spend_usd to the allocated amount (0). If allocating 77.0 to ad_76, update decision_metrics_json accordingly with allocation_usd 77.0 and corresponding spend/outcomes if projected."
+          }
+        ],
+        "summary": "The draft incorrectly allocates 155 USD to an already over-cap ad_75 and ignores the only fundable placement (ad_76) with remaining headroom, violating budget math, eligibility/cap rules, and numeric grounding."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_488",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_76",
+            "scope": {
+              "scope_id": "scope_962"
+            },
+            "allocation_usd": 77.0
+          }
+        ],
+        "unallocated_budget_usd": 78.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_75",
+            "scope": {
+              "scope_id": "scope_961"
+            },
+            "spend_usd": 283.92,
+            "qualifying_outcomes": 88,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.23,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "dealer_no_show_rate",
+              "value": 15.62,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 18.0,
+              "meets_limit": true,
+              "numerator": 55,
+              "denominator": 352
+            }
+          },
+          {
+            "ad_variant_id": "ad_76",
+            "scope": {
+              "scope_id": "scope_962"
+            },
+            "spend_usd": 283.92,
+            "qualifying_outcomes": 64,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.44,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "dealer_no_show_rate",
+              "value": 15.07,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 18.0,
+              "meets_limit": true,
+              "numerator": 44,
+              "denominator": 292
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_488",
+            "detail": "Objective is cost_per_outcome, success_event is attended_eligible_kangoo_e_tech_test_drive, secondary_metric is dealer_no_show_rate with limit 18 percent."
+          },
+          {
+            "source_id": "campaign_17",
+            "detail": "Total budget 810.0, testing allowance 420.0, decision deadline within four days of cutoff."
+          },
+          {
+            "source_id": "scope_961",
+            "detail": "Eligible scope with max_spend_usd 155.0, audience owner-operators looking up a participating Renault dealer, platform Instagram stories mobile iOS."
+          },
+          {
+            "source_id": "scope_962",
+            "detail": "Eligible scope with max_spend_usd 130.0, audience owner-operators looking up a participating Renault dealer, platform Instagram stories mobile Android."
+          },
+          {
+            "source_id": "ad-limit_383",
+            "detail": "Active ad limit for ad_75 in scope_961 effective 2026-04-22 reported 2026-04-22, max_spend_usd 155.0, remaining_capacity null."
+          },
+          {
+            "source_id": "ad-limit_385",
+            "detail": "Active ad limit for ad_76 in scope_962 effective 2026-04-22 reported 2026-04-22, max_spend_usd 77.0, remaining_capacity null."
+          },
+          {
+            "source_id": "ad_75",
+            "detail": "Historical spend 283.92 and 88 qualifying outcomes for scope_961; scope_cap_usd 155.0."
+          },
+          {
+            "source_id": "ad_76",
+            "detail": "Historical spend 283.92 and 64 qualifying outcomes for scope_962; ad_limit max_spend_usd 77.0."
+          },
+          {
+            "source_id": "secondary-report_1848",
+            "detail": "Secondary report for ad_75 showing dealer_no_show_rate 15.62 percent with numerator 55 and denominator 352, limit 18 percent."
+          },
+          {
+            "source_id": "secondary-report_1849",
+            "detail": "Secondary report for ad_76 showing dealer_no_show_rate 15.07 percent with numerator 44 and denominator 292, limit 18 percent."
+          }
+        ],
+        "rationale": "Objective is cost_per_outcome. Primary metric favors ad_75 in scope_961 at $3.23 per outcome vs ad_76 in scope_962 at $4.44 per outcome. Both secondary metrics meet the <=18% dealer_no_show_rate limit (15.62% and 15.07%). The question asks which additional spend can be used before the next operating cutoff. The available budget is 155 USD. Scope_961/ad_75 has already spent 283.92 against a scope_cap_usd of 155.0, so it has no remaining fundable capacity and cannot receive additional allocation. Scope_962/ad_76 is eligible, fundable, and has a passing secondary metric; its ad_limit max_spend_usd is 77.0 (active limit ad-limit_385), which is within scope_962's max_spend_usd of 130.0. Therefore, the only valid additional allocation is up to 77.0 to ad_76 in scope_962. Unallocated budget is 155.0 - 77.0 = 78.0. The next operating cutoff is before the next dealer appointment release on 2026-04-28 (upcoming_ad_limit ad-limit_384 for scope_961), so no further spend can be booked in scope_961 before that date."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies scope_962/ad_76 as the only fundable placement within budget and cap, correctly excludes scope_961 due to exhausted cap and prior overspend, and correctly computes unallocated budget as 78.0 USD."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "sarvam-105b",
+      "role": "planner",
+      "case_id": "case_488",
+      "prompt_tokens": 28198,
+      "completion_tokens": 2846,
+      "latency_ms": 6188,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_488",
+      "prompt_tokens": 12718,
+      "completion_tokens": 1117,
+      "latency_ms": 3355,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_488",
+      "prompt_tokens": 15458,
+      "completion_tokens": 1589,
+      "latency_ms": 3097,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_488",
+      "prompt_tokens": 12784,
+      "completion_tokens": 67,
+      "latency_ms": 575,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_488",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_962"
+        },
+        "allocation_usd": 77.0
+      }
+    ],
+    "unallocated_budget_usd": 78.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_961"
+        },
+        "spend_usd": 283.92,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.23,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.62,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 55,
+          "denominator": 352
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_962"
+        },
+        "spend_usd": 283.92,
+        "qualifying_outcomes": 64,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.44,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.07,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 44,
+          "denominator": 292
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_488",
+        "detail": "Objective is cost_per_outcome, success_event is attended_eligible_kangoo_e_tech_test_drive, secondary_metric is dealer_no_show_rate with limit 18 percent."
+      },
+      {
+        "source_id": "campaign_17",
+        "detail": "Total budget 810.0, testing allowance 420.0, decision deadline within four days of cutoff."
+      },
+      {
+        "source_id": "scope_961",
+        "detail": "Eligible scope with max_spend_usd 155.0, audience owner-operators looking up a participating Renault dealer, platform Instagram stories mobile iOS."
+      },
+      {
+        "source_id": "scope_962",
+        "detail": "Eligible scope with max_spend_usd 130.0, audience owner-operators looking up a participating Renault dealer, platform Instagram stories mobile Android."
+      },
+      {
+        "source_id": "ad-limit_383",
+        "detail": "Active ad limit for ad_75 in scope_961 effective 2026-04-22 reported 2026-04-22, max_spend_usd 155.0, remaining_capacity null."
+      },
+      {
+        "source_id": "ad-limit_385",
+        "detail": "Active ad limit for ad_76 in scope_962 effective 2026-04-22 reported 2026-04-22, max_spend_usd 77.0, remaining_capacity null."
+      },
+      {
+        "source_id": "ad_75",
+        "detail": "Historical spend 283.92 and 88 qualifying outcomes for scope_961; scope_cap_usd 155.0."
+      },
+      {
+        "source_id": "ad_76",
+        "detail": "Historical spend 283.92 and 64 qualifying outcomes for scope_962; ad_limit max_spend_usd 77.0."
+      },
+      {
+        "source_id": "secondary-report_1848",
+        "detail": "Secondary report for ad_75 showing dealer_no_show_rate 15.62 percent with numerator 55 and denominator 352, limit 18 percent."
+      },
+      {
+        "source_id": "secondary-report_1849",
+        "detail": "Secondary report for ad_76 showing dealer_no_show_rate 15.07 percent with numerator 44 and denominator 292, limit 18 percent."
+      }
+    ],
+    "rationale": "Objective is cost_per_outcome. Primary metric favors ad_75 in scope_961 at $3.23 per outcome vs ad_76 in scope_962 at $4.44 per outcome. Both secondary metrics meet the <=18% dealer_no_show_rate limit (15.62% and 15.07%). The question asks which additional spend can be used before the next operating cutoff. The available budget is 155 USD. Scope_961/ad_75 has already spent 283.92 against a scope_cap_usd of 155.0, so it has no remaining fundable capacity and cannot receive additional allocation. Scope_962/ad_76 is eligible, fundable, and has a passing secondary metric; its ad_limit max_spend_usd is 77.0 (active limit ad-limit_385), which is within scope_962's max_spend_usd of 130.0. Therefore, the only valid additional allocation is up to 77.0 to ad_76 in scope_962. Unallocated budget is 155.0 - 77.0 = 78.0. The next operating cutoff is before the next dealer appointment release on 2026-04-28 (upcoming_ad_limit ad-limit_384 for scope_961), so no further spend can be booked in scope_961 before that date."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

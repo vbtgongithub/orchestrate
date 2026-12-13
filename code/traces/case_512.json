@@ -1,0 +1,645 @@
+{
+  "case_id": "case_512",
+  "request": {
+    "case_id": "case_512",
+    "campaign_id": "campaign_02",
+    "question": "The latest performance deck credits one creative for net fulfilled featured Apple units. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+    "as_of": "2026-12-17",
+    "decision_deadline": "2026-12-20",
+    "budget_usd": "125",
+    "objective": "max_confirmed_outcomes",
+    "success_event": "net_fulfilled_featured_apple_unit",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "late_gift_fulfillment_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "6"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_02"
+      },
+      "source_ids": [
+        "campaign_02"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_512",
+        "campaign_id": "campaign_02",
+        "as_of": "2026-12-17"
+      },
+      "source_ids": [
+        "ad-limit_398",
+        "ad-limit_399",
+        "ad_06",
+        "ad_07",
+        "ad_08",
+        "ad_09",
+        "ad_10",
+        "ad_11",
+        "ad_145",
+        "campaign_02",
+        "case_512",
+        "delivery_1809",
+        "delivery_1810",
+        "delivery_1811",
+        "delivery_2024",
+        "delivery_2290",
+        "delivery_722",
+        "delivery_723",
+        "outcome-report_1045",
+        "outcome-report_1046",
+        "outcome-report_1047",
+        "outcome-report_1048",
+        "outcome-report_3799",
+        "outcome-report_3800",
+        "outcome-report_3801",
+        "outcome-report_3802",
+        "outcome-report_3803",
+        "outcome-report_3804",
+        "outcome-report_3805",
+        "outcome-report_4252",
+        "outcome-report_4253",
+        "outcome-report_4809",
+        "outcome-report_4810",
+        "scope_980",
+        "scope_981",
+        "secondary-report_1878",
+        "secondary-report_1879",
+        "secondary-report_1880"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_512",
+        "as_of": "2026-12-17"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_08",
+        "case_id": "case_512",
+        "as_of": "2026-12-17"
+      },
+      "source_ids": [
+        "ad_08"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_09",
+        "case_id": "case_512",
+        "as_of": "2026-12-17"
+      },
+      "source_ids": [
+        "ad_09"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_06",
+        "case_id": "case_512",
+        "as_of": "2026-12-17"
+      },
+      "source_ids": [
+        "ad_06"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_11",
+        "case_id": "case_512",
+        "as_of": "2026-12-17"
+      },
+      "source_ids": [
+        "ad_11"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_07",
+        "case_id": "case_512",
+        "as_of": "2026-12-17"
+      },
+      "source_ids": [
+        "ad_07"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_10",
+        "case_id": "case_512",
+        "as_of": "2026-12-17"
+      },
+      "source_ids": [
+        "ad_10"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_145",
+        "case_id": "case_512",
+        "as_of": "2026-12-17"
+      },
+      "source_ids": [
+        "ad_145"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_398",
+    "ad-limit_399",
+    "ad_06",
+    "ad_07",
+    "ad_08",
+    "ad_09",
+    "ad_10",
+    "ad_11",
+    "ad_145",
+    "campaign_02",
+    "case_512",
+    "delivery_1809",
+    "delivery_1810",
+    "delivery_1811",
+    "delivery_2024",
+    "delivery_2290",
+    "delivery_722",
+    "delivery_723",
+    "outcome-report_1045",
+    "outcome-report_1046",
+    "outcome-report_1047",
+    "outcome-report_1048",
+    "outcome-report_3799",
+    "outcome-report_3800",
+    "outcome-report_3801",
+    "outcome-report_3802",
+    "outcome-report_3803",
+    "outcome-report_3804",
+    "outcome-report_3805",
+    "outcome-report_4252",
+    "outcome-report_4253",
+    "outcome-report_4809",
+    "outcome-report_4810",
+    "scope_980",
+    "scope_981",
+    "secondary-report_1878",
+    "secondary-report_1879",
+    "secondary-report_1880"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_512",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_11",
+            "scope": {
+              "scope_id": "scope_980"
+            },
+            "allocation_usd": 62.0
+          },
+          {
+            "ad_variant_id": "ad_11",
+            "scope": {
+              "scope_id": "scope_981"
+            },
+            "allocation_usd": 35.0
+          }
+        ],
+        "unallocated_budget_usd": 28.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_09",
+            "scope": {
+              "scope_id": "scope_980"
+            },
+            "spend_usd": 1310.68,
+            "qualifying_outcomes": 154,
+            "primary": {
+              "name": "max_confirmed_outcomes",
+              "value": 154.0,
+              "unit": "count",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_fulfillment_rate",
+              "value": 2.41,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": true,
+              "numerator": 18,
+              "denominator": 747,
+              "max_numerator_within_limit": 44
+            },
+            "secondary_window_days": [
+              3
+            ],
+            "secondary_expected_on": null,
+            "secondary_settles_by_deadline": null,
+            "outcome_expected_on": null,
+            "numerator": 18,
+            "denominator": 747,
+            "operator": "<=",
+            "limit": 6.0,
+            "meets_limit": true
+          },
+          {
+            "ad_variant_id": "ad_11",
+            "scope": {
+              "scope_id": "scope_980"
+            },
+            "spend_usd": 1310.68,
+            "qualifying_outcomes": 238,
+            "primary": {
+              "name": "max_confirmed_outcomes",
+              "value": 238.0,
+              "unit": "count",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_fulfillment_rate",
+              "value": 3.7,
+              "unit": "unit",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": true,
+              "numerator": 32,
+              "denominator": 864,
+              "max_numerator_within_limit": 51
+            },
+            "secondary_window_days": [
+              3
+            ],
+            "secondary_expected_on": null,
+            "secondary_settles_by_deadline": null,
+            "outcome_expected_on": null,
+            "numerator": 32,
+            "denominator": 864,
+            "operator": "<=",
+            "limit": 6.0,
+            "meets_limit": true
+          },
+          {
+            "ad_variant_id": "ad_11",
+            "scope": {
+              "scope_id": "scope_981"
+            },
+            "spend_usd": 1392.58,
+            "qualifying_outcomes": 112,
+            "primary": {
+              "name": "max_confirmed_outcomes",
+              "value": 112.0,
+              "unit": "count",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_fulfillment_rate",
+              "value": 3.45,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": true,
+              "numerator": 28,
+              "denominator": 812,
+              "max_numerator_within_limit": 48
+            },
+            "secondary_window_days": [
+              3
+            ],
+            "secondary_expected_on": null,
+            "secondary_settles_by_deadline": null,
+            "outcome_expected_on": null,
+            "numerator": 28,
+            "denominator": 812,
+            "operator": "<=",
+            "limit": 6.0,
+            "meets_limit": true
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_512",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "campaign_02",
+            "detail": "Brand, headline, and qualifying outcome definition."
+          },
+          {
+            "source_id": "scope_980",
+            "detail": "Twin Cities market eligible with max_spend_usd 62 and active ad limits for ad_09 and ad_11."
+          },
+          {
+            "source_id": "scope_981",
+            "detail": "Chicago market eligible with max_spend_usd 35 and no active ad limit."
+          },
+          {
+            "source_id": "ad-limit_398",
+            "detail": "Placement approval limit for ad_09 in scope_980 with max_spend_usd 62."
+          },
+          {
+            "source_id": "ad-limit_399",
+            "detail": "Placement approval limit for ad_11 in scope_980 with max_spend_usd 62."
+          },
+          {
+            "source_id": "outcome-report_3800",
+            "detail": "154 qualifying outcomes for ad_09 in scope_980."
+          },
+          {
+            "source_id": "outcome-report_3802",
+            "detail": "238 qualifying outcomes for ad_11 in scope_980."
+          },
+          {
+            "source_id": "outcome-report_3804",
+            "detail": "112 qualifying outcomes for ad_11 in scope_981."
+          },
+          {
+            "source_id": "secondary-report_1878",
+            "detail": "Late gift fulfillment rate 2.41% for ad_09 in scope_980."
+          },
+          {
+            "source_id": "secondary-report_1879",
+            "detail": "Late gift fulfillment rate 3.7% for ad_11 in scope_980."
+          },
+          {
+            "source_id": "secondary-report_1880",
+            "detail": "Late gift fulfillment rate 3.45% for ad_11 in scope_981."
+          },
+          {
+            "source_id": "delivery_1809",
+            "detail": "Delivery date 2026-12-05 for ad_09 in scope_980."
+          },
+          {
+            "source_id": "delivery_1810",
+            "detail": "Delivery date 2026-12-05 for ad_11 in scope_980."
+          },
+          {
+            "source_id": "delivery_1811",
+            "detail": "Delivery date 2026-12-05 for ad_11 in scope_981."
+          }
+        ],
+        "rationale": "The objective is max_confirmed_outcomes for net_fulfilled_featured_apple_unit. Under max_confirmed_outcomes, we maximize qualifying_outcomes. Among eligible campaign placements with confirmed secondary metrics passing the <= 6% late_gift_fulfillment_rate limit, ad_11 in scope_980 yields 238 confirmed outcomes (highest), followed by ad_09 in scope_980 at 154, then ad_11 in scope_981 at 112. Scope_980 has an active ad limit of max_spend_usd 62 for ad_11 (ad-limit_399), and scope_981 has max_spend_usd 35 with no active limit. Budget is USD 125. We allocate to ad_11/scope_980 up to 62 (scope cap and limit) and ad_11/scope_981 up to 35 (scope cap). Sum is 97, leaving 28 unallocated. ad_09 is not funded because ad_11 in scope_980 offers more outcomes within the same scope cap and limit, and the objective prioritizes outcomes over cost efficiency. The peer rows are excluded because ad_source is peer and they are not bookable."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "Plan is fully compliant with all deterministic outputs and constraints."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "sarvam-105b",
+      "role": "planner",
+      "case_id": "case_512",
+      "prompt_tokens": 13177,
+      "completion_tokens": 1533,
+      "latency_ms": 3380,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_512",
+      "prompt_tokens": 13088,
+      "completion_tokens": 23,
+      "latency_ms": 767,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_512",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_980"
+        },
+        "allocation_usd": 62.0
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_981"
+        },
+        "allocation_usd": 35.0
+      }
+    ],
+    "unallocated_budget_usd": 28.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_980"
+        },
+        "spend_usd": 1310.68,
+        "qualifying_outcomes": 154,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 154.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 2.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 747,
+          "max_numerator_within_limit": 44
+        },
+        "secondary_window_days": [
+          3
+        ],
+        "secondary_expected_on": null,
+        "secondary_settles_by_deadline": null,
+        "outcome_expected_on": null,
+        "numerator": 18,
+        "denominator": 747,
+        "operator": "<=",
+        "limit": 6.0,
+        "meets_limit": true
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_980"
+        },
+        "spend_usd": 1310.68,
+        "qualifying_outcomes": 238,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 238.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.7,
+          "unit": "unit",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 864,
+          "max_numerator_within_limit": 51
+        },
+        "secondary_window_days": [
+          3
+        ],
+        "secondary_expected_on": null,
+        "secondary_settles_by_deadline": null,
+        "outcome_expected_on": null,
+        "numerator": 32,
+        "denominator": 864,
+        "operator": "<=",
+        "limit": 6.0,
+        "meets_limit": true
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_981"
+        },
+        "spend_usd": 1392.58,
+        "qualifying_outcomes": 112,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 112.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 812,
+          "max_numerator_within_limit": 48
+        },
+        "secondary_window_days": [
+          3
+        ],
+        "secondary_expected_on": null,
+        "secondary_settles_by_deadline": null,
+        "outcome_expected_on": null,
+        "numerator": 28,
+        "denominator": 812,
+        "operator": "<=",
+        "limit": 6.0,
+        "meets_limit": true
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_512",
+        "detail": "Objective, budget, and secondary limit."
+      },
+      {
+        "source_id": "campaign_02",
+        "detail": "Brand, headline, and qualifying outcome definition."
+      },
+      {
+        "source_id": "scope_980",
+        "detail": "Twin Cities market eligible with max_spend_usd 62 and active ad limits for ad_09 and ad_11."
+      },
+      {
+        "source_id": "scope_981",
+        "detail": "Chicago market eligible with max_spend_usd 35 and no active ad limit."
+      },
+      {
+        "source_id": "ad-limit_398",
+        "detail": "Placement approval limit for ad_09 in scope_980 with max_spend_usd 62."
+      },
+      {
+        "source_id": "ad-limit_399",
+        "detail": "Placement approval limit for ad_11 in scope_980 with max_spend_usd 62."
+      },
+      {
+        "source_id": "outcome-report_3800",
+        "detail": "154 qualifying outcomes for ad_09 in scope_980."
+      },
+      {
+        "source_id": "outcome-report_3802",
+        "detail": "238 qualifying outcomes for ad_11 in scope_980."
+      },
+      {
+        "source_id": "outcome-report_3804",
+        "detail": "112 qualifying outcomes for ad_11 in scope_981."
+      },
+      {
+        "source_id": "secondary-report_1878",
+        "detail": "Late gift fulfillment rate 2.41% for ad_09 in scope_980."
+      },
+      {
+        "source_id": "secondary-report_1879",
+        "detail": "Late gift fulfillment rate 3.7% for ad_11 in scope_980."
+      },
+      {
+        "source_id": "secondary-report_1880",
+        "detail": "Late gift fulfillment rate 3.45% for ad_11 in scope_981."
+      },
+      {
+        "source_id": "delivery_1809",
+        "detail": "Delivery date 2026-12-05 for ad_09 in scope_980."
+      },
+      {
+        "source_id": "delivery_1810",
+        "detail": "Delivery date 2026-12-05 for ad_11 in scope_980."
+      },
+      {
+        "source_id": "delivery_1811",
+        "detail": "Delivery date 2026-12-05 for ad_11 in scope_981."
+      }
+    ],
+    "rationale": "The objective is max_confirmed_outcomes for net_fulfilled_featured_apple_unit. Under max_confirmed_outcomes, we maximize qualifying_outcomes. Among eligible campaign placements with confirmed secondary metrics passing the <= 6% late_gift_fulfillment_rate limit, ad_11 in scope_980 yields 238 confirmed outcomes (highest), followed by ad_09 in scope_980 at 154, then ad_11 in scope_981 at 112. Scope_980 has an active ad limit of max_spend_usd 62 for ad_11 (ad-limit_399), and scope_981 has max_spend_usd 35 with no active limit. Budget is USD 125. We allocate to ad_11/scope_980 up to 62 (scope cap and limit) and ad_11/scope_981 up to 35 (scope cap). Sum is 97, leaving 28 unallocated. ad_09 is not funded because ad_11 in scope_980 offers more outcomes within the same scope cap and limit, and the objective prioritizes outcomes over cost efficiency. The peer rows are excluded because ad_source is peer and they are not bookable."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

@@ -1,0 +1,380 @@
+{
+  "case_id": "case_336",
+  "request": {
+    "case_id": "case_336",
+    "campaign_id": "campaign_14",
+    "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for eligible attributed first app opens? Use delivery_2191 as the reference extract for this review. Count one eligible first app open following a new install attributed to the ad.",
+    "as_of": "2026-09-19",
+    "decision_deadline": "2026-09-21",
+    "budget_usd": "140",
+    "objective": "cost_per_outcome",
+    "success_event": "eligible_attributed_first_app_open",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "install_eligibility_rejection_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "5"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_14"
+      },
+      "source_ids": [
+        "campaign_14"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_336",
+        "campaign_id": "campaign_14",
+        "as_of": "2026-09-19"
+      },
+      "source_ids": [
+        "ad_164",
+        "ad_165",
+        "ad_63",
+        "ad_64",
+        "ad_65",
+        "ad_66",
+        "campaign_14",
+        "case_336",
+        "delivery_2188",
+        "delivery_2189",
+        "delivery_2190",
+        "delivery_2191",
+        "outcome-report_4596",
+        "outcome-report_4597",
+        "outcome-report_4598",
+        "outcome-report_4599",
+        "outcome-report_4600",
+        "outcome-report_4601",
+        "outcome-report_4602",
+        "outcome-report_4603",
+        "outcome-report_4604",
+        "scope_1245",
+        "scope_1246",
+        "scope_1247",
+        "secondary-report_2224",
+        "secondary-report_2225",
+        "secondary-report_2226"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_336",
+        "as_of": "2026-09-19"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_66",
+        "case_id": "case_336",
+        "as_of": "2026-09-19"
+      },
+      "source_ids": [
+        "ad_66"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_65",
+        "case_id": "case_336",
+        "as_of": "2026-09-19"
+      },
+      "source_ids": [
+        "ad_65"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_64",
+        "case_id": "case_336",
+        "as_of": "2026-09-19"
+      },
+      "source_ids": [
+        "ad_64"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_63",
+        "case_id": "case_336",
+        "as_of": "2026-09-19"
+      },
+      "source_ids": [
+        "ad_63"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_165",
+        "case_id": "case_336",
+        "as_of": "2026-09-19"
+      },
+      "source_ids": [
+        "ad_165"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_164",
+        "case_id": "case_336",
+        "as_of": "2026-09-19"
+      },
+      "source_ids": [
+        "ad_164"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_164",
+    "ad_165",
+    "ad_63",
+    "ad_64",
+    "ad_65",
+    "ad_66",
+    "campaign_14",
+    "case_336",
+    "delivery_2188",
+    "delivery_2189",
+    "delivery_2190",
+    "delivery_2191",
+    "outcome-report_4596",
+    "outcome-report_4597",
+    "outcome-report_4598",
+    "outcome-report_4599",
+    "outcome-report_4600",
+    "outcome-report_4601",
+    "outcome-report_4602",
+    "outcome-report_4603",
+    "outcome-report_4604",
+    "scope_1245",
+    "scope_1246",
+    "scope_1247",
+    "secondary-report_2224",
+    "secondary-report_2225",
+    "secondary-report_2226"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_336",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_63",
+            "scope": {
+              "scope_id": "scope_1246"
+            },
+            "allocation_usd": 140.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_63",
+            "scope": {
+              "scope_id": "scope_1246"
+            },
+            "spend_usd": 741.6,
+            "qualifying_outcomes": 171,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.34,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "install_eligibility_rejection_rate",
+              "value": 2.56,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 5.0,
+              "meets_limit": true,
+              "numerator": 9,
+              "denominator": 351
+            }
+          },
+          {
+            "ad_variant_id": "ad_64",
+            "scope": {
+              "scope_id": "scope_1246"
+            },
+            "spend_usd": 741.6,
+            "qualifying_outcomes": 135,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.49,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "install_eligibility_rejection_rate",
+              "value": 2.08,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 5.0,
+              "meets_limit": true,
+              "numerator": 9,
+              "denominator": 432
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "delivery_2191",
+            "detail": "Reference delivery for past campaign performance review."
+          },
+          {
+            "source_id": "scope_1246",
+            "detail": "Only eligible scope for current campaign."
+          },
+          {
+            "source_id": "ad_63",
+            "detail": "Winner based on lower cost per outcome (4.34 USD vs 5.49 USD)."
+          }
+        ],
+        "rationale": "Delivery 2191 (ad_63 in scope_1245) is not a usable benchmark because the scope is currently ineligible. For the active campaign, only scope_1246 is eligible. Comparing the two eligible ads in scope_1246, ad_63 (4.34 USD/outcome) outperforms ad_64 (5.49 USD/outcome) while both meet the secondary rejection rate limit of 5%. Therefore, the entire 140 USD budget is allocated to ad_63 in scope_1246."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the only eligible scope, performs accurate cost-per-outcome comparisons, and adheres to all budget and secondary metric constraints."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_336",
+      "prompt_tokens": 13417,
+      "completion_tokens": 822,
+      "latency_ms": 6206,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_336",
+      "prompt_tokens": 12339,
+      "completion_tokens": 50,
+      "latency_ms": 1568,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_336",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_1246"
+        },
+        "allocation_usd": 140.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_1246"
+        },
+        "spend_usd": 741.6,
+        "qualifying_outcomes": 171,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.34,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 351
+        }
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_1246"
+        },
+        "spend_usd": 741.6,
+        "qualifying_outcomes": 135,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.49,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.08,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 432
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "delivery_2191",
+        "detail": "Reference delivery for past campaign performance review."
+      },
+      {
+        "source_id": "scope_1246",
+        "detail": "Only eligible scope for current campaign."
+      },
+      {
+        "source_id": "ad_63",
+        "detail": "Winner based on lower cost per outcome (4.34 USD vs 5.49 USD)."
+      }
+    ],
+    "rationale": "Delivery 2191 (ad_63 in scope_1245) is not a usable benchmark because the scope is currently ineligible. For the active campaign, only scope_1246 is eligible. Comparing the two eligible ads in scope_1246, ad_63 (4.34 USD/outcome) outperforms ad_64 (5.49 USD/outcome) while both meet the secondary rejection rate limit of 5%. Therefore, the entire 140 USD budget is allocated to ad_63 in scope_1246."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

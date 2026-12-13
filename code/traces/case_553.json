@@ -1,0 +1,423 @@
+{
+  "case_id": "case_553",
+  "request": {
+    "case_id": "case_553",
+    "campaign_id": "campaign_30",
+    "question": "Which creative earns the next $130 when the client is optimizing for first verified assigned workflows after install and caps the workflow verification failure rate at 12%? Count the first assigned workflow after an attributed new install if its output matches the expected result.",
+    "as_of": "2026-11-15",
+    "decision_deadline": "2026-11-18",
+    "budget_usd": "130",
+    "objective": "cost_per_outcome",
+    "success_event": "first_verified_assigned_workflow_after_install",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "workflow_verification_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "12"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_30"
+      },
+      "source_ids": [
+        "campaign_30"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_553",
+        "campaign_id": "campaign_30",
+        "as_of": "2026-11-15"
+      },
+      "source_ids": [
+        "ad_139",
+        "ad_140",
+        "ad_141",
+        "ad_142",
+        "ad_187",
+        "ad_202",
+        "ad_203",
+        "campaign_30",
+        "case_553",
+        "delivery_1251",
+        "delivery_1252",
+        "delivery_1253",
+        "outcome-report_2623",
+        "outcome-report_2624",
+        "outcome-report_2625",
+        "outcome-report_2626",
+        "outcome-report_2627",
+        "outcome-report_2628",
+        "scope_615",
+        "scope_616",
+        "secondary-report_1320",
+        "secondary-report_1321",
+        "secondary-report_1322"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_553",
+        "as_of": "2026-11-15"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_141",
+        "case_id": "case_553",
+        "as_of": "2026-11-15"
+      },
+      "source_ids": [
+        "ad_141"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_142",
+        "case_id": "case_553",
+        "as_of": "2026-11-15"
+      },
+      "source_ids": [
+        "ad_142"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_139",
+        "case_id": "case_553",
+        "as_of": "2026-11-15"
+      },
+      "source_ids": [
+        "ad_139"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_140",
+        "case_id": "case_553",
+        "as_of": "2026-11-15"
+      },
+      "source_ids": [
+        "ad_140"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_187",
+        "case_id": "case_553",
+        "as_of": "2026-11-15"
+      },
+      "source_ids": [
+        "ad_187"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_202",
+        "case_id": "case_553",
+        "as_of": "2026-11-15"
+      },
+      "source_ids": [
+        "ad_202"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_203",
+        "case_id": "case_553",
+        "as_of": "2026-11-15"
+      },
+      "source_ids": [
+        "ad_203"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_139",
+    "ad_140",
+    "ad_141",
+    "ad_142",
+    "ad_187",
+    "ad_202",
+    "ad_203",
+    "campaign_30",
+    "case_553",
+    "delivery_1251",
+    "delivery_1252",
+    "delivery_1253",
+    "outcome-report_2623",
+    "outcome-report_2624",
+    "outcome-report_2625",
+    "outcome-report_2626",
+    "outcome-report_2627",
+    "outcome-report_2628",
+    "scope_615",
+    "scope_616",
+    "secondary-report_1320",
+    "secondary-report_1321",
+    "secondary-report_1322"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_553",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_139",
+            "scope": {
+              "scope_id": "scope_615"
+            },
+            "allocation_usd": 130.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_139",
+            "scope": {
+              "scope_id": "scope_615"
+            },
+            "spend_usd": 386.16,
+            "qualifying_outcomes": 84,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.6,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "workflow_verification_failure_rate",
+              "value": 12.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 45,
+              "denominator": 375
+            }
+          },
+          {
+            "ad_variant_id": "ad_140",
+            "scope": {
+              "scope_id": "scope_615"
+            },
+            "spend_usd": 386.16,
+            "qualifying_outcomes": 64,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.03,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "workflow_verification_failure_rate",
+              "value": 10.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 39,
+              "denominator": 390
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_553",
+            "detail": "Objective, budget, and secondary limit: optimize for cost per first verified assigned workflow after install, cap workflow verification failure rate at 12%, and allocate next $130 within budget."
+          },
+          {
+            "source_id": "campaign_30",
+            "detail": "Campaign brief for GitHub Copilot first verified completed workflow, total budget USD 530, testing allowance USD 260, decision deadline within three days of reporting cutoff after workflow verification closes."
+          },
+          {
+            "source_id": "scope_615",
+            "detail": "Eligible scope in US Northeast on YouTube in-feed mobile iOS en-US 18-24 with max spend USD 130 and no active ad limits."
+          },
+          {
+            "source_id": "scope_616",
+            "detail": "Scope in US West Coast is ineligible (eligible=0) and therefore excluded from funding."
+          },
+          {
+            "source_id": "ad_139",
+            "detail": "Ad variant ad_139 in scope_615 has confirmed cost_per_outcome of 4.60 USD, qualifying_outcomes 84, and workflow_verification_failure_rate of 12.0% with meets_limit true, passing the 12% cap."
+          },
+          {
+            "source_id": "ad_140",
+            "detail": "Ad variant ad_140 in scope_615 has confirmed cost_per_outcome of 6.03 USD, qualifying_outcomes 64, and workflow_verification_failure_rate of 10.0% with meets_limit true, passing the 12% cap."
+          },
+          {
+            "source_id": "secondary-report_1320",
+            "detail": "Secondary report for ad_139 confirming workflow_verification_failure_rate value 12.0 percent, numerator 45, denominator 375, meets_limit true."
+          },
+          {
+            "source_id": "secondary-report_1321",
+            "detail": "Secondary report for ad_140 confirming workflow_verification_failure_rate value 10.0 percent, numerator 39, denominator 390, meets_limit true."
+          }
+        ],
+        "rationale": "The client is optimizing for cost per first verified assigned workflow after install (primary: cost_per_outcome) and caps the workflow verification failure rate at 12% (secondary: workflow_verification_failure_rate <= 12%). At as_of 2026-11-15, only scope_615 (US Northeast, mobile, iOS, en-US, 18-24) is eligible (eligible=1, max_spend_usd=130). scope_616 is ineligible (eligible=0). Both ad_139 and ad_140 in scope_615 pass the secondary limit (ad_139: 12.0% <= 12%, ad_140: 10.0% <= 12%). Primary cost_per_outcome is minimized by ad_139 at 4.60 USD per outcome versus 6.03 USD for ad_140. The next $130 is allocated to the best-cost passing placement, ad_139 in scope_615, up to the scope cap of 130. The allocation_usd is 130 because scope_615 max_spend_usd is 130 and no ad limit is active. unallocated_budget_usd is 0 because 130 - 130 = 0. No creative recommendations or comparisons are requested."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "All deterministic checks pass: the allocation respects the $130 budget, the funded scope is eligible with positive cap, the chosen ad (ad_139) has confirmed primary and secondary metrics meeting limits, and the rationale directly answers the ranking query."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "sarvam-105b",
+      "role": "planner",
+      "case_id": "case_553",
+      "prompt_tokens": 10747,
+      "completion_tokens": 1450,
+      "latency_ms": 4404,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_553",
+      "prompt_tokens": 10230,
+      "completion_tokens": 64,
+      "latency_ms": 590,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_553",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_615"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_615"
+        },
+        "spend_usd": 386.16,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 12.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 45,
+          "denominator": 375
+        }
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_615"
+        },
+        "spend_usd": 386.16,
+        "qualifying_outcomes": 64,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.03,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 10.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 39,
+          "denominator": 390
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_553",
+        "detail": "Objective, budget, and secondary limit: optimize for cost per first verified assigned workflow after install, cap workflow verification failure rate at 12%, and allocate next $130 within budget."
+      },
+      {
+        "source_id": "campaign_30",
+        "detail": "Campaign brief for GitHub Copilot first verified completed workflow, total budget USD 530, testing allowance USD 260, decision deadline within three days of reporting cutoff after workflow verification closes."
+      },
+      {
+        "source_id": "scope_615",
+        "detail": "Eligible scope in US Northeast on YouTube in-feed mobile iOS en-US 18-24 with max spend USD 130 and no active ad limits."
+      },
+      {
+        "source_id": "scope_616",
+        "detail": "Scope in US West Coast is ineligible (eligible=0) and therefore excluded from funding."
+      },
+      {
+        "source_id": "ad_139",
+        "detail": "Ad variant ad_139 in scope_615 has confirmed cost_per_outcome of 4.60 USD, qualifying_outcomes 84, and workflow_verification_failure_rate of 12.0% with meets_limit true, passing the 12% cap."
+      },
+      {
+        "source_id": "ad_140",
+        "detail": "Ad variant ad_140 in scope_615 has confirmed cost_per_outcome of 6.03 USD, qualifying_outcomes 64, and workflow_verification_failure_rate of 10.0% with meets_limit true, passing the 12% cap."
+      },
+      {
+        "source_id": "secondary-report_1320",
+        "detail": "Secondary report for ad_139 confirming workflow_verification_failure_rate value 12.0 percent, numerator 45, denominator 375, meets_limit true."
+      },
+      {
+        "source_id": "secondary-report_1321",
+        "detail": "Secondary report for ad_140 confirming workflow_verification_failure_rate value 10.0 percent, numerator 39, denominator 390, meets_limit true."
+      }
+    ],
+    "rationale": "The client is optimizing for cost per first verified assigned workflow after install (primary: cost_per_outcome) and caps the workflow verification failure rate at 12% (secondary: workflow_verification_failure_rate <= 12%). At as_of 2026-11-15, only scope_615 (US Northeast, mobile, iOS, en-US, 18-24) is eligible (eligible=1, max_spend_usd=130). scope_616 is ineligible (eligible=0). Both ad_139 and ad_140 in scope_615 pass the secondary limit (ad_139: 12.0% <= 12%, ad_140: 10.0% <= 12%). Primary cost_per_outcome is minimized by ad_139 at 4.60 USD per outcome versus 6.03 USD for ad_140. The next $130 is allocated to the best-cost passing placement, ad_139 in scope_615, up to the scope cap of 130. The allocation_usd is 130 because scope_615 max_spend_usd is 130 and no ad limit is active. unallocated_budget_usd is 0 because 130 - 130 = 0. No creative recommendations or comparisons are requested."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

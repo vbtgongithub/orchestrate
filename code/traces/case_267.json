@@ -1,0 +1,388 @@
+{
+  "case_id": "case_267",
+  "request": {
+    "case_id": "case_267",
+    "campaign_id": "campaign_10",
+    "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Should the sizing guide show its audience more explicitly? Placement approval requires the shipped creative to use cost and capacity sizing guide message. Credit the first confirmed delivery of the assigned AI factory guide after an eligible ad click.",
+    "as_of": "2026-08-21",
+    "decision_deadline": "2026-08-24",
+    "budget_usd": "120",
+    "objective": "cost_per_outcome",
+    "success_event": "unique_confirmed_ai_factory_guide_download",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "failed_guide_delivery_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_10"
+      },
+      "source_ids": [
+        "campaign_10"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_267",
+        "campaign_id": "campaign_10",
+        "as_of": "2026-08-21"
+      },
+      "source_ids": [
+        "ad_157",
+        "ad_158",
+        "ad_46",
+        "ad_47",
+        "ad_48",
+        "ad_49",
+        "campaign_10",
+        "case_267",
+        "delivery_2119",
+        "delivery_2120",
+        "delivery_2121",
+        "outcome-report_4450",
+        "outcome-report_4451",
+        "outcome-report_4452",
+        "outcome-report_4453",
+        "outcome-report_4454",
+        "outcome-report_4455",
+        "scope_1194",
+        "scope_1195",
+        "secondary-report_2167",
+        "secondary-report_2168",
+        "secondary-report_2169"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_267",
+        "as_of": "2026-08-21"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_49",
+        "case_id": "case_267",
+        "as_of": "2026-08-21"
+      },
+      "source_ids": [
+        "ad_49"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_47",
+        "case_id": "case_267",
+        "as_of": "2026-08-21"
+      },
+      "source_ids": [
+        "ad_47"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_48",
+        "case_id": "case_267",
+        "as_of": "2026-08-21"
+      },
+      "source_ids": [
+        "ad_48"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_46",
+        "case_id": "case_267",
+        "as_of": "2026-08-21"
+      },
+      "source_ids": [
+        "ad_46"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_158",
+        "case_id": "case_267",
+        "as_of": "2026-08-21"
+      },
+      "source_ids": [
+        "ad_158"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_157",
+        "case_id": "case_267",
+        "as_of": "2026-08-21"
+      },
+      "source_ids": [
+        "ad_157"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_157",
+    "ad_158",
+    "ad_46",
+    "ad_47",
+    "ad_48",
+    "ad_49",
+    "campaign_10",
+    "case_267",
+    "delivery_2119",
+    "delivery_2120",
+    "delivery_2121",
+    "outcome-report_4450",
+    "outcome-report_4451",
+    "outcome-report_4452",
+    "outcome-report_4453",
+    "outcome-report_4454",
+    "outcome-report_4455",
+    "scope_1194",
+    "scope_1195",
+    "secondary-report_2167",
+    "secondary-report_2168",
+    "secondary-report_2169"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_267",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_46",
+            "scope": {
+              "scope_id": "scope_1194"
+            },
+            "allocation_usd": 120.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_46",
+            "scope": {
+              "scope_id": "scope_1194"
+            },
+            "spend_usd": 174.39,
+            "qualifying_outcomes": 45,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.88,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "failed_guide_delivery_rate",
+              "value": 5.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 9,
+              "denominator": 180
+            }
+          },
+          {
+            "ad_variant_id": "ad_47",
+            "scope": {
+              "scope_id": "scope_1194"
+            },
+            "spend_usd": 174.39,
+            "qualifying_outcomes": 45,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.88,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "failed_guide_delivery_rate",
+              "value": 6.12,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 9,
+              "denominator": 147
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_47",
+            "element": "ad_copy",
+            "proposed_change": "Update the copy to explicitly mention the audience (e.g., 'Infrastructure architects and engineering leaders') to align with the campaign brief's target demographic.",
+            "reference": "Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team.",
+            "reason": "The current copy is generic; explicitly naming the audience improves relevance for the target engineering teams.",
+            "source_id": "ad_47"
+          }
+        ],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "scope_1194",
+            "detail": "Only scope eligible for funding in the Northeast region."
+          },
+          {
+            "source_id": "ad_46",
+            "detail": "Lowest failed_guide_delivery_rate (5.0%) among eligible ads in scope_1194."
+          },
+          {
+            "source_id": "campaign_10",
+            "detail": "Campaign objective is cost_per_outcome with a secondary limit of 8% on failed_guide_delivery_rate."
+          }
+        ],
+        "rationale": "Ad ad_46 is selected for the full $120 allocation in scope_1194 because it shares the same primary cost-per-outcome ($3.88) as ad_47 but demonstrates a superior secondary metric (5.0% vs 6.12% failed_guide_delivery_rate). Both ads meet the secondary limit of 8%. The sizing guide copy in ad_47 should be updated to explicitly address the target audience (infrastructure architects and engineering leaders) as requested, as the current copy is too broad. All budget is allocated to the most efficient performer in the only eligible scope."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the eligible scope and the top-performing ad variant based on the secondary metric, while adhering to budget constraints and providing the requested creative feedback."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_267",
+      "prompt_tokens": 8918,
+      "completion_tokens": 985,
+      "latency_ms": 5735,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_267",
+      "prompt_tokens": 7974,
+      "completion_tokens": 54,
+      "latency_ms": 2939,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_267",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_1194"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_1194"
+        },
+        "spend_usd": 174.39,
+        "qualifying_outcomes": 45,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 180
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_1194"
+        },
+        "spend_usd": 174.39,
+        "qualifying_outcomes": 45,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 6.12,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 147
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_47",
+        "element": "ad_copy",
+        "proposed_change": "Update the copy to explicitly mention the audience (e.g., 'Infrastructure architects and engineering leaders') to align with the campaign brief's target demographic.",
+        "reference": "Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team.",
+        "reason": "The current copy is generic; explicitly naming the audience improves relevance for the target engineering teams.",
+        "source_id": "ad_47"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_1194",
+        "detail": "Only scope eligible for funding in the Northeast region."
+      },
+      {
+        "source_id": "ad_46",
+        "detail": "Lowest failed_guide_delivery_rate (5.0%) among eligible ads in scope_1194."
+      },
+      {
+        "source_id": "campaign_10",
+        "detail": "Campaign objective is cost_per_outcome with a secondary limit of 8% on failed_guide_delivery_rate."
+      }
+    ],
+    "rationale": "Ad ad_46 is selected for the full $120 allocation in scope_1194 because it shares the same primary cost-per-outcome ($3.88) as ad_47 but demonstrates a superior secondary metric (5.0% vs 6.12% failed_guide_delivery_rate). Both ads meet the secondary limit of 8%. The sizing guide copy in ad_47 should be updated to explicitly address the target audience (infrastructure architects and engineering leaders) as requested, as the current copy is too broad. All budget is allocated to the most efficient performer in the only eligible scope."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

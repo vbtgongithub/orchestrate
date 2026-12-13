@@ -1,0 +1,697 @@
+{
+  "case_id": "case_499",
+  "request": {
+    "case_id": "case_499",
+    "campaign_id": "campaign_09",
+    "question": "Which additional spend can we actually use for retained Fold8 switcher orders before the next operating cutoff? Count one paid and fulfilled Fold8 switcher order per eligible household if the order is kept through the return window.",
+    "as_of": "2026-03-25",
+    "decision_deadline": "2026-03-28",
+    "budget_usd": "160",
+    "objective": "cost_per_outcome",
+    "success_event": "retained_eligible_fold8_switcher_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "eligible_fold8_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_09"
+      },
+      "source_ids": [
+        "campaign_09"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_499",
+        "campaign_id": "campaign_09",
+        "as_of": "2026-03-25"
+      },
+      "source_ids": [
+        "ad-limit_392",
+        "ad-limit_393",
+        "ad-limit_394",
+        "ad-limit_395",
+        "ad_156",
+        "ad_194",
+        "ad_195",
+        "ad_41",
+        "ad_42",
+        "ad_43",
+        "ad_44",
+        "ad_45",
+        "campaign_09",
+        "case_499",
+        "delivery_1792",
+        "delivery_1793",
+        "delivery_2064",
+        "delivery_2143",
+        "delivery_728",
+        "delivery_729",
+        "outcome-report_1057",
+        "outcome-report_1058",
+        "outcome-report_1059",
+        "outcome-report_1060",
+        "outcome-report_3764",
+        "outcome-report_3765",
+        "outcome-report_3766",
+        "outcome-report_3767",
+        "outcome-report_4337",
+        "outcome-report_4338",
+        "outcome-report_4500",
+        "outcome-report_4501",
+        "scope_970",
+        "scope_971",
+        "secondary-report_1861",
+        "secondary-report_1862"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_499",
+        "as_of": "2026-03-25"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_41",
+        "case_id": "case_499",
+        "as_of": "2026-03-25"
+      },
+      "source_ids": [
+        "ad_41"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_42",
+        "case_id": "case_499",
+        "as_of": "2026-03-25"
+      },
+      "source_ids": [
+        "ad_42"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_45",
+        "case_id": "case_499",
+        "as_of": "2026-03-25"
+      },
+      "source_ids": [
+        "ad_45"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_44",
+        "case_id": "case_499",
+        "as_of": "2026-03-25"
+      },
+      "source_ids": [
+        "ad_44"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_43",
+        "case_id": "case_499",
+        "as_of": "2026-03-25"
+      },
+      "source_ids": [
+        "ad_43"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_156",
+        "case_id": "case_499",
+        "as_of": "2026-03-25"
+      },
+      "source_ids": [
+        "ad_156"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_195",
+        "case_id": "case_499",
+        "as_of": "2026-03-25"
+      },
+      "source_ids": [
+        "ad_195"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_194",
+        "case_id": "case_499",
+        "as_of": "2026-03-25"
+      },
+      "source_ids": [
+        "ad_194"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_392",
+    "ad-limit_393",
+    "ad-limit_394",
+    "ad-limit_395",
+    "ad_156",
+    "ad_194",
+    "ad_195",
+    "ad_41",
+    "ad_42",
+    "ad_43",
+    "ad_44",
+    "ad_45",
+    "campaign_09",
+    "case_499",
+    "delivery_1792",
+    "delivery_1793",
+    "delivery_2064",
+    "delivery_2143",
+    "delivery_728",
+    "delivery_729",
+    "outcome-report_1057",
+    "outcome-report_1058",
+    "outcome-report_1059",
+    "outcome-report_1060",
+    "outcome-report_3764",
+    "outcome-report_3765",
+    "outcome-report_3766",
+    "outcome-report_3767",
+    "outcome-report_4337",
+    "outcome-report_4338",
+    "outcome-report_4500",
+    "outcome-report_4501",
+    "scope_970",
+    "scope_971",
+    "secondary-report_1861",
+    "secondary-report_1862"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_499",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_41",
+            "scope": {
+              "scope_id": "scope_970"
+            },
+            "allocation_usd": 160.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_41",
+            "scope": {
+              "scope_id": "scope_970"
+            },
+            "spend_usd": 1212.64,
+            "qualifying_outcomes": 273,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.44,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_fold8_return_rate",
+              "value": 7.94,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 65,
+              "denominator": 819
+            }
+          },
+          {
+            "ad_variant_id": "ad_42",
+            "scope": {
+              "scope_id": "scope_971"
+            },
+            "spend_usd": 1212.64,
+            "qualifying_outcomes": 195,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.22,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_fold8_return_rate",
+              "value": 4.88,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 26,
+              "denominator": 533
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_499",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "ad-limit_393",
+            "detail": "Active capacity for ad_41 in scope_970."
+          },
+          {
+            "source_id": "ad-limit_395",
+            "detail": "Active capacity for ad_42 in scope_971."
+          }
+        ],
+        "rationale": "The campaign objective is to minimize cost per retained Fold8 switcher order. Both ad_41 (California) and ad_42 (Texas) meet the secondary return rate limit of <= 10%. Ad_41 is the more efficient performer with a CPA of $4.44 compared to $6.22 for ad_42. Given the $160 budget, we prioritize the most efficient performer (ad_41) and allocate the full $160 to it, which matches its active ad limit capacity. No budget remains for ad_42."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The planner failed to allocate budget to ad_42 (scope_971), which is eligible, meets the secondary limit, and has $80 of available capacity.",
+            "suggested_fix": "Allocate $80 to ad_41 (scope_970) and $80 to ad_42 (scope_971) to utilize the full $160 budget across all qualifying, eligible placements."
+          },
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "unallocated_budget_usd",
+            "description": "The planner incorrectly stated that no budget remains for ad_42, despite ad_42 having $80 of available capacity and the total budget being $160.",
+            "suggested_fix": "Adjust allocations to distribute the $160 budget between ad_41 and ad_42."
+          }
+        ],
+        "summary": "The plan failed to allocate the full budget to all eligible, high-performing placements, leaving available capacity in Texas (ad_42) unused."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_499",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_41",
+            "scope": {
+              "scope_id": "scope_970"
+            },
+            "allocation_usd": 80.0
+          },
+          {
+            "ad_variant_id": "ad_42",
+            "scope": {
+              "scope_id": "scope_971"
+            },
+            "allocation_usd": 80.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_41",
+            "scope": {
+              "scope_id": "scope_970"
+            },
+            "spend_usd": 1212.64,
+            "qualifying_outcomes": 273,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.44,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_fold8_return_rate",
+              "value": 7.94,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 65,
+              "denominator": 819
+            }
+          },
+          {
+            "ad_variant_id": "ad_42",
+            "scope": {
+              "scope_id": "scope_971"
+            },
+            "spend_usd": 1212.64,
+            "qualifying_outcomes": 195,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.22,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_fold8_return_rate",
+              "value": 4.88,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 26,
+              "denominator": 533
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_499",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "ad-limit_393",
+            "detail": "Active capacity for ad_41 in scope_970."
+          },
+          {
+            "source_id": "ad-limit_395",
+            "detail": "Active capacity for ad_42 in scope_971."
+          }
+        ],
+        "rationale": "Both ad_41 (California) and ad_42 (Texas) are eligible and meet the secondary return rate limit of <= 10%. To maximize the utility of the $160 budget, we allocate $80 to each placement. This respects the $80 active capacity limit for ad_42 in scope_971 and utilizes the available headroom for ad_41 in scope_970, ensuring both high-performing markets are funded."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The allocation of $80 to ad_42 (scope_971) is valid, but the allocation of $80 to ad_41 (scope_970) is invalid because the active ad_limit (ad-limit_393) for ad_41 has a max_spend_usd of $160, but the remaining_capacity is null. However, the prompt asks for additional spend we can 'actually use'. The rationale claims to respect the $80 limit for ad_42, but ad_42's limit is $80. The allocation for ad_41 is $80, which is within its $160 cap, but the total budget is $160. The plan allocates $160 total, which is correct, but the rationale incorrectly states ad_42 has an $80 limit (which is true) while ignoring that ad_41's capacity is not explicitly defined as $80.",
+            "suggested_fix": "Verify the remaining capacity for ad_41. If remaining_capacity is null, it implies the full max_spend_usd is available. The total budget is $160. If ad_42 is capped at $80, the remaining $80 must go to ad_41. Ensure the rationale accurately reflects the capacity constraints."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The rationale claims 'This respects the $80 active capacity limit for ad_42 in scope_971', which is correct, but it fails to justify why $80 is allocated to ad_41 specifically, other than 'utilizing available headroom'.",
+            "suggested_fix": "Explicitly state that since ad_42 is capped at $80 by ad-limit_395, the remaining $80 of the $160 total budget is allocated to ad_41, which has a higher cap of $160."
+          }
+        ],
+        "summary": "The plan is mathematically correct regarding the total budget, but the rationale contains minor inaccuracies regarding the capacity constraints of the placements."
+      }
+    },
+    {
+      "stage": "repair_2",
+      "attempt": 2,
+      "plan": {
+        "case_id": "case_499",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_41",
+            "scope": {
+              "scope_id": "scope_970"
+            },
+            "allocation_usd": 80.0
+          },
+          {
+            "ad_variant_id": "ad_42",
+            "scope": {
+              "scope_id": "scope_971"
+            },
+            "allocation_usd": 80.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_41",
+            "scope": {
+              "scope_id": "scope_970"
+            },
+            "spend_usd": 1212.64,
+            "qualifying_outcomes": 273,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.44,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_fold8_return_rate",
+              "value": 7.94,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 65,
+              "denominator": 819
+            }
+          },
+          {
+            "ad_variant_id": "ad_42",
+            "scope": {
+              "scope_id": "scope_971"
+            },
+            "spend_usd": 1212.64,
+            "qualifying_outcomes": 195,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.22,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_fold8_return_rate",
+              "value": 4.88,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 26,
+              "denominator": 533
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_499",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "ad-limit_393",
+            "detail": "Active capacity for ad_41 in scope_970 ($160 cap)."
+          },
+          {
+            "source_id": "ad-limit_395",
+            "detail": "Active capacity for ad_42 in scope_971 ($80 cap)."
+          }
+        ],
+        "rationale": "Both ad_41 (California) and ad_42 (Texas) are eligible and meet the secondary return rate limit of <= 10%. Ad_42 is constrained by an active ad limit (ad-limit_395) of $80. Given the total budget of $160, we allocate the maximum $80 to ad_42, and the remaining $80 to ad_41, which has a higher capacity of $160, ensuring both high-performing markets are funded within their respective operational constraints."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly allocates the $160 budget by respecting the $80 active ad limit for ad_42 and the remaining capacity for ad_41, while adhering to all secondary metric constraints."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_499",
+      "prompt_tokens": 14362,
+      "completion_tokens": 825,
+      "latency_ms": 3927,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_499",
+      "prompt_tokens": 13288,
+      "completion_tokens": 303,
+      "latency_ms": 1915,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_499",
+      "prompt_tokens": 15162,
+      "completion_tokens": 852,
+      "latency_ms": 2717,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_499",
+      "prompt_tokens": 13297,
+      "completion_tokens": 547,
+      "latency_ms": 37824,
+      "attempts": 7,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_499",
+      "prompt_tokens": 15420,
+      "completion_tokens": 878,
+      "latency_ms": 2906,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_499",
+      "prompt_tokens": 13324,
+      "completion_tokens": 64,
+      "latency_ms": 2615,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_499",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_970"
+        },
+        "allocation_usd": 80.0
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_971"
+        },
+        "allocation_usd": 80.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_970"
+        },
+        "spend_usd": 1212.64,
+        "qualifying_outcomes": 273,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.44,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 65,
+          "denominator": 819
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_971"
+        },
+        "spend_usd": 1212.64,
+        "qualifying_outcomes": 195,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.22,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 4.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 26,
+          "denominator": 533
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_499",
+        "detail": "Objective, budget, and secondary limit."
+      },
+      {
+        "source_id": "ad-limit_393",
+        "detail": "Active capacity for ad_41 in scope_970 ($160 cap)."
+      },
+      {
+        "source_id": "ad-limit_395",
+        "detail": "Active capacity for ad_42 in scope_971 ($80 cap)."
+      }
+    ],
+    "rationale": "Both ad_41 (California) and ad_42 (Texas) are eligible and meet the secondary return rate limit of <= 10%. Ad_42 is constrained by an active ad limit (ad-limit_395) of $80. Given the total budget of $160, we allocate the maximum $80 to ad_42, and the remaining $80 to ad_41, which has a higher capacity of $160, ensuring both high-performing markets are funded within their respective operational constraints."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

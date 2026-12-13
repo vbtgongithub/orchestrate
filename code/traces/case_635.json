@@ -1,0 +1,641 @@
+{
+  "case_id": "case_635",
+  "request": {
+    "case_id": "case_635",
+    "campaign_id": "campaign_30",
+    "question": "Can we commit the last $130 today? The client needs first verified assigned workflows after install and wants a plan before the booking deadline. Require at least 10 confirmed outcomes before funding an unproven option. Count the first assigned workflow after an attributed new install if its output matches the expected result.",
+    "as_of": "2026-11-11",
+    "decision_deadline": "2026-11-14",
+    "budget_usd": "130",
+    "objective": "cost_per_outcome",
+    "success_event": "first_verified_assigned_workflow_after_install",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "workflow_verification_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "12"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_30"
+      },
+      "source_ids": [
+        "campaign_30"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_635",
+        "campaign_id": "campaign_30",
+        "as_of": "2026-11-11"
+      },
+      "source_ids": [
+        "ad-limit_130",
+        "ad_139",
+        "ad_140",
+        "ad_141",
+        "ad_142",
+        "ad_187",
+        "ad_202",
+        "ad_203",
+        "campaign_30",
+        "case_635",
+        "delivery_1312",
+        "delivery_1313",
+        "outcome-report_2762",
+        "outcome-report_2763",
+        "outcome-report_2764",
+        "outcome-report_2765",
+        "outcome-report_2766",
+        "scope_654",
+        "secondary-report_1381",
+        "secondary-report_1382"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_635",
+        "as_of": "2026-11-11"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_141",
+        "case_id": "case_635",
+        "as_of": "2026-11-11"
+      },
+      "source_ids": [
+        "ad_141"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_142",
+        "case_id": "case_635",
+        "as_of": "2026-11-11"
+      },
+      "source_ids": [
+        "ad_142"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_139",
+        "case_id": "case_635",
+        "as_of": "2026-11-11"
+      },
+      "source_ids": [
+        "ad_139"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_140",
+        "case_id": "case_635",
+        "as_of": "2026-11-11"
+      },
+      "source_ids": [
+        "ad_140"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_187",
+        "case_id": "case_635",
+        "as_of": "2026-11-11"
+      },
+      "source_ids": [
+        "ad_187"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_202",
+        "case_id": "case_635",
+        "as_of": "2026-11-11"
+      },
+      "source_ids": [
+        "ad_202"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_203",
+        "case_id": "case_635",
+        "as_of": "2026-11-11"
+      },
+      "source_ids": [
+        "ad_203"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_130",
+    "ad_139",
+    "ad_140",
+    "ad_141",
+    "ad_142",
+    "ad_187",
+    "ad_202",
+    "ad_203",
+    "campaign_30",
+    "case_635",
+    "delivery_1312",
+    "delivery_1313",
+    "outcome-report_2762",
+    "outcome-report_2763",
+    "outcome-report_2764",
+    "outcome-report_2765",
+    "outcome-report_2766",
+    "scope_654",
+    "secondary-report_1381",
+    "secondary-report_1382"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_635",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_139",
+            "scope": {
+              "scope_id": "scope_654"
+            },
+            "allocation_usd": 23.06
+          }
+        ],
+        "unallocated_budget_usd": 106.94,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_139",
+            "scope": {
+              "scope_id": "scope_654"
+            },
+            "spend_usd": 106.94,
+            "qualifying_outcomes": 21,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.09,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "workflow_verification_failure_rate",
+              "value": 10.53,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 10,
+              "denominator": 95
+            }
+          },
+          {
+            "ad_variant_id": "ad_140",
+            "scope": {
+              "scope_id": "scope_654"
+            },
+            "spend_usd": 106.94,
+            "qualifying_outcomes": 12,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.91,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "workflow_verification_failure_rate",
+              "value": 9.82,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 11,
+              "denominator": 112
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_635",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "scope_654",
+            "detail": "Scope eligibility and max spend."
+          },
+          {
+            "source_id": "ad-limit_130",
+            "detail": "Ad limit for ad_140 restricts total spend to 65 USD."
+          }
+        ],
+        "rationale": "The campaign has a total budget of 130 USD. Ad_139 is the most efficient performer (5.09 USD CPA) and meets the secondary limit (10.53% <= 12%). Ad_140 is less efficient (8.91 USD CPA) and is constrained by an ad limit of 65 USD, which has already been fully spent (106.94 USD historical spend > 65 USD limit). Therefore, no further funds can be allocated to ad_140. Ad_139 has a scope cap of 130 USD; with 106.94 USD already spent, 23.06 USD of headroom remains. We allocate the remaining 23.06 USD to ad_139. The remaining 106.94 USD is left unallocated as no other eligible, passing, and non-exhausted placements exist."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "unallocated_budget_usd",
+            "description": "The planner incorrectly calculated the unallocated budget. The request asks to commit the last $130. The total budget is $130. The planner allocated $23.06 and left $106.94 unallocated, despite the fact that the scope cap is $130 and the ad_139 has headroom.",
+            "suggested_fix": "Allocate the full $130 to the qualifying ad_139, as it has sufficient scope headroom and meets all performance criteria."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The rationale claims ad_139 has 23.06 USD of headroom based on a 130 USD scope cap, but the total budget for the campaign is 130 USD. The planner failed to utilize the full available budget.",
+            "suggested_fix": "Correct the allocation to use the full $130 budget on the top-performing ad_139."
+          }
+        ],
+        "summary": "The plan failed to allocate the full requested budget of $130, incorrectly leaving $106.94 unallocated despite available headroom in the top-performing ad variant."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_635",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_139",
+            "scope": {
+              "scope_id": "scope_654"
+            },
+            "allocation_usd": 23.06
+          }
+        ],
+        "unallocated_budget_usd": 106.94,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_139",
+            "scope": {
+              "scope_id": "scope_654"
+            },
+            "spend_usd": 106.94,
+            "qualifying_outcomes": 21,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.09,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "workflow_verification_failure_rate",
+              "value": 10.53,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 10,
+              "denominator": 95
+            }
+          },
+          {
+            "ad_variant_id": "ad_140",
+            "scope": {
+              "scope_id": "scope_654"
+            },
+            "spend_usd": 106.94,
+            "qualifying_outcomes": 12,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.91,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "workflow_verification_failure_rate",
+              "value": 9.82,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 11,
+              "denominator": 112
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_635",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "scope_654",
+            "detail": "Scope eligibility and max spend of 130 USD."
+          },
+          {
+            "source_id": "ad-limit_130",
+            "detail": "Ad limit for ad_140 restricts total spend to 65 USD; historical spend of 106.94 USD exceeds this limit."
+          }
+        ],
+        "rationale": "The campaign budget is 130 USD. Ad_139 is the most efficient performer (5.09 USD CPA) and meets the secondary limit (10.53% <= 12%). Ad_140 is less efficient (8.91 USD CPA) and is ineligible for further funding because its historical spend (106.94 USD) already exceeds its active ad limit of 65 USD. Ad_139 has a scope cap of 130 USD; with 106.94 USD already spent, 23.06 USD of headroom remains. We allocate the remaining 23.06 USD to ad_139. The remaining 106.94 USD is left unallocated because the only other ad (ad_140) is capped by its ad limit, and no other eligible, passing placements exist."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The Planner failed to allocate the full available budget of 130 USD despite eligible headroom existing in scope_654.",
+            "suggested_fix": "The total budget is 130 USD. The current spend on ad_139 is 106.94 USD. The scope cap is 130 USD. The remaining headroom is 23.06 USD. The Planner correctly identified this, but the rationale incorrectly claims 106.94 USD must be left unallocated. The user requested to commit the last 130 USD; if the scope cap is 130 USD and 106.94 USD is spent, only 23.06 USD can be allocated. However, the Planner should clarify that the total budget of 130 USD is the constraint, and the scope cap is the limiting factor. The math is correct, but the logic regarding 'unallocated' budget is confusing given the prompt asks to commit the 'last 130 USD' (which implies the total budget). Ensure the rationale clearly states that the scope cap prevents further spending beyond 130 USD total."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The rationale states 'The campaign budget is 130 USD' but the brief states 'Total budget USD 530'.",
+            "suggested_fix": "Correct the rationale to reflect that the user is asking to commit the *remaining* 130 USD of the total 530 USD budget, not that the total campaign budget is 130 USD."
+          }
+        ],
+        "summary": "The plan contains factual errors regarding the total campaign budget and misinterprets the user's request to commit the remaining budget."
+      }
+    },
+    {
+      "stage": "repair_2",
+      "attempt": 2,
+      "plan": {
+        "case_id": "case_635",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_139",
+            "scope": {
+              "scope_id": "scope_654"
+            },
+            "allocation_usd": 23.06
+          }
+        ],
+        "unallocated_budget_usd": 106.94,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_139",
+            "scope": {
+              "scope_id": "scope_654"
+            },
+            "spend_usd": 106.94,
+            "qualifying_outcomes": 21,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.09,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "workflow_verification_failure_rate",
+              "value": 10.53,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 10,
+              "denominator": 95
+            }
+          },
+          {
+            "ad_variant_id": "ad_140",
+            "scope": {
+              "scope_id": "scope_654"
+            },
+            "spend_usd": 106.94,
+            "qualifying_outcomes": 12,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.91,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "workflow_verification_failure_rate",
+              "value": 9.82,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 11,
+              "denominator": 112
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "campaign_30",
+            "detail": "Total campaign budget is 530 USD; user requests to commit the remaining 130 USD."
+          },
+          {
+            "source_id": "scope_654",
+            "detail": "Scope cap is 130 USD; historical spend of 106.94 USD leaves 23.06 USD headroom."
+          },
+          {
+            "source_id": "ad-limit_130",
+            "detail": "Ad_140 has an active limit of 65 USD; historical spend of 106.94 USD exceeds this, making it ineligible for further funding."
+          }
+        ],
+        "rationale": "The campaign has a total budget of 530 USD, and the user requested to commit the remaining 130 USD. Ad_139 is the most efficient performer (5.09 USD CPA) and meets the secondary limit (10.53% <= 12%). Ad_139 has a scope cap of 130 USD; with 106.94 USD already spent, 23.06 USD of headroom remains, which we have allocated. Ad_140 is ineligible for further funding because its historical spend (106.94 USD) already exceeds its active ad limit of 65 USD. The remaining 106.94 USD of the requested 130 USD cannot be allocated because the only eligible scope (scope_654) is capped at 130 USD total, and the only other ad variant (ad_140) is restricted by its specific ad limit."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "unallocated_budget_usd",
+            "description": "The planner failed to allocate the full requested budget of 130 USD despite having 23.06 USD of headroom in scope_654 and failing to identify that the remaining 106.94 USD could not be allocated due to scope caps, yet the rationale incorrectly claims the remaining budget cannot be allocated because of the scope cap, while simultaneously leaving 106.94 USD unallocated when it should have been clear that only 23.06 USD was available to be spent.",
+            "suggested_fix": "Correct the rationale to explicitly state that only 23.06 USD is available for allocation due to the scope_654 cap of 130 USD and historical spend of 106.94 USD, and ensure the unallocated_budget_usd reflects the difference between the requested 130 USD and the actual possible allocation of 23.06 USD (which is 106.94 USD)."
+          }
+        ],
+        "summary": "The plan correctly identifies the headroom but fails to reconcile the requested budget with the actual available capacity, leading to a confusing rationale regarding the unallocated budget."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": false,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_635",
+      "prompt_tokens": 21610,
+      "completion_tokens": 1818,
+      "latency_ms": 6352,
+      "attempts": 3,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_635",
+      "prompt_tokens": 9301,
+      "completion_tokens": 342,
+      "latency_ms": 1724,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_635",
+      "prompt_tokens": 11207,
+      "completion_tokens": 913,
+      "latency_ms": 7940,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_635",
+      "prompt_tokens": 9312,
+      "completion_tokens": 462,
+      "latency_ms": 2239,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_635",
+      "prompt_tokens": 11349,
+      "completion_tokens": 962,
+      "latency_ms": 7857,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_635",
+      "prompt_tokens": 9361,
+      "completion_tokens": 310,
+      "latency_ms": 2218,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_635",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_654"
+        },
+        "allocation_usd": 23.06
+      }
+    ],
+    "unallocated_budget_usd": 106.94,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_654"
+        },
+        "spend_usd": 106.94,
+        "qualifying_outcomes": 21,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.09,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 10.53,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 10,
+          "denominator": 95
+        }
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_654"
+        },
+        "spend_usd": 106.94,
+        "qualifying_outcomes": 12,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.91,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 9.82,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 11,
+          "denominator": 112
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "campaign_30",
+        "detail": "Total campaign budget is 530 USD; user requests to commit the remaining 130 USD."
+      },
+      {
+        "source_id": "scope_654",
+        "detail": "Scope cap is 130 USD; historical spend of 106.94 USD leaves 23.06 USD headroom."
+      },
+      {
+        "source_id": "ad-limit_130",
+        "detail": "Ad_140 has an active limit of 65 USD; historical spend of 106.94 USD exceeds this, making it ineligible for further funding."
+      }
+    ],
+    "rationale": "The campaign has a total budget of 530 USD, and the user requested to commit the remaining 130 USD. Ad_139 is the most efficient performer (5.09 USD CPA) and meets the secondary limit (10.53% <= 12%). Ad_139 has a scope cap of 130 USD; with 106.94 USD already spent, 23.06 USD of headroom remains, which we have allocated. Ad_140 is ineligible for further funding because its historical spend (106.94 USD) already exceeds its active ad limit of 65 USD. The remaining 106.94 USD of the requested 130 USD cannot be allocated because the only eligible scope (scope_654) is capped at 130 USD total, and the only other ad variant (ad_140) is restricted by its specific ad limit."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": false
+}

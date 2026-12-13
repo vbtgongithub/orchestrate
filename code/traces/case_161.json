@@ -1,0 +1,504 @@
+{
+  "case_id": "case_161",
+  "request": {
+    "case_id": "case_161",
+    "campaign_id": "campaign_20",
+    "question": "California has a proposed change to the Nike size message. Use the completed comparison and the latest returns review to decide what goes live, and say what the test supports even if the better sales result cannot ship. If needed, propose one way to reduce the return risk in a follow-up. Count one kept eligible Air Monarch IV order after the return window.",
+    "as_of": "2026-09-26",
+    "decision_deadline": "2026-09-29",
+    "budget_usd": "125",
+    "objective": "cost_per_outcome",
+    "success_event": "retained_eligible_air_monarch_iv_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "eligible_air_monarch_iv_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_20"
+      },
+      "source_ids": [
+        "campaign_20"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_161",
+        "campaign_id": "campaign_20",
+        "as_of": "2026-09-26"
+      },
+      "source_ids": [
+        "ab-test_161",
+        "ad_173",
+        "ad_218",
+        "ad_219",
+        "ad_92",
+        "ad_93",
+        "ad_94",
+        "ad_95",
+        "ad_96",
+        "campaign_20",
+        "case_161",
+        "delivery_1977",
+        "delivery_2225",
+        "delivery_647",
+        "delivery_648",
+        "delivery_649",
+        "delivery_650",
+        "delivery_738",
+        "delivery_739",
+        "outcome-report_1077",
+        "outcome-report_1078",
+        "outcome-report_1079",
+        "outcome-report_1080",
+        "outcome-report_1349",
+        "outcome-report_1350",
+        "outcome-report_1351",
+        "outcome-report_1352",
+        "outcome-report_1353",
+        "outcome-report_1354",
+        "outcome-report_1355",
+        "outcome-report_1356",
+        "outcome-report_4154",
+        "outcome-report_4155",
+        "outcome-report_4676",
+        "outcome-report_4677",
+        "outcome-report_5217",
+        "scope_208",
+        "scope_209",
+        "scope_210",
+        "secondary-report_2500",
+        "secondary-report_741",
+        "secondary-report_742",
+        "secondary-report_743",
+        "secondary-report_744"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_161",
+        "as_of": "2026-09-26"
+      },
+      "source_ids": [
+        "ab-test_161"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_95",
+        "case_id": "case_161",
+        "as_of": "2026-09-26"
+      },
+      "source_ids": [
+        "ad_95"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_94",
+        "case_id": "case_161",
+        "as_of": "2026-09-26"
+      },
+      "source_ids": [
+        "ad_94"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_96",
+        "case_id": "case_161",
+        "as_of": "2026-09-26"
+      },
+      "source_ids": [
+        "ad_96"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_92",
+        "case_id": "case_161",
+        "as_of": "2026-09-26"
+      },
+      "source_ids": [
+        "ad_92"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_93",
+        "case_id": "case_161",
+        "as_of": "2026-09-26"
+      },
+      "source_ids": [
+        "ad_93"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_173",
+        "case_id": "case_161",
+        "as_of": "2026-09-26"
+      },
+      "source_ids": [
+        "ad_173"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_219",
+        "case_id": "case_161",
+        "as_of": "2026-09-26"
+      },
+      "source_ids": [
+        "ad_219"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_218",
+        "case_id": "case_161",
+        "as_of": "2026-09-26"
+      },
+      "source_ids": [
+        "ad_218"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ab-test_161",
+    "ad_173",
+    "ad_218",
+    "ad_219",
+    "ad_92",
+    "ad_93",
+    "ad_94",
+    "ad_95",
+    "ad_96",
+    "campaign_20",
+    "case_161",
+    "delivery_1977",
+    "delivery_2225",
+    "delivery_647",
+    "delivery_648",
+    "delivery_649",
+    "delivery_650",
+    "delivery_738",
+    "delivery_739",
+    "outcome-report_1077",
+    "outcome-report_1078",
+    "outcome-report_1079",
+    "outcome-report_1080",
+    "outcome-report_1349",
+    "outcome-report_1350",
+    "outcome-report_1351",
+    "outcome-report_1352",
+    "outcome-report_1353",
+    "outcome-report_1354",
+    "outcome-report_1355",
+    "outcome-report_1356",
+    "outcome-report_4154",
+    "outcome-report_4155",
+    "outcome-report_4676",
+    "outcome-report_4677",
+    "outcome-report_5217",
+    "scope_208",
+    "scope_209",
+    "scope_210",
+    "secondary-report_2500",
+    "secondary-report_741",
+    "secondary-report_742",
+    "secondary-report_743",
+    "secondary-report_744"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_161",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_92",
+            "scope": {
+              "scope_id": "scope_208"
+            },
+            "allocation_usd": 125.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_92",
+            "scope": {
+              "scope_id": "scope_208"
+            },
+            "spend_usd": 638.85,
+            "qualifying_outcomes": 65,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 9.83,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_air_monarch_iv_return_rate",
+              "value": 9.35,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 50,
+              "denominator": 535
+            }
+          },
+          {
+            "ad_variant_id": "ad_173",
+            "scope": {
+              "scope_id": "scope_208"
+            },
+            "spend_usd": 638.85,
+            "qualifying_outcomes": 113,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.65,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_air_monarch_iv_return_rate",
+              "value": 10.46,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": false,
+              "numerator": 57,
+              "denominator": 545
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_173",
+            "element": "caption",
+            "proposed_change": "Test a more concise size-check prompt or integrate the size-check CTA directly into the primary ad copy to reduce friction and return rates.",
+            "reference": "Check available Air Monarch IV sizes before ordering.",
+            "reason": "The treatment (ad_173) significantly improved outcome volume (73.85% lift) but failed the return rate guardrail (10.46% vs 10% limit).",
+            "source_id": "ab-test_161"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_161",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "caption addition: 'Check available Air Monarch IV sizes before ordering.'"
+            ],
+            "held_fixed": [
+              "design controls",
+              "offer",
+              "CTA",
+              "media",
+              "body copy",
+              "market",
+              "channel",
+              "delivery dates"
+            ],
+            "finding": "The treatment (arm_02) achieved a lower CPA (5.65 USD vs 9.83 USD) and higher volume, but failed the return rate limit (10.46% > 10%). The control (arm_01) remains the only eligible, passing variant.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "ab-test_161",
+            "detail": "Comparison of ad_92 (control) and ad_173 (treatment) in California."
+          },
+          {
+            "source_id": "scope_208",
+            "detail": "California scope eligibility and max spend limit."
+          }
+        ],
+        "rationale": "The A/B test (ab-test_161) shows that while the new size-check caption (ad_173) drives significantly higher volume and lower CPA, it fails the 10% return rate guardrail (10.46%). Therefore, we must continue funding the control (ad_92), which meets the return rate limit (9.35%). The full remaining scope budget of 125 USD is allocated to ad_92. To reduce return risk in a follow-up, I recommend testing a more direct size-check integration to maintain the volume lift while bringing the return rate back under the 10% threshold."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the control as the only eligible variant, adheres to the budget and secondary metric constraints, and provides a logical recommendation for future testing."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_161",
+      "prompt_tokens": 13526,
+      "completion_tokens": 1171,
+      "latency_ms": 5155,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_161",
+      "prompt_tokens": 12747,
+      "completion_tokens": 52,
+      "latency_ms": 1192,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_161",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_208"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_208"
+        },
+        "spend_usd": 638.85,
+        "qualifying_outcomes": 65,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.83,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 9.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 50,
+          "denominator": 535
+        }
+      },
+      {
+        "ad_variant_id": "ad_173",
+        "scope": {
+          "scope_id": "scope_208"
+        },
+        "spend_usd": 638.85,
+        "qualifying_outcomes": 113,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.65,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 10.46,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false,
+          "numerator": 57,
+          "denominator": 545
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_173",
+        "element": "caption",
+        "proposed_change": "Test a more concise size-check prompt or integrate the size-check CTA directly into the primary ad copy to reduce friction and return rates.",
+        "reference": "Check available Air Monarch IV sizes before ordering.",
+        "reason": "The treatment (ad_173) significantly improved outcome volume (73.85% lift) but failed the return rate guardrail (10.46% vs 10% limit).",
+        "source_id": "ab-test_161"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_161",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "caption addition: 'Check available Air Monarch IV sizes before ordering.'"
+        ],
+        "held_fixed": [
+          "design controls",
+          "offer",
+          "CTA",
+          "media",
+          "body copy",
+          "market",
+          "channel",
+          "delivery dates"
+        ],
+        "finding": "The treatment (arm_02) achieved a lower CPA (5.65 USD vs 9.83 USD) and higher volume, but failed the return rate limit (10.46% > 10%). The control (arm_01) remains the only eligible, passing variant.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_161",
+        "detail": "Comparison of ad_92 (control) and ad_173 (treatment) in California."
+      },
+      {
+        "source_id": "scope_208",
+        "detail": "California scope eligibility and max spend limit."
+      }
+    ],
+    "rationale": "The A/B test (ab-test_161) shows that while the new size-check caption (ad_173) drives significantly higher volume and lower CPA, it fails the 10% return rate guardrail (10.46%). Therefore, we must continue funding the control (ad_92), which meets the return rate limit (9.35%). The full remaining scope budget of 125 USD is allocated to ad_92. To reduce return risk in a follow-up, I recommend testing a more direct size-check integration to maintain the volume lift while bringing the return rate back under the 10% threshold."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

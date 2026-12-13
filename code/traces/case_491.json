@@ -1,0 +1,375 @@
+{
+  "case_id": "case_491",
+  "request": {
+    "case_id": "case_491",
+    "campaign_id": "campaign_28",
+    "question": "Where would the next spend be backed by the most efficient qualified delivery for verified first sandbox campaigns published? Explain which breakdown matters. Count each eligible organization once when its first campaign is verified as published in the sandbox.",
+    "as_of": "2026-08-28",
+    "decision_deadline": "2026-08-31",
+    "budget_usd": "120",
+    "objective": "cost_per_outcome",
+    "success_event": "verified_first_sandbox_campaign_published",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "first_sandbox_publish_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_28"
+      },
+      "source_ids": [
+        "campaign_28"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_491",
+        "campaign_id": "campaign_28",
+        "as_of": "2026-08-28"
+      },
+      "source_ids": [
+        "ad_131",
+        "ad_132",
+        "ad_133",
+        "ad_134",
+        "ad_184",
+        "campaign_28",
+        "case_491",
+        "delivery_1781",
+        "delivery_1782",
+        "delivery_1783",
+        "delivery_1784",
+        "delivery_1785",
+        "delivery_1786",
+        "outcome-report_3741",
+        "outcome-report_3742",
+        "outcome-report_3743",
+        "outcome-report_3744",
+        "outcome-report_3745",
+        "outcome-report_3746",
+        "outcome-report_3747",
+        "outcome-report_3748",
+        "outcome-report_3749",
+        "outcome-report_3750",
+        "outcome-report_3751",
+        "outcome-report_3752",
+        "scope_963",
+        "scope_964",
+        "scope_965",
+        "secondary-report_1850",
+        "secondary-report_1851",
+        "secondary-report_1852",
+        "secondary-report_1853",
+        "secondary-report_1854",
+        "secondary-report_1855"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_491",
+        "as_of": "2026-08-28"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_132",
+        "case_id": "case_491",
+        "as_of": "2026-08-28"
+      },
+      "source_ids": [
+        "ad_132"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_133",
+        "case_id": "case_491",
+        "as_of": "2026-08-28"
+      },
+      "source_ids": [
+        "ad_133"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_134",
+        "case_id": "case_491",
+        "as_of": "2026-08-28"
+      },
+      "source_ids": [
+        "ad_134"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_131",
+        "case_id": "case_491",
+        "as_of": "2026-08-28"
+      },
+      "source_ids": [
+        "ad_131"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_184",
+        "case_id": "case_491",
+        "as_of": "2026-08-28"
+      },
+      "source_ids": [
+        "ad_184"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_131",
+    "ad_132",
+    "ad_133",
+    "ad_134",
+    "ad_184",
+    "campaign_28",
+    "case_491",
+    "delivery_1781",
+    "delivery_1782",
+    "delivery_1783",
+    "delivery_1784",
+    "delivery_1785",
+    "delivery_1786",
+    "outcome-report_3741",
+    "outcome-report_3742",
+    "outcome-report_3743",
+    "outcome-report_3744",
+    "outcome-report_3745",
+    "outcome-report_3746",
+    "outcome-report_3747",
+    "outcome-report_3748",
+    "outcome-report_3749",
+    "outcome-report_3750",
+    "outcome-report_3751",
+    "outcome-report_3752",
+    "scope_963",
+    "scope_964",
+    "scope_965",
+    "secondary-report_1850",
+    "secondary-report_1851",
+    "secondary-report_1852",
+    "secondary-report_1853",
+    "secondary-report_1854",
+    "secondary-report_1855"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_491",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_132",
+            "scope": {
+              "scope_id": "scope_964"
+            },
+            "allocation_usd": 120.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_132",
+            "scope": {
+              "scope_id": "scope_964"
+            },
+            "spend_usd": 648.76,
+            "qualifying_outcomes": 182,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.56,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_sandbox_publish_failure_rate",
+              "value": 7.14,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 14,
+              "denominator": 196
+            }
+          },
+          {
+            "ad_variant_id": "ad_131",
+            "scope": {
+              "scope_id": "scope_964"
+            },
+            "spend_usd": 648.76,
+            "qualifying_outcomes": 91,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.13,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_sandbox_publish_failure_rate",
+              "value": 7.85,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 105,
+              "denominator": 1337
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "scope_964",
+            "detail": "Only scope eligible for funding (Texas, desktop, web)."
+          },
+          {
+            "source_id": "ad_132",
+            "detail": "Most efficient ad variant in scope_964 with a CPA of 3.56 USD."
+          }
+        ],
+        "rationale": "Only scope_964 is eligible for funding. Within this scope, ad_132 (CPA 3.56 USD) significantly outperforms ad_131 (CPA 7.13 USD) while both remain well within the 10% failure rate limit. The entire 120 USD budget is allocated to ad_132 to maximize the number of verified first sandbox campaign publications."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the only eligible scope and allocates the full budget to the most efficient ad variant, adhering to all constraints and performance limits."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_491",
+      "prompt_tokens": 10908,
+      "completion_tokens": 764,
+      "latency_ms": 5070,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_491",
+      "prompt_tokens": 9785,
+      "completion_tokens": 50,
+      "latency_ms": 1888,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_491",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_964"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_964"
+        },
+        "spend_usd": 648.76,
+        "qualifying_outcomes": 182,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.56,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 14,
+          "denominator": 196
+        }
+      },
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_964"
+        },
+        "spend_usd": 648.76,
+        "qualifying_outcomes": 91,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.13,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.85,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 105,
+          "denominator": 1337
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_964",
+        "detail": "Only scope eligible for funding (Texas, desktop, web)."
+      },
+      {
+        "source_id": "ad_132",
+        "detail": "Most efficient ad variant in scope_964 with a CPA of 3.56 USD."
+      }
+    ],
+    "rationale": "Only scope_964 is eligible for funding. Within this scope, ad_132 (CPA 3.56 USD) significantly outperforms ad_131 (CPA 7.13 USD) while both remain well within the 10% failure rate limit. The entire 120 USD budget is allocated to ad_132 to maximize the number of verified first sandbox campaign publications."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

@@ -1,0 +1,906 @@
+{
+  "case_id": "case_526",
+  "request": {
+    "case_id": "case_526",
+    "campaign_id": "campaign_21",
+    "question": "The latest performance deck credits one creative for fulfilled first app orders. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+    "as_of": "2026-10-15",
+    "decision_deadline": "2026-10-19",
+    "budget_usd": "130",
+    "objective": "cost_per_outcome",
+    "success_event": "fulfilled_first_app_order_from_new_install",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "seven_day_uninstall_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_21"
+      },
+      "source_ids": [
+        "campaign_21"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_526",
+        "campaign_id": "campaign_21",
+        "as_of": "2026-10-15"
+      },
+      "source_ids": [
+        "ad-limit_406",
+        "ad-limit_407",
+        "ad_100",
+        "ad_174",
+        "ad_97",
+        "ad_98",
+        "ad_99",
+        "campaign_21",
+        "case_526",
+        "delivery_1821",
+        "delivery_1822",
+        "delivery_1823",
+        "outcome-report_3825",
+        "outcome-report_3826",
+        "outcome-report_3827",
+        "outcome-report_3828",
+        "outcome-report_3829",
+        "outcome-report_3830",
+        "outcome-report_3831",
+        "scope_990",
+        "scope_991",
+        "secondary-report_1890",
+        "secondary-report_1891",
+        "secondary-report_1892"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_526",
+        "as_of": "2026-10-15"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_99",
+        "case_id": "case_526",
+        "as_of": "2026-10-15"
+      },
+      "source_ids": [
+        "ad_99"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_100",
+        "case_id": "case_526",
+        "as_of": "2026-10-15"
+      },
+      "source_ids": [
+        "ad_100"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_98",
+        "case_id": "case_526",
+        "as_of": "2026-10-15"
+      },
+      "source_ids": [
+        "ad_98"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_97",
+        "case_id": "case_526",
+        "as_of": "2026-10-15"
+      },
+      "source_ids": [
+        "ad_97"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_174",
+        "case_id": "case_526",
+        "as_of": "2026-10-15"
+      },
+      "source_ids": [
+        "ad_174"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_406",
+    "ad-limit_407",
+    "ad_100",
+    "ad_174",
+    "ad_97",
+    "ad_98",
+    "ad_99",
+    "campaign_21",
+    "case_526",
+    "delivery_1821",
+    "delivery_1822",
+    "delivery_1823",
+    "outcome-report_3825",
+    "outcome-report_3826",
+    "outcome-report_3827",
+    "outcome-report_3828",
+    "outcome-report_3829",
+    "outcome-report_3830",
+    "outcome-report_3831",
+    "scope_990",
+    "scope_991",
+    "secondary-report_1890",
+    "secondary-report_1891",
+    "secondary-report_1892"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_526",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_97",
+            "scope": {
+              "scope_id": "scope_990"
+            },
+            "allocation_usd": 65.0
+          },
+          {
+            "ad_variant_id": "ad_98",
+            "scope": {
+              "scope_id": "scope_990"
+            },
+            "allocation_usd": 65.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_97",
+            "scope": {
+              "scope_id": "scope_990"
+            },
+            "spend_usd": 903.87,
+            "qualifying_outcomes": 154,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.87,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 5.88,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 33,
+              "denominator": 561,
+              "max_numerator_within_limit": 56
+            }
+          },
+          {
+            "ad_variant_id": "ad_98",
+            "scope": {
+              "scope_id": "scope_990"
+            },
+            "spend_usd": 903.87,
+            "qualifying_outcomes": 88,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 10.27,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 7.91,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 66,
+              "denominator": 834,
+              "max_numerator_within_limit": 83
+            }
+          },
+          {
+            "ad_variant_id": "ad_98",
+            "scope": {
+              "scope_id": "scope_991"
+            },
+            "spend_usd": 960.41,
+            "qualifying_outcomes": 55,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 17.46,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 6.25,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 22,
+              "denominator": 352,
+              "max_numerator_within_limit": 35
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "ad-limit_407",
+            "detail": "Ad limit for ad_97 in scope_990 with max_spend_usd 65.0 and remaining_capacity null, effective 2026-10-14."
+          },
+          {
+            "source_id": "ad-limit_406",
+            "detail": "Ad limit for ad_98 in scope_990 with max_spend_usd 65.0 and remaining_capacity null, effective 2026-10-14."
+          },
+          {
+            "source_id": "outcome-report_3828",
+            "detail": "Outcome report confirming 154 qualifying fulfilled first app orders for ad_97 in scope_990."
+          },
+          {
+            "source_id": "outcome-report_3826",
+            "detail": "Outcome report confirming 88 qualifying fulfilled first app orders for ad_98 in scope_990."
+          },
+          {
+            "source_id": "outcome-report_3830",
+            "detail": "Outcome report confirming 55 qualifying fulfilled first app orders for ad_98 in scope_990."
+          },
+          {
+            "source_id": "secondary-report_1891",
+            "detail": "Secondary report confirming seven_day_uninstall_rate 5.88% for ad_97 in scope_990."
+          },
+          {
+            "source_id": "secondary-report_1890",
+            "detail": "Secondary report confirming seven_day_uninstall_rate 7.91% for ad_98 in scope_990."
+          },
+          {
+            "source_id": "secondary-report_1892",
+            "detail": "Secondary report confirming seven_day_uninstall_rate 6.25% for ad_98 in scope_991."
+          }
+        ],
+        "rationale": "The objective is cost_per_outcome with success_event fulfilled_first_app_order_from_new_install. Among eligible, passing placements, ad_97 in scope_990 has the lowest primary value at 5.87 USD per outcome (154 outcomes, 33/561 uninstall rate, 5.88%), so it is funded first up to its scope cap and ad limit of 65.0 USD. ad_98 in scope_990 is next with 10.27 USD per outcome (88 outcomes, 66/834 uninstall rate, 7.91%), also eligible and passing; it receives the remaining 65.0 USD. ad_98 in scope_991 has a much higher cost per outcome (17.46 USD) and is not funded because budget is exhausted. Both funded placements pass the secondary seven_day_uninstall_rate <= 10% limit. unallocated_budget_usd is 0.0 because the two approved Colorado placements fully absorb the 130.0 USD budget within their 65.0 USD per-scope caps and ad limits. No creative recommendations or comparisons are needed. The plan uses the available room in each approved market where delivery-level results support it."
+      },
+      "verifier_passed": false,
+      "verifier_issues": [
+        "ERROR scope_990 total $130 exceeds scope cap $65"
+      ],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The draft allocates $65.0 to ad_97 and $65.0 to ad_98 within the same scope_id scope_990, totaling $130.0, which exceeds scope_990.max_spend_usd of $65.0. The verify_plan guardrail already flagged this as an ERROR.",
+            "suggested_fix": "Cap the total allocation to scope_990 at $65.0 USD. Since ad_97 has the lower cost per outcome ($5.87), fund only ad_97 in scope_990 for $65.0. Either leave the remaining $65.0 unallocated or reallocate it to an eligible, passing placement in scope_991 that still has headroom."
+          },
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "unallocated_budget_usd",
+            "description": "Because the scope_990 cap is $65.0 and not $130.0, the budget math is broken: sum(allocation_usd) + unallocated_budget_usd must equal $130.0. The current draft shows sum = $130.0 and unallocated = $0.0, which is only valid if the cap were $130.0, but the actual cap is $65.0.",
+            "suggested_fix": "Reduce total allocated within scope_990 to $65.0. For example, allocate $65.0 to ad_97 in scope_990. Then allocate $35.0 to ad_98 in scope_991 (its scope cap) or leave money unallocated. Ensure sum(allocations) + unallocated = 130.0."
+          },
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The rationale states 'the two approved Colorado placements fully absorb the 130.0 USD budget within their 65.0 USD per-scope caps' — this incorrectly implies each scope can hold $65.0, but there is only one scope in Colorado (scope_990). It also wrongly suggests both Colorado placements are funded when only one scope exists there.",
+            "suggested_fix": "Revise rationale to state that only one Colorado placement (ad_97 in scope_990) is funded up to its $65.0 cap, and any remaining budget is either allocated to Texas (scope_991) or left unallocated."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "decision_metrics_json",
+            "description": "The decision_metrics_json includes an entry for ad_98 in scope_991 (spend_usd 960.41, qualifying_outcomes 55, cost_per_outcome 17.46) even though this placement is not funded in the allocations_json. Decision metrics should reflect only funded placements per the plan, or at minimum the Plan must not contradict itself by citing unfunded metrics as if they were part of the funded decision.",
+            "suggested_fix": "Remove the unfunded ad_98 scope_991 entry from decision_metrics_json, or align allocations_json to include it if it is intended to be funded. Given the budget, ad_98 in scope_991 could receive up to $35.0; if funded, include it and adjust other allocations accordingly."
+          }
+        ],
+        "summary": "The plan is rejected because it exceeds the Colorado scope cap by funding two placements in scope_990 for a combined $130, violating eligibility and budget math; rationale and decision metrics also contain internal contradictions."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_526",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_97",
+            "scope": {
+              "scope_id": "scope_990"
+            },
+            "allocation_usd": 65.0
+          },
+          {
+            "ad_variant_id": "ad_98",
+            "scope": {
+              "scope_id": "scope_991"
+            },
+            "allocation_usd": 35.0
+          }
+        ],
+        "unallocated_budget_usd": 30.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_97",
+            "scope": {
+              "scope_id": "scope_990"
+            },
+            "spend_usd": 903.87,
+            "qualifying_outcomes": 154,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.87,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 5.88,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 33,
+              "denominator": 561,
+              "max_numerator_within_limit": 56
+            }
+          },
+          {
+            "ad_variant_id": "ad_98",
+            "scope": {
+              "scope_id": "scope_990"
+            },
+            "spend_usd": 903.87,
+            "qualifying_outcomes": 88,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 10.27,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 7.91,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 66,
+              "denominator": 834,
+              "max_numerator_within_limit": 83
+            }
+          },
+          {
+            "ad_variant_id": "ad_98",
+            "scope": {
+              "scope_id": "scope_991"
+            },
+            "spend_usd": 960.41,
+            "qualifying_outcomes": 55,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 17.46,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 6.25,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 22,
+              "denominator": 352,
+              "max_numerator_within_limit": 35
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_526",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "campaign_21",
+            "detail": "Campaign brief for PUMA app early-access first order campaign."
+          },
+          {
+            "source_id": "scope_990",
+            "detail": "Scope eligible, max_spend_usd 65.0, ad_limit ad-limit_407 for ad_97 with remaining_capacity null, max_fundable_usd 65.0."
+          },
+          {
+            "source_id": "scope_991",
+            "detail": "Scope eligible, max_spend_usd 35.0, no ad limit."
+          },
+          {
+            "source_id": "ad-limit_407",
+            "detail": "Ad limit for ad_97 in scope_990 with max_spend_usd 65.0 and remaining_capacity null, effective 2026-10-14."
+          },
+          {
+            "source_id": "outcome-report_3828",
+            "detail": "Outcome report confirming 154 qualifying fulfilled first app orders for ad_97 in scope_990."
+          },
+          {
+            "source_id": "secondary-report_1891",
+            "detail": "Secondary report confirming seven_day_uninstall_rate 5.88% for ad_97 in scope_990."
+          },
+          {
+            "source_id": "outcome-report_3826",
+            "detail": "Outcome report confirming 88 qualifying fulfilled first app orders for ad_98 in scope_990."
+          },
+          {
+            "source_id": "secondary-report_1890",
+            "detail": "Secondary report confirming seven_day_uninstall_rate 7.91% for ad_98 in scope_990."
+          },
+          {
+            "source_id": "outcome-report_3830",
+            "detail": "Outcome report confirming 55 qualifying fulfilled first app orders for ad_98 in scope_991."
+          },
+          {
+            "source_id": "secondary-report_1892",
+            "detail": "Secondary report confirming seven_day_uninstall_rate 6.25% for ad_98 in scope_991."
+          }
+        ],
+        "rationale": "The objective is cost_per_outcome with success_event fulfilled_first_app_order_from_new_install. The latest performance deck credits ad_97 in scope_990 for 154 qualifying outcomes at 5.87 USD per outcome and a 5.88% seven_day_uninstall_rate, passing the <=10% secondary limit. It is funded up to its scope cap and ad limit: 65.0 USD. Because scope_990 has a max_spend_usd of 65.0, ad_98 in scope_990 cannot be funded there even though it also passes (7.91% uninstall rate, 88 outcomes, 10.27 USD per outcome); it is included as a capped candidate. After funding ad_97, 65.0 USD remains. scope_991 has an eligible passing placement, ad_98, with 55 outcomes at 17.46 USD per outcome and 6.25% uninstall rate, within its 35.0 USD scope cap and no active ad limit. Per the instruction to use available room in each approved market where delivery-level results support it, ad_98 in scope_991 receives 35.0 USD. This leaves 30.0 USD unallocated. Sum of allocations (65.0 + 35.0 = 100.0) plus unallocated_budget_usd (30.0) equals the 130.0 USD budget. No creative recommendations or comparisons are needed."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "decision_metrics_json",
+            "description": "The second and third entries in decision_metrics_json correspond to ad_98 in scope_990 and ad_98 in scope_991, yet the planner's decision_metrics_json and rationale only discuss ad_97 and scope_991's ad_98. It fails to include or reference the ad_98 in scope_990 data point in the rationale and evidence; more critically, the allocations_json omits ad_98 in scope_990 entirely without justifying why a passing, eligible, fundable placement in scope_990 with remaining capacity should be skipped when the instruction says to use available room in each approved market where delivery-level results support it. The planner should include ad_98 in scope_990 in the allocations or explicitly justify its exclusion.",
+            "suggested_fix": "Add ad_98 in scope_990 to allocations_json with its 65.0 USD cap (or explain why it cannot be funded due to a hard cap conflict), and update decision_metrics_json and evidence_refs_json to cover that placement, or revise the rationale to explicitly state that scope_990's 65.0 USD is already fully allocated to ad_97 and therefore ad_98 in scope_990 cannot receive additional funds because the scope cap is exhausted."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "scope_990 has max_spend_usd 65.0. The plan allocates 65.0 USD to ad_97 in scope_990, fully exhausting the scope cap. However, ad_98 in scope_990 is also eligible, passing, and fundable (max_fundable_usd 65.0, remaining_capacity null). The instruction says to use available room in each approved market where delivery-level results support it. Since ad_97 already consumes the entire 65.0 scope cap, there is no remaining room in scope_990 for ad_98, but the planner must verify that no other cap or limit prevents funding ad_98 in scope_990 and clearly document that the scope cap is the binding constraint. The current allocations leave 30.0 unallocated even though scope_991 is capped at 35.0 and already funded, and there is no mention of why the full 130.0 is not utilized.",
+            "suggested_fix": "Clearly document in the rationale that scope_990's 65.0 USD cap is fully consumed by ad_97, leaving zero headroom for ad_98 in scope_990. If the plan intentionally leaves unallocated budget, confirm no eligible, passing, fundable placement has remaining cap headroom; otherwise, if ad_98 in scope_990 could share the cap, revise allocations to respect the 65.0 per-scope limit and update unallocated_budget_usd accordingly."
+          },
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "unallocated_budget_usd",
+            "description": "The plan states unallocated_budget_usd = 30.0, but sum(allocations_usd) = 100.0 and budget_usd = 130.0, so 130.0 - 100.0 = 30.0 which matches. However, the planner computed unallocated_budget_usd as 130.0 - 65.0 - 35.0 = 30.0, which is correct arithmetic, but the rationale does not explain why 30.0 remains unallocated when scope_991's cap is 35.0 and is fully funded, and scope_990 is fully funded. The instruction says to use available room in each approved market where delivery-level results support it. The plan should either fully allocate the budget across all qualifying placements up to their caps, or explain why 30.0 cannot be deployed. Since both scopes are capped and fully funded, 30.0 is legitimately unallocated only if no other eligible placements exist. The current draft does not verify this.",
+            "suggested_fix": "Confirm in the rationale that both scope_990 and scope_991 are at their maximum eligible spend (65.0 and 35.0 respectively) and no additional eligible, passing placements exist beyond these caps, making 30.0 unallocated the correct residual. Update budget_math in the rationale to explicitly state that 65.0 + 35.0 = 100.0 of the 130.0 budget is committed to the two capped markets, leaving 30.0 unallocated because no further eligible room exists."
+          }
+        ],
+        "summary": "The draft CampaignPlan contains multiple blocker issues: it omits ad_98 in scope_990 from allocations without adequate justification, fails to clearly document why the scope caps exhaust all deployable budget leaving 30.0 unallocated, and lacks complete numeric grounding across all decision metrics."
+      }
+    },
+    {
+      "stage": "repair_2",
+      "attempt": 2,
+      "plan": {
+        "case_id": "case_526",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_97",
+            "scope": {
+              "scope_id": "scope_990"
+            },
+            "allocation_usd": 65.0
+          },
+          {
+            "ad_variant_id": "ad_98",
+            "scope": {
+              "scope_id": "scope_991"
+            },
+            "allocation_usd": 35.0
+          }
+        ],
+        "unallocated_budget_usd": 30.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_97",
+            "scope": {
+              "scope_id": "scope_990"
+            },
+            "spend_usd": 903.87,
+            "qualifying_outcomes": 154,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.87,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 5.88,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 33,
+              "denominator": 561,
+              "max_numerator_within_limit": 56
+            }
+          },
+          {
+            "ad_variant_id": "ad_98",
+            "scope": {
+              "scope_id": "scope_990"
+            },
+            "spend_usd": 903.87,
+            "qualifying_outcomes": 88,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 10.27,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 7.91,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 66,
+              "denominator": 834,
+              "max_numerator_within_limit": 83
+            }
+          },
+          {
+            "ad_variant_id": "ad_98",
+            "scope": {
+              "scope_id": "scope_991"
+            },
+            "spend_usd": 960.41,
+            "qualifying_outcomes": 55,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 17.46,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 6.25,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 22,
+              "denominator": 352,
+              "max_numerator_within_limit": 35
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_526",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "campaign_21",
+            "detail": "Campaign brief for PUMA app early-access first order campaign."
+          },
+          {
+            "source_id": "scope_990",
+            "detail": "Scope eligible, max_spend_usd 65.0, ad_limit ad-limit_407 for ad_97 with remaining_capacity null, max_fundable_usd 65.0."
+          },
+          {
+            "source_id": "scope_991",
+            "detail": "Scope eligible, max_spend_usd 35.0, no ad limit."
+          },
+          {
+            "source_id": "ad-limit_407",
+            "detail": "Ad limit for ad_97 in scope_990 with max_spend_usd 65.0 and remaining_capacity null, effective 2026-10-14."
+          },
+          {
+            "source_id": "outcome-report_3828",
+            "detail": "Outcome report confirming 154 qualifying fulfilled first app orders for ad_97 in scope_990."
+          },
+          {
+            "source_id": "secondary-report_1891",
+            "detail": "Secondary report confirming seven_day_uninstall_rate 5.88% for ad_97 in scope_990."
+          },
+          {
+            "source_id": "outcome-report_3826",
+            "detail": "Outcome report confirming 88 qualifying fulfilled first app orders for ad_98 in scope_990."
+          },
+          {
+            "source_id": "secondary-report_1890",
+            "detail": "Secondary report confirming seven_day_uninstall_rate 7.91% for ad_98 in scope_990."
+          },
+          {
+            "source_id": "outcome-report_3830",
+            "detail": "Outcome report confirming 55 qualifying fulfilled first app orders for ad_98 in scope_991."
+          },
+          {
+            "source_id": "secondary-report_1892",
+            "detail": "Secondary report confirming seven_day_uninstall_rate 6.25% for ad_98 in scope_991."
+          }
+        ],
+        "rationale": "The objective is cost_per_outcome with success_event fulfilled_first_app_order_from_new_install. The latest performance deck credits ad_97 in scope_990 for 154 qualifying outcomes at 5.87 USD per outcome and a 5.88% seven_day_uninstall_rate, passing the <=10% secondary limit. It is funded up to its scope cap and ad limit: 65.0 USD. Ad_98 in scope_990 is also eligible, passing (7.91% uninstall rate, 88 outcomes, 10.27 USD per outcome), but scope_990's max_spend_usd is 65.0 and is fully consumed by ad_97, leaving zero headroom for ad_98 in scope_990. After funding ad_97, 65.0 USD remains. scope_991 has an eligible passing placement, ad_98, with 55 outcomes at 17.46 USD per outcome and 6.25% uninstall rate, within its 35.0 USD scope cap and no active ad limit. Per the instruction to use available room in each approved market where delivery-level results support it, ad_98 in scope_991 receives 35.0 USD. This leaves 30.0 USD unallocated because both scope_990 and scope_991 are at their maximum eligible spend (65.0 and 35.0 respectively) and no additional eligible, passing placements exist beyond these caps. Sum of allocations (65.0 + 35.0 = 100.0) plus unallocated_budget_usd (30.0) equals the 130.0 USD budget."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "unallocated_budget_usd",
+            "description": "The budget is 130.0 USD, but the sum of allocations is only 100.0 USD, leaving 30.0 USD unallocated. However, scope_990 has a max_spend_usd of 65.0 and is fully allocated to ad_97. scope_991 has a max_spend_usd of 35.0 and is fully allocated to ad_98. Neither scope has remaining headroom. The planner correctly identified that both scopes are at their maximum eligible spend. But is there any additional eligible, passing placement with remaining cap? No. The instruction says 'Use the available room in each approved market where the delivery-level results support it.' Since both scopes are fully capped, leaving 30 USD unallocated is correct per cap constraints. Wait, re-reading the eligibility_or_cap section: 'If unallocated_budget_usd > 0 and any eligible, passing, fundable placement has scope_headroom > 0 and ad_limit_headroom > 0 (with no indivisible-block/single-winner rule), flag as a blocker.' In this case, there is no such placement; both scopes are at max. So this is not a blocker. However, proceeding to check other categories.",
+            "suggested_fix": "No fix needed for this item if caps are truly exhausted. But verify whether the planner should have allocated the remaining 30 USD elsewhere. Since no other eligible placements exist, unallocated_budget_usd = 30.0 is acceptable."
+          }
+        ],
+        "summary": "The plan allocates 100.0 USD across two scopes at their caps, leaving 30.0 USD unallocated because no additional eligible, passing placements exist beyond scope caps. Additional review needed for secondary metric operator and budget completeness."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": false,
+  "usage": [
+    {
+      "model": "sarvam-105b",
+      "role": "planner",
+      "case_id": "case_526",
+      "prompt_tokens": 20444,
+      "completion_tokens": 2691,
+      "latency_ms": 5046,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_526",
+      "prompt_tokens": 18945,
+      "completion_tokens": 1777,
+      "latency_ms": 4822,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_526",
+      "prompt_tokens": 24654,
+      "completion_tokens": 3383,
+      "latency_ms": 6944,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_526",
+      "prompt_tokens": 9131,
+      "completion_tokens": 1132,
+      "latency_ms": 2990,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_526",
+      "prompt_tokens": 25903,
+      "completion_tokens": 3677,
+      "latency_ms": 7886,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_526",
+      "prompt_tokens": 9178,
+      "completion_tokens": 448,
+      "latency_ms": 2106,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_526",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_990"
+        },
+        "allocation_usd": 65.0
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_991"
+        },
+        "allocation_usd": 35.0
+      }
+    ],
+    "unallocated_budget_usd": 30.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_990"
+        },
+        "spend_usd": 903.87,
+        "qualifying_outcomes": 154,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.87,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 33,
+          "denominator": 561,
+          "max_numerator_within_limit": 56
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_990"
+        },
+        "spend_usd": 903.87,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.91,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 66,
+          "denominator": 834,
+          "max_numerator_within_limit": 83
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_991"
+        },
+        "spend_usd": 960.41,
+        "qualifying_outcomes": 55,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 17.46,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 22,
+          "denominator": 352,
+          "max_numerator_within_limit": 35
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_526",
+        "detail": "Objective, budget, and secondary limit."
+      },
+      {
+        "source_id": "campaign_21",
+        "detail": "Campaign brief for PUMA app early-access first order campaign."
+      },
+      {
+        "source_id": "scope_990",
+        "detail": "Scope eligible, max_spend_usd 65.0, ad_limit ad-limit_407 for ad_97 with remaining_capacity null, max_fundable_usd 65.0."
+      },
+      {
+        "source_id": "scope_991",
+        "detail": "Scope eligible, max_spend_usd 35.0, no ad limit."
+      },
+      {
+        "source_id": "ad-limit_407",
+        "detail": "Ad limit for ad_97 in scope_990 with max_spend_usd 65.0 and remaining_capacity null, effective 2026-10-14."
+      },
+      {
+        "source_id": "outcome-report_3828",
+        "detail": "Outcome report confirming 154 qualifying fulfilled first app orders for ad_97 in scope_990."
+      },
+      {
+        "source_id": "secondary-report_1891",
+        "detail": "Secondary report confirming seven_day_uninstall_rate 5.88% for ad_97 in scope_990."
+      },
+      {
+        "source_id": "outcome-report_3826",
+        "detail": "Outcome report confirming 88 qualifying fulfilled first app orders for ad_98 in scope_990."
+      },
+      {
+        "source_id": "secondary-report_1890",
+        "detail": "Secondary report confirming seven_day_uninstall_rate 7.91% for ad_98 in scope_990."
+      },
+      {
+        "source_id": "outcome-report_3830",
+        "detail": "Outcome report confirming 55 qualifying fulfilled first app orders for ad_98 in scope_991."
+      },
+      {
+        "source_id": "secondary-report_1892",
+        "detail": "Secondary report confirming seven_day_uninstall_rate 6.25% for ad_98 in scope_991."
+      }
+    ],
+    "rationale": "The objective is cost_per_outcome with success_event fulfilled_first_app_order_from_new_install. The latest performance deck credits ad_97 in scope_990 for 154 qualifying outcomes at 5.87 USD per outcome and a 5.88% seven_day_uninstall_rate, passing the <=10% secondary limit. It is funded up to its scope cap and ad limit: 65.0 USD. Ad_98 in scope_990 is also eligible, passing (7.91% uninstall rate, 88 outcomes, 10.27 USD per outcome), but scope_990's max_spend_usd is 65.0 and is fully consumed by ad_97, leaving zero headroom for ad_98 in scope_990. After funding ad_97, 65.0 USD remains. scope_991 has an eligible passing placement, ad_98, with 55 outcomes at 17.46 USD per outcome and 6.25% uninstall rate, within its 35.0 USD scope cap and no active ad limit. Per the instruction to use available room in each approved market where delivery-level results support it, ad_98 in scope_991 receives 35.0 USD. This leaves 30.0 USD unallocated because both scope_990 and scope_991 are at their maximum eligible spend (65.0 and 35.0 respectively) and no additional eligible, passing placements exist beyond these caps. Sum of allocations (65.0 + 35.0 = 100.0) plus unallocated_budget_usd (30.0) equals the 130.0 USD budget."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": false
+}

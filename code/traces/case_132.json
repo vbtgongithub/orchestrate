@@ -1,0 +1,581 @@
+{
+  "case_id": "case_132",
+  "request": {
+    "case_id": "case_132",
+    "campaign_id": "campaign_02",
+    "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Should holiday pickup availability lead the ad? Placement approval requires the shipped creative to use Apple Watch close-up. Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+    "as_of": "2026-12-18",
+    "decision_deadline": "2026-12-21",
+    "budget_usd": "125",
+    "objective": "max_confirmed_outcomes",
+    "success_event": "net_fulfilled_featured_apple_unit",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "late_gift_fulfillment_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "6"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_02"
+      },
+      "source_ids": [
+        "campaign_02"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_132",
+        "campaign_id": "campaign_02",
+        "as_of": "2026-12-18"
+      },
+      "source_ids": [
+        "ad_06",
+        "ad_07",
+        "ad_08",
+        "ad_09",
+        "ad_10",
+        "ad_11",
+        "ad_145",
+        "campaign_02",
+        "case_132",
+        "delivery_2024",
+        "delivery_2025",
+        "delivery_2026",
+        "delivery_2027",
+        "delivery_2290",
+        "delivery_722",
+        "delivery_723",
+        "outcome-report_1045",
+        "outcome-report_1046",
+        "outcome-report_1047",
+        "outcome-report_1048",
+        "outcome-report_4252",
+        "outcome-report_4253",
+        "outcome-report_4254",
+        "outcome-report_4255",
+        "outcome-report_4256",
+        "outcome-report_4257",
+        "outcome-report_4258",
+        "outcome-report_4259",
+        "outcome-report_4809",
+        "outcome-report_4810",
+        "scope_1127",
+        "scope_1128",
+        "secondary-report_2086",
+        "secondary-report_2087",
+        "secondary-report_2088"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_132",
+        "as_of": "2026-12-18"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_08",
+        "case_id": "case_132",
+        "as_of": "2026-12-18"
+      },
+      "source_ids": [
+        "ad_08"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_09",
+        "case_id": "case_132",
+        "as_of": "2026-12-18"
+      },
+      "source_ids": [
+        "ad_09"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_06",
+        "case_id": "case_132",
+        "as_of": "2026-12-18"
+      },
+      "source_ids": [
+        "ad_06"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_11",
+        "case_id": "case_132",
+        "as_of": "2026-12-18"
+      },
+      "source_ids": [
+        "ad_11"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_07",
+        "case_id": "case_132",
+        "as_of": "2026-12-18"
+      },
+      "source_ids": [
+        "ad_07"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_10",
+        "case_id": "case_132",
+        "as_of": "2026-12-18"
+      },
+      "source_ids": [
+        "ad_10"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_145",
+        "case_id": "case_132",
+        "as_of": "2026-12-18"
+      },
+      "source_ids": [
+        "ad_145"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_06",
+    "ad_07",
+    "ad_08",
+    "ad_09",
+    "ad_10",
+    "ad_11",
+    "ad_145",
+    "campaign_02",
+    "case_132",
+    "delivery_2024",
+    "delivery_2025",
+    "delivery_2026",
+    "delivery_2027",
+    "delivery_2290",
+    "delivery_722",
+    "delivery_723",
+    "outcome-report_1045",
+    "outcome-report_1046",
+    "outcome-report_1047",
+    "outcome-report_1048",
+    "outcome-report_4252",
+    "outcome-report_4253",
+    "outcome-report_4254",
+    "outcome-report_4255",
+    "outcome-report_4256",
+    "outcome-report_4257",
+    "outcome-report_4258",
+    "outcome-report_4259",
+    "outcome-report_4809",
+    "outcome-report_4810",
+    "scope_1127",
+    "scope_1128",
+    "secondary-report_2086",
+    "secondary-report_2087",
+    "secondary-report_2088"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_132",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_11",
+            "scope": {
+              "scope_id": "scope_1127"
+            },
+            "allocation_usd": 62.5
+          },
+          {
+            "ad_variant_id": "ad_09",
+            "scope": {
+              "scope_id": "scope_1127"
+            },
+            "allocation_usd": 62.5
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_11",
+            "scope": {
+              "scope_id": "scope_1127"
+            },
+            "spend_usd": 790.8,
+            "qualifying_outcomes": 170,
+            "primary": {
+              "name": "max_confirmed_outcomes",
+              "value": 170.0,
+              "unit": "count",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_fulfillment_rate",
+              "value": 2.94,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": true,
+              "numerator": 9,
+              "denominator": 306
+            }
+          },
+          {
+            "ad_variant_id": "ad_09",
+            "scope": {
+              "scope_id": "scope_1127"
+            },
+            "spend_usd": 790.8,
+            "qualifying_outcomes": 170,
+            "primary": {
+              "name": "max_confirmed_outcomes",
+              "value": 170.0,
+              "unit": "count",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_fulfillment_rate",
+              "value": 4.17,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": true,
+              "numerator": 20,
+              "denominator": 480
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_09",
+            "element": "ad copy and headline",
+            "proposed_change": "Update the ad copy to lead with holiday pickup availability, similar to the structure tested in ad_145, while maintaining the Apple Watch close-up visual.",
+            "reference": "ad_09 copy",
+            "reason": "Ad_145 demonstrates the importance of highlighting pickup availability, but ad_09 is the only eligible, high-performing variant that features the required Apple Watch close-up visual.",
+            "source_id": "ad_09"
+          }
+        ],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "scope_1127",
+            "detail": "Only eligible scope for funding."
+          },
+          {
+            "source_id": "ad_09",
+            "detail": "Features Apple Watch close-up; meets secondary limit."
+          },
+          {
+            "source_id": "ad_11",
+            "detail": "Eligible variant; meets secondary limit."
+          },
+          {
+            "source_id": "campaign_02",
+            "detail": "Objective is max_confirmed_outcomes; secondary limit is 6%."
+          }
+        ],
+        "rationale": "Both ad_09 and ad_11 are eligible and meet the secondary fulfillment rate limit (2.94% and 4.17% respectively, both < 6%). Ad_09 is the only variant that features the required Apple Watch close-up visual. To maximize outcomes within the $125 budget, I have split the allocation equally between ad_09 and ad_11. I recommend updating ad_09's copy to lead with holiday pickup availability, as this is a critical conversion driver for the campaign. The total budget of $125 is fully allocated."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "creative_citation",
+            "severity": "blocker",
+            "field": "creative_recommendations_json",
+            "description": "The Planner recommends modifying ad_09 to include holiday pickup availability, but ad_145 already exists as a variant that includes this copy and uses the exact same media_path (Apple Watch close-up).",
+            "suggested_fix": "Instead of proposing an edit to ad_09, recommend funding ad_145 if it were eligible, or acknowledge that ad_09 is the only eligible variant with the required visual and that the copy change is a recommendation for future iterations, not a requirement for the current funding."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The Planner allocated budget to ad_11, which does not feature the required 'Apple Watch close-up' visual (it features AirPods Max).",
+            "suggested_fix": "Only allocate budget to ad_09, as it is the only eligible variant that meets the 'Apple Watch close-up' requirement and the secondary metric limit."
+          }
+        ],
+        "summary": "The plan incorrectly allocates budget to an ad variant (ad_11) that does not meet the creative requirement (Apple Watch close-up) and proposes an unnecessary edit to ad_09 when a variant with the desired copy (ad_145) already exists."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_132",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_09",
+            "scope": {
+              "scope_id": "scope_1127"
+            },
+            "allocation_usd": 125.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_09",
+            "scope": {
+              "scope_id": "scope_1127"
+            },
+            "spend_usd": 790.8,
+            "qualifying_outcomes": 170,
+            "primary": {
+              "name": "max_confirmed_outcomes",
+              "value": 170.0,
+              "unit": "count",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_fulfillment_rate",
+              "value": 4.17,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": true,
+              "numerator": 20,
+              "denominator": 480
+            }
+          },
+          {
+            "ad_variant_id": "ad_11",
+            "scope": {
+              "scope_id": "scope_1127"
+            },
+            "spend_usd": 790.8,
+            "qualifying_outcomes": 170,
+            "primary": {
+              "name": "max_confirmed_outcomes",
+              "value": 170.0,
+              "unit": "count",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_fulfillment_rate",
+              "value": 2.94,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": true,
+              "numerator": 9,
+              "denominator": 306
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_09",
+            "element": "ad copy",
+            "proposed_change": "Incorporate the holiday pickup availability messaging found in ad_145 into ad_09.",
+            "reference": "ad_145 copy",
+            "reason": "Ad_145 already combines the required Apple Watch close-up visual with the effective pickup availability copy, but is currently ineligible for funding. Updating ad_09 to mirror this copy structure will improve performance while remaining within the eligible scope.",
+            "source_id": "ad_145"
+          }
+        ],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "scope_1127",
+            "detail": "Only eligible scope for funding."
+          },
+          {
+            "source_id": "ad_09",
+            "detail": "Features required Apple Watch close-up visual and meets secondary limit."
+          },
+          {
+            "source_id": "ad_11",
+            "detail": "Features AirPods Max, failing the Apple Watch close-up requirement."
+          },
+          {
+            "source_id": "ad_145",
+            "detail": "Contains effective pickup availability copy but is ineligible for funding."
+          }
+        ],
+        "rationale": "Ad_09 is the only eligible variant that satisfies the requirement for an Apple Watch close-up visual while also meeting the secondary fulfillment rate limit (4.17% <= 6%). Ad_11 was excluded from funding because it features AirPods Max rather than the required Apple Watch. Ad_145 contains the desired holiday pickup availability messaging but is ineligible for funding due to its scope. Therefore, the entire $125 budget is allocated to ad_09, with a recommendation to update its copy to include the pickup availability messaging demonstrated in ad_145."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the only eligible, compliant ad variant (ad_09) and provides a sound rationale for creative updates based on the provided evidence."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_132",
+      "prompt_tokens": 12653,
+      "completion_tokens": 1052,
+      "latency_ms": 7479,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_132",
+      "prompt_tokens": 11741,
+      "completion_tokens": 356,
+      "latency_ms": 2758,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_132",
+      "prompt_tokens": 13640,
+      "completion_tokens": 984,
+      "latency_ms": 8842,
+      "attempts": 4,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_132",
+      "prompt_tokens": 11702,
+      "completion_tokens": 53,
+      "latency_ms": 2917,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_132",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_1127"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_1127"
+        },
+        "spend_usd": 790.8,
+        "qualifying_outcomes": 170,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 170.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 4.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 480
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_1127"
+        },
+        "spend_usd": 790.8,
+        "qualifying_outcomes": 170,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 170.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 2.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 306
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "element": "ad copy",
+        "proposed_change": "Incorporate the holiday pickup availability messaging found in ad_145 into ad_09.",
+        "reference": "ad_145 copy",
+        "reason": "Ad_145 already combines the required Apple Watch close-up visual with the effective pickup availability copy, but is currently ineligible for funding. Updating ad_09 to mirror this copy structure will improve performance while remaining within the eligible scope.",
+        "source_id": "ad_145"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_1127",
+        "detail": "Only eligible scope for funding."
+      },
+      {
+        "source_id": "ad_09",
+        "detail": "Features required Apple Watch close-up visual and meets secondary limit."
+      },
+      {
+        "source_id": "ad_11",
+        "detail": "Features AirPods Max, failing the Apple Watch close-up requirement."
+      },
+      {
+        "source_id": "ad_145",
+        "detail": "Contains effective pickup availability copy but is ineligible for funding."
+      }
+    ],
+    "rationale": "Ad_09 is the only eligible variant that satisfies the requirement for an Apple Watch close-up visual while also meeting the secondary fulfillment rate limit (4.17% <= 6%). Ad_11 was excluded from funding because it features AirPods Max rather than the required Apple Watch. Ad_145 contains the desired holiday pickup availability messaging but is ineligible for funding due to its scope. Therefore, the entire $125 budget is allocated to ad_09, with a recommendation to update its copy to include the pickup availability messaging demonstrated in ad_145."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

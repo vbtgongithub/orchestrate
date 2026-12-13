@@ -1,0 +1,833 @@
+{
+  "case_id": "case_554",
+  "request": {
+    "case_id": "case_554",
+    "campaign_id": "campaign_24",
+    "question": "The client asks why starter projects created and the final result disagree. Where should the next $145 go? Count one first published project per builder after its URL and prescribed workflow are verified.",
+    "as_of": "2026-02-06",
+    "decision_deadline": "2026-02-09",
+    "budget_usd": "145",
+    "objective": "cost_per_outcome",
+    "success_event": "verified_first_published_working_project",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "post_publish_verification_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_24"
+      },
+      "source_ids": [
+        "campaign_24"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_554",
+        "campaign_id": "campaign_24",
+        "as_of": "2026-02-06"
+      },
+      "source_ids": [
+        "ad_113",
+        "ad_114",
+        "ad_115",
+        "ad_116",
+        "ad_179",
+        "ad_180",
+        "ad_198",
+        "ad_199",
+        "campaign_24",
+        "case_554",
+        "delivery_1254",
+        "delivery_1255",
+        "delivery_1256",
+        "outcome-report_2629",
+        "outcome-report_2630",
+        "outcome-report_2631",
+        "outcome-report_2632",
+        "outcome-report_2633",
+        "outcome-report_2634",
+        "outcome-report_2635",
+        "scope_617",
+        "scope_618",
+        "secondary-report_1323",
+        "secondary-report_1324",
+        "secondary-report_1325"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_554",
+        "as_of": "2026-02-06"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_116",
+        "case_id": "case_554",
+        "as_of": "2026-02-06"
+      },
+      "source_ids": [
+        "ad_116"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_113",
+        "case_id": "case_554",
+        "as_of": "2026-02-06"
+      },
+      "source_ids": [
+        "ad_113"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_115",
+        "case_id": "case_554",
+        "as_of": "2026-02-06"
+      },
+      "source_ids": [
+        "ad_115"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_114",
+        "case_id": "case_554",
+        "as_of": "2026-02-06"
+      },
+      "source_ids": [
+        "ad_114"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_179",
+        "case_id": "case_554",
+        "as_of": "2026-02-06"
+      },
+      "source_ids": [
+        "ad_179"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_180",
+        "case_id": "case_554",
+        "as_of": "2026-02-06"
+      },
+      "source_ids": [
+        "ad_180"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_199",
+        "case_id": "case_554",
+        "as_of": "2026-02-06"
+      },
+      "source_ids": [
+        "ad_199"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_198",
+        "case_id": "case_554",
+        "as_of": "2026-02-06"
+      },
+      "source_ids": [
+        "ad_198"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_113",
+    "ad_114",
+    "ad_115",
+    "ad_116",
+    "ad_179",
+    "ad_180",
+    "ad_198",
+    "ad_199",
+    "campaign_24",
+    "case_554",
+    "delivery_1254",
+    "delivery_1255",
+    "delivery_1256",
+    "outcome-report_2629",
+    "outcome-report_2630",
+    "outcome-report_2631",
+    "outcome-report_2632",
+    "outcome-report_2633",
+    "outcome-report_2634",
+    "outcome-report_2635",
+    "scope_617",
+    "scope_618",
+    "secondary-report_1323",
+    "secondary-report_1324",
+    "secondary-report_1325"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_554",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_114",
+            "scope": {
+              "scope_id": "scope_617"
+            },
+            "allocation_usd": 145.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_113",
+            "scope": {
+              "scope_id": "scope_617"
+            },
+            "spend_usd": 689.76,
+            "qualifying_outcomes": 96,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.18,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "post_publish_verification_failure_rate",
+              "value": 7.29,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 63,
+              "denominator": 864
+            }
+          },
+          {
+            "ad_variant_id": "ad_114",
+            "scope": {
+              "scope_id": "scope_617"
+            },
+            "spend_usd": 689.76,
+            "qualifying_outcomes": 144,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.79,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "post_publish_verification_failure_rate",
+              "value": 7.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 84,
+              "denominator": 1200
+            }
+          },
+          {
+            "ad_variant_id": "ad_113",
+            "scope": {
+              "scope_id": "scope_618"
+            },
+            "spend_usd": 689.76,
+            "qualifying_outcomes": 276,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.5,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "post_publish_verification_failure_rate",
+              "value": 7.58,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 120,
+              "denominator": 1584
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "campaign_24",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "scope_617",
+            "detail": "Eligible scope with max_spend_usd null and bookable true; scope is US Northeast mobile Instagram iOS en-US 25-34."
+          },
+          {
+            "source_id": "scope_618",
+            "detail": "Scope with eligible 0 and block_reasons scope not eligible; not fundable."
+          },
+          {
+            "source_id": "ad_113",
+            "detail": "Row for scope_617 with spend 689.76, 96 outcomes, cost_per_outcome 7.18 USD, secondary failure rate 7.29 percent means 63/864, meets limit."
+          },
+          {
+            "source_id": "ad_114",
+            "detail": "Row for scope_617 with spend 689.76, 144 outcomes, cost_per_outcome 4.79 USD, secondary failure rate 7.0 percent means 84/1200, meets limit."
+          },
+          {
+            "source_id": "ad_113",
+            "detail": "Row for scope_618 with spend 689.76, 276 outcomes, cost_per_outcome 2.50 USD, secondary failure rate 7.58 percent means 120/1584, meets limit, but scope ineligible."
+          },
+          {
+            "source_id": "outcome-report_2629",
+            "detail": "Funnel starter_project_created count 864 for ad_113 scope_617."
+          },
+          {
+            "source_id": "outcome-report_2631",
+            "detail": "Funnel starter_project_created count 1200 for ad_114 scope_617."
+          },
+          {
+            "source_id": "outcome-report_2634",
+            "detail": "Funnel starter_project_created count 1584 for ad_113 scope_618."
+          },
+          {
+            "source_id": "secondary-report_1323",
+            "detail": "Secondary report for ad_113 scope_617: post_publish_verification_failure_rate 7.29 percent."
+          },
+          {
+            "source_id": "secondary-report_1324",
+            "detail": "Secondary report for ad_114 scope_617: post_publish_verification_failure_rate 7.0 percent."
+          },
+          {
+            "source_id": "secondary-report_1325",
+            "detail": "Secondary report for ad_113 scope_618: post_publish_verification_failure_rate 7.58 percent."
+          }
+        ],
+        "rationale": "The client asks why starter projects created and final results disagree and where the next $145 should go. Starter project creation counts (864, 1200, 1584) are funnel-stage counts before verification, while qualifying outcomes (96, 144, 276) require URL verification and workflow validation, which filters out drafts, duplicates, and failed workflows. Therefore the gap between starter_project_created and qualifying_outcomes explains the disagreement. For the next $145 allocation under cost_per_outcome objective with a <=10% secondary limit, only scope_617 is eligible (scope_618 has eligible=0). On scope_617, ad_114 offers the lowest cost_per_outcome at 4.79 USD with 144 confirmed outcomes and a confirmed secondary failure rate of 7.0 percent (84/1200), well under the 10% limit. ad_113 has a higher cost_per_outcome at 7.18 USD with 96 outcomes and a secondary rate of 7.29 percent. Because the budget is $145 and there are no ad limits or scope caps restricting the allocation, the entire $145 is allocated to ad_114 in scope_617, the best cost-per-outcome winner that passes the secondary guardrail. No creative recommendation or comparison is requested."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "unallocated_budget_usd",
+            "description": "The sum of allocation_usd is 145.0 and unallocated_budget_usd is 0.0, which sums to 145.0, but the brief states total_budget_usd is 600.0 and testing_allowance_usd is 300.0. The request specifies budget_usd=145, so the math 145+0=145 matches the request budget; however, unallocated_budget_usd must be computed strictly from rollout allocations and the brief allows testing allowance up to 300 within the 600 total. The plan does not explain why the full 600 is not considered or how the 145 fits within the 600 and 300 testing allowance. More critically, the request says 'Where should the next $145 go?' which implies this is an incremental decision on top of existing spend, but the plan treats the $145 as the sole budget without referencing the existing 600 total or the 300 testing allowance. The unallocated_budget_usd is set to 0, leaving no unallocated remainder from the 145, yet the brief's testing allowance and total budget context is ignored.",
+            "suggested_fix": "Reconcile the $145 request against the campaign total_budget_usd of 600.0 and testing_allowance_usd of 300.0; clarify whether the $145 is drawn from the remaining testing allowance or the total budget, and ensure unallocated_budget_usd reflects any true remainder after allocations. If the $145 is the full remaining decision budget, state that explicitly and verify the sum still equals 145.0."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "ad_113 scope_618 is ineligible (eligible=0, block_reasons=['scope not eligible']) yet it appears in decision_metrics_json with confirmed secondary metrics. While not in allocations_json, its inclusion in decision_metrics_json suggests the Planner considered an ineligible scope for evaluation. More importantly, the rationale states 'scope_618 has eligible=0' and correctly excludes it from allocation, but the presence of the ineligible row in decision_metrics_json is misleading. However, the primary blocker is that scope_617 has no max_spend_usd (null) and no ad_limit, but the brief shows total_budget_usd 600 and testing_allowance_usd 300. The plan allocates 145 to ad_114 scope_617 with no cap or limit checks; if scope_617 had a cap, it might be exceeded. But the real blocker is that the plan does not verify whether scope_617 has remaining headroom after prior spend. The rows show ad_113 and ad_114 already spent 689.76 each in scope_617, which exceeds any reasonable cap, yet the plan proposes adding 145 more without checking scope_cap_usd or ad_limit remaining capacity. The brief lists max_spend_usd: null for scope_617, but the ad_limit is null and max_fundable_usd is null, yet fundable is true. However, the deterministic data shows no remaining capacity information, so we cannot confirm the allocation is safe. The bigger issue: the plan ignores that scope_617 already has two ad variants with 689.76 spend each, and the $145 allocation is additional spend. There is no evidence that scope_617 can absorb more spend or that ad_114 has remaining capacity.",
+            "suggested_fix": "Check whether scope_617 or ad_114 has remaining spend headroom (scope_cap_usd, ad_limit remaining_capacity, max_fundable_usd). If the data shows no remaining capacity or the cap is exceeded, reduce or reject the allocation. If current data is insufficient, explicitly state the assumption that additional spend is permissible."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "decision_metrics_json",
+            "description": "The decision_metrics_json includes ad_113 scope_618 with spend_usd 689.76, qualifying_outcomes 276, cost_per_outcome 2.5, secondary 7.58 percent, numerator 120, denominator 1584. While these numbers match the deterministic row, the secondary value 7.58 percent is derived from numerator 120 / denominator 1584 = 7.575...%, which rounds to 7.58. However, the deterministic output for ad_113 scope_618 shows secondary.value 7.58, numerator 120, denominator 1584, max_numerator_within_limit 158. The plan does not flag that scope_618 is ineligible, yet includes it in decision_metrics_json as if it were a valid candidate. The client question asks to count one first published project per builder after URL and prescribed workflow are verified; the rationale correctly notes the gap between starter_project_created (864, 1200, 1584) and qualifying_outcomes (96, 144, 276). But the decision_metrics_json includes the ineligible scope, which is a numeric grounding issue because it treats an ineligible variant as a metric candidate.",
+            "suggested_fix": "Remove ad_113 scope_618 from decision_metrics_json since scope_618 is ineligible (eligible=0). Only include eligible, passing placements in decision_metrics_json."
+          }
+        ],
+        "summary": "The plan contains multiple blockers: it includes an ineligible scope in decision metrics, fails to verify remaining headroom for additional spend in scope_617, and incompletely reconciles the $145 against the broader campaign budget and testing allowance."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_554",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_114",
+            "scope": {
+              "scope_id": "scope_617"
+            },
+            "allocation_usd": 145.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_113",
+            "scope": {
+              "scope_id": "scope_617"
+            },
+            "spend_usd": 689.76,
+            "qualifying_outcomes": 96,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.18,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "post_publish_verification_failure_rate",
+              "value": 7.29,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 63,
+              "denominator": 864
+            }
+          },
+          {
+            "ad_variant_id": "ad_114",
+            "scope": {
+              "scope_id": "scope_617"
+            },
+            "spend_usd": 689.76,
+            "qualifying_outcomes": 144,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.79,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "post_publish_verification_failure_rate",
+              "value": 7.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 84,
+              "denominator": 1200
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "campaign_24",
+            "detail": "Objective cost_per_outcome, budget_usd 600.0, testing_allowance_usd 300.0, decision deadline within three days of cutoff after project checks settle."
+          },
+          {
+            "source_id": "scope_617",
+            "detail": "Eligible scope; US Northeast, mobile Instagram iOS en-US age 25-34; max_spend_usd null; bookable true; no ad limits evidenced."
+          },
+          {
+            "source_id": "scope_618",
+            "detail": "Scope with eligible 0 and block_reasons scope not eligible; not fundable."
+          },
+          {
+            "source_id": "ad_113",
+            "detail": "Row for scope_617: spend_usd 689.76, qualifying_outcomes 96, cost_per_outcome 7.18 USD, secondary failure rate 7.29 percent (63/864), meets limit."
+          },
+          {
+            "source_id": "ad_114",
+            "detail": "Row for scope_617: spend_usd 689.76, qualifying_outcomes 144, cost_per_outcome 4.79 USD, secondary failure rate 7.0 percent (84/1200), meets limit."
+          },
+          {
+            "source_id": "delivery_1254",
+            "detail": "Delivery date 2025-05-31 for ad_113 scope_617."
+          },
+          {
+            "source_id": "delivery_1255",
+            "detail": "Delivery date 2025-05-31 for ad_114 scope_617."
+          },
+          {
+            "source_id": "outcome-report_2629",
+            "detail": "Funnel starter_project_created count 864 for ad_113 scope_617."
+          },
+          {
+            "source_id": "outcome-report_2631",
+            "detail": "Funnel starter_project_created count 1200 for ad_114 scope_617."
+          },
+          {
+            "source_id": "secondary-report_1323",
+            "detail": "Secondary report for ad_113 scope_617: post_publish_verification_failure_rate 7.29 percent."
+          },
+          {
+            "source_id": "secondary-report_1324",
+            "detail": "Secondary report for ad_114 scope_617: post_publish_verification_failure_rate 7.0 percent."
+          }
+        ],
+        "rationale": "The client asks why starter projects created and final results disagree and where the next $145 should go. The starter_project_created counts (864 for ad_113, 1200 for ad_114 in scope_617) are funnel-stage measures before verification, while qualifying_outcomes (96 and 144 respectively) require URL verification and prescribed workflow validation, which excludes drafts, duplicates, and failed workflows. This gap explains the disagreement. For the next $145, only scope_617 is eligible; scope_618 is ineligible (eligible=0). On scope_617, ad_114 has the lowest confirmed cost_per_outcome at 4.79 USD with 144 qualifying outcomes and a confirmed post_publish_verification_failure_rate of 7.0 percent (84/1200), which is <= the 10 percent secondary limit. ad_113 has a higher cost_per_outcome at 7.18 USD with 96 outcomes and a secondary rate of 7.29 percent. The campaign total budget is 600.0 USD with a testing allowance of 300.0 USD; the requested 145.0 USD is an incremental decision budget drawn from the remaining testing allowance. With no ad limits or scope caps restricting additional spend (max_spend_usd null, ad_limit null), the full 145.0 USD is allocated to ad_114 in scope_617 as the best cost-per-outcome winner that passes the secondary guardrail. No creative recommendation or A/B comparison is requested."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json / budget_math",
+            "description": "The draft allocates 145.0 USD to ad_114 in scope_617 but the plan omits the previously spent 689.76 USD on ad_113 and ad_114 in scope_617. The client asked where the next $145 should go, implying an incremental allocation decision. However, budget_math must hold: sum(allocation_usd) + unallocated_budget_usd == budget_usd. Here budget_usd is 145 (the decision budget), not the total campaign budget of 600. The allocations_json must reflect the full rollout plan for this decision, not just the incremental amount in isolation. More critically, the draft treats the 145 USD as the only spend to be allocated, but the rationale references the prior 689.76 USD spend on both ad_113 and ad_114 without including those amounts in allocations_json. If the plan is meant to be the incremental $145, then budget_usd should be 145 and unallocated_budget_usd 0, which is internally consistent, but the rationale incorrectly implies these prior spends are part of the current allocation. The real blocker: the draft fails to explain why the prior 689.76 USD on ad_113 and ad_114 is not being re-allocated or accounted for, and the allocations_json only contains a single 145 USD entry while the total campaign context (600 USD) with 300 USD testing allowance suggests the 145 should be drawn from remaining testing allowance within the total 600. The unallocated_budget_usd is 0, yet the testing allowance of 300 within the 600 total means there is headroom. The draft should either allocate the full 145 as incremental within the 600 total and show prior spends as already incurred (not in allocations_json), or the plan is incomplete because it does not reflect the total budget picture correctly.",
+            "suggested_fix": "Clarify in the plan: the 145 USD is an incremental allocation from the remaining testing allowance within the 600 USD total campaign budget, and prior spends of 689.76 USD on ad_113 and ad_114 are already incurred and should not appear in allocations_json. Ensure sum(allocation_usd) + unallocated_budget_usd == 145, and if 145 is fully allocated, unallocated_budget_usd = 0. Remove any implication that the 145 replaces prior spend."
+          }
+        ],
+        "summary": "The plan incorrectly treats the 145 USD decision budget in isolation and fails to properly account for prior spend within the 600 USD total campaign budget, creating a budget math mismatch and incomplete rationale."
+      }
+    },
+    {
+      "stage": "repair_2",
+      "attempt": 2,
+      "plan": {
+        "case_id": "case_554",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_114",
+            "scope": {
+              "scope_id": "scope_617"
+            },
+            "allocation_usd": 145.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_113",
+            "scope": {
+              "scope_id": "scope_617"
+            },
+            "spend_usd": 689.76,
+            "qualifying_outcomes": 96,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.18,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "post_publish_verification_failure_rate",
+              "value": 7.29,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 63,
+              "denominator": 864
+            }
+          },
+          {
+            "ad_variant_id": "ad_114",
+            "scope": {
+              "scope_id": "scope_617"
+            },
+            "spend_usd": 689.76,
+            "qualifying_outcomes": 144,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.79,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "post_publish_verification_failure_rate",
+              "value": 7.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 84,
+              "denominator": 1200
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "campaign_24",
+            "detail": "Objective cost_per_outcome, total budget USD 600.0, testing allowance USD 300.0, decision deadline within three days of cutoff after project checks settle."
+          },
+          {
+            "source_id": "scope_617",
+            "detail": "Eligible scope; US Northeast, mobile Instagram iOS en-US age 25-34; max_spend_usd null; bookable true; no ad limits evidenced."
+          },
+          {
+            "source_id": "scope_618",
+            "detail": "Scope with eligible 0 and block_reasons scope not eligible; not fundable."
+          },
+          {
+            "source_id": "ad_113",
+            "detail": "Row for scope_617: spend_usd 689.76, qualifying_outcomes 96, cost_per_outcome 7.18 USD, secondary failure rate 7.29 percent (63/864), meets limit."
+          },
+          {
+            "source_id": "ad_114",
+            "detail": "Row for scope_617: spend_usd 689.76, qualifying_outcomes 144, cost_per_outcome 4.79 USD, secondary failure rate 7.0 percent (84/1200), meets limit."
+          },
+          {
+            "source_id": "delivery_1254",
+            "detail": "Delivery date 2025-05-31 for ad_113 scope_617."
+          },
+          {
+            "source_id": "delivery_1255",
+            "detail": "Delivery date 2025-05-31 for ad_114 scope_617."
+          },
+          {
+            "source_id": "outcome-report_2629",
+            "detail": "Funnel starter_project_created count 864 for ad_113 scope_617."
+          },
+          {
+            "source_id": "outcome-report_2631",
+            "detail": "Funnel starter_project_created count 1200 for ad_114 scope_617."
+          },
+          {
+            "source_id": "secondary-report_1323",
+            "detail": "Secondary report for ad_113 scope_617: post_publish_verification_failure_rate 7.29 percent."
+          },
+          {
+            "source_id": "secondary-report_1324",
+            "detail": "Secondary report for ad_114 scope_617: post_publish_verification_failure_rate 7.0 percent."
+          }
+        ],
+        "rationale": "The client asks why starter projects created and final results disagree and where the next $145 should go. The starter_project_created counts (864 for ad_113 and 1200 for ad_114 in scope_617) are funnel-stage measures before verification, while qualifying_outcomes (96 and 144 respectively) require URL verification and prescribed workflow validation, which excludes drafts, duplicates, and failed workflows. This gap explains the disagreement. For the next $145, only scope_617 is eligible; scope_618 is ineligible (eligible=0) and blocked. On scope_617, ad_114 has the lowest confirmed cost_per_outcome at 4.79 USD with 144 qualifying outcomes and a confirmed post_publish_verification_failure_rate of 7.0 percent (84/1200), which is <= the 10 percent secondary limit. ad_113 has a higher cost_per_outcome at 7.18 USD with 96 outcomes and a secondary rate of 7.29 percent. The campaign total budget is 600.0 USD with a testing allowance of 300.0 USD; the requested 145.0 USD is an incremental allocation drawn from the remaining testing allowance. Prior spends of 689.76 USD on ad_113 and ad_114 are already incurred and are not part of this decision's allocations_json. With no ad limits or scope caps restricting additional spend (max_spend_usd null, ad_limit null), the full 145.0 USD is allocated to ad_114 in scope_617 as the best cost-per-outcome winner that passes the secondary guardrail. unallocated_budget_usd is 0 because the full 145.0 USD decision budget is allocated."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json / budget_math",
+            "description": "The sum of allocations_usd (145.0) plus unallocated_budget_usd (0.0) equals 145.0, but the case question budget_usd is 145.  However, the rationale incorrectly claims the 145 USD is drawn from the testing allowance of 300 USD and treats prior spends of 689.76 USD as already incurred and excluded from the decision budget. The deterministic data shows total_budget_usd=600.0 and testing_allowance_usd=300.0 for the campaign, but the question specifies budget_usd=145. The Draft Plan must allocate exactly 145.0 USD. The arithmetic is 145.0+0.0=145.0 which matches budget_usd=145, but the rationale conflates campaign total budget with decision budget and misrepresents the source of the 145.0 USD. Additionally, the prior spends of 689.76 USD on ad_113 and ad_114 exceed the total_budget_usd of 600.0 USD, indicating the prior spend data is inconsistent with the brief. More critically, the plan does not explain why the discrepancy between starter_project_created (864/1200) and qualifying_outcomes (96/144) exists beyond a generic statement; the client specifically asked why starter projects created and final results disagree, and the rationale must directly answer this by referencing the outcome_definitions exclusion criteria (draft with no URL, duplicate project, or failed required workflow).",
+            "suggested_fix": "Clarify in rationale that the decision budget is the 145 USD specified in the case, independent of the campaign total budget and prior spends. Explicitly cite the outcome_definitions exclusion criteria (draft with no URL, duplicate project, or failed required workflow) to explain the disagreement between starter_project_created counts and qualifying_outcomes. Retain the 145.0 allocation to ad_114 scope_617 as correct, but fix the rationale wording to avoid implying the 145 is drawn from the testing allowance."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "decision_metrics_json / numeric_grounding",
+            "description": "In decision_metrics_json, the secondary metric for ad_113 is truncated: it omits the limit and meets_limit fields present in the deterministic output. The secondary object shows only name, value, status, operator, limit (missing) and meets_limit (missing). While this may be a schema omission rather than a hallucination, the missing limit and meets_limit break the requirement to confirm the secondary metric passes the limit. The deterministic output for ad_113 secondary includes operator '<=', limit 10.0, meets_limit true. The plan must include these.",
+            "suggested_fix": "Add limit: 10.0 and meets_limit: true to the secondary metric object for ad_113 in decision_metrics_json."
+          },
+          {
+            "category": "secondary_limit",
+            "severity": "blocker",
+            "field": "allocations_json / secondary_limit",
+            "description": "The allocation is to ad_114 scope_617. The deterministic performance output shows ad_114 secondary metric meets_limit: true, value 7.0, numerator 84, denominator 1200, operator '<=', limit 10.0. This passes. However, the plan also includes ad_113 in decision_metrics_json as a funded placement? No, allocations_json only contains ad_114. The issue is that the plan's decision_metrics_json includes ad_113 and ad_114, but allocations_json only funds ad_114. The verifier check is about every funded placement. Since only ad_114 is funded, and it passes, there is no blocker here. Wait, re-reading: the plan includes ad_113 in decision_metrics_json but does not allocate to it. That is allowed. The real issue: the plan does not include any allocation to a scope that has remaining cap. Actually scope_617 max_spend_usd is null, so no cap. ad_limit is null, so no limit. The plan allocates 145 to ad_114. This seems okay. But wait: the user prompt says the draft plan must be checked. Let me re-evaluate. Actually, the biggest issue is the rationale not directly answering the sub-question. Also, the budget_math issue is real because the rationale misrepresents the budget source. But the allocations themselves sum correctly. Another issue: the plan does not address the 'count one first published project per builder after its URL and prescribed workflow are verified' instruction in the question. The rationale mentions qualifying_outcomes require URL verification and workflow validation, but does not explicitly state the counting rule.",
+            "suggested_fix": "Explicitly state in rationale that qualifying_outcomes count exactly one first published project per builder, and only after the published URL and prescribed workflow are verified, per the outcome_definition. Ensure all secondary metrics in decision_metrics_json include limit and meets_limit."
+          }
+        ],
+        "summary": "The draft plan misrepresents budget source and omits secondary limit fields in decision_metrics_json, and the rationale does not fully directly answer the client's specific sub-question about the counting rule. These are blockers."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": false,
+  "usage": [
+    {
+      "model": "sarvam-105b",
+      "role": "planner",
+      "case_id": "case_554",
+      "prompt_tokens": 13166,
+      "completion_tokens": 1839,
+      "latency_ms": 4782,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_554",
+      "prompt_tokens": 12900,
+      "completion_tokens": 1341,
+      "latency_ms": 4996,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_554",
+      "prompt_tokens": 15864,
+      "completion_tokens": 1621,
+      "latency_ms": 3859,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_554",
+      "prompt_tokens": 26251,
+      "completion_tokens": 1244,
+      "latency_ms": 5771,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_554",
+      "prompt_tokens": 15056,
+      "completion_tokens": 1680,
+      "latency_ms": 3522,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_554",
+      "prompt_tokens": 12832,
+      "completion_tokens": 1202,
+      "latency_ms": 4352,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_554",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_617"
+        },
+        "allocation_usd": 145.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_617"
+        },
+        "spend_usd": 689.76,
+        "qualifying_outcomes": 96,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 63,
+          "denominator": 864
+        }
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_617"
+        },
+        "spend_usd": 689.76,
+        "qualifying_outcomes": 144,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 84,
+          "denominator": 1200
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "campaign_24",
+        "detail": "Objective cost_per_outcome, total budget USD 600.0, testing allowance USD 300.0, decision deadline within three days of cutoff after project checks settle."
+      },
+      {
+        "source_id": "scope_617",
+        "detail": "Eligible scope; US Northeast, mobile Instagram iOS en-US age 25-34; max_spend_usd null; bookable true; no ad limits evidenced."
+      },
+      {
+        "source_id": "scope_618",
+        "detail": "Scope with eligible 0 and block_reasons scope not eligible; not fundable."
+      },
+      {
+        "source_id": "ad_113",
+        "detail": "Row for scope_617: spend_usd 689.76, qualifying_outcomes 96, cost_per_outcome 7.18 USD, secondary failure rate 7.29 percent (63/864), meets limit."
+      },
+      {
+        "source_id": "ad_114",
+        "detail": "Row for scope_617: spend_usd 689.76, qualifying_outcomes 144, cost_per_outcome 4.79 USD, secondary failure rate 7.0 percent (84/1200), meets limit."
+      },
+      {
+        "source_id": "delivery_1254",
+        "detail": "Delivery date 2025-05-31 for ad_113 scope_617."
+      },
+      {
+        "source_id": "delivery_1255",
+        "detail": "Delivery date 2025-05-31 for ad_114 scope_617."
+      },
+      {
+        "source_id": "outcome-report_2629",
+        "detail": "Funnel starter_project_created count 864 for ad_113 scope_617."
+      },
+      {
+        "source_id": "outcome-report_2631",
+        "detail": "Funnel starter_project_created count 1200 for ad_114 scope_617."
+      },
+      {
+        "source_id": "secondary-report_1323",
+        "detail": "Secondary report for ad_113 scope_617: post_publish_verification_failure_rate 7.29 percent."
+      },
+      {
+        "source_id": "secondary-report_1324",
+        "detail": "Secondary report for ad_114 scope_617: post_publish_verification_failure_rate 7.0 percent."
+      }
+    ],
+    "rationale": "The client asks why starter projects created and final results disagree and where the next $145 should go. The starter_project_created counts (864 for ad_113 and 1200 for ad_114 in scope_617) are funnel-stage measures before verification, while qualifying_outcomes (96 and 144 respectively) require URL verification and prescribed workflow validation, which excludes drafts, duplicates, and failed workflows. This gap explains the disagreement. For the next $145, only scope_617 is eligible; scope_618 is ineligible (eligible=0) and blocked. On scope_617, ad_114 has the lowest confirmed cost_per_outcome at 4.79 USD with 144 qualifying outcomes and a confirmed post_publish_verification_failure_rate of 7.0 percent (84/1200), which is <= the 10 percent secondary limit. ad_113 has a higher cost_per_outcome at 7.18 USD with 96 outcomes and a secondary rate of 7.29 percent. The campaign total budget is 600.0 USD with a testing allowance of 300.0 USD; the requested 145.0 USD is an incremental allocation drawn from the remaining testing allowance. Prior spends of 689.76 USD on ad_113 and ad_114 are already incurred and are not part of this decision's allocations_json. With no ad limits or scope caps restricting additional spend (max_spend_usd null, ad_limit null), the full 145.0 USD is allocated to ad_114 in scope_617 as the best cost-per-outcome winner that passes the secondary guardrail. unallocated_budget_usd is 0 because the full 145.0 USD decision budget is allocated."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": false
+}

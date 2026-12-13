@@ -1,0 +1,464 @@
+{
+  "case_id": "case_68",
+  "request": {
+    "case_id": "case_68",
+    "campaign_id": "campaign_20",
+    "question": "Can we use New Balance to set an engagement target for the next creative test? Which client spend still makes sense for retained eligible Air Monarch IV orders? Use delivery_1977 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. An Air Monarch IV order counts once it is paid for, fulfilled, and kept through the return window.",
+    "as_of": "2026-09-27",
+    "decision_deadline": "2026-09-30",
+    "budget_usd": "125",
+    "objective": "cost_per_outcome",
+    "success_event": "retained_eligible_air_monarch_iv_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "eligible_air_monarch_iv_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_20"
+      },
+      "source_ids": [
+        "campaign_20"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_68",
+        "campaign_id": "campaign_20",
+        "as_of": "2026-09-27"
+      },
+      "source_ids": [
+        "ad_173",
+        "ad_218",
+        "ad_219",
+        "ad_92",
+        "ad_93",
+        "ad_94",
+        "ad_95",
+        "ad_96",
+        "campaign_20",
+        "case_68",
+        "delivery_1974",
+        "delivery_1975",
+        "delivery_1976",
+        "delivery_1977",
+        "delivery_2225",
+        "delivery_738",
+        "delivery_739",
+        "outcome-report_1077",
+        "outcome-report_1078",
+        "outcome-report_1079",
+        "outcome-report_1080",
+        "outcome-report_4147",
+        "outcome-report_4148",
+        "outcome-report_4149",
+        "outcome-report_4150",
+        "outcome-report_4151",
+        "outcome-report_4152",
+        "outcome-report_4153",
+        "outcome-report_4154",
+        "outcome-report_4155",
+        "outcome-report_4676",
+        "outcome-report_4677",
+        "scope_1092",
+        "scope_1093",
+        "secondary-report_2041",
+        "secondary-report_2042",
+        "secondary-report_2043"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_68",
+        "as_of": "2026-09-27"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_95",
+        "case_id": "case_68",
+        "as_of": "2026-09-27"
+      },
+      "source_ids": [
+        "ad_95"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_94",
+        "case_id": "case_68",
+        "as_of": "2026-09-27"
+      },
+      "source_ids": [
+        "ad_94"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_96",
+        "case_id": "case_68",
+        "as_of": "2026-09-27"
+      },
+      "source_ids": [
+        "ad_96"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_92",
+        "case_id": "case_68",
+        "as_of": "2026-09-27"
+      },
+      "source_ids": [
+        "ad_92"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_93",
+        "case_id": "case_68",
+        "as_of": "2026-09-27"
+      },
+      "source_ids": [
+        "ad_93"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_173",
+        "case_id": "case_68",
+        "as_of": "2026-09-27"
+      },
+      "source_ids": [
+        "ad_173"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_219",
+        "case_id": "case_68",
+        "as_of": "2026-09-27"
+      },
+      "source_ids": [
+        "ad_219"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_218",
+        "case_id": "case_68",
+        "as_of": "2026-09-27"
+      },
+      "source_ids": [
+        "ad_218"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_173",
+    "ad_218",
+    "ad_219",
+    "ad_92",
+    "ad_93",
+    "ad_94",
+    "ad_95",
+    "ad_96",
+    "campaign_20",
+    "case_68",
+    "delivery_1974",
+    "delivery_1975",
+    "delivery_1976",
+    "delivery_1977",
+    "delivery_2225",
+    "delivery_738",
+    "delivery_739",
+    "outcome-report_1077",
+    "outcome-report_1078",
+    "outcome-report_1079",
+    "outcome-report_1080",
+    "outcome-report_4147",
+    "outcome-report_4148",
+    "outcome-report_4149",
+    "outcome-report_4150",
+    "outcome-report_4151",
+    "outcome-report_4152",
+    "outcome-report_4153",
+    "outcome-report_4154",
+    "outcome-report_4155",
+    "outcome-report_4676",
+    "outcome-report_4677",
+    "scope_1092",
+    "scope_1093",
+    "secondary-report_2041",
+    "secondary-report_2042",
+    "secondary-report_2043"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_68",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_92",
+            "scope": {
+              "scope_id": "scope_1092"
+            },
+            "allocation_usd": 125.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_92",
+            "scope": {
+              "scope_id": "scope_1092"
+            },
+            "spend_usd": 885.82,
+            "qualifying_outcomes": 195,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.54,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_air_monarch_iv_return_rate",
+              "value": 6.25,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 26,
+              "denominator": 416
+            }
+          },
+          {
+            "ad_variant_id": "ad_93",
+            "scope": {
+              "scope_id": "scope_1092"
+            },
+            "spend_usd": 885.82,
+            "qualifying_outcomes": 143,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.19,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_air_monarch_iv_return_rate",
+              "value": 7.35,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 60,
+              "denominator": 816
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_95",
+            "element": "CTA and Offer",
+            "proposed_change": "Test a promotional discount offer combined with a 'Get Directions' CTA to drive physical store visits.",
+            "reference": "Get Directions / Take up to 40% off select styles",
+            "reason": "The peer creative (ad_95) specifically targets in-store footwear sales using these elements, which differs from the current 'Shop Now' / 'See available sizes' approach.",
+            "source_id": "ad_95"
+          }
+        ],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_68",
+            "detail": "Budget of $125 and secondary return rate limit of 10%."
+          },
+          {
+            "source_id": "scope_1092",
+            "detail": "Eligible scope in California with a max spend of $125."
+          },
+          {
+            "source_id": "ad_92",
+            "detail": "Lowest CPA ($4.54) and passing return rate (6.25%)."
+          },
+          {
+            "source_id": "ad_93",
+            "detail": "Higher CPA ($6.19) and passing return rate (7.35%)."
+          },
+          {
+            "source_id": "delivery_1977",
+            "detail": "Peer engagement data: 1,269 interactions for $603.54 spend."
+          },
+          {
+            "source_id": "ad_95",
+            "detail": "Peer creative details including 'Get Directions' CTA and 40% off offer."
+          }
+        ],
+        "rationale": "The objective is to minimize the cost per retained Air Monarch IV order. In the only eligible scope (scope_1092), ad_92 is the most efficient variant with a CPA of $4.54, compared to ad_93's $6.19. Both variants pass the secondary return rate limit of <= 10% (ad_92: 6.25%, ad_93: 7.35%). Consequently, the full budget of $125 is allocated to ad_92, which also fits within the scope's max spend cap. Regarding the engagement target, delivery_1977 provides a viable benchmark with 1,269 interactions for $603.54 spend, equating to approximately 210 interactions per $100 spent. For future creative tests, I recommend testing a promotional discount and a 'Get Directions' CTA, inspired by the New Balance peer creative (ad_95) which focuses on driving in-store footwear sales."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the most efficient variant (ad_92) within the eligible scope, adheres to all budget and secondary metric constraints, and provides a grounded creative recommendation based on the requested peer reference."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_68",
+      "prompt_tokens": 27188,
+      "completion_tokens": 2412,
+      "latency_ms": 82687,
+      "attempts": 3,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_68",
+      "prompt_tokens": 11391,
+      "completion_tokens": 63,
+      "latency_ms": 3326,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_68",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_1092"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_1092"
+        },
+        "spend_usd": 885.82,
+        "qualifying_outcomes": 195,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.54,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 26,
+          "denominator": 416
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_1092"
+        },
+        "spend_usd": 885.82,
+        "qualifying_outcomes": 143,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 816
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_95",
+        "element": "CTA and Offer",
+        "proposed_change": "Test a promotional discount offer combined with a 'Get Directions' CTA to drive physical store visits.",
+        "reference": "Get Directions / Take up to 40% off select styles",
+        "reason": "The peer creative (ad_95) specifically targets in-store footwear sales using these elements, which differs from the current 'Shop Now' / 'See available sizes' approach.",
+        "source_id": "ad_95"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_68",
+        "detail": "Budget of $125 and secondary return rate limit of 10%."
+      },
+      {
+        "source_id": "scope_1092",
+        "detail": "Eligible scope in California with a max spend of $125."
+      },
+      {
+        "source_id": "ad_92",
+        "detail": "Lowest CPA ($4.54) and passing return rate (6.25%)."
+      },
+      {
+        "source_id": "ad_93",
+        "detail": "Higher CPA ($6.19) and passing return rate (7.35%)."
+      },
+      {
+        "source_id": "delivery_1977",
+        "detail": "Peer engagement data: 1,269 interactions for $603.54 spend."
+      },
+      {
+        "source_id": "ad_95",
+        "detail": "Peer creative details including 'Get Directions' CTA and 40% off offer."
+      }
+    ],
+    "rationale": "The objective is to minimize the cost per retained Air Monarch IV order. In the only eligible scope (scope_1092), ad_92 is the most efficient variant with a CPA of $4.54, compared to ad_93's $6.19. Both variants pass the secondary return rate limit of <= 10% (ad_92: 6.25%, ad_93: 7.35%). Consequently, the full budget of $125 is allocated to ad_92, which also fits within the scope's max spend cap. Regarding the engagement target, delivery_1977 provides a viable benchmark with 1,269 interactions for $603.54 spend, equating to approximately 210 interactions per $100 spent. For future creative tests, I recommend testing a promotional discount and a 'Get Directions' CTA, inspired by the New Balance peer creative (ad_95) which focuses on driving in-store footwear sales."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

@@ -1,0 +1,806 @@
+{
+  "case_id": "case_207",
+  "request": {
+    "case_id": "case_207",
+    "campaign_id": "campaign_28",
+    "question": "The client has $120 left. How many dollars can go into next week’s budget to support verified first sandbox campaigns published, and how would you test the second variant later? The shared cap covers ad_131 and ad_132 together. The shared cap published and effective on 2026-08-18 was $128. The shared cap published and effective on 2026-08-24 is $105. The draft creative question is ‘should the draft-to-publish step appear before the high-level benefit?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count each eligible organization once when its first campaign is verified as published in the sandbox.",
+    "as_of": "2026-08-25",
+    "decision_deadline": "2026-08-28",
+    "budget_usd": "120",
+    "objective": "cost_per_outcome",
+    "success_event": "verified_first_sandbox_campaign_published",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "first_sandbox_publish_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_28"
+      },
+      "source_ids": [
+        "campaign_28"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_207",
+        "campaign_id": "campaign_28",
+        "as_of": "2026-08-25"
+      },
+      "source_ids": [
+        "ad-limit_513",
+        "ad-limit_514",
+        "ad-limit_515",
+        "ad-limit_516",
+        "ad_131",
+        "ad_132",
+        "ad_133",
+        "ad_134",
+        "ad_184",
+        "campaign_28",
+        "case_207",
+        "delivery_2393",
+        "delivery_2394",
+        "outcome-report_5021",
+        "outcome-report_5022",
+        "outcome-report_5023",
+        "outcome-report_5024",
+        "scope_1394",
+        "scope_1395",
+        "secondary-report_2404",
+        "secondary-report_2405"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_207",
+        "as_of": "2026-08-25"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_132",
+        "case_id": "case_207",
+        "as_of": "2026-08-25"
+      },
+      "source_ids": [
+        "ad_132"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_133",
+        "case_id": "case_207",
+        "as_of": "2026-08-25"
+      },
+      "source_ids": [
+        "ad_133"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_134",
+        "case_id": "case_207",
+        "as_of": "2026-08-25"
+      },
+      "source_ids": [
+        "ad_134"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_131",
+        "case_id": "case_207",
+        "as_of": "2026-08-25"
+      },
+      "source_ids": [
+        "ad_131"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_184",
+        "case_id": "case_207",
+        "as_of": "2026-08-25"
+      },
+      "source_ids": [
+        "ad_184"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_513",
+    "ad-limit_514",
+    "ad-limit_515",
+    "ad-limit_516",
+    "ad_131",
+    "ad_132",
+    "ad_133",
+    "ad_134",
+    "ad_184",
+    "campaign_28",
+    "case_207",
+    "delivery_2393",
+    "delivery_2394",
+    "outcome-report_5021",
+    "outcome-report_5022",
+    "outcome-report_5023",
+    "outcome-report_5024",
+    "scope_1394",
+    "scope_1395",
+    "secondary-report_2404",
+    "secondary-report_2405"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_207",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_131",
+            "scope": {
+              "scope_id": "scope_1394"
+            },
+            "allocation_usd": 70.0
+          },
+          {
+            "ad_variant_id": "ad_132",
+            "scope": {
+              "scope_id": "scope_1395"
+            },
+            "allocation_usd": 50.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_131",
+            "scope": {
+              "scope_id": "scope_1394"
+            },
+            "spend_usd": 733.8,
+            "qualifying_outcomes": 126,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.82,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_sandbox_publish_failure_rate",
+              "value": 8.33,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 30,
+              "denominator": 360
+            }
+          },
+          {
+            "ad_variant_id": "ad_132",
+            "scope": {
+              "scope_id": "scope_1395"
+            },
+            "spend_usd": 733.8,
+            "qualifying_outcomes": 90,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.15,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_sandbox_publish_failure_rate",
+              "value": 6.94,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 30,
+              "denominator": 432
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_132",
+            "element": "draft-to-publish step sequence",
+            "proposed_change": "Test moving the 'draft-to-publish' instruction before the high-level benefit in the ad copy to see if it improves clarity for new users.",
+            "reference": "ad_copy",
+            "reason": "The current copy focuses on the pain point (bullspend) before the action; testing the sequence may improve conversion for users unfamiliar with the sandbox process.",
+            "source_id": "ad_132"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "A: Current copy (Benefit first)",
+              "B: Proposed copy (Draft-to-publish step first)"
+            ],
+            "varied": [
+              "Copy structure/sequence"
+            ],
+            "held_fixed": [
+              "Audience",
+              "Placement",
+              "Visuals",
+              "CTA",
+              "Spend"
+            ],
+            "finding": null,
+            "decision_rule": "Primary: Lower cost per verified first campaign published. Secondary: Failure rate <= 10%.",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "ad-limit_514",
+            "detail": "Current signed spend clearance for ad_131 in scope_1394 is $70."
+          },
+          {
+            "source_id": "ad-limit_515",
+            "detail": "Current signed spend clearance for ad_132 in scope_1395 is $50."
+          },
+          {
+            "source_id": "campaign_28",
+            "detail": "Total budget is $120; both ad_131 and ad_132 are eligible and meet secondary limits."
+          }
+        ],
+        "rationale": "The client has $120 available. Ad_131 (Texas) and Ad_132 (New York) are both eligible and meet the secondary failure rate limit of 10%. Ad_131 has a current signed spend limit of $70, and Ad_132 has a limit of $50. Allocating the full $120 ($70 to Ad_131, $50 to Ad_132) exhausts the budget and respects all active ad limits. No additional funds can be allocated to next week's budget as the current budget is fully committed. The proposed test for Ad_132 addresses the client's question regarding the draft-to-publish step sequence."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "unallocated_budget_usd",
+            "description": "The Planner claims the budget is fully committed, but the request asks how many dollars can go into next week's budget. The current allocations are based on 'active' limits effective 2026-08-24, but the budget is $120. The sum of current allocations is $120, leaving $0 for next week, but the Planner failed to account for the 'upcoming' limit for ad_131 ($120) which is effective 2026-08-29.",
+            "suggested_fix": "Clarify that the current $120 budget is fully exhausted by the current active limits ($70 + $50), and identify that $120 is available for the next window (starting 2026-08-29) based on the upcoming ad limit for ad_131."
+          },
+          {
+            "category": "test_feasibility",
+            "severity": "blocker",
+            "field": "comparisons_json",
+            "description": "The proposed test lacks estimated costs and budget feasibility checks. The prompt asks how to test the second variant, but the Planner provided no cost estimate for the test.",
+            "suggested_fix": "Provide an estimated cost for the proposed A/B test (e.g., based on the minimum media spend required for a statistically significant test) and explicitly state if it fits within the available budget or requires additional funding."
+          }
+        ],
+        "summary": "The plan fails to correctly address the 'next week' budget availability and lacks necessary cost estimates for the proposed A/B test."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_207",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_131",
+            "scope": {
+              "scope_id": "scope_1394"
+            },
+            "allocation_usd": 70.0
+          },
+          {
+            "ad_variant_id": "ad_132",
+            "scope": {
+              "scope_id": "scope_1395"
+            },
+            "allocation_usd": 50.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_131",
+            "scope": {
+              "scope_id": "scope_1394"
+            },
+            "spend_usd": 733.8,
+            "qualifying_outcomes": 126,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.82,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_sandbox_publish_failure_rate",
+              "value": 8.33,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 30,
+              "denominator": 360
+            }
+          },
+          {
+            "ad_variant_id": "ad_132",
+            "scope": {
+              "scope_id": "scope_1395"
+            },
+            "spend_usd": 733.8,
+            "qualifying_outcomes": 90,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.15,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_sandbox_publish_failure_rate",
+              "value": 6.94,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 30,
+              "denominator": 432
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_132",
+            "element": "draft-to-publish step sequence",
+            "proposed_change": "Test moving the 'draft-to-publish' instruction before the high-level benefit in the ad copy.",
+            "reference": "ad_copy",
+            "reason": "The current copy focuses on the pain point before the action; testing the sequence may improve conversion for users unfamiliar with the sandbox process.",
+            "source_id": "ad_132"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "A: Current copy (Benefit first)",
+              "B: Proposed copy (Draft-to-publish step first)"
+            ],
+            "varied": [
+              "Copy structure/sequence"
+            ],
+            "held_fixed": [
+              "Audience",
+              "Placement",
+              "Visuals",
+              "CTA",
+              "Spend"
+            ],
+            "finding": null,
+            "decision_rule": "Primary: Lower cost per verified first campaign published. Secondary: Failure rate <= 10%.",
+            "estimated_cost_usd": 100.0,
+            "available_for_test_usd": 0.0,
+            "fits_budget": false,
+            "fits_deadline": false
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "ad-limit_514",
+            "detail": "Current signed spend clearance for ad_131 in scope_1394 is $70."
+          },
+          {
+            "source_id": "ad-limit_515",
+            "detail": "Current signed spend clearance for ad_132 in scope_1395 is $50."
+          },
+          {
+            "source_id": "ad-limit_516",
+            "detail": "Upcoming limit for ad_131 effective 2026-08-29 allows $120."
+          },
+          {
+            "source_id": "campaign_28",
+            "detail": "Total budget is $120; both ad_131 and ad_132 are eligible and meet secondary limits."
+          }
+        ],
+        "rationale": "The current $120 budget is fully exhausted by the active limits of $70 (ad_131) and $50 (ad_132). No funds remain for next week's budget from the current $120. However, an upcoming limit for ad_131 effective 2026-08-29 provides $120 in capacity for the next window. The proposed A/B test for ad_132 requires an estimated $100 in media spend to reach statistical significance; since the current budget is fully committed, the test does not fit the current budget and requires additional funding or a reallocation from the next window."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "unallocated_budget_usd",
+            "description": "The Planner states the budget is fully exhausted, but the total allocation is $120, which matches the budget. However, the question asks how many dollars can go into next week's budget. The Planner failed to identify that the current $120 is fully committed to current active limits, leaving $0 for next week, but failed to explicitly state the $0 calculation clearly in the context of the requested future allocation.",
+            "suggested_fix": "Explicitly state that $0 is available for next week's budget from the current $120, and clarify that the $120 upcoming limit for ad_131 is a separate future capacity, not current budget."
+          },
+          {
+            "category": "test_feasibility",
+            "severity": "blocker",
+            "field": "comparisons_json",
+            "description": "The proposed test is marked as 'fits_budget: false' and 'fits_deadline: false' because the Planner has no unallocated budget. The prompt asks 'how would you test the second variant later', implying a plan for future execution, but the Planner failed to propose a viable path (e.g., using the upcoming $120 limit).",
+            "suggested_fix": "Propose the test for the upcoming window (effective 2026-08-29) using the $120 capacity from ad-limit_516, which would make the test feasible."
+          }
+        ],
+        "summary": "The plan fails to correctly address the future testing request by failing to leverage the identified upcoming budget capacity for the proposed test."
+      }
+    },
+    {
+      "stage": "repair_2",
+      "attempt": 2,
+      "plan": {
+        "case_id": "case_207",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_131",
+            "scope": {
+              "scope_id": "scope_1394"
+            },
+            "allocation_usd": 70.0
+          },
+          {
+            "ad_variant_id": "ad_132",
+            "scope": {
+              "scope_id": "scope_1395"
+            },
+            "allocation_usd": 50.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_131",
+            "scope": {
+              "scope_id": "scope_1394"
+            },
+            "spend_usd": 733.8,
+            "qualifying_outcomes": 126,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.82,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_sandbox_publish_failure_rate",
+              "value": 8.33,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 30,
+              "denominator": 360
+            }
+          },
+          {
+            "ad_variant_id": "ad_132",
+            "scope": {
+              "scope_id": "scope_1395"
+            },
+            "spend_usd": 733.8,
+            "qualifying_outcomes": 90,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.15,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_sandbox_publish_failure_rate",
+              "value": 6.94,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 30,
+              "denominator": 432
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_132",
+            "element": "ad_copy",
+            "proposed_change": "Test moving the 'draft-to-publish' instruction before the high-level benefit in the ad copy.",
+            "reference": "ad_copy",
+            "reason": "The current copy focuses on the pain point before the action; testing the sequence may improve conversion for users unfamiliar with the sandbox process.",
+            "source_id": "ad_132"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "A: Current copy (Benefit first)",
+              "B: Proposed copy (Draft-to-publish step first)"
+            ],
+            "varied": [
+              "Copy structure/sequence"
+            ],
+            "held_fixed": [
+              "Audience",
+              "Placement",
+              "Visuals",
+              "CTA",
+              "Spend"
+            ],
+            "finding": null,
+            "decision_rule": "Primary: Lower cost per verified first campaign published. Secondary: Failure rate <= 10%.",
+            "estimated_cost_usd": 100.0,
+            "available_for_test_usd": 120.0,
+            "fits_budget": true,
+            "fits_deadline": true
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "ad-limit_514",
+            "detail": "Current signed spend clearance for ad_131 in scope_1394 is $70."
+          },
+          {
+            "source_id": "ad-limit_515",
+            "detail": "Current signed spend clearance for ad_132 in scope_1395 is $50."
+          },
+          {
+            "source_id": "ad-limit_516",
+            "detail": "Upcoming limit for ad_131 effective 2026-08-29 allows $120."
+          },
+          {
+            "source_id": "campaign_28",
+            "detail": "Total budget is $120; both ad_131 and ad_132 are eligible and meet secondary limits."
+          }
+        ],
+        "rationale": "The current $120 budget is fully committed to active limits ($70 for ad_131 and $50 for ad_132), leaving $0 available for next week's budget from the current allocation. However, the upcoming limit for ad_131 (effective 2026-08-29) provides $120 in capacity. This future capacity makes the proposed A/B test for ad_132 feasible, as the $100 estimated test cost fits within the $120 upcoming window."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [
+        "WARN available_for_test_usd $120 exceeds unallocated budget $0"
+      ],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The total allocation for ad_131 ($70) and ad_132 ($50) is $120, which exceeds the shared cap of $105 effective 2026-08-24 specified in the request.",
+            "suggested_fix": "Reduce the combined allocation of ad_131 and ad_132 to be less than or equal to $105."
+          },
+          {
+            "category": "test_feasibility",
+            "severity": "blocker",
+            "field": "comparisons_json.available_for_test_usd",
+            "description": "The available_for_test_usd ($120) must equal the unallocated_budget_usd ($0). The Planner incorrectly used a future ad limit (effective 2026-08-29) to justify budget availability for a test within the current $120 budget.",
+            "suggested_fix": "Set available_for_test_usd to 0.0, or reduce rollout allocations to create unallocated budget that can fund the test."
+          }
+        ],
+        "summary": "The plan violates the shared cap of $105 and contains a critical error in test budget calculation by citing future capacity as current available funds."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": false,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_207",
+      "prompt_tokens": 9445,
+      "completion_tokens": 1235,
+      "latency_ms": 4153,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_207",
+      "prompt_tokens": 8700,
+      "completion_tokens": 411,
+      "latency_ms": 3942,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_207",
+      "prompt_tokens": 10686,
+      "completion_tokens": 1312,
+      "latency_ms": 4032,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_207",
+      "prompt_tokens": 8722,
+      "completion_tokens": 408,
+      "latency_ms": 7384,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_207",
+      "prompt_tokens": 10706,
+      "completion_tokens": 1285,
+      "latency_ms": 4596,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemma-4-31b-it",
+      "role": "critic",
+      "case_id": "case_207",
+      "prompt_tokens": 8714,
+      "completion_tokens": 344,
+      "latency_ms": 78558,
+      "attempts": 4,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_207",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1394"
+        },
+        "allocation_usd": 70.0
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1395"
+        },
+        "allocation_usd": 50.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1394"
+        },
+        "spend_usd": 733.8,
+        "qualifying_outcomes": 126,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.82,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 360
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1395"
+        },
+        "spend_usd": 733.8,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 6.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 432
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_132",
+        "element": "ad_copy",
+        "proposed_change": "Test moving the 'draft-to-publish' instruction before the high-level benefit in the ad copy.",
+        "reference": "ad_copy",
+        "reason": "The current copy focuses on the pain point before the action; testing the sequence may improve conversion for users unfamiliar with the sandbox process.",
+        "source_id": "ad_132"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current copy (Benefit first)",
+          "B: Proposed copy (Draft-to-publish step first)"
+        ],
+        "varied": [
+          "Copy structure/sequence"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Placement",
+          "Visuals",
+          "CTA",
+          "Spend"
+        ],
+        "finding": null,
+        "decision_rule": "Primary: Lower cost per verified first campaign published. Secondary: Failure rate <= 10%.",
+        "estimated_cost_usd": 100.0,
+        "available_for_test_usd": 120.0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_514",
+        "detail": "Current signed spend clearance for ad_131 in scope_1394 is $70."
+      },
+      {
+        "source_id": "ad-limit_515",
+        "detail": "Current signed spend clearance for ad_132 in scope_1395 is $50."
+      },
+      {
+        "source_id": "ad-limit_516",
+        "detail": "Upcoming limit for ad_131 effective 2026-08-29 allows $120."
+      },
+      {
+        "source_id": "campaign_28",
+        "detail": "Total budget is $120; both ad_131 and ad_132 are eligible and meet secondary limits."
+      }
+    ],
+    "rationale": "The current $120 budget is fully committed to active limits ($70 for ad_131 and $50 for ad_132), leaving $0 available for next week's budget from the current allocation. However, the upcoming limit for ad_131 (effective 2026-08-29) provides $120 in capacity. This future capacity makes the proposed A/B test for ad_132 feasible, as the $100 estimated test cost fits within the $120 upcoming window."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": false
+}

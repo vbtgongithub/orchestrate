@@ -1,0 +1,435 @@
+{
+  "case_id": "case_37",
+  "request": {
+    "case_id": "case_37",
+    "campaign_id": "campaign_21",
+    "question": "The latest performance deck credits one creative for fulfilled first app orders. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+    "as_of": "2026-10-15",
+    "decision_deadline": "2026-10-19",
+    "budget_usd": "130",
+    "objective": "cost_per_outcome",
+    "success_event": "fulfilled_first_app_order_from_new_install",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "seven_day_uninstall_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_21"
+      },
+      "source_ids": [
+        "campaign_21"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_37",
+        "campaign_id": "campaign_21",
+        "as_of": "2026-10-15"
+      },
+      "source_ids": [
+        "ad-limit_131",
+        "ad-limit_132",
+        "ad_100",
+        "ad_174",
+        "ad_97",
+        "ad_98",
+        "ad_99",
+        "campaign_21",
+        "case_37",
+        "delivery_1314",
+        "delivery_1315",
+        "delivery_1316",
+        "outcome-report_2767",
+        "outcome-report_2768",
+        "outcome-report_2769",
+        "outcome-report_2770",
+        "outcome-report_2771",
+        "outcome-report_2772",
+        "outcome-report_2773",
+        "scope_655",
+        "scope_656",
+        "secondary-report_1383",
+        "secondary-report_1384",
+        "secondary-report_1385"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_37",
+        "as_of": "2026-10-15"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_99",
+        "case_id": "case_37",
+        "as_of": "2026-10-15"
+      },
+      "source_ids": [
+        "ad_99"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_100",
+        "case_id": "case_37",
+        "as_of": "2026-10-15"
+      },
+      "source_ids": [
+        "ad_100"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_98",
+        "case_id": "case_37",
+        "as_of": "2026-10-15"
+      },
+      "source_ids": [
+        "ad_98"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_97",
+        "case_id": "case_37",
+        "as_of": "2026-10-15"
+      },
+      "source_ids": [
+        "ad_97"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_174",
+        "case_id": "case_37",
+        "as_of": "2026-10-15"
+      },
+      "source_ids": [
+        "ad_174"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_131",
+    "ad-limit_132",
+    "ad_100",
+    "ad_174",
+    "ad_97",
+    "ad_98",
+    "ad_99",
+    "campaign_21",
+    "case_37",
+    "delivery_1314",
+    "delivery_1315",
+    "delivery_1316",
+    "outcome-report_2767",
+    "outcome-report_2768",
+    "outcome-report_2769",
+    "outcome-report_2770",
+    "outcome-report_2771",
+    "outcome-report_2772",
+    "outcome-report_2773",
+    "scope_655",
+    "scope_656",
+    "secondary-report_1383",
+    "secondary-report_1384",
+    "secondary-report_1385"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_37",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_98",
+            "scope": {
+              "scope_id": "scope_655"
+            },
+            "allocation_usd": 65.0
+          },
+          {
+            "ad_variant_id": "ad_98",
+            "scope": {
+              "scope_id": "scope_656"
+            },
+            "allocation_usd": 35.0
+          }
+        ],
+        "unallocated_budget_usd": 30.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_98",
+            "scope": {
+              "scope_id": "scope_655"
+            },
+            "spend_usd": 1045.0,
+            "qualifying_outcomes": 154,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.79,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 7.91,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 88,
+              "denominator": 1112
+            }
+          },
+          {
+            "ad_variant_id": "ad_98",
+            "scope": {
+              "scope_id": "scope_656"
+            },
+            "spend_usd": 1110.34,
+            "qualifying_outcomes": 55,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 20.19,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 6.25,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 22,
+              "denominator": 352
+            }
+          },
+          {
+            "ad_variant_id": "ad_97",
+            "scope": {
+              "scope_id": "scope_655"
+            },
+            "spend_usd": 1045.0,
+            "qualifying_outcomes": 88,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 11.88,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 5.88,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 33,
+              "denominator": 561
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_37",
+            "detail": "Objective is cost per fulfilled first app order; secondary limit is 10% uninstall rate."
+          },
+          {
+            "source_id": "ad_98",
+            "detail": "Ad 98 is the top-performing creative for fulfilled first app orders."
+          },
+          {
+            "source_id": "scope_655",
+            "detail": "Scope 655 (Colorado) has a max spend of $65."
+          },
+          {
+            "source_id": "scope_656",
+            "detail": "Scope 656 (Texas) has a max spend of $35."
+          }
+        ],
+        "rationale": "Ad 98 is the clear winner for fulfilled first app orders, achieving a cost per outcome of $6.79 in Colorado (scope_655) compared to $11.88 for ad 97. Both ad 98 and ad 97 meet the secondary uninstall rate limit of 10%. We have allocated the full remaining capacity for ad 98 in both Colorado ($65) and Texas ($35). The remaining $30 of the $130 budget is unallocated as all eligible, passing scopes have reached their maximum spend caps."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the top-performing creative (ad_98), respects all scope caps, and adheres to the secondary metric constraints."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_37",
+      "prompt_tokens": 9391,
+      "completion_tokens": 1146,
+      "latency_ms": 5029,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_37",
+      "prompt_tokens": 8516,
+      "completion_tokens": 50,
+      "latency_ms": 4195,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_37",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_655"
+        },
+        "allocation_usd": 65.0
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_656"
+        },
+        "allocation_usd": 35.0
+      }
+    ],
+    "unallocated_budget_usd": 30.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_655"
+        },
+        "spend_usd": 1045.0,
+        "qualifying_outcomes": 154,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.91,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 88,
+          "denominator": 1112
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_656"
+        },
+        "spend_usd": 1110.34,
+        "qualifying_outcomes": 55,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 20.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 22,
+          "denominator": 352
+        }
+      },
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_655"
+        },
+        "spend_usd": 1045.0,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 33,
+          "denominator": 561
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_37",
+        "detail": "Objective is cost per fulfilled first app order; secondary limit is 10% uninstall rate."
+      },
+      {
+        "source_id": "ad_98",
+        "detail": "Ad 98 is the top-performing creative for fulfilled first app orders."
+      },
+      {
+        "source_id": "scope_655",
+        "detail": "Scope 655 (Colorado) has a max spend of $65."
+      },
+      {
+        "source_id": "scope_656",
+        "detail": "Scope 656 (Texas) has a max spend of $35."
+      }
+    ],
+    "rationale": "Ad 98 is the clear winner for fulfilled first app orders, achieving a cost per outcome of $6.79 in Colorado (scope_655) compared to $11.88 for ad 97. Both ad 98 and ad 97 meet the secondary uninstall rate limit of 10%. We have allocated the full remaining capacity for ad 98 in both Colorado ($65) and Texas ($35). The remaining $30 of the $130 budget is unallocated as all eligible, passing scopes have reached their maximum spend caps."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

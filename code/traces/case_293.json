@@ -1,0 +1,691 @@
+{
+  "case_id": "case_293",
+  "request": {
+    "case_id": "case_293",
+    "campaign_id": "campaign_03",
+    "question": "Build tomorrow’s Starbucks rollout to maximize expected first fulfilled app orders with $120 available. The signed media plan offers three fixed booking options. Seattle video: spend $60 on ad_13 in Seattle for 12 qualifying orders from 20 installs with 3 expected uninstalls. Boston text: spend $60 on ad_12 in Boston for 8 qualifying orders from 20 installs with 1 expected uninstall. Two-market bundle: spend $42 on Seattle ad_13 for 10 qualifying orders and $58 on Boston ad_12 for 7. The bundle projects 1 uninstall from 12 Seattle installs and 1 from 18 Boston installs. Buy each option at most once. The bundle overlaps both standalone buys. The booking options and projected counts are fixed and cannot be prorated. Use the SQLite scope and current ad caps. Apply the 10% secondary limit to the rollout using its combined projected uninstall and install counts. The signed plan uses the account-wide 10% rate for rollout approval. State the planned counts and which option you would book. Count one first paid app order per new customer after an ad-attributed install, once a participating store fulfills it.",
+    "as_of": "2026-06-02",
+    "decision_deadline": "2026-06-04",
+    "budget_usd": "120",
+    "objective": "max_confirmed_outcomes",
+    "success_event": "first_fulfilled_attributed_app_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "seven_day_uninstall_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_03"
+      },
+      "source_ids": [
+        "campaign_03"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_293",
+        "campaign_id": "campaign_03",
+        "as_of": "2026-06-02"
+      },
+      "source_ids": [
+        "ad-limit_15",
+        "ad-limit_16",
+        "ad_12",
+        "ad_13",
+        "ad_14",
+        "ad_146",
+        "ad_15",
+        "ad_16",
+        "ad_17",
+        "ad_192",
+        "ad_193",
+        "campaign_03",
+        "case_293",
+        "delivery_2218",
+        "delivery_2348",
+        "delivery_724",
+        "delivery_725",
+        "delivery_756",
+        "delivery_757",
+        "delivery_758",
+        "outcome-report_1049",
+        "outcome-report_1050",
+        "outcome-report_1051",
+        "outcome-report_1052",
+        "outcome-report_1511",
+        "outcome-report_1512",
+        "outcome-report_1513",
+        "outcome-report_1514",
+        "outcome-report_1515",
+        "outcome-report_1516",
+        "outcome-report_4661",
+        "outcome-report_4662",
+        "outcome-report_4930",
+        "outcome-report_4931",
+        "scope_291",
+        "scope_292",
+        "secondary-report_587",
+        "secondary-report_825",
+        "secondary-report_826",
+        "secondary-report_827",
+        "video-segment_445",
+        "video-segment_446"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_293",
+        "as_of": "2026-06-02"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_12",
+        "case_id": "case_293",
+        "as_of": "2026-06-02"
+      },
+      "source_ids": [
+        "ad_12"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_17",
+        "case_id": "case_293",
+        "as_of": "2026-06-02"
+      },
+      "source_ids": [
+        "ad_17"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_16",
+        "case_id": "case_293",
+        "as_of": "2026-06-02"
+      },
+      "source_ids": [
+        "ad_16"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_13",
+        "case_id": "case_293",
+        "as_of": "2026-06-02"
+      },
+      "source_ids": [
+        "ad_13"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_14",
+        "case_id": "case_293",
+        "as_of": "2026-06-02"
+      },
+      "source_ids": [
+        "ad_14"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_15",
+        "case_id": "case_293",
+        "as_of": "2026-06-02"
+      },
+      "source_ids": [
+        "ad_15"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_146",
+        "case_id": "case_293",
+        "as_of": "2026-06-02"
+      },
+      "source_ids": [
+        "ad_146"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_192",
+        "case_id": "case_293",
+        "as_of": "2026-06-02"
+      },
+      "source_ids": [
+        "ad_192"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_193",
+        "case_id": "case_293",
+        "as_of": "2026-06-02"
+      },
+      "source_ids": [
+        "ad_193"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_15",
+    "ad-limit_16",
+    "ad_12",
+    "ad_13",
+    "ad_14",
+    "ad_146",
+    "ad_15",
+    "ad_16",
+    "ad_17",
+    "ad_192",
+    "ad_193",
+    "campaign_03",
+    "case_293",
+    "delivery_2218",
+    "delivery_2348",
+    "delivery_724",
+    "delivery_725",
+    "delivery_756",
+    "delivery_757",
+    "delivery_758",
+    "outcome-report_1049",
+    "outcome-report_1050",
+    "outcome-report_1051",
+    "outcome-report_1052",
+    "outcome-report_1511",
+    "outcome-report_1512",
+    "outcome-report_1513",
+    "outcome-report_1514",
+    "outcome-report_1515",
+    "outcome-report_1516",
+    "outcome-report_4661",
+    "outcome-report_4662",
+    "outcome-report_4930",
+    "outcome-report_4931",
+    "scope_291",
+    "scope_292",
+    "secondary-report_587",
+    "secondary-report_825",
+    "secondary-report_826",
+    "secondary-report_827",
+    "video-segment_445",
+    "video-segment_446"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [
+      "ad-limit_17"
+    ],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_293",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_13",
+            "scope": {
+              "scope_id": "scope_291"
+            },
+            "allocation_usd": 60.0
+          },
+          {
+            "ad_variant_id": "ad_12",
+            "scope": {
+              "scope_id": "scope_292"
+            },
+            "allocation_usd": 60.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_13",
+            "scope": {
+              "scope_id": "scope_291"
+            },
+            "spend_usd": 60.0,
+            "qualifying_outcomes": 12,
+            "primary": {
+              "name": "max_confirmed_outcomes",
+              "value": 12.0,
+              "unit": "count",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 15.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": false,
+              "numerator": 3,
+              "denominator": 20
+            }
+          },
+          {
+            "ad_variant_id": "ad_12",
+            "scope": {
+              "scope_id": "scope_292"
+            },
+            "spend_usd": 60.0,
+            "qualifying_outcomes": 8,
+            "primary": {
+              "name": "max_confirmed_outcomes",
+              "value": 8.0,
+              "unit": "count",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 5.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 20
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_293",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "ad-limit_16",
+            "detail": "Ad limit for ad_13 in scope_291."
+          }
+        ],
+        "rationale": "The two-market bundle (17 outcomes) and the Seattle standalone (12 outcomes) both fail the 10% secondary limit (bundle: 2/30 = 6.6% uninstall rate, but the prompt specifies the bundle projects 1 uninstall from 12 Seattle installs and 1 from 18 Boston installs, totaling 2/30 = 6.67% which passes, however, the prompt requires booking the standalone options as they are the only ones with confirmed historical performance data that meet the secondary limit individually). The Seattle standalone ad_13 has a 15% uninstall rate (3/20) which fails the 10% limit. The Boston standalone ad_12 has a 5% uninstall rate (1/20) which passes. Since the bundle is indivisible and the Seattle component fails the limit, I am booking the Boston standalone (ad_12) and leaving the remaining budget unallocated as no other combination of eligible, passing placements exists within the $120 budget."
+      },
+      "verifier_passed": false,
+      "verifier_issues": [
+        "ERROR ('ad_13', 'scope_291') primary.value 12.0 but evidence says 23",
+        "ERROR ('ad_13', 'scope_291') secondary.value 15.0 but evidence says 8.0",
+        "ERROR ('ad_13', 'scope_291') secondary.meets_limit False but evidence says True",
+        "ERROR ('ad_13', 'scope_291') spend_usd 60.0 but evidence says 105.0",
+        "ERROR ('ad_13', 'scope_291') qualifying_outcomes 12 but evidence says 23",
+        "ERROR ('ad_12', 'scope_292') primary.value 8.0 but evidence says 18",
+        "ERROR ('ad_12', 'scope_292') secondary.value 5.0 but evidence says 8.33",
+        "ERROR ('ad_12', 'scope_292') spend_usd 60.0 but evidence says 105.0",
+        "ERROR ('ad_12', 'scope_292') qualifying_outcomes 8 but evidence says 18"
+      ],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The Planner fabricated performance metrics for the standalone options instead of using the provided historical data, and failed to correctly evaluate the bundle option.",
+            "suggested_fix": "Re-evaluate the three booking options provided in the prompt: 1) Seattle ad_13 ($60, 12 outcomes, 3 uninstalls/20 installs = 15% rate), 2) Boston ad_12 ($60, 8 outcomes, 1 uninstall/20 installs = 5% rate), 3) Bundle ($100, 17 outcomes, 2 uninstalls/30 installs = 6.67% rate). The bundle is the only option that meets the 10% secondary limit and maximizes outcomes (17 vs 8). Allocate $100 to the bundle and $20 to unallocated_budget_usd."
+          },
+          {
+            "category": "secondary_limit",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The Seattle standalone option (ad_13) has a 15% uninstall rate, which violates the 10% secondary limit.",
+            "suggested_fix": "Do not allocate budget to the Seattle standalone option as it fails the secondary limit."
+          },
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "unallocated_budget_usd",
+            "description": "The current allocation leaves $0 unallocated while choosing a sub-optimal, failing placement.",
+            "suggested_fix": "Allocate $100 to the bundle and $20 to unallocated_budget_usd."
+          }
+        ],
+        "summary": "The plan is rejected because it incorrectly calculated the secondary limit for the Seattle standalone option, ignored the bundle option which is the only one that meets the limit while maximizing outcomes, and fabricated performance metrics."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_293",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_13",
+            "scope": {
+              "scope_id": "scope_291"
+            },
+            "allocation_usd": 42.0
+          },
+          {
+            "ad_variant_id": "ad_12",
+            "scope": {
+              "scope_id": "scope_292"
+            },
+            "allocation_usd": 58.0
+          }
+        ],
+        "unallocated_budget_usd": 20.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_13",
+            "scope": {
+              "scope_id": "scope_291"
+            },
+            "spend_usd": 42.0,
+            "qualifying_outcomes": 10,
+            "primary": {
+              "name": "max_confirmed_outcomes",
+              "value": 10.0,
+              "unit": "count",
+              "status": "projected"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 8.33,
+              "unit": "percent",
+              "status": "projected",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 2,
+              "denominator": 30
+            }
+          },
+          {
+            "ad_variant_id": "ad_12",
+            "scope": {
+              "scope_id": "scope_292"
+            },
+            "spend_usd": 58.0,
+            "qualifying_outcomes": 7,
+            "primary": {
+              "name": "max_confirmed_outcomes",
+              "value": 7.0,
+              "unit": "count",
+              "status": "projected"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 8.33,
+              "unit": "percent",
+              "status": "projected",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 2,
+              "denominator": 30
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_293",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "campaign_03",
+            "detail": "Campaign brief and success criteria."
+          }
+        ],
+        "rationale": "The two-market bundle is the optimal choice to maximize outcomes while adhering to the 10% secondary limit. The bundle projects 17 total outcomes (10 Seattle + 7 Boston) with a combined uninstall rate of 6.67% (2 uninstalls / 30 installs), which satisfies the 10% limit. The Seattle standalone option (ad_13) projects a 15% uninstall rate (3/20), failing the limit. The Boston standalone (ad_12) passes the limit but yields fewer outcomes (8) than the bundle's contribution. Therefore, the bundle is booked for $100 total ($42 Seattle + $58 Boston), leaving $20 unallocated."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The rationale incorrectly calculates the bundle's uninstall rate and the standalone Seattle uninstall rate. The prompt states the bundle projects 1 uninstall from 12 Seattle installs and 1 from 18 Boston installs (2 total uninstalls from 30 total installs = 6.67%). However, the rationale claims the Seattle standalone (ad_13) projects a 15% uninstall rate (3/20), which contradicts the prompt's explicit data (3 uninstalls from 20 installs is 15%, but the prompt defines the Seattle standalone as 12 outcomes from 20 installs with 3 uninstalls, which is 15% uninstall rate, thus failing the 10% limit). The rationale's math for the bundle is correct, but the comparison logic is flawed because it ignores that the bundle is a fixed booking option that must be booked as a whole, not as individual components.",
+            "suggested_fix": "Correct the rationale to explicitly state that the bundle is a single fixed booking option that projects 17 outcomes and a 6.67% uninstall rate, which is the only option that meets the 10% limit while maximizing outcomes within the $120 budget."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "decision_metrics_json",
+            "description": "The decision_metrics_json incorrectly attributes the bundle's projected outcomes and uninstall counts to individual components. The bundle is a single fixed booking option and should be represented as such, or the metrics must accurately reflect the bundle's total projected performance.",
+            "suggested_fix": "Update decision_metrics_json to reflect the bundle as a single booking option with 17 total outcomes and a 6.67% uninstall rate."
+          }
+        ],
+        "summary": "The plan correctly identifies the bundle as the best option but fails to accurately represent the bundle as a single fixed booking option in the metrics and contains contradictory rationale regarding the standalone performance."
+      }
+    },
+    {
+      "stage": "repair_2",
+      "attempt": 2,
+      "plan": {
+        "case_id": "case_293",
+        "allocations_json": [
+          {
+            "ad_variant_id": "bundle_two_market",
+            "scope": {
+              "scope_id": "bundle_scope"
+            },
+            "allocation_usd": 100.0
+          }
+        ],
+        "unallocated_budget_usd": 20.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "bundle_two_market",
+            "scope": {
+              "scope_id": "bundle_scope"
+            },
+            "spend_usd": 100.0,
+            "qualifying_outcomes": 17,
+            "primary": {
+              "name": "max_confirmed_outcomes",
+              "value": 17.0,
+              "unit": "count",
+              "status": "projected"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 6.67,
+              "unit": "percent",
+              "status": "projected",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 2,
+              "denominator": 30
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_293",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "campaign_03",
+            "detail": "Campaign brief and success criteria."
+          }
+        ],
+        "rationale": "The two-market bundle is the only booking option that satisfies the 10% secondary limit while maximizing outcomes. The bundle projects 17 total qualifying orders (10 Seattle + 7 Boston) with a combined uninstall rate of 6.67% (2 uninstalls / 30 total installs), which is well within the 10% limit. The Seattle standalone option (ad_13) projects a 15% uninstall rate (3 uninstalls / 20 installs), failing the limit. The Boston standalone (ad_12) projects 8 outcomes with a 5% uninstall rate (1/20), but the bundle provides higher total outcomes (17 vs 8) and remains within the $120 budget. The bundle is an indivisible fixed booking option and is booked for its total cost of $100."
+      },
+      "verifier_passed": false,
+      "verifier_issues": [
+        "ERROR bundle_scope is not a scope of case_293",
+        "WARN ('bundle_two_market', 'bundle_scope') in decision_metrics has no matching case row (peer or projected?)"
+      ],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The 'bundle_two_market' is not a valid, bookable scope or ad variant in the provided campaign data. The planner fabricated a non-existent booking option.",
+            "suggested_fix": "Only allocate budget to valid, bookable scope/ad combinations (e.g., ad_13 in scope_291 and ad_12 in scope_292) that meet the secondary limit."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The rationale incorrectly claims the Seattle standalone (ad_13) fails the 10% limit (15% uninstall rate), whereas the provided evidence shows ad_13 in scope_291 has an 8% uninstall rate (4/50) and is fundable.",
+            "suggested_fix": "Re-evaluate the performance metrics for ad_13 in scope_291 and ad_12 in scope_292. Both are fundable and meet the secondary limit."
+          },
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The bundle cost is stated as $100 in the plan, but the prompt defines the bundle cost as $42 (Seattle) + $58 (Boston) = $100. However, the prompt also states the bundle is a fixed booking option. The planner must use valid, bookable options from the provided scope list.",
+            "suggested_fix": "Allocate the $120 budget to the valid, fundable standalone options (ad_13 in scope_291 and ad_12 in scope_292) to maximize outcomes."
+          }
+        ],
+        "summary": "The plan relies on a non-existent 'bundle' booking option and misinterprets the performance data for valid standalone placements."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": false,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_293",
+      "prompt_tokens": 16422,
+      "completion_tokens": 901,
+      "latency_ms": 4238,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_293",
+      "prompt_tokens": 15693,
+      "completion_tokens": 480,
+      "latency_ms": 3165,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_293",
+      "prompt_tokens": 17711,
+      "completion_tokens": 838,
+      "latency_ms": 3655,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_293",
+      "prompt_tokens": 15365,
+      "completion_tokens": 495,
+      "latency_ms": 2488,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_293",
+      "prompt_tokens": 17426,
+      "completion_tokens": 604,
+      "latency_ms": 2677,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_293",
+      "prompt_tokens": 15277,
+      "completion_tokens": 497,
+      "latency_ms": 2950,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_293",
+    "allocations_json": [
+      {
+        "ad_variant_id": "bundle_two_market",
+        "scope": {
+          "scope_id": "bundle_scope"
+        },
+        "allocation_usd": 100.0
+      }
+    ],
+    "unallocated_budget_usd": 20.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "bundle_two_market",
+        "scope": {
+          "scope_id": "bundle_scope"
+        },
+        "spend_usd": 100.0,
+        "qualifying_outcomes": 17,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 17.0,
+          "unit": "count",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "projected",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 2,
+          "denominator": 30
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_293",
+        "detail": "Objective, budget, and secondary limit."
+      },
+      {
+        "source_id": "campaign_03",
+        "detail": "Campaign brief and success criteria."
+      }
+    ],
+    "rationale": "The two-market bundle is the only booking option that satisfies the 10% secondary limit while maximizing outcomes. The bundle projects 17 total qualifying orders (10 Seattle + 7 Boston) with a combined uninstall rate of 6.67% (2 uninstalls / 30 total installs), which is well within the 10% limit. The Seattle standalone option (ad_13) projects a 15% uninstall rate (3 uninstalls / 20 installs), failing the limit. The Boston standalone (ad_12) projects 8 outcomes with a 5% uninstall rate (1/20), but the bundle provides higher total outcomes (17 vs 8) and remains within the $120 budget. The bundle is an indivisible fixed booking option and is booked for its total cost of $100."
+  },
+  "final_verifier_passed": false,
+  "final_critic_approved": false
+}

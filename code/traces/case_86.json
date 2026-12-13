@@ -1,0 +1,642 @@
+{
+  "case_id": "case_86",
+  "request": {
+    "case_id": "case_86",
+    "campaign_id": "campaign_27",
+    "question": "A Northeast retail partner wants one Hershey’s Creme Bar creative for the next placement. Match the delivered opening to the approved context, then tell the partner what the finished A/B result supports and what to test next. Count a paid fulfilled basket only while it retains an eligible featured Creme Bar after returns and substitutions. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
+    "as_of": "2026-05-07",
+    "decision_deadline": "2026-05-11",
+    "budget_usd": "160",
+    "objective": "cost_per_outcome",
+    "success_event": "retained_order_with_featured_creme_bar",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "featured_bar_substitution_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_27"
+      },
+      "source_ids": [
+        "campaign_27"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_86",
+        "campaign_id": "campaign_27",
+        "as_of": "2026-05-07"
+      },
+      "source_ids": [
+        "ab-test_86",
+        "ad-limit_863",
+        "ad-limit_865",
+        "ad-limit_867",
+        "ad-limit_868",
+        "ad_127",
+        "ad_128",
+        "ad_129",
+        "ad_130",
+        "ad_183",
+        "ad_208",
+        "ad_209",
+        "campaign_27",
+        "case_86",
+        "delivery_1995",
+        "delivery_1996",
+        "delivery_1997",
+        "outcome-report_4191",
+        "outcome-report_4192",
+        "outcome-report_4193",
+        "outcome-report_4194",
+        "outcome-report_4195",
+        "outcome-report_4196",
+        "outcome-report_5250",
+        "outcome-report_5251",
+        "scope_1106",
+        "scope_1107",
+        "secondary-report_2059",
+        "secondary-report_2060",
+        "secondary-report_2061",
+        "video-segment_603",
+        "video-segment_604",
+        "video-segment_605",
+        "video-segment_606",
+        "video-segment_607",
+        "video-segment_608"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_86",
+        "as_of": "2026-05-07"
+      },
+      "source_ids": [
+        "ab-test_86"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_130",
+        "case_id": "case_86",
+        "as_of": "2026-05-07"
+      },
+      "source_ids": [
+        "ad_130"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_128",
+        "case_id": "case_86",
+        "as_of": "2026-05-07"
+      },
+      "source_ids": [
+        "ad_128"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_129",
+        "case_id": "case_86",
+        "as_of": "2026-05-07"
+      },
+      "source_ids": [
+        "ad_129"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_127",
+        "case_id": "case_86",
+        "as_of": "2026-05-07"
+      },
+      "source_ids": [
+        "ad_127"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_183",
+        "case_id": "case_86",
+        "as_of": "2026-05-07"
+      },
+      "source_ids": [
+        "ad_183"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_208",
+        "case_id": "case_86",
+        "as_of": "2026-05-07"
+      },
+      "source_ids": [
+        "ad_208"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_209",
+        "case_id": "case_86",
+        "as_of": "2026-05-07"
+      },
+      "source_ids": [
+        "ad_209"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ab-test_86",
+    "ad-limit_863",
+    "ad-limit_865",
+    "ad-limit_867",
+    "ad-limit_868",
+    "ad_127",
+    "ad_128",
+    "ad_129",
+    "ad_130",
+    "ad_183",
+    "ad_208",
+    "ad_209",
+    "campaign_27",
+    "case_86",
+    "delivery_1995",
+    "delivery_1996",
+    "delivery_1997",
+    "outcome-report_4191",
+    "outcome-report_4192",
+    "outcome-report_4193",
+    "outcome-report_4194",
+    "outcome-report_4195",
+    "outcome-report_4196",
+    "outcome-report_5250",
+    "outcome-report_5251",
+    "scope_1106",
+    "scope_1107",
+    "secondary-report_2059",
+    "secondary-report_2060",
+    "secondary-report_2061",
+    "video-segment_603",
+    "video-segment_604",
+    "video-segment_605",
+    "video-segment_606",
+    "video-segment_607",
+    "video-segment_608"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [
+      "ad-limit_864",
+      "ad-limit_866"
+    ],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_86",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_208",
+            "scope": {
+              "scope_id": "scope_1106"
+            },
+            "allocation_usd": 160.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_208",
+            "scope": {
+              "scope_id": "scope_1106"
+            },
+            "spend_usd": 791.44,
+            "qualifying_outcomes": 101,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.84,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "featured_bar_substitution_rate",
+              "value": 6.52,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 24,
+              "denominator": 368
+            }
+          },
+          {
+            "ad_variant_id": "ad_209",
+            "scope": {
+              "scope_id": "scope_1106"
+            },
+            "spend_usd": 791.44,
+            "qualifying_outcomes": 75,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 10.55,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "featured_bar_substitution_rate",
+              "value": 7.41,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 32,
+              "denominator": 432
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_208",
+            "element": "video opening",
+            "proposed_change": "Test a tighter focus on the product pack shot in the first second, replacing the current 'blonde woman pulling bar from bag' sequence.",
+            "reference": "00:00–00:01",
+            "reason": "The current opening has a 21% drop-off rate; focusing on the product immediately may improve retention for the featured Creme Bar.",
+            "source_id": "video-segment_606"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_86",
+            "arms": [
+              "arm_01 (ad_209)",
+              "arm_02 (ad_208)"
+            ],
+            "varied": [
+              "ad_variant_id (presentation style)"
+            ],
+            "held_fixed": [
+              "audience",
+              "placement",
+              "delivery dates",
+              "qualifying cohort",
+              "offer",
+              "destination"
+            ],
+            "finding": "ad_208 (15s lifestyle) outperformed ad_209 (6s high-energy) with a 34.67% higher outcome volume and a lower cost per outcome ($7.84 vs $10.55). Both passed the 10% substitution rate limit.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "ab-test_86",
+            "detail": "A/B test results confirming ad_208 as the superior performer."
+          },
+          {
+            "source_id": "ad_208",
+            "detail": "Approved 15s creative featuring the required train rider holding the bar."
+          },
+          {
+            "source_id": "ad-limit_867",
+            "detail": "Ad limit constraint requiring the commuter-story placement to show the rider holding the bar."
+          }
+        ],
+        "rationale": "The A/B test (ab-test_86) confirms that ad_208 is the clear winner, delivering 101 outcomes at $7.84 CPA compared to 75 outcomes at $10.55 CPA for ad_209. Both variants met the secondary substitution rate limit of <10%. Per the trafficking handoff (ad-limit_867), ad_208 satisfies the requirement for the commuter-story placement by showing the train rider holding the bar. I have allocated the full $160 budget to ad_208 in the Northeast (scope_1106). The Midwest scope (scope_1107) is ineligible. A follow-up test is proposed to optimize the high drop-off in the first second of the winning ad_208."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [
+        "WARN ab-test_86 lists arms ['arm_01 (ad_209)', 'arm_02 (ad_208)'] not recorded in the test"
+      ],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "comparison_logic",
+            "severity": "blocker",
+            "field": "comparisons_json",
+            "description": "The arms listed in comparisons_json do not match the exact arm_id values ('arm_01', 'arm_02') defined in the ab_tests tool output.",
+            "suggested_fix": "Update the arms array in comparisons_json to use the exact IDs: ['arm_01', 'arm_02']."
+          }
+        ],
+        "summary": "The plan is rejected due to incorrect arm identification in the A/B test comparison, which violates the schema requirements for referencing deterministic tool outputs."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_86",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_208",
+            "scope": {
+              "scope_id": "scope_1106"
+            },
+            "allocation_usd": 160.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_208",
+            "scope": {
+              "scope_id": "scope_1106"
+            },
+            "spend_usd": 791.44,
+            "qualifying_outcomes": 101,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.84,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "featured_bar_substitution_rate",
+              "value": 6.52,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 24,
+              "denominator": 368
+            }
+          },
+          {
+            "ad_variant_id": "ad_209",
+            "scope": {
+              "scope_id": "scope_1106"
+            },
+            "spend_usd": 791.44,
+            "qualifying_outcomes": 75,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 10.55,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "featured_bar_substitution_rate",
+              "value": 7.41,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 32,
+              "denominator": 432
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_208",
+            "element": "video opening",
+            "proposed_change": "Test a tighter focus on the product pack shot in the first second, replacing the current 'blonde woman pulling bar from bag' sequence.",
+            "reference": "00:00–00:01",
+            "reason": "The current opening has a 21% drop-off rate; focusing on the product immediately may improve retention for the featured Creme Bar.",
+            "source_id": "video-segment_606"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_86",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "presentation style (15s lifestyle vs 6s high-energy)"
+            ],
+            "held_fixed": [
+              "audience",
+              "placement",
+              "delivery dates",
+              "qualifying cohort",
+              "offer",
+              "destination"
+            ],
+            "finding": "ad_208 (15s lifestyle) outperformed ad_209 (6s high-energy) with a 34.67% higher outcome volume and a lower cost per outcome ($7.84 vs $10.55). Both passed the 10% substitution rate limit.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "ab-test_86",
+            "detail": "A/B test results confirming ad_208 as the superior performer."
+          },
+          {
+            "source_id": "ad_208",
+            "detail": "Approved 15s creative featuring the required train rider holding the bar."
+          },
+          {
+            "source_id": "ad-limit_867",
+            "detail": "Ad limit constraint requiring the commuter-story placement to show the rider holding the bar."
+          }
+        ],
+        "rationale": "The A/B test (ab-test_86) confirms that ad_208 is the clear winner, delivering 101 outcomes at $7.84 CPA compared to 75 outcomes at $10.55 CPA for ad_209. Both variants met the secondary substitution rate limit of <10%. Per the trafficking handoff (ad-limit_867), ad_208 satisfies the requirement for the commuter-story placement by showing the train rider holding the bar. I have allocated the full $160 budget to ad_208 in the Northeast (scope_1106). The Midwest scope (scope_1107) is ineligible. A follow-up test is proposed to optimize the high drop-off in the first second of the winning ad_208."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the winning creative (ad_208) based on A/B test results, adheres to all budget and eligibility constraints, and provides a valid follow-up test proposal."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_86",
+      "prompt_tokens": 15726,
+      "completion_tokens": 1238,
+      "latency_ms": 6732,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_86",
+      "prompt_tokens": 15044,
+      "completion_tokens": 167,
+      "latency_ms": 17791,
+      "attempts": 5,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_86",
+      "prompt_tokens": 16808,
+      "completion_tokens": 1228,
+      "latency_ms": 6751,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_86",
+      "prompt_tokens": 14997,
+      "completion_tokens": 62,
+      "latency_ms": 4022,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_86",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_208",
+        "scope": {
+          "scope_id": "scope_1106"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_208",
+        "scope": {
+          "scope_id": "scope_1106"
+        },
+        "spend_usd": 791.44,
+        "qualifying_outcomes": 101,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.84,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 6.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 368
+        }
+      },
+      {
+        "ad_variant_id": "ad_209",
+        "scope": {
+          "scope_id": "scope_1106"
+        },
+        "spend_usd": 791.44,
+        "qualifying_outcomes": 75,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 432
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_208",
+        "element": "video opening",
+        "proposed_change": "Test a tighter focus on the product pack shot in the first second, replacing the current 'blonde woman pulling bar from bag' sequence.",
+        "reference": "00:00–00:01",
+        "reason": "The current opening has a 21% drop-off rate; focusing on the product immediately may improve retention for the featured Creme Bar.",
+        "source_id": "video-segment_606"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_86",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "presentation style (15s lifestyle vs 6s high-energy)"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "delivery dates",
+          "qualifying cohort",
+          "offer",
+          "destination"
+        ],
+        "finding": "ad_208 (15s lifestyle) outperformed ad_209 (6s high-energy) with a 34.67% higher outcome volume and a lower cost per outcome ($7.84 vs $10.55). Both passed the 10% substitution rate limit.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_86",
+        "detail": "A/B test results confirming ad_208 as the superior performer."
+      },
+      {
+        "source_id": "ad_208",
+        "detail": "Approved 15s creative featuring the required train rider holding the bar."
+      },
+      {
+        "source_id": "ad-limit_867",
+        "detail": "Ad limit constraint requiring the commuter-story placement to show the rider holding the bar."
+      }
+    ],
+    "rationale": "The A/B test (ab-test_86) confirms that ad_208 is the clear winner, delivering 101 outcomes at $7.84 CPA compared to 75 outcomes at $10.55 CPA for ad_209. Both variants met the secondary substitution rate limit of <10%. Per the trafficking handoff (ad-limit_867), ad_208 satisfies the requirement for the commuter-story placement by showing the train rider holding the bar. I have allocated the full $160 budget to ad_208 in the Northeast (scope_1106). The Midwest scope (scope_1107) is ineligible. A follow-up test is proposed to optimize the high drop-off in the first second of the winning ad_208."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

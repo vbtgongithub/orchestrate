@@ -1,0 +1,357 @@
+{
+  "case_id": "case_312",
+  "request": {
+    "case_id": "case_312",
+    "campaign_id": "campaign_15",
+    "question": "Which additional spend can we actually use for fulfilled featured multipack orders before the next operating cutoff? Count each paid order for the featured multipack once it is fulfilled.",
+    "as_of": "2026-12-17",
+    "decision_deadline": "2026-12-20",
+    "budget_usd": "145",
+    "objective": "cost_per_outcome",
+    "success_event": "fulfilled_featured_multipack_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "stock_related_cancellation_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_15"
+      },
+      "source_ids": [
+        "campaign_15"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_312",
+        "campaign_id": "campaign_15",
+        "as_of": "2026-12-17"
+      },
+      "source_ids": [
+        "ad-limit_268",
+        "ad-limit_269",
+        "ad-limit_270",
+        "ad-limit_271",
+        "ad_166",
+        "ad_67",
+        "ad_68",
+        "ad_69",
+        "ad_70",
+        "campaign_15",
+        "case_312",
+        "delivery_1602",
+        "delivery_1603",
+        "outcome-report_3368",
+        "outcome-report_3369",
+        "outcome-report_3370",
+        "outcome-report_3371",
+        "scope_838",
+        "scope_839",
+        "secondary-report_1671",
+        "secondary-report_1672"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_312",
+        "as_of": "2026-12-17"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_67",
+        "case_id": "case_312",
+        "as_of": "2026-12-17"
+      },
+      "source_ids": [
+        "ad_67"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_70",
+        "case_id": "case_312",
+        "as_of": "2026-12-17"
+      },
+      "source_ids": [
+        "ad_70"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_68",
+        "case_id": "case_312",
+        "as_of": "2026-12-17"
+      },
+      "source_ids": [
+        "ad_68"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_69",
+        "case_id": "case_312",
+        "as_of": "2026-12-17"
+      },
+      "source_ids": [
+        "ad_69"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_166",
+        "case_id": "case_312",
+        "as_of": "2026-12-17"
+      },
+      "source_ids": [
+        "ad_166"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_268",
+    "ad-limit_269",
+    "ad-limit_270",
+    "ad-limit_271",
+    "ad_166",
+    "ad_67",
+    "ad_68",
+    "ad_69",
+    "ad_70",
+    "campaign_15",
+    "case_312",
+    "delivery_1602",
+    "delivery_1603",
+    "outcome-report_3368",
+    "outcome-report_3369",
+    "outcome-report_3370",
+    "outcome-report_3371",
+    "scope_838",
+    "scope_839",
+    "secondary-report_1671",
+    "secondary-report_1672"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_312",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_67",
+            "scope": {
+              "scope_id": "scope_838"
+            },
+            "allocation_usd": 145.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_67",
+            "scope": {
+              "scope_id": "scope_838"
+            },
+            "spend_usd": 941.05,
+            "qualifying_outcomes": 198,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.75,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "stock_related_cancellation_rate",
+              "value": 5.56,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 44,
+              "denominator": 792
+            }
+          },
+          {
+            "ad_variant_id": "ad_68",
+            "scope": {
+              "scope_id": "scope_839"
+            },
+            "spend_usd": 941.05,
+            "qualifying_outcomes": 132,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.13,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "stock_related_cancellation_rate",
+              "value": 6.35,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 44,
+              "denominator": 693
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "ad-limit_269",
+            "detail": "Active operational limit for ad_67 in scope_838 is 145 USD."
+          },
+          {
+            "source_id": "ad-limit_271",
+            "detail": "Active operational limit for ad_68 in scope_839 is 72 USD."
+          },
+          {
+            "source_id": "case_312",
+            "detail": "Total budget of 145 USD provided for this allocation request."
+          }
+        ],
+        "rationale": "The request specifies a budget of 145 USD. Ad_67 (Greater London) has a cost per outcome of 4.75 USD and meets the secondary cancellation rate limit (5.56% <= 8%). Ad_68 (West Midlands) has a higher cost per outcome of 7.13 USD and also meets the secondary limit. Given the 145 USD budget constraint, we prioritize the more efficient ad_67. The full 145 USD is allocated to ad_67, which matches its current operational limit (ad-limit_269). No budget remains for ad_68."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the most efficient placement (ad_67) and allocates the full budget of 145 USD within the operational limits, adhering to all constraints."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_312",
+      "prompt_tokens": 9457,
+      "completion_tokens": 856,
+      "latency_ms": 5571,
+      "attempts": 4,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_312",
+      "prompt_tokens": 8413,
+      "completion_tokens": 57,
+      "latency_ms": 54999,
+      "attempts": 7,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_312",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_838"
+        },
+        "allocation_usd": 145.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_838"
+        },
+        "spend_usd": 941.05,
+        "qualifying_outcomes": 198,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 44,
+          "denominator": 792
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_839"
+        },
+        "spend_usd": 941.05,
+        "qualifying_outcomes": 132,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.13,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 6.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 44,
+          "denominator": 693
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_269",
+        "detail": "Active operational limit for ad_67 in scope_838 is 145 USD."
+      },
+      {
+        "source_id": "ad-limit_271",
+        "detail": "Active operational limit for ad_68 in scope_839 is 72 USD."
+      },
+      {
+        "source_id": "case_312",
+        "detail": "Total budget of 145 USD provided for this allocation request."
+      }
+    ],
+    "rationale": "The request specifies a budget of 145 USD. Ad_67 (Greater London) has a cost per outcome of 4.75 USD and meets the secondary cancellation rate limit (5.56% <= 8%). Ad_68 (West Midlands) has a higher cost per outcome of 7.13 USD and also meets the secondary limit. Given the 145 USD budget constraint, we prioritize the more efficient ad_67. The full 145 USD is allocated to ad_67, which matches its current operational limit (ad-limit_269). No budget remains for ad_68."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

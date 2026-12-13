@@ -1,0 +1,518 @@
+{
+  "case_id": "case_449",
+  "request": {
+    "case_id": "case_449",
+    "campaign_id": "campaign_20",
+    "question": "California has a proposed change to the Nike size message. Use the completed comparison and the latest returns review to decide what goes live, and say what the test supports even if the better sales result cannot ship. If needed, propose one way to reduce the return risk in a follow-up. Count one kept eligible Air Monarch IV order after the return window.",
+    "as_of": "2026-09-26",
+    "decision_deadline": "2026-09-29",
+    "budget_usd": "125",
+    "objective": "cost_per_outcome",
+    "success_event": "retained_eligible_air_monarch_iv_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "eligible_air_monarch_iv_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_20"
+      },
+      "source_ids": [
+        "campaign_20"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_449",
+        "campaign_id": "campaign_20",
+        "as_of": "2026-09-26"
+      },
+      "source_ids": [
+        "ab-test_449",
+        "ad_173",
+        "ad_218",
+        "ad_219",
+        "ad_92",
+        "ad_93",
+        "ad_94",
+        "ad_95",
+        "ad_96",
+        "campaign_20",
+        "case_449",
+        "delivery_1977",
+        "delivery_2225",
+        "delivery_643",
+        "delivery_644",
+        "delivery_645",
+        "delivery_646",
+        "delivery_738",
+        "delivery_739",
+        "outcome-report_1077",
+        "outcome-report_1078",
+        "outcome-report_1079",
+        "outcome-report_1080",
+        "outcome-report_1341",
+        "outcome-report_1342",
+        "outcome-report_1343",
+        "outcome-report_1344",
+        "outcome-report_1345",
+        "outcome-report_1346",
+        "outcome-report_1347",
+        "outcome-report_1348",
+        "outcome-report_4154",
+        "outcome-report_4155",
+        "outcome-report_4676",
+        "outcome-report_4677",
+        "scope_206",
+        "scope_207",
+        "secondary-report_737",
+        "secondary-report_738",
+        "secondary-report_739",
+        "secondary-report_740"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_449",
+        "as_of": "2026-09-26"
+      },
+      "source_ids": [
+        "ab-test_449"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_95",
+        "case_id": "case_449",
+        "as_of": "2026-09-26"
+      },
+      "source_ids": [
+        "ad_95"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_94",
+        "case_id": "case_449",
+        "as_of": "2026-09-26"
+      },
+      "source_ids": [
+        "ad_94"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_96",
+        "case_id": "case_449",
+        "as_of": "2026-09-26"
+      },
+      "source_ids": [
+        "ad_96"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_92",
+        "case_id": "case_449",
+        "as_of": "2026-09-26"
+      },
+      "source_ids": [
+        "ad_92"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_93",
+        "case_id": "case_449",
+        "as_of": "2026-09-26"
+      },
+      "source_ids": [
+        "ad_93"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_173",
+        "case_id": "case_449",
+        "as_of": "2026-09-26"
+      },
+      "source_ids": [
+        "ad_173"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_219",
+        "case_id": "case_449",
+        "as_of": "2026-09-26"
+      },
+      "source_ids": [
+        "ad_219"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_218",
+        "case_id": "case_449",
+        "as_of": "2026-09-26"
+      },
+      "source_ids": [
+        "ad_218"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ab-test_449",
+    "ad_173",
+    "ad_218",
+    "ad_219",
+    "ad_92",
+    "ad_93",
+    "ad_94",
+    "ad_95",
+    "ad_96",
+    "campaign_20",
+    "case_449",
+    "delivery_1977",
+    "delivery_2225",
+    "delivery_643",
+    "delivery_644",
+    "delivery_645",
+    "delivery_646",
+    "delivery_738",
+    "delivery_739",
+    "outcome-report_1077",
+    "outcome-report_1078",
+    "outcome-report_1079",
+    "outcome-report_1080",
+    "outcome-report_1341",
+    "outcome-report_1342",
+    "outcome-report_1343",
+    "outcome-report_1344",
+    "outcome-report_1345",
+    "outcome-report_1346",
+    "outcome-report_1347",
+    "outcome-report_1348",
+    "outcome-report_4154",
+    "outcome-report_4155",
+    "outcome-report_4676",
+    "outcome-report_4677",
+    "scope_206",
+    "scope_207",
+    "secondary-report_737",
+    "secondary-report_738",
+    "secondary-report_739",
+    "secondary-report_740"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_449",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_173",
+            "scope": {
+              "scope_id": "scope_206"
+            },
+            "allocation_usd": 125.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_173",
+            "scope": {
+              "scope_id": "scope_206"
+            },
+            "spend_usd": 638.85,
+            "qualifying_outcomes": 120,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.32,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_air_monarch_iv_return_rate",
+              "value": 9.17,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 50,
+              "denominator": 545
+            }
+          },
+          {
+            "ad_variant_id": "ad_92",
+            "scope": {
+              "scope_id": "scope_206"
+            },
+            "spend_usd": 638.85,
+            "qualifying_outcomes": 65,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 9.83,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_air_monarch_iv_return_rate",
+              "value": 9.35,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 50,
+              "denominator": 535
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_173",
+            "element": "size availability message",
+            "proposed_change": "Maintain the 'Check available Air Monarch IV sizes before ordering' caption as it significantly improved conversion efficiency.",
+            "reference": "ad_173 copy",
+            "reason": "The A/B test (ab-test_449) showed an 84.62% lift in qualifying outcomes (120 vs 65) and a lower CPA ($5.32 vs $9.83) while maintaining a return rate (9.17%) well within the 10% limit.",
+            "source_id": "ab-test_449"
+          },
+          {
+            "ad_variant_id": null,
+            "element": "return risk reduction",
+            "proposed_change": "Implement a size-guide overlay or fit-recommendation tool on the landing page before the final checkout step.",
+            "reference": "ad_173 secondary metrics",
+            "reason": "While the return rate is currently passing (9.17%), it is close to the 10% limit. Proactive fit guidance can further reduce returns by ensuring customers select the correct size before purchase.",
+            "source_id": "secondary-report_738"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_449",
+            "arms": [
+              "arm_01 (Control)",
+              "arm_02 (Treatment)"
+            ],
+            "varied": [
+              "Addition of 'Check available Air Monarch IV sizes before ordering' caption"
+            ],
+            "held_fixed": [
+              "Design controls, offer, CTA, media, body copy, market, channel, delivery dates"
+            ],
+            "finding": "Treatment (ad_173) outperformed Control (ad_92) with 120 outcomes vs 65 and a CPA of $5.32 vs $9.83. Both arms passed the 10% return rate limit.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "ab-test_449",
+            "detail": "Comparison of ad_92 and ad_173 showing significant performance lift for the treatment."
+          },
+          {
+            "source_id": "scope_206",
+            "detail": "California scope is eligible with a $125 max spend."
+          },
+          {
+            "source_id": "secondary-report_738",
+            "detail": "Return rate for ad_173 is 9.17%, meeting the 10% limit."
+          }
+        ],
+        "rationale": "The A/B test (ab-test_449) confirms that adding the size availability message (ad_173) significantly improves performance, yielding 120 outcomes at a $5.32 CPA compared to 65 outcomes at $9.83 for the control (ad_92). Both variants meet the 10% return rate guardrail. Ad_173 is the clear winner and is allocated the full $125 available in the California scope. To address the return risk, I recommend adding a size-guide tool to the landing page to further lower the 9.17% return rate."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [
+        "WARN ab-test_449 lists arms ['arm_01 (Control)', 'arm_02 (Treatment)'] not recorded in the test"
+      ],
+      "critic": {
+        "approved": true,
+        "issues": [
+          {
+            "category": "comparison_logic",
+            "severity": "warning",
+            "field": "comparisons_json",
+            "description": "The arms listed in comparisons_json ('arm_01 (Control)', 'arm_02 (Treatment)') do not match the exact arm_id values ('arm_01', 'arm_02') recorded in the tool output.",
+            "suggested_fix": "Update the arms list in comparisons_json to use the exact arm_id values: ['arm_01', 'arm_02']."
+          }
+        ],
+        "summary": "The plan is correct and follows all constraints, with only a minor labeling discrepancy in the comparison arms list."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_449",
+      "prompt_tokens": 13392,
+      "completion_tokens": 1350,
+      "latency_ms": 7823,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_449",
+      "prompt_tokens": 12806,
+      "completion_tokens": 175,
+      "latency_ms": 4925,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_449",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_173",
+        "scope": {
+          "scope_id": "scope_206"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_173",
+        "scope": {
+          "scope_id": "scope_206"
+        },
+        "spend_usd": 638.85,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.32,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 9.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 50,
+          "denominator": 545
+        }
+      },
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_206"
+        },
+        "spend_usd": 638.85,
+        "qualifying_outcomes": 65,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.83,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 9.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 50,
+          "denominator": 535
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_173",
+        "element": "size availability message",
+        "proposed_change": "Maintain the 'Check available Air Monarch IV sizes before ordering' caption as it significantly improved conversion efficiency.",
+        "reference": "ad_173 copy",
+        "reason": "The A/B test (ab-test_449) showed an 84.62% lift in qualifying outcomes (120 vs 65) and a lower CPA ($5.32 vs $9.83) while maintaining a return rate (9.17%) well within the 10% limit.",
+        "source_id": "ab-test_449"
+      },
+      {
+        "ad_variant_id": null,
+        "element": "return risk reduction",
+        "proposed_change": "Implement a size-guide overlay or fit-recommendation tool on the landing page before the final checkout step.",
+        "reference": "ad_173 secondary metrics",
+        "reason": "While the return rate is currently passing (9.17%), it is close to the 10% limit. Proactive fit guidance can further reduce returns by ensuring customers select the correct size before purchase.",
+        "source_id": "secondary-report_738"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_449",
+        "arms": [
+          "arm_01 (Control)",
+          "arm_02 (Treatment)"
+        ],
+        "varied": [
+          "Addition of 'Check available Air Monarch IV sizes before ordering' caption"
+        ],
+        "held_fixed": [
+          "Design controls, offer, CTA, media, body copy, market, channel, delivery dates"
+        ],
+        "finding": "Treatment (ad_173) outperformed Control (ad_92) with 120 outcomes vs 65 and a CPA of $5.32 vs $9.83. Both arms passed the 10% return rate limit.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_449",
+        "detail": "Comparison of ad_92 and ad_173 showing significant performance lift for the treatment."
+      },
+      {
+        "source_id": "scope_206",
+        "detail": "California scope is eligible with a $125 max spend."
+      },
+      {
+        "source_id": "secondary-report_738",
+        "detail": "Return rate for ad_173 is 9.17%, meeting the 10% limit."
+      }
+    ],
+    "rationale": "The A/B test (ab-test_449) confirms that adding the size availability message (ad_173) significantly improves performance, yielding 120 outcomes at a $5.32 CPA compared to 65 outcomes at $9.83 for the control (ad_92). Both variants meet the 10% return rate guardrail. Ad_173 is the clear winner and is allocated the full $125 available in the California scope. To address the return risk, I recommend adding a size-guide tool to the landing page to further lower the 9.17% return rate."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

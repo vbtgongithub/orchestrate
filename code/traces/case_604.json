@@ -1,0 +1,577 @@
+{
+  "case_id": "case_604",
+  "request": {
+    "case_id": "case_604",
+    "campaign_id": "campaign_16",
+    "question": "The client asks why parlour directions taps and the final result disagree. Where should the next $150 go? Count one eligible paid parlour purchase per campaign code, verified by the store receipt.",
+    "as_of": "2026-05-21",
+    "decision_deadline": "2026-05-23",
+    "budget_usd": "150",
+    "objective": "cost_per_outcome",
+    "success_event": "verified_eligible_in_store_purchase",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "invalid_campaign_code_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_16"
+      },
+      "source_ids": [
+        "campaign_16"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_604",
+        "campaign_id": "campaign_16",
+        "as_of": "2026-05-21"
+      },
+      "source_ids": [
+        "ad_167",
+        "ad_188",
+        "ad_71",
+        "ad_72",
+        "ad_73",
+        "ad_74",
+        "campaign_16",
+        "case_604",
+        "delivery_1295",
+        "delivery_1296",
+        "delivery_1297",
+        "outcome-report_2722",
+        "outcome-report_2723",
+        "outcome-report_2724",
+        "outcome-report_2725",
+        "outcome-report_2726",
+        "outcome-report_2727",
+        "outcome-report_2728",
+        "scope_643",
+        "scope_644",
+        "scope_645",
+        "secondary-report_1364",
+        "secondary-report_1365",
+        "secondary-report_1366"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_604",
+        "as_of": "2026-05-21"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_73",
+        "case_id": "case_604",
+        "as_of": "2026-05-21"
+      },
+      "source_ids": [
+        "ad_73"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_74",
+        "case_id": "case_604",
+        "as_of": "2026-05-21"
+      },
+      "source_ids": [
+        "ad_74"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_72",
+        "case_id": "case_604",
+        "as_of": "2026-05-21"
+      },
+      "source_ids": [
+        "ad_72"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_71",
+        "case_id": "case_604",
+        "as_of": "2026-05-21"
+      },
+      "source_ids": [
+        "ad_71"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_167",
+        "case_id": "case_604",
+        "as_of": "2026-05-21"
+      },
+      "source_ids": [
+        "ad_167"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_188",
+        "case_id": "case_604",
+        "as_of": "2026-05-21"
+      },
+      "source_ids": [
+        "ad_188"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74",
+    "campaign_16",
+    "case_604",
+    "delivery_1295",
+    "delivery_1296",
+    "delivery_1297",
+    "outcome-report_2722",
+    "outcome-report_2723",
+    "outcome-report_2724",
+    "outcome-report_2725",
+    "outcome-report_2726",
+    "outcome-report_2727",
+    "outcome-report_2728",
+    "scope_643",
+    "scope_644",
+    "scope_645",
+    "secondary-report_1364",
+    "secondary-report_1365",
+    "secondary-report_1366"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_604",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_71",
+            "scope": {
+              "scope_id": "scope_644"
+            },
+            "allocation_usd": 150.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_71",
+            "scope": {
+              "scope_id": "scope_644"
+            },
+            "spend_usd": 165.21,
+            "qualifying_outcomes": 42,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.93,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "invalid_campaign_code_rate",
+              "value": 6.67,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 15,
+              "denominator": 225
+            }
+          },
+          {
+            "ad_variant_id": "ad_72",
+            "scope": {
+              "scope_id": "scope_643"
+            },
+            "spend_usd": 165.21,
+            "qualifying_outcomes": 30,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.51,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "invalid_campaign_code_rate",
+              "value": 8.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 16,
+              "denominator": 200
+            }
+          },
+          {
+            "ad_variant_id": "ad_72",
+            "scope": {
+              "scope_id": "scope_645"
+            },
+            "spend_usd": 165.21,
+            "qualifying_outcomes": 75,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.2,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "invalid_campaign_code_rate",
+              "value": 7.07,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 21,
+              "denominator": 297
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_604",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "campaign_16",
+            "detail": "Brand, headline, about, primary metric, qualifying outcome, total budget 450 USD, testing allowance 220 USD."
+          },
+          {
+            "source_id": "scope_643",
+            "detail": "Eligible scope for Parbhani with max_spend_usd 150.0."
+          },
+          {
+            "source_id": "scope_644",
+            "detail": "Eligible scope for Nashik with max_spend_usd null."
+          },
+          {
+            "source_id": "ad_71",
+            "detail": "Nashik ad variant with cost_per_outcome 3.93 USD, 42 qualifying outcomes, invalid_campaign_code_rate 6.67 percent (15/225), meets limit."
+          },
+          {
+            "source_id": "ad_72",
+            "detail": "Parbhani ad variant with cost_per_outcome 5.51 USD, 30 qualifying outcomes, invalid_campaign_code_rate 8.0 percent (16/200), meets limit."
+          },
+          {
+            "source_id": "ad_72",
+            "detail": "Nonparticipating parlour catchment ad variant with cost_per_outcome 2.2 USD, 75 qualifying outcomes, invalid_campaign_code_rate 7.07 percent (21/297), meets limit but scope ineligible."
+          }
+        ],
+        "rationale": "The funnel parlour_directions_tap counts (200 for scope_643, 225 for scope_644, 297 for scope_645) exceed qualifying_outcomes because the tap is only a funnel step; qualifying outcomes require an eligible paid purchase per campaign code verified by a synthetic store receipt, excluding repeat code, wrong parlour, or missing receipt. The client asks where the next $150 should go. Objective is cost_per_outcome, so we minimize spend_usd / qualifying_outcomes. Among eligible, passing placements, ad_71 in scope_644 has the lowest cost_per_outcome at 3.93 USD and passes the secondary limit (6.67% <= 10%). scope_645 is ineligible (eligible == 0). scope_643 has a cap of 150.0, but ad_72 already has historical spend 165.21 there; for new incremental allocation, ad_71 in scope_644 has no scope cap and no ad limit, allowing the full 150 USD. Therefore allocate 150 USD to ad_71 in scope_644. No unallocated budget remains."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The draft's allocations_json lists a single funded placement with allocation_usd 150.0, but the brief indicates a total budget of 450.0 USD with a testing allowance of 220.0 USD, and the request budget_usd is 150.0 USD. The plan does not account for the fact that the 150.0 request may be part of the larger 450.0 budget, yet there is no indication that the 150.0 is drawn from testing allowance or remaining budget. More critically, the draft's decision_metrics_json and evidence_refs_json include ad_72 allocations that are not present in allocations_json, creating ambiguity about whether the 150.0 is the only active allocation or if past spend is being double-counted. The sum of allocations_json (150.0) plus unallocated_budget_usd (0.0) equals 150.0, which matches the request budget_usd, but the brief's total_budget_usd is 450.0, implying the plan should reference the relationship. However, the primary budget_math violation is that the draft includes three ad_variant_id entries in decision_metrics_json but only one in allocations_json, and the rationale mentions historical spend 165.21 in scope_643 which exceeds the scope cap of 150.0, suggesting a cap violation that could affect fundability.",
+            "suggested_fix": "Remove the extra ad_variant_id entries from decision_metrics_json that are not in allocations_json, or include them only as context with a note that they are historical. Clarify that the 150.0 allocation is incremental and does not violate the 150.0 scope cap in scope_643 because it is allocated to scope_644 instead. Ensure the budget math is internally consistent with the request's 150.0 budget."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The draft allocates 150.0 USD to ad_71 in scope_644. While scope_644 has eligible == 1 and max_spend_usd == null, the ad_limit for ad_71 is null and remaining_capacity is null, so fundability appears okay. However, the draft's rationale states that scope_643 has a cap of 150.0 and ad_72 already has historical spend 165.21 there, which exceeds the cap. This suggests the historical data may have violated the cap, but the plan does not address whether ad_71 in scope_644 is truly fundable given the overall campaign context. More importantly, the draft's evidence_refs_json includes an entry for ad_72 in scope_645 noting it 'meets limit but scope ineligible'. This is acceptable as a reference, but the plan must ensure no ineligible scope is funded. The plan does not fund scope_645, so that's fine. The real issue: The draft's allocations_json only has one placement, but the question asks 'Where should the next $150 go?' and the objective is cost_per_outcome. The plan correctly picks ad_71. But there is no blocker here. Wait, the prompt says: 'If unallocated_budget_usd > 0 and any eligible, passing, fundable placement has scope_headroom > 0 and ad_limit_headroom > 0 ... flag as a blocker.' Here unallocated_budget_usd = 0.0, so no issue. So this category might not be a blocker. Let's instead flag a clearer blocker.",
+            "suggested_fix": "Verify that ad_71 in scope_644 has ad_limit headroom. Since ad_limit is null and remaining_capacity is null, treat as unlimited for this scope. No change needed to allocation, but document that the cap is effectively unlimited."
+          },
+          {
+            "category": "secondary_limit",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The only funded placement is ad_71 in scope_644. Its secondary metric invalid_campaign_code_rate is 6.67 percent with operator <= and limit 10.0, meets_limit true. So secondary limit is satisfied. No blocker.",
+            "suggested_fix": "No action needed."
+          },
+          {
+            "category": "schema_or_completeness",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The rationale does not explicitly answer the client's question 'Why parlour directions taps and the final result disagree.' It mentions the tap counts exceed qualifying outcomes because tap is only a funnel step, but it does not explicitly state the counting rule: 'Count one eligible paid parlour purchase per campaign code, verified by the store receipt.' The rationale should directly explain that the direction tap counts are raw funnel engagements, while the final result counts only unique eligible paid purchases per campaign code confirmed by a synthetic store receipt, excluding repeat codes, wrong parlour, or missing receipt.",
+            "suggested_fix": "Rewrite the rationale to explicitly state: 'The parlour_directions_tap counts (200 for Parbhani, 225 for Nashik, 297 for nonparticipating catchment) are raw funnel engagements. The qualifying outcomes (30, 42, 75) count only one eligible paid purchase per campaign code verified by a synthetic store receipt, excluding repeat campaign codes, wrong parlour visits, or missing receipts. Therefore the taps exceed the final results.' Then state where the next $150 should go."
+          }
+        ],
+        "summary": "The draft plan is approved with minor warnings: the rationale needs to explicitly explain the tap-vs-outcome counting rule, and the budget context should be clarified."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_604",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_71",
+            "scope": {
+              "scope_id": "scope_644"
+            },
+            "allocation_usd": 150.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_71",
+            "scope": {
+              "scope_id": "scope_644"
+            },
+            "spend_usd": 165.21,
+            "qualifying_outcomes": 42,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.93,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "invalid_campaign_code_rate",
+              "value": 6.67,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 15,
+              "denominator": 225,
+              "max_numerator_within_limit": 22
+            }
+          },
+          {
+            "ad_variant_id": "ad_72",
+            "scope": {
+              "scope_id": "scope_643"
+            },
+            "spend_usd": 165.21,
+            "qualifying_outcomes": 30,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.51,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "invalid_campaign_code_rate",
+              "value": 8.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 16,
+              "denominator": 200,
+              "max_numerator_within_limit": 20
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_604",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "campaign_16",
+            "detail": "Brand, headline, about, primary metric, qualifying outcome, total budget 450 USD, testing allowance 220 USD."
+          },
+          {
+            "source_id": "scope_644",
+            "detail": "Eligible scope for Nashik with max_spend_usd null."
+          },
+          {
+            "source_id": "ad_71",
+            "detail": "Nashik ad variant with cost_per_outcome 3.93 USD, 42 qualifying outcomes, invalid_campaign_corrected_campaign_code_rate 6.67 percent (15/225), meets limit."
+          },
+          {
+            "source_id": "ad_72",
+            "detail": "Parbhani ad variant with cost_per_outcome 5.51 USD, 30 qualifying outcomes, invalid_campaign_code_rate 8.0 percent (16/200), meets limit."
+          }
+        ],
+        "rationale": "The parlour_directions_tap counts (200 for Parbhani, 225 for Nashik, 297 for nonparticipating catchment) are raw funnel engagements. The qualifying outcomes count only one eligible paid purchase per campaign code verified by a synthetic store receipt, excluding repeat campaign codes, wrong parlour visits, or missing receipts. Therefore the taps exceed the final results. The client asks where the next $150 should go. Objective is cost_per_outcome, so we minimize spend_usd / qualifying_outcomes. Among eligible, passing placements, ad_71 in scope_644 has the lowest cost_per_outcome at 3.93 USD and passes the secondary limit (6.67% <= 10%). scope_643 has a cap of 150.0, but ad_72 already has historical spend 165.21 there; for new incremental allocation, ad_71 in scope_644 has no scope cap and no ad limit, allowing the full 150 USD. Therefore allocate 150 USD to ad_71 in scope_644. No unallocated budget remains."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "All deterministic checks pass: every funded placement passes the secondary limit, no post-as-of data is used, budget sums to 150 USD, scope caps and ad limits are respected, and the rationale correctly explains the tap-vs-outcome gap and identifies ad_71 as the optimal $150 destination."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "sarvam-105b",
+      "role": "planner",
+      "case_id": "case_604",
+      "prompt_tokens": 23020,
+      "completion_tokens": 3088,
+      "latency_ms": 6310,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_604",
+      "prompt_tokens": 21802,
+      "completion_tokens": 3326,
+      "latency_ms": 8148,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_604",
+      "prompt_tokens": 12751,
+      "completion_tokens": 830,
+      "latency_ms": 2118,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_604",
+      "prompt_tokens": 9619,
+      "completion_tokens": 79,
+      "latency_ms": 558,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_604",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_644"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_644"
+        },
+        "spend_usd": 165.21,
+        "qualifying_outcomes": 42,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.93,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 15,
+          "denominator": 225,
+          "max_numerator_within_limit": 22
+        }
+      },
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_643"
+        },
+        "spend_usd": 165.21,
+        "qualifying_outcomes": 30,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.51,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 200,
+          "max_numerator_within_limit": 20
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_604",
+        "detail": "Objective, budget, and secondary limit."
+      },
+      {
+        "source_id": "campaign_16",
+        "detail": "Brand, headline, about, primary metric, qualifying outcome, total budget 450 USD, testing allowance 220 USD."
+      },
+      {
+        "source_id": "scope_644",
+        "detail": "Eligible scope for Nashik with max_spend_usd null."
+      },
+      {
+        "source_id": "ad_71",
+        "detail": "Nashik ad variant with cost_per_outcome 3.93 USD, 42 qualifying outcomes, invalid_campaign_corrected_campaign_code_rate 6.67 percent (15/225), meets limit."
+      },
+      {
+        "source_id": "ad_72",
+        "detail": "Parbhani ad variant with cost_per_outcome 5.51 USD, 30 qualifying outcomes, invalid_campaign_code_rate 8.0 percent (16/200), meets limit."
+      }
+    ],
+    "rationale": "The parlour_directions_tap counts (200 for Parbhani, 225 for Nashik, 297 for nonparticipating catchment) are raw funnel engagements. The qualifying outcomes count only one eligible paid purchase per campaign code verified by a synthetic store receipt, excluding repeat campaign codes, wrong parlour visits, or missing receipts. Therefore the taps exceed the final results. The client asks where the next $150 should go. Objective is cost_per_outcome, so we minimize spend_usd / qualifying_outcomes. Among eligible, passing placements, ad_71 in scope_644 has the lowest cost_per_outcome at 3.93 USD and passes the secondary limit (6.67% <= 10%). scope_643 has a cap of 150.0, but ad_72 already has historical spend 165.21 there; for new incremental allocation, ad_71 in scope_644 has no scope cap and no ad limit, allowing the full 150 USD. Therefore allocate 150 USD to ad_71 in scope_644. No unallocated budget remains."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

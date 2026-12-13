@@ -1,0 +1,401 @@
+{
+  "case_id": "case_215",
+  "request": {
+    "case_id": "case_215",
+    "campaign_id": "campaign_18",
+    "question": "Where would the next spend be backed by the most efficient qualified delivery for fulfilled first grocery orders? Explain which breakdown matters. Count one paid and fulfilled first grocery order per eligible customer.",
+    "as_of": "2026-07-04",
+    "decision_deadline": "2026-07-08",
+    "budget_usd": "160",
+    "objective": "cost_per_outcome",
+    "success_event": "fulfilled_eligible_first_grocery_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "substitution_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_18"
+      },
+      "source_ids": [
+        "campaign_18"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_215",
+        "campaign_id": "campaign_18",
+        "as_of": "2026-07-04"
+      },
+      "source_ids": [
+        "ad_170",
+        "ad_220",
+        "ad_221",
+        "ad_81",
+        "ad_82",
+        "ad_83",
+        "ad_84",
+        "campaign_18",
+        "case_215",
+        "delivery_1511",
+        "delivery_1512",
+        "delivery_1513",
+        "delivery_1514",
+        "delivery_1515",
+        "delivery_1516",
+        "outcome-report_3177",
+        "outcome-report_3178",
+        "outcome-report_3179",
+        "outcome-report_3180",
+        "outcome-report_3181",
+        "outcome-report_3182",
+        "outcome-report_3183",
+        "outcome-report_3184",
+        "outcome-report_3185",
+        "outcome-report_3186",
+        "outcome-report_3187",
+        "outcome-report_3188",
+        "scope_780",
+        "scope_781",
+        "scope_782",
+        "secondary-report_1580",
+        "secondary-report_1581",
+        "secondary-report_1582",
+        "secondary-report_1583",
+        "secondary-report_1584",
+        "secondary-report_1585"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_215",
+        "as_of": "2026-07-04"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_81",
+        "case_id": "case_215",
+        "as_of": "2026-07-04"
+      },
+      "source_ids": [
+        "ad_81"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_82",
+        "case_id": "case_215",
+        "as_of": "2026-07-04"
+      },
+      "source_ids": [
+        "ad_82"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_84",
+        "case_id": "case_215",
+        "as_of": "2026-07-04"
+      },
+      "source_ids": [
+        "ad_84"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_83",
+        "case_id": "case_215",
+        "as_of": "2026-07-04"
+      },
+      "source_ids": [
+        "ad_83"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_170",
+        "case_id": "case_215",
+        "as_of": "2026-07-04"
+      },
+      "source_ids": [
+        "ad_170"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_221",
+        "case_id": "case_215",
+        "as_of": "2026-07-04"
+      },
+      "source_ids": [
+        "ad_221"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_220",
+        "case_id": "case_215",
+        "as_of": "2026-07-04"
+      },
+      "source_ids": [
+        "ad_220"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_170",
+    "ad_220",
+    "ad_221",
+    "ad_81",
+    "ad_82",
+    "ad_83",
+    "ad_84",
+    "campaign_18",
+    "case_215",
+    "delivery_1511",
+    "delivery_1512",
+    "delivery_1513",
+    "delivery_1514",
+    "delivery_1515",
+    "delivery_1516",
+    "outcome-report_3177",
+    "outcome-report_3178",
+    "outcome-report_3179",
+    "outcome-report_3180",
+    "outcome-report_3181",
+    "outcome-report_3182",
+    "outcome-report_3183",
+    "outcome-report_3184",
+    "outcome-report_3185",
+    "outcome-report_3186",
+    "outcome-report_3187",
+    "outcome-report_3188",
+    "scope_780",
+    "scope_781",
+    "scope_782",
+    "secondary-report_1580",
+    "secondary-report_1581",
+    "secondary-report_1582",
+    "secondary-report_1583",
+    "secondary-report_1584",
+    "secondary-report_1585"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_215",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_82",
+            "scope": {
+              "scope_id": "scope_781"
+            },
+            "allocation_usd": 160.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_82",
+            "scope": {
+              "scope_id": "scope_781"
+            },
+            "spend_usd": 479.75,
+            "qualifying_outcomes": 115,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.17,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "substitution_rate",
+              "value": 7.55,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 20,
+              "denominator": 265
+            }
+          },
+          {
+            "ad_variant_id": "ad_81",
+            "scope": {
+              "scope_id": "scope_781"
+            },
+            "spend_usd": 479.75,
+            "qualifying_outcomes": 50,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 9.6,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "substitution_rate",
+              "value": 7.32,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 15,
+              "denominator": 205
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "scope_781",
+            "detail": "Only scope eligible for funding."
+          },
+          {
+            "source_id": "ad_82",
+            "detail": "Most efficient ad variant in scope_781 with a CPA of 4.17 USD."
+          }
+        ],
+        "rationale": "The only eligible scope for additional spend is scope_781 (Atlanta, desktop). Within this scope, ad_82 is significantly more efficient than ad_81, with a cost per fulfilled first grocery order of 4.17 USD compared to 9.60 USD. Both variants meet the secondary substitution rate limit of <= 10%. The full remaining budget of 160 USD is allocated to ad_82 in scope_781, as it provides the most efficient qualified delivery."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the only eligible scope and allocates the full budget to the most efficient ad variant that meets the secondary metric limit."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_215",
+      "prompt_tokens": 12915,
+      "completion_tokens": 757,
+      "latency_ms": 2744,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_215",
+      "prompt_tokens": 11786,
+      "completion_tokens": 48,
+      "latency_ms": 1074,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_215",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_781"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_781"
+        },
+        "spend_usd": 479.75,
+        "qualifying_outcomes": 115,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 265
+        }
+      },
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_781"
+        },
+        "spend_usd": 479.75,
+        "qualifying_outcomes": 50,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.32,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 15,
+          "denominator": 205
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_781",
+        "detail": "Only scope eligible for funding."
+      },
+      {
+        "source_id": "ad_82",
+        "detail": "Most efficient ad variant in scope_781 with a CPA of 4.17 USD."
+      }
+    ],
+    "rationale": "The only eligible scope for additional spend is scope_781 (Atlanta, desktop). Within this scope, ad_82 is significantly more efficient than ad_81, with a cost per fulfilled first grocery order of 4.17 USD compared to 9.60 USD. Both variants meet the secondary substitution rate limit of <= 10%. The full remaining budget of 160 USD is allocated to ad_82 in scope_781, as it provides the most efficient qualified delivery."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

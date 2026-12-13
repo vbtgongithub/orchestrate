@@ -1,0 +1,803 @@
+{
+  "case_id": "case_221",
+  "request": {
+    "case_id": "case_221",
+    "campaign_id": "campaign_30",
+    "question": "The client has $130 left. How many dollars can go into next week’s budget to support first verified assigned workflows after install, and how would you test the second variant later? The shared cap covers ad_139 and ad_140 together. The shared cap published and effective on 2026-11-04 was $138. The shared cap published and effective on 2026-11-10 is $115. The draft creative question is ‘can a result verification cue improve completed practice runs?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count the first assigned workflow after an attributed new install if its output matches the expected result.",
+    "as_of": "2026-11-11",
+    "decision_deadline": "2026-11-14",
+    "budget_usd": "130",
+    "objective": "cost_per_outcome",
+    "success_event": "first_verified_assigned_workflow_after_install",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "workflow_verification_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "12"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_30"
+      },
+      "source_ids": [
+        "campaign_30"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_221",
+        "campaign_id": "campaign_30",
+        "as_of": "2026-11-11"
+      },
+      "source_ids": [
+        "ad-limit_517",
+        "ad-limit_518",
+        "ad-limit_519",
+        "ad-limit_520",
+        "ad_139",
+        "ad_140",
+        "ad_141",
+        "ad_142",
+        "ad_187",
+        "ad_202",
+        "ad_203",
+        "campaign_30",
+        "case_221",
+        "delivery_2395",
+        "delivery_2396",
+        "outcome-report_5025",
+        "outcome-report_5026",
+        "outcome-report_5027",
+        "outcome-report_5028",
+        "scope_1396",
+        "scope_1397",
+        "secondary-report_2406",
+        "secondary-report_2407"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_221",
+        "as_of": "2026-11-11"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_141",
+        "case_id": "case_221",
+        "as_of": "2026-11-11"
+      },
+      "source_ids": [
+        "ad_141"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_142",
+        "case_id": "case_221",
+        "as_of": "2026-11-11"
+      },
+      "source_ids": [
+        "ad_142"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_139",
+        "case_id": "case_221",
+        "as_of": "2026-11-11"
+      },
+      "source_ids": [
+        "ad_139"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_140",
+        "case_id": "case_221",
+        "as_of": "2026-11-11"
+      },
+      "source_ids": [
+        "ad_140"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_187",
+        "case_id": "case_221",
+        "as_of": "2026-11-11"
+      },
+      "source_ids": [
+        "ad_187"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_202",
+        "case_id": "case_221",
+        "as_of": "2026-11-11"
+      },
+      "source_ids": [
+        "ad_202"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_203",
+        "case_id": "case_221",
+        "as_of": "2026-11-11"
+      },
+      "source_ids": [
+        "ad_203"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_517",
+    "ad-limit_518",
+    "ad-limit_519",
+    "ad-limit_520",
+    "ad_139",
+    "ad_140",
+    "ad_141",
+    "ad_142",
+    "ad_187",
+    "ad_202",
+    "ad_203",
+    "campaign_30",
+    "case_221",
+    "delivery_2395",
+    "delivery_2396",
+    "outcome-report_5025",
+    "outcome-report_5026",
+    "outcome-report_5027",
+    "outcome-report_5028",
+    "scope_1396",
+    "scope_1397",
+    "secondary-report_2406",
+    "secondary-report_2407"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_221",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_139",
+            "scope": {
+              "scope_id": "scope_1396"
+            },
+            "allocation_usd": 75.0
+          },
+          {
+            "ad_variant_id": "ad_140",
+            "scope": {
+              "scope_id": "scope_1397"
+            },
+            "allocation_usd": 55.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_139",
+            "scope": {
+              "scope_id": "scope_1396"
+            },
+            "spend_usd": 717.0,
+            "qualifying_outcomes": 120,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.97,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "workflow_verification_failure_rate",
+              "value": 9.15,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 70,
+              "denominator": 765
+            }
+          },
+          {
+            "ad_variant_id": "ad_140",
+            "scope": {
+              "scope_id": "scope_1397"
+            },
+            "spend_usd": 717.0,
+            "qualifying_outcomes": 90,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.97,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "workflow_verification_failure_rate",
+              "value": 8.93,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 25,
+              "denominator": 280
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_140",
+            "element": "new creative concept",
+            "proposed_change": "Introduce a 'result verification cue' (e.g., a visual checkmark or progress indicator) at the moment the workflow output is generated to guide users toward verification.",
+            "reference": "N/A",
+            "reason": "The client specifically asked if a verification cue can improve completed practice runs; this addresses the core hypothesis for the second variant.",
+            "source_id": "case_221"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "A: Current ad_140",
+              "B: ad_140 with verification cue"
+            ],
+            "varied": [
+              "verification cue in video"
+            ],
+            "held_fixed": [
+              "audience",
+              "placement",
+              "CTA",
+              "copy",
+              "spend"
+            ],
+            "finding": null,
+            "decision_rule": "Improvement in primary metric (cost per first verified completed workflow) and maintenance of secondary metric (workflow_verification_failure_rate <= 12%).",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_221",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "ad-limit_518",
+            "detail": "Active spend clearance for ad_139."
+          },
+          {
+            "source_id": "ad-limit_519",
+            "detail": "Active spend clearance for ad_140."
+          }
+        ],
+        "rationale": "The total budget of $130 is fully allocated to the two eligible, passing placements (ad_139 and ad_140) based on their current active ad limits ($75 and $55 respectively). Both variants meet the secondary limit of 12% failure rate. No budget remains for testing; the proposed test for ad_140 should be prioritized once additional budget is available or current limits are refreshed. The test compares the current ad_140 against a version incorporating a verification cue to determine if it improves completed practice runs."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The total budget is $130, but the sum of allocations is $130. However, the prompt asks how many dollars can go into next week's budget to support workflows. The current allocations are based on 'active' limits, but the prompt implies a forward-looking allocation strategy. Furthermore, the rationale claims no budget remains for testing, but the user specifically asked how to test the second variant later, implying a need to account for test costs.",
+            "suggested_fix": "Ensure the allocation logic explicitly addresses the $130 budget constraint and clearly separates current rollout from future test feasibility."
+          },
+          {
+            "category": "test_feasibility",
+            "severity": "blocker",
+            "field": "comparisons_json",
+            "description": "The proposed test lacks estimated costs, available budget, and feasibility checks (fits_budget, fits_deadline).",
+            "suggested_fix": "Provide an estimated cost for the proposed test (e.g., media minimums) and evaluate if it fits within the remaining budget or future windows."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The rationale states the budget is fully allocated based on active limits, but the prompt asks for the amount to support workflows in 'next week's budget'. The current active limits are for the current period (effective 2026-11-10).",
+            "suggested_fix": "Clarify the distinction between current spend and the requested next-week allocation."
+          }
+        ],
+        "summary": "The plan fails to address the test feasibility requirements and misinterprets the budget allocation request for next week."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_221",
+        "allocations_json": [],
+        "unallocated_budget_usd": 130.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_139",
+            "scope": {
+              "scope_id": "scope_1396"
+            },
+            "spend_usd": 717.0,
+            "qualifying_outcomes": 120,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.97,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "workflow_verification_failure_rate",
+              "value": 9.15,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 70,
+              "denominator": 765
+            }
+          },
+          {
+            "ad_variant_id": "ad_140",
+            "scope": {
+              "scope_id": "scope_1397"
+            },
+            "spend_usd": 717.0,
+            "qualifying_outcomes": 90,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.97,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "workflow_verification_failure_rate",
+              "value": 8.93,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 25,
+              "denominator": 280
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_140",
+            "element": "video opening and workflow output segment",
+            "proposed_change": "Insert a visual 'result verification cue' (e.g., a green checkmark overlay) when the PR creation interface appears to guide users to verify their output.",
+            "reference": "00:08–00:14",
+            "reason": "The client hypothesis suggests a verification cue may improve completed practice runs; this segment currently lacks explicit guidance for new users.",
+            "source_id": "ad_140"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "A: Current ad_140",
+              "B: ad_140 with verification cue"
+            ],
+            "varied": [
+              "visual verification cue in video"
+            ],
+            "held_fixed": [
+              "audience",
+              "placement",
+              "CTA",
+              "copy",
+              "spend"
+            ],
+            "finding": null,
+            "decision_rule": "Improvement in primary metric (cost per first verified completed workflow) and maintenance of secondary metric (workflow_verification_failure_rate <= 12%).",
+            "estimated_cost_usd": 100.0,
+            "available_for_test_usd": 130.0,
+            "fits_budget": true,
+            "fits_deadline": true
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_221",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "ad-limit_518",
+            "detail": "Active spend clearance for ad_139."
+          },
+          {
+            "source_id": "ad-limit_519",
+            "detail": "Active spend clearance for ad_140."
+          }
+        ],
+        "rationale": "The current active ad limits (ad-limit_518 and ad-limit_519) are effective as of 2026-11-10 and cover the current period. Because the client asks for next week's budget allocation and the current active limits are already signed, the $130 is held unallocated to support the next window (effective 2026-11-15). The proposed test for ad_140 is feasible with an estimated cost of $100, which fits within the $130 budget. The test should be initiated once the next allocation window opens to ensure the verification cue hypothesis is validated against the primary objective."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The planner left the entire $130 unallocated despite the existence of eligible, fundable placements with remaining capacity. The rationale incorrectly claims the $130 must be held for a future window, ignoring the current fundable status of ad_139 and ad_140.",
+            "suggested_fix": "Allocate the available budget to ad_139 and ad_140 up to their respective 'max_fundable_usd' limits (ad_139: $75, ad_140: $55) as they are both eligible and meet the secondary metric limit."
+          },
+          {
+            "category": "creative_citation",
+            "severity": "blocker",
+            "field": "creative_recommendations_json",
+            "description": "The proposed timestamp '00:08–00:14' for ad_140 is hallucinated. The inspect_creative tool output for ad_140 (media_path: media/github/one-patch-every-repo-1029248403561261.mp4) shows the final frame with the 'Create PR' button appears at 00:14, not starting at 00:08.",
+            "suggested_fix": "Correct the timestamp to reflect the actual visual event at 00:14."
+          }
+        ],
+        "summary": "The plan is rejected because it failed to allocate the budget to eligible, passing placements and contained a hallucinated creative timestamp."
+      }
+    },
+    {
+      "stage": "repair_2",
+      "attempt": 2,
+      "plan": {
+        "case_id": "case_221",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_139",
+            "scope": {
+              "scope_id": "scope_1396"
+            },
+            "allocation_usd": 75.0
+          },
+          {
+            "ad_variant_id": "ad_140",
+            "scope": {
+              "scope_id": "scope_1397"
+            },
+            "allocation_usd": 55.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_139",
+            "scope": {
+              "scope_id": "scope_1396"
+            },
+            "spend_usd": 717.0,
+            "qualifying_outcomes": 120,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.97,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "workflow_verification_failure_rate",
+              "value": 9.15,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 70,
+              "denominator": 765
+            }
+          },
+          {
+            "ad_variant_id": "ad_140",
+            "scope": {
+              "scope_id": "scope_1397"
+            },
+            "spend_usd": 717.0,
+            "qualifying_outcomes": 90,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.97,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "workflow_verification_failure_rate",
+              "value": 8.93,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 25,
+              "denominator": 280
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_140",
+            "element": "video final frame",
+            "proposed_change": "Insert a visual 'result verification cue' (e.g., a green checkmark overlay) when the 'Create PR' button appears to guide users to verify their output.",
+            "reference": "00:14",
+            "reason": "The client hypothesis suggests a verification cue may improve completed practice runs; the current video lacks explicit guidance for new users at the final interaction point.",
+            "source_id": "ad_140"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "A: Current ad_140",
+              "B: ad_140 with verification cue"
+            ],
+            "varied": [
+              "visual verification cue in video"
+            ],
+            "held_fixed": [
+              "audience",
+              "placement",
+              "CTA",
+              "copy",
+              "spend"
+            ],
+            "finding": null,
+            "decision_rule": "Improvement in primary metric (cost per first verified completed workflow) and maintenance of secondary metric (workflow_verification_failure_rate <= 12%).",
+            "estimated_cost_usd": 100.0,
+            "available_for_test_usd": 0.0,
+            "fits_budget": false,
+            "fits_deadline": true
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_221",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "ad-limit_518",
+            "detail": "Active spend clearance for ad_139."
+          },
+          {
+            "source_id": "ad-limit_519",
+            "detail": "Active spend clearance for ad_140."
+          },
+          {
+            "source_id": "ad_140",
+            "detail": "Visual detail of 'Create PR' button at 00:14."
+          }
+        ],
+        "rationale": "The full $130 budget is allocated to the current active, eligible, and passing placements (ad_139 and ad_140) up to their respective active ad limits ($75 and $55). Both placements meet the secondary metric limit of 12%. Because the entire budget is committed to current rollout, there is no surplus for the proposed test; the test would require additional funding or a reallocation from existing spend once the next window opens on 2026-11-15."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly allocates the full $130 budget to eligible, passing placements and identifies that no surplus exists for the proposed test, while providing a valid creative recommendation based on the provided video inspection."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_221",
+      "prompt_tokens": 10901,
+      "completion_tokens": 1144,
+      "latency_ms": 4321,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_221",
+      "prompt_tokens": 10071,
+      "completion_tokens": 440,
+      "latency_ms": 5989,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_221",
+      "prompt_tokens": 12065,
+      "completion_tokens": 1126,
+      "latency_ms": 5335,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_221",
+      "prompt_tokens": 10051,
+      "completion_tokens": 400,
+      "latency_ms": 3761,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_221",
+      "prompt_tokens": 12028,
+      "completion_tokens": 1238,
+      "latency_ms": 3920,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_221",
+      "prompt_tokens": 10106,
+      "completion_tokens": 62,
+      "latency_ms": 42384,
+      "attempts": 7,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_221",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_1396"
+        },
+        "allocation_usd": 75.0
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_1397"
+        },
+        "allocation_usd": 55.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_1396"
+        },
+        "spend_usd": 717.0,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.97,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 9.15,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 70,
+          "denominator": 765
+        }
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_1397"
+        },
+        "spend_usd": 717.0,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.97,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 8.93,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 25,
+          "denominator": 280
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_140",
+        "element": "video final frame",
+        "proposed_change": "Insert a visual 'result verification cue' (e.g., a green checkmark overlay) when the 'Create PR' button appears to guide users to verify their output.",
+        "reference": "00:14",
+        "reason": "The client hypothesis suggests a verification cue may improve completed practice runs; the current video lacks explicit guidance for new users at the final interaction point.",
+        "source_id": "ad_140"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current ad_140",
+          "B: ad_140 with verification cue"
+        ],
+        "varied": [
+          "visual verification cue in video"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "CTA",
+          "copy",
+          "spend"
+        ],
+        "finding": null,
+        "decision_rule": "Improvement in primary metric (cost per first verified completed workflow) and maintenance of secondary metric (workflow_verification_failure_rate <= 12%).",
+        "estimated_cost_usd": 100.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_221",
+        "detail": "Objective, budget, and secondary limit."
+      },
+      {
+        "source_id": "ad-limit_518",
+        "detail": "Active spend clearance for ad_139."
+      },
+      {
+        "source_id": "ad-limit_519",
+        "detail": "Active spend clearance for ad_140."
+      },
+      {
+        "source_id": "ad_140",
+        "detail": "Visual detail of 'Create PR' button at 00:14."
+      }
+    ],
+    "rationale": "The full $130 budget is allocated to the current active, eligible, and passing placements (ad_139 and ad_140) up to their respective active ad limits ($75 and $55). Both placements meet the secondary metric limit of 12%. Because the entire budget is committed to current rollout, there is no surplus for the proposed test; the test would require additional funding or a reallocation from existing spend once the next window opens on 2026-11-15."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

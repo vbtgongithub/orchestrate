@@ -1,0 +1,519 @@
+{
+  "case_id": "case_225",
+  "request": {
+    "case_id": "case_225",
+    "campaign_id": "campaign_16",
+    "question": "Can we commit the last $150 today? The client needs receipt-verified eligible in-store purchases and wants a plan before the booking deadline. Require at least 8 confirmed outcomes before funding an unproven option. Count one eligible paid parlour purchase per campaign code, verified by the store receipt.",
+    "as_of": "2026-05-19",
+    "decision_deadline": "2026-05-21",
+    "budget_usd": "150",
+    "objective": "cost_per_outcome",
+    "success_event": "verified_eligible_in_store_purchase",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "invalid_campaign_code_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_16"
+      },
+      "source_ids": [
+        "campaign_16"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_225",
+        "campaign_id": "campaign_16",
+        "as_of": "2026-05-19"
+      },
+      "source_ids": [
+        "ad-limit_91",
+        "ad_167",
+        "ad_188",
+        "ad_71",
+        "ad_72",
+        "ad_73",
+        "ad_74",
+        "campaign_16",
+        "case_225",
+        "delivery_970",
+        "delivery_971",
+        "outcome-report_1986",
+        "outcome-report_1987",
+        "outcome-report_1988",
+        "outcome-report_1989",
+        "scope_431",
+        "scope_432",
+        "secondary-report_1039",
+        "secondary-report_1040"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_225",
+        "as_of": "2026-05-19"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_73",
+        "case_id": "case_225",
+        "as_of": "2026-05-19"
+      },
+      "source_ids": [
+        "ad_73"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_74",
+        "case_id": "case_225",
+        "as_of": "2026-05-19"
+      },
+      "source_ids": [
+        "ad_74"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_72",
+        "case_id": "case_225",
+        "as_of": "2026-05-19"
+      },
+      "source_ids": [
+        "ad_72"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_71",
+        "case_id": "case_225",
+        "as_of": "2026-05-19"
+      },
+      "source_ids": [
+        "ad_71"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_167",
+        "case_id": "case_225",
+        "as_of": "2026-05-19"
+      },
+      "source_ids": [
+        "ad_167"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_188",
+        "case_id": "case_225",
+        "as_of": "2026-05-19"
+      },
+      "source_ids": [
+        "ad_188"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_91",
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74",
+    "campaign_16",
+    "case_225",
+    "delivery_970",
+    "delivery_971",
+    "outcome-report_1986",
+    "outcome-report_1987",
+    "outcome-report_1988",
+    "outcome-report_1989",
+    "scope_431",
+    "scope_432",
+    "secondary-report_1039",
+    "secondary-report_1040"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [
+      "outcome-report_1990"
+    ],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_225",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_71",
+            "scope": {
+              "scope_id": "scope_432"
+            },
+            "allocation_usd": 7.06
+          }
+        ],
+        "unallocated_budget_usd": 142.94,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_71",
+            "scope": {
+              "scope_id": "scope_432"
+            },
+            "spend_usd": 67.94,
+            "qualifying_outcomes": 10,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.79,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "invalid_campaign_code_rate",
+              "value": 7.96,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 9,
+              "denominator": 113
+            }
+          },
+          {
+            "ad_variant_id": "ad_72",
+            "scope": {
+              "scope_id": "scope_431"
+            },
+            "spend_usd": 67.94,
+            "qualifying_outcomes": null,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": null,
+              "unit": "USD",
+              "status": "pending"
+            },
+            "secondary": {
+              "name": "invalid_campaign_code_rate",
+              "value": 7.56,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 9,
+              "denominator": 119
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_225",
+            "detail": "Budget ($150), objective (cost_per_outcome), secondary limit (<= 10%), and outcome gate (min 8 confirmed outcomes)."
+          },
+          {
+            "source_id": "scope_431",
+            "detail": "Eligibility and max spend for Parbhani."
+          },
+          {
+            "source_id": "scope_432",
+            "detail": "Eligibility and max spend for Nashik."
+          },
+          {
+            "source_id": "ad-limit_91",
+            "detail": "Ad limit for ad_71 in scope_432 ($75.0 max spend)."
+          },
+          {
+            "source_id": "secondary-report_1039",
+            "detail": "Secondary metric for ad_72."
+          },
+          {
+            "source_id": "secondary-report_1040",
+            "detail": "Secondary metric for ad_71."
+          },
+          {
+            "source_id": "outcome-report_1988",
+            "detail": "Confirmed outcomes for ad_71."
+          }
+        ],
+        "rationale": "The objective is to minimize the cost per verified in-store purchase while maintaining an invalid campaign code rate of <= 10% and requiring at least 8 confirmed outcomes for funding. Ad 71 (Nashik) is the only eligible placement that meets all criteria: it has 10 confirmed outcomes (passing the gate of 8), a secondary rate of 7.96% (passing the 10% limit), and a confirmed CPA of $6.79. However, Ad 71 is constrained by ad-limit_91, which caps total spend at $75.0. With $67.94 already spent, only $7.06 of headroom remains. Ad 72 (Parbhani) has a passing secondary rate (7.56%) but its primary metric is pending (outcomes expected 2026-05-22, after the decision deadline) and it has 0 confirmed outcomes, failing the outcome gate. Consequently, only $7.06 is allocated to Ad 71, leaving $142.94 unallocated."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "unallocated_budget_usd",
+            "description": "The planner left $142.94 unallocated despite the user request to commit the last $150. While Ad 71 is capped, the planner failed to evaluate if other eligible placements (like scope_431) could be funded or if the budget could be utilized elsewhere, and incorrectly concluded that the entire remaining budget must be unallocated.",
+            "suggested_fix": "Re-evaluate the allocation strategy. If only one placement is eligible and capped, explicitly state why the remaining budget cannot be deployed (e.g., no other eligible, passing placements exist) and ensure the rationale clearly explains the constraint preventing full budget utilization."
+          }
+        ],
+        "summary": "The plan is rejected because it leaves the majority of the requested budget unallocated without sufficient justification or exploration of alternative eligible placements, despite the user's explicit request to commit the $150."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_225",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_71",
+            "scope": {
+              "scope_id": "scope_432"
+            },
+            "allocation_usd": 7.06
+          }
+        ],
+        "unallocated_budget_usd": 142.94,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_71",
+            "scope": {
+              "scope_id": "scope_432"
+            },
+            "spend_usd": 67.94,
+            "qualifying_outcomes": 10,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.79,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "invalid_campaign_code_rate",
+              "value": 7.96,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 9,
+              "denominator": 113
+            }
+          },
+          {
+            "ad_variant_id": "ad_72",
+            "scope": {
+              "scope_id": "scope_431"
+            },
+            "spend_usd": 67.94,
+            "qualifying_outcomes": null,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": null,
+              "unit": "USD",
+              "status": "pending"
+            },
+            "secondary": {
+              "name": "invalid_campaign_code_rate",
+              "value": 7.56,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 9,
+              "denominator": 119
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_225",
+            "detail": "Budget ($150), objective (cost_per_outcome), secondary limit (<= 10%), and outcome gate (min 8 confirmed outcomes)."
+          },
+          {
+            "source_id": "scope_431",
+            "detail": "Eligibility for Parbhani; placement is currently ineligible for funding due to pending primary metrics and failure to meet the 8-outcome gate."
+          },
+          {
+            "source_id": "scope_432",
+            "detail": "Eligibility for Nashik; placement is eligible and passing."
+          },
+          {
+            "source_id": "ad-limit_91",
+            "detail": "Ad limit for ad_71 in scope_432 caps total spend at $75.0."
+          },
+          {
+            "source_id": "outcome-report_1988",
+            "detail": "Confirmed outcomes for ad_71 (10)."
+          }
+        ],
+        "rationale": "The objective is to minimize cost per verified in-store purchase while maintaining an invalid campaign code rate <= 10% and requiring at least 8 confirmed outcomes. Ad 71 (Nashik) is the only placement meeting all criteria, with 10 confirmed outcomes and a passing secondary rate of 7.96%. However, it is constrained by ad-limit_91, which caps total spend at $75.0. With $67.94 already spent, only $7.06 of headroom remains. Ad 72 (Parbhani) is ineligible for funding because its primary metric is pending and it has 0 confirmed outcomes, failing the 8-outcome gate. Consequently, only $7.06 can be allocated to Ad 71, leaving $142.94 unallocated as no other eligible, passing placements exist."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the only fundable placement (ad_71) and respects the ad-limit constraint, while correctly excluding the pending placement (ad_72) due to the outcome gate requirement."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_225",
+      "prompt_tokens": 24211,
+      "completion_tokens": 2184,
+      "latency_ms": 127362,
+      "attempts": 3,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_225",
+      "prompt_tokens": 9116,
+      "completion_tokens": 248,
+      "latency_ms": 2050,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_225",
+      "prompt_tokens": 10948,
+      "completion_tokens": 997,
+      "latency_ms": 4120,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_225",
+      "prompt_tokens": 9043,
+      "completion_tokens": 64,
+      "latency_ms": 1237,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_225",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_432"
+        },
+        "allocation_usd": 7.06
+      }
+    ],
+    "unallocated_budget_usd": 142.94,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_432"
+        },
+        "spend_usd": 67.94,
+        "qualifying_outcomes": 10,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 7.96,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 113
+        }
+      },
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_431"
+        },
+        "spend_usd": 67.94,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 7.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 119
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_225",
+        "detail": "Budget ($150), objective (cost_per_outcome), secondary limit (<= 10%), and outcome gate (min 8 confirmed outcomes)."
+      },
+      {
+        "source_id": "scope_431",
+        "detail": "Eligibility for Parbhani; placement is currently ineligible for funding due to pending primary metrics and failure to meet the 8-outcome gate."
+      },
+      {
+        "source_id": "scope_432",
+        "detail": "Eligibility for Nashik; placement is eligible and passing."
+      },
+      {
+        "source_id": "ad-limit_91",
+        "detail": "Ad limit for ad_71 in scope_432 caps total spend at $75.0."
+      },
+      {
+        "source_id": "outcome-report_1988",
+        "detail": "Confirmed outcomes for ad_71 (10)."
+      }
+    ],
+    "rationale": "The objective is to minimize cost per verified in-store purchase while maintaining an invalid campaign code rate <= 10% and requiring at least 8 confirmed outcomes. Ad 71 (Nashik) is the only placement meeting all criteria, with 10 confirmed outcomes and a passing secondary rate of 7.96%. However, it is constrained by ad-limit_91, which caps total spend at $75.0. With $67.94 already spent, only $7.06 of headroom remains. Ad 72 (Parbhani) is ineligible for funding because its primary metric is pending and it has 0 confirmed outcomes, failing the 8-outcome gate. Consequently, only $7.06 can be allocated to Ad 71, leaving $142.94 unallocated as no other eligible, passing placements exist."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

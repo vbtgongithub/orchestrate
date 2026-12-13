@@ -1,0 +1,414 @@
+{
+  "case_id": "case_362",
+  "request": {
+    "case_id": "case_362",
+    "campaign_id": "campaign_08",
+    "question": "Where would the next spend be backed by the most efficient qualified delivery for first completed eligible trade-in estimates? Explain which breakdown matters. Count the first completed trade-in estimate for a supported device and condition.",
+    "as_of": "2026-11-07",
+    "decision_deadline": "2026-11-11",
+    "budget_usd": "155",
+    "objective": "cost_per_outcome",
+    "success_event": "first_completed_eligible_trade_in_estimate",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "invalid_estimate_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_08"
+      },
+      "source_ids": [
+        "campaign_08"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_362",
+        "campaign_id": "campaign_08",
+        "as_of": "2026-11-07"
+      },
+      "source_ids": [
+        "ad_154",
+        "ad_155",
+        "ad_214",
+        "ad_215",
+        "ad_37",
+        "ad_38",
+        "ad_39",
+        "ad_40",
+        "campaign_08",
+        "case_362",
+        "delivery_1656",
+        "delivery_1657",
+        "delivery_1658",
+        "delivery_1659",
+        "delivery_1660",
+        "delivery_1661",
+        "outcome-report_3482",
+        "outcome-report_3483",
+        "outcome-report_3484",
+        "outcome-report_3485",
+        "outcome-report_3486",
+        "outcome-report_3487",
+        "outcome-report_3488",
+        "outcome-report_3489",
+        "outcome-report_3490",
+        "outcome-report_3491",
+        "outcome-report_3492",
+        "outcome-report_3493",
+        "scope_874",
+        "scope_875",
+        "scope_876",
+        "secondary-report_1725",
+        "secondary-report_1726",
+        "secondary-report_1727",
+        "secondary-report_1728",
+        "secondary-report_1729",
+        "secondary-report_1730"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_362",
+        "as_of": "2026-11-07"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_37",
+        "case_id": "case_362",
+        "as_of": "2026-11-07"
+      },
+      "source_ids": [
+        "ad_37"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_40",
+        "case_id": "case_362",
+        "as_of": "2026-11-07"
+      },
+      "source_ids": [
+        "ad_40"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_38",
+        "case_id": "case_362",
+        "as_of": "2026-11-07"
+      },
+      "source_ids": [
+        "ad_38"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_39",
+        "case_id": "case_362",
+        "as_of": "2026-11-07"
+      },
+      "source_ids": [
+        "ad_39"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_154",
+        "case_id": "case_362",
+        "as_of": "2026-11-07"
+      },
+      "source_ids": [
+        "ad_154"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_155",
+        "case_id": "case_362",
+        "as_of": "2026-11-07"
+      },
+      "source_ids": [
+        "ad_155"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_214",
+        "case_id": "case_362",
+        "as_of": "2026-11-07"
+      },
+      "source_ids": [
+        "ad_214"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_215",
+        "case_id": "case_362",
+        "as_of": "2026-11-07"
+      },
+      "source_ids": [
+        "ad_215"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_154",
+    "ad_155",
+    "ad_214",
+    "ad_215",
+    "ad_37",
+    "ad_38",
+    "ad_39",
+    "ad_40",
+    "campaign_08",
+    "case_362",
+    "delivery_1656",
+    "delivery_1657",
+    "delivery_1658",
+    "delivery_1659",
+    "delivery_1660",
+    "delivery_1661",
+    "outcome-report_3482",
+    "outcome-report_3483",
+    "outcome-report_3484",
+    "outcome-report_3485",
+    "outcome-report_3486",
+    "outcome-report_3487",
+    "outcome-report_3488",
+    "outcome-report_3489",
+    "outcome-report_3490",
+    "outcome-report_3491",
+    "outcome-report_3492",
+    "outcome-report_3493",
+    "scope_874",
+    "scope_875",
+    "scope_876",
+    "secondary-report_1725",
+    "secondary-report_1726",
+    "secondary-report_1727",
+    "secondary-report_1728",
+    "secondary-report_1729",
+    "secondary-report_1730"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_362",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_37",
+            "scope": {
+              "scope_id": "scope_874"
+            },
+            "allocation_usd": 155.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_37",
+            "scope": {
+              "scope_id": "scope_874"
+            },
+            "spend_usd": 684.08,
+            "qualifying_outcomes": 120,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.7,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "invalid_estimate_rate",
+              "value": 5.67,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 40,
+              "denominator": 705
+            }
+          },
+          {
+            "ad_variant_id": "ad_38",
+            "scope": {
+              "scope_id": "scope_874"
+            },
+            "spend_usd": 684.08,
+            "qualifying_outcomes": 56,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 12.22,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "invalid_estimate_rate",
+              "value": 5.13,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 28,
+              "denominator": 546
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "scope_874",
+            "detail": "Only scope_874 is eligible for funding in this campaign."
+          },
+          {
+            "source_id": "ad_37",
+            "detail": "Ad variant ad_37 provides the most efficient cost per outcome ($5.70) within the eligible scope."
+          }
+        ],
+        "rationale": "The campaign objective is to minimize cost per completed eligible trade-in estimate. Within the only eligible scope (scope_874), ad_37 is the most efficient performer with a cost per outcome of $5.70, compared to $12.22 for ad_38. Both variants meet the secondary guardrail of an invalid estimate rate <= 8%. The entire remaining budget of $155 is allocated to ad_37 in scope_874, as it is the most efficient qualified delivery. The breakdown by ad variant within the California mobile scope is the critical factor for efficiency."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the most efficient eligible ad variant (ad_37) within the only eligible scope (scope_874) and allocates the full budget accordingly while adhering to all constraints."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_362",
+      "prompt_tokens": 11818,
+      "completion_tokens": 791,
+      "latency_ms": 4171,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_362",
+      "prompt_tokens": 10723,
+      "completion_tokens": 62,
+      "latency_ms": 16170,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_362",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_874"
+        },
+        "allocation_usd": 155.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_874"
+        },
+        "spend_usd": 684.08,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.7,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 5.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 705
+        }
+      },
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_874"
+        },
+        "spend_usd": 684.08,
+        "qualifying_outcomes": 56,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 12.22,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 5.13,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 546
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_874",
+        "detail": "Only scope_874 is eligible for funding in this campaign."
+      },
+      {
+        "source_id": "ad_37",
+        "detail": "Ad variant ad_37 provides the most efficient cost per outcome ($5.70) within the eligible scope."
+      }
+    ],
+    "rationale": "The campaign objective is to minimize cost per completed eligible trade-in estimate. Within the only eligible scope (scope_874), ad_37 is the most efficient performer with a cost per outcome of $5.70, compared to $12.22 for ad_38. Both variants meet the secondary guardrail of an invalid estimate rate <= 8%. The entire remaining budget of $155 is allocated to ad_37 in scope_874, as it is the most efficient qualified delivery. The breakdown by ad variant within the California mobile scope is the critical factor for efficiency."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

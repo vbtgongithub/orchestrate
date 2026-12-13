@@ -1,0 +1,805 @@
+{
+  "case_id": "case_333",
+  "request": {
+    "case_id": "case_333",
+    "campaign_id": "campaign_16",
+    "question": "The client has $150 left. How many dollars can go into next week’s budget to support receipt-verified eligible in-store purchases, and how would you test the second variant later? The shared cap covers ad_72 and ad_71 together. The shared cap published and effective on 2026-05-12 was $158. The shared cap published and effective on 2026-05-18 is $135. The draft creative question is ‘would showing the correct parlour name first reduce location errors?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count one eligible paid parlour purchase per campaign code, verified by the store receipt.",
+    "as_of": "2026-05-19",
+    "decision_deadline": "2026-05-21",
+    "budget_usd": "150",
+    "objective": "cost_per_outcome",
+    "success_event": "verified_eligible_in_store_purchase",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "invalid_campaign_code_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_16"
+      },
+      "source_ids": [
+        "campaign_16"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_333",
+        "campaign_id": "campaign_16",
+        "as_of": "2026-05-19"
+      },
+      "source_ids": [
+        "ad-limit_549",
+        "ad-limit_550",
+        "ad-limit_551",
+        "ad-limit_552",
+        "ad_167",
+        "ad_188",
+        "ad_71",
+        "ad_72",
+        "ad_73",
+        "ad_74",
+        "campaign_16",
+        "case_333",
+        "delivery_2418",
+        "delivery_2419",
+        "outcome-report_5071",
+        "outcome-report_5072",
+        "outcome-report_5073",
+        "outcome-report_5074",
+        "scope_1413",
+        "scope_1414",
+        "secondary-report_2429",
+        "secondary-report_2430"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_333",
+        "as_of": "2026-05-19"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_73",
+        "case_id": "case_333",
+        "as_of": "2026-05-19"
+      },
+      "source_ids": [
+        "ad_73"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_74",
+        "case_id": "case_333",
+        "as_of": "2026-05-19"
+      },
+      "source_ids": [
+        "ad_74"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_72",
+        "case_id": "case_333",
+        "as_of": "2026-05-19"
+      },
+      "source_ids": [
+        "ad_72"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_71",
+        "case_id": "case_333",
+        "as_of": "2026-05-19"
+      },
+      "source_ids": [
+        "ad_71"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_167",
+        "case_id": "case_333",
+        "as_of": "2026-05-19"
+      },
+      "source_ids": [
+        "ad_167"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_188",
+        "case_id": "case_333",
+        "as_of": "2026-05-19"
+      },
+      "source_ids": [
+        "ad_188"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_549",
+    "ad-limit_550",
+    "ad-limit_551",
+    "ad-limit_552",
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74",
+    "campaign_16",
+    "case_333",
+    "delivery_2418",
+    "delivery_2419",
+    "outcome-report_5071",
+    "outcome-report_5072",
+    "outcome-report_5073",
+    "outcome-report_5074",
+    "scope_1413",
+    "scope_1414",
+    "secondary-report_2429",
+    "secondary-report_2430"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_333",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_72",
+            "scope": {
+              "scope_id": "scope_1413"
+            },
+            "allocation_usd": 85.0
+          },
+          {
+            "ad_variant_id": "ad_71",
+            "scope": {
+              "scope_id": "scope_1414"
+            },
+            "allocation_usd": 65.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_72",
+            "scope": {
+              "scope_id": "scope_1413"
+            },
+            "spend_usd": 677.65,
+            "qualifying_outcomes": 130,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.21,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "invalid_campaign_code_rate",
+              "value": 8.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 30,
+              "denominator": 375
+            }
+          },
+          {
+            "ad_variant_id": "ad_71",
+            "scope": {
+              "scope_id": "scope_1414"
+            },
+            "spend_usd": 677.65,
+            "qualifying_outcomes": 100,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.78,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "invalid_campaign_code_rate",
+              "value": 9.09,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 15,
+              "denominator": 165
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_71",
+            "element": "headline and parlour name placement",
+            "proposed_change": "Test a variant where the parlour name (e.g., 'Panchvati') is moved to the very beginning of the headline to reduce location errors.",
+            "reference": "ad_71 media description",
+            "reason": "The client specifically asked if showing the correct parlour name first would reduce location errors, addressing the dense address text risk identified in the current creative.",
+            "source_id": "ad_74"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "A: Current ad_71",
+              "B: Headline with parlour name first"
+            ],
+            "varied": [
+              "Headline structure"
+            ],
+            "held_fixed": [
+              "Audience",
+              "Placement",
+              "Offer",
+              "CTA",
+              "Visuals"
+            ],
+            "finding": null,
+            "decision_rule": "Compare cost_per_outcome and invalid_campaign_code_rate after both arms settle to determine if location errors decrease.",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "ad-limit_550",
+            "detail": "Current signed spend clearance for ad_72 in scope_1413 is $85."
+          },
+          {
+            "source_id": "ad-limit_551",
+            "detail": "Current signed spend clearance for ad_71 in scope_1414 is $65."
+          },
+          {
+            "source_id": "campaign_16",
+            "detail": "Total budget $450, testing allowance $220."
+          }
+        ],
+        "rationale": "The client has $150 available. Both ad_72 and ad_71 are eligible and meet the secondary limit (invalid_campaign_code_rate <= 10%). Ad_72 has a current signed spend clearance of $85, and ad_71 has $65. Allocating the full $150 ($85 + $65) exhausts the budget and respects the current signed spend limits. No funds remain for next week's budget. The proposed test addresses the client's question about parlour name placement by isolating the headline structure while keeping all other creative elements fixed."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "unallocated_budget_usd",
+            "description": "The user asked how many dollars can go into next week's budget, but the plan allocated the entire $150 to current spend, leaving $0 for next week.",
+            "suggested_fix": "The current signed spend limits ($85 for ad_72 and $65 for ad_71) are for the current period. If the client has $150 total and wants to support next week, the plan should allocate only what is necessary for the current period or explicitly state that the current limits consume the entire budget, leaving nothing for next week."
+          },
+          {
+            "category": "test_feasibility",
+            "severity": "blocker",
+            "field": "comparisons_json",
+            "description": "The proposed test lacks estimated costs, budget availability, and deadline feasibility checks.",
+            "suggested_fix": "Calculate the estimated cost for the proposed test (media minimums + setup fees), compare it against the available testing allowance, and verify if it fits the decision deadline."
+          }
+        ],
+        "summary": "The plan fails to address the user's request regarding next week's budget and lacks necessary feasibility data for the proposed A/B test."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_333",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_72",
+            "scope": {
+              "scope_id": "scope_1413"
+            },
+            "allocation_usd": 85.0
+          },
+          {
+            "ad_variant_id": "ad_71",
+            "scope": {
+              "scope_id": "scope_1414"
+            },
+            "allocation_usd": 65.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_72",
+            "scope": {
+              "scope_id": "scope_1413"
+            },
+            "spend_usd": 677.65,
+            "qualifying_outcomes": 130,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.21,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "invalid_campaign_code_rate",
+              "value": 8.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 30,
+              "denominator": 375
+            }
+          },
+          {
+            "ad_variant_id": "ad_71",
+            "scope": {
+              "scope_id": "scope_1414"
+            },
+            "spend_usd": 677.65,
+            "qualifying_outcomes": 100,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.78,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "invalid_campaign_code_rate",
+              "value": 9.09,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 15,
+              "denominator": 165
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_71",
+            "element": "headline and parlour name placement",
+            "proposed_change": "Test a variant where the parlour name (e.g., 'Panchvati') is moved to the very beginning of the headline to reduce location errors.",
+            "reference": "ad_74 media description",
+            "reason": "The client specifically asked if showing the correct parlour name first would reduce location errors, addressing the dense address text risk identified in the current creative.",
+            "source_id": "ad_74"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "A: Current ad_71",
+              "B: Headline with parlour name first"
+            ],
+            "varied": [
+              "Headline structure"
+            ],
+            "held_fixed": [
+              "Audience",
+              "Placement",
+              "Offer",
+              "CTA",
+              "Visuals"
+            ],
+            "finding": null,
+            "decision_rule": "Compare cost_per_outcome and invalid_campaign_code_rate after both arms settle to determine if location errors decrease.",
+            "estimated_cost_usd": 130.0,
+            "available_for_test_usd": 0.0,
+            "fits_budget": false,
+            "fits_deadline": false
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "ad-limit_550",
+            "detail": "Current signed spend clearance for ad_72 in scope_1413 is $85."
+          },
+          {
+            "source_id": "ad-limit_551",
+            "detail": "Current signed spend clearance for ad_71 in scope_1414 is $65."
+          },
+          {
+            "source_id": "campaign_16",
+            "detail": "Total budget $450, testing allowance $220."
+          }
+        ],
+        "rationale": "The client has $150 available. Both ad_72 and ad_71 are eligible and meet the secondary limit (invalid_campaign_code_rate <= 10%). Ad_72 has a current signed spend clearance of $85, and ad_71 has $65. Allocating the full $150 ($85 + $65) exhausts the budget and respects the current signed spend limits, leaving $0 for next week's budget. The proposed test addresses the client's question about parlour name placement by isolating the headline structure. However, because the current budget is fully committed to existing high-performing placements, the test does not fit the current budget or the immediate decision deadline."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "unallocated_budget_usd",
+            "description": "The Planner incorrectly calculated the unallocated budget. The user asked how many dollars can go into next week's budget from the $150, but the Planner allocated the entire $150 to current placements, leaving $0. Furthermore, the Planner failed to account for the shared cap constraint mentioned in the prompt ($135 effective 2026-05-18).",
+            "suggested_fix": "Re-evaluate the allocation based on the $135 shared cap for ad_71 and ad_72. The current allocations ($85 + $65 = $150) exceed the $135 shared cap. Adjust allocations to respect the $135 cap and identify the remaining $15 as available for next week's budget."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The allocations violate the shared cap of $135 effective 2026-05-18 for ad_71 and ad_72.",
+            "suggested_fix": "Reduce the total allocation for ad_71 and ad_72 to a combined maximum of $135."
+          }
+        ],
+        "summary": "The plan violates the shared budget cap of $135 for the current period and fails to correctly identify the remaining budget for next week."
+      }
+    },
+    {
+      "stage": "repair_2",
+      "attempt": 2,
+      "plan": {
+        "case_id": "case_333",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_72",
+            "scope": {
+              "scope_id": "scope_1413"
+            },
+            "allocation_usd": 70.0
+          },
+          {
+            "ad_variant_id": "ad_71",
+            "scope": {
+              "scope_id": "scope_1414"
+            },
+            "allocation_usd": 65.0
+          }
+        ],
+        "unallocated_budget_usd": 15.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_72",
+            "scope": {
+              "scope_id": "scope_1413"
+            },
+            "spend_usd": 677.65,
+            "qualifying_outcomes": 130,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.21,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "invalid_campaign_code_rate",
+              "value": 8.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 30,
+              "denominator": 375
+            }
+          },
+          {
+            "ad_variant_id": "ad_71",
+            "scope": {
+              "scope_id": "scope_1414"
+            },
+            "spend_usd": 677.65,
+            "qualifying_outcomes": 100,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.78,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "invalid_campaign_code_rate",
+              "value": 9.09,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 15,
+              "denominator": 165
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_71",
+            "element": "headline",
+            "proposed_change": "Move the parlour name (e.g., 'Panchvati') to the beginning of the headline.",
+            "reference": "ad_74 media description",
+            "reason": "To test if highlighting the location name first reduces invalid campaign code rates caused by location errors.",
+            "source_id": "ad_74"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "A: Current ad_71",
+              "B: Headline with parlour name first"
+            ],
+            "varied": [
+              "Headline structure"
+            ],
+            "held_fixed": [
+              "Audience",
+              "Placement",
+              "Offer",
+              "CTA",
+              "Visuals"
+            ],
+            "finding": null,
+            "decision_rule": "Compare cost_per_outcome and invalid_campaign_code_rate after both arms settle to determine if location errors decrease.",
+            "estimated_cost_usd": 130.0,
+            "available_for_test_usd": 15.0,
+            "fits_budget": false,
+            "fits_deadline": false
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_333",
+            "detail": "Shared cap of $135 effective 2026-05-18 for ad_71 and ad_72."
+          },
+          {
+            "source_id": "ad-limit_550",
+            "detail": "Ad_72 limit $85."
+          },
+          {
+            "source_id": "ad-limit_551",
+            "detail": "Ad_71 limit $65."
+          }
+        ],
+        "rationale": "The shared cap for ad_71 and ad_72 is $135. Ad_71 is capped at $65 by its individual limit, leaving $70 for ad_72 to satisfy the $135 shared cap. This leaves $15 unallocated for next week. The proposed test for ad_71 cannot be funded with the remaining $15 as it requires $130, and the deadline is too tight for a full settlement."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The allocation for ad_72 (70.0) plus ad_71 (65.0) equals 135.0, which is the shared cap. However, ad_72 has an active individual limit of 85.0, which is respected, but the rationale incorrectly implies the shared cap is the only constraint. More importantly, the prompt asks how many dollars can go into next week's budget, but the plan allocates the entire remaining budget to the current week.",
+            "suggested_fix": "Clarify that the $150 budget is for the current period, and the $15 unallocated is the amount available for next week's budget. Ensure the rationale explicitly states that the $135 shared cap is the binding constraint for the current allocation."
+          },
+          {
+            "category": "test_feasibility",
+            "severity": "warning",
+            "field": "comparisons_json",
+            "description": "The test is marked as 'fits_budget: false' and 'fits_deadline: false', which is correct, but the rationale should explicitly state that the test cannot be performed with the current remaining budget of $15.",
+            "suggested_fix": "Ensure the rationale clearly links the test's infeasibility to the specific budget and deadline constraints provided in the prompt."
+          }
+        ],
+        "summary": "The plan correctly identifies the shared cap and individual limits, but the rationale and allocation logic regarding the 'next week's budget' request need clearer articulation."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": false,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_333",
+      "prompt_tokens": 10455,
+      "completion_tokens": 1182,
+      "latency_ms": 20246,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_333",
+      "prompt_tokens": 9655,
+      "completion_tokens": 318,
+      "latency_ms": 4271,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_333",
+      "prompt_tokens": 11545,
+      "completion_tokens": 1256,
+      "latency_ms": 8668,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_333",
+      "prompt_tokens": 9684,
+      "completion_tokens": 376,
+      "latency_ms": 2339,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_333",
+      "prompt_tokens": 11632,
+      "completion_tokens": 1182,
+      "latency_ms": 7545,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_333",
+      "prompt_tokens": 9605,
+      "completion_tokens": 389,
+      "latency_ms": 6092,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_333",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_1413"
+        },
+        "allocation_usd": 70.0
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1414"
+        },
+        "allocation_usd": 65.0
+      }
+    ],
+    "unallocated_budget_usd": 15.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_1413"
+        },
+        "spend_usd": 677.65,
+        "qualifying_outcomes": 130,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 375
+        }
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1414"
+        },
+        "spend_usd": 677.65,
+        "qualifying_outcomes": 100,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.78,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 15,
+          "denominator": 165
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_71",
+        "element": "headline",
+        "proposed_change": "Move the parlour name (e.g., 'Panchvati') to the beginning of the headline.",
+        "reference": "ad_74 media description",
+        "reason": "To test if highlighting the location name first reduces invalid campaign code rates caused by location errors.",
+        "source_id": "ad_74"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current ad_71",
+          "B: Headline with parlour name first"
+        ],
+        "varied": [
+          "Headline structure"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Placement",
+          "Offer",
+          "CTA",
+          "Visuals"
+        ],
+        "finding": null,
+        "decision_rule": "Compare cost_per_outcome and invalid_campaign_code_rate after both arms settle to determine if location errors decrease.",
+        "estimated_cost_usd": 130.0,
+        "available_for_test_usd": 15.0,
+        "fits_budget": false,
+        "fits_deadline": false
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_333",
+        "detail": "Shared cap of $135 effective 2026-05-18 for ad_71 and ad_72."
+      },
+      {
+        "source_id": "ad-limit_550",
+        "detail": "Ad_72 limit $85."
+      },
+      {
+        "source_id": "ad-limit_551",
+        "detail": "Ad_71 limit $65."
+      }
+    ],
+    "rationale": "The shared cap for ad_71 and ad_72 is $135. Ad_71 is capped at $65 by its individual limit, leaving $70 for ad_72 to satisfy the $135 shared cap. This leaves $15 unallocated for next week. The proposed test for ad_71 cannot be funded with the remaining $15 as it requires $130, and the deadline is too tight for a full settlement."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": false
+}

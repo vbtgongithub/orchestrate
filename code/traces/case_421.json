@@ -1,0 +1,390 @@
+{
+  "case_id": "case_421",
+  "request": {
+    "case_id": "case_421",
+    "campaign_id": "campaign_05",
+    "question": "Can we commit the last $140 today? The client needs unique intended PDF downloads and wants a plan before the booking deadline. Require at least 9 confirmed outcomes before funding an unproven option. Credit one download per eligible person when delivery of the guide advertised to them is confirmed.",
+    "as_of": "2026-02-18",
+    "decision_deadline": "2026-02-21",
+    "budget_usd": "140",
+    "objective": "cost_per_outcome",
+    "success_event": "unique_confirmed_intended_guide_download",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "failed_guide_delivery_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_05"
+      },
+      "source_ids": [
+        "campaign_05"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_421",
+        "campaign_id": "campaign_05",
+        "as_of": "2026-02-18"
+      },
+      "source_ids": [
+        "ad-limit_110",
+        "ad_149",
+        "ad_150",
+        "ad_210",
+        "ad_211",
+        "ad_24",
+        "ad_25",
+        "ad_26",
+        "ad_27",
+        "campaign_05",
+        "case_421",
+        "delivery_1144",
+        "delivery_1145",
+        "outcome-report_2384",
+        "outcome-report_2385",
+        "outcome-report_2386",
+        "outcome-report_2387",
+        "outcome-report_2388",
+        "scope_546",
+        "secondary-report_1213",
+        "secondary-report_1214"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_421",
+        "as_of": "2026-02-18"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_25",
+        "case_id": "case_421",
+        "as_of": "2026-02-18"
+      },
+      "source_ids": [
+        "ad_25"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_27",
+        "case_id": "case_421",
+        "as_of": "2026-02-18"
+      },
+      "source_ids": [
+        "ad_27"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_24",
+        "case_id": "case_421",
+        "as_of": "2026-02-18"
+      },
+      "source_ids": [
+        "ad_24"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_26",
+        "case_id": "case_421",
+        "as_of": "2026-02-18"
+      },
+      "source_ids": [
+        "ad_26"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_150",
+        "case_id": "case_421",
+        "as_of": "2026-02-18"
+      },
+      "source_ids": [
+        "ad_150"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_149",
+        "case_id": "case_421",
+        "as_of": "2026-02-18"
+      },
+      "source_ids": [
+        "ad_149"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_211",
+        "case_id": "case_421",
+        "as_of": "2026-02-18"
+      },
+      "source_ids": [
+        "ad_211"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_210",
+        "case_id": "case_421",
+        "as_of": "2026-02-18"
+      },
+      "source_ids": [
+        "ad_210"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_110",
+    "ad_149",
+    "ad_150",
+    "ad_210",
+    "ad_211",
+    "ad_24",
+    "ad_25",
+    "ad_26",
+    "ad_27",
+    "campaign_05",
+    "case_421",
+    "delivery_1144",
+    "delivery_1145",
+    "outcome-report_2384",
+    "outcome-report_2385",
+    "outcome-report_2386",
+    "outcome-report_2387",
+    "outcome-report_2388",
+    "scope_546",
+    "secondary-report_1213",
+    "secondary-report_1214"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_421",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_24",
+            "scope": {
+              "scope_id": "scope_546"
+            },
+            "allocation_usd": 32.33
+          }
+        ],
+        "unallocated_budget_usd": 107.67,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_24",
+            "scope": {
+              "scope_id": "scope_546"
+            },
+            "spend_usd": 107.67,
+            "qualifying_outcomes": 20,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.38,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "failed_guide_delivery_rate",
+              "value": 5.83,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 7,
+              "denominator": 120
+            }
+          },
+          {
+            "ad_variant_id": "ad_25",
+            "scope": {
+              "scope_id": "scope_546"
+            },
+            "spend_usd": 107.67,
+            "qualifying_outcomes": 11,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 9.79,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "failed_guide_delivery_rate",
+              "value": 5.83,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 6,
+              "denominator": 103
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_421",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "ad-limit_110",
+            "detail": "Ad limit for ad_25 restricts spend to 70 USD total; 107.67 USD already spent."
+          },
+          {
+            "source_id": "scope_546",
+            "detail": "Scope cap of 140 USD; 107.67 USD already spent on ad_24."
+          }
+        ],
+        "rationale": "The client requested to commit the remaining 140 USD. Ad_24 is the most efficient performer (5.38 USD CPA) and meets the 9-outcome threshold. It has 32.33 USD of headroom remaining in its scope (140 USD cap - 107.67 USD spent). Ad_25 is ineligible for further funding because it has already exceeded its specific ad limit of 70 USD (107.67 USD spent). Therefore, we allocate the remaining 32.33 USD to ad_24. The remaining 107.67 USD cannot be allocated due to the scope cap and ad-specific limits."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the scope cap and ad-specific limits, allocating the remaining headroom to the most efficient performer while respecting all constraints."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_421",
+      "prompt_tokens": 11468,
+      "completion_tokens": 870,
+      "latency_ms": 4708,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_421",
+      "prompt_tokens": 10435,
+      "completion_tokens": 49,
+      "latency_ms": 2201,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_421",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_546"
+        },
+        "allocation_usd": 32.33
+      }
+    ],
+    "unallocated_budget_usd": 107.67,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_546"
+        },
+        "spend_usd": 107.67,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.38,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.83,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 7,
+          "denominator": 120
+        }
+      },
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_546"
+        },
+        "spend_usd": 107.67,
+        "qualifying_outcomes": 11,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.83,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 103
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_421",
+        "detail": "Objective, budget, and secondary limit."
+      },
+      {
+        "source_id": "ad-limit_110",
+        "detail": "Ad limit for ad_25 restricts spend to 70 USD total; 107.67 USD already spent."
+      },
+      {
+        "source_id": "scope_546",
+        "detail": "Scope cap of 140 USD; 107.67 USD already spent on ad_24."
+      }
+    ],
+    "rationale": "The client requested to commit the remaining 140 USD. Ad_24 is the most efficient performer (5.38 USD CPA) and meets the 9-outcome threshold. It has 32.33 USD of headroom remaining in its scope (140 USD cap - 107.67 USD spent). Ad_25 is ineligible for further funding because it has already exceeded its specific ad limit of 70 USD (107.67 USD spent). Therefore, we allocate the remaining 32.33 USD to ad_24. The remaining 107.67 USD cannot be allocated due to the scope cap and ad-specific limits."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

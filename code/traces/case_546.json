@@ -1,0 +1,980 @@
+{
+  "case_id": "case_546",
+  "request": {
+    "case_id": "case_546",
+    "campaign_id": "campaign_06",
+    "question": "The latest performance deck credits one creative for households with four active lines and completed ports. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.",
+    "as_of": "2026-03-12",
+    "decision_deadline": "2026-03-16",
+    "budget_usd": "145",
+    "objective": "cost_per_outcome",
+    "success_event": "four_distinct_lines_active_and_ports_complete",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "number_transfer_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_06"
+      },
+      "source_ids": [
+        "campaign_06"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_546",
+        "campaign_id": "campaign_06",
+        "as_of": "2026-03-12"
+      },
+      "source_ids": [
+        "ad-limit_422",
+        "ad-limit_423",
+        "ad_151",
+        "ad_152",
+        "ad_196",
+        "ad_197",
+        "ad_28",
+        "ad_29",
+        "ad_30",
+        "ad_31",
+        "campaign_06",
+        "case_546",
+        "delivery_1849",
+        "delivery_1850",
+        "delivery_1851",
+        "outcome-report_3885",
+        "outcome-report_3886",
+        "outcome-report_3887",
+        "outcome-report_3888",
+        "outcome-report_3889",
+        "outcome-report_3890",
+        "outcome-report_3891",
+        "scope_1008",
+        "scope_1009",
+        "secondary-report_1918",
+        "secondary-report_1919",
+        "secondary-report_1920"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_546",
+        "as_of": "2026-03-12"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_28",
+        "case_id": "case_546",
+        "as_of": "2026-03-12"
+      },
+      "source_ids": [
+        "ad_28"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_30",
+        "case_id": "case_546",
+        "as_of": "2026-03-12"
+      },
+      "source_ids": [
+        "ad_30"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_29",
+        "case_id": "case_546",
+        "as_of": "2026-03-12"
+      },
+      "source_ids": [
+        "ad_29"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_31",
+        "case_id": "case_546",
+        "as_of": "2026-03-12"
+      },
+      "source_ids": [
+        "ad_31"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_151",
+        "case_id": "case_546",
+        "as_of": "2026-03-12"
+      },
+      "source_ids": [
+        "ad_151"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_152",
+        "case_id": "case_546",
+        "as_of": "2026-03-12"
+      },
+      "source_ids": [
+        "ad_152"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_196",
+        "case_id": "case_546",
+        "as_of": "2026-03-12"
+      },
+      "source_ids": [
+        "ad_196"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_197",
+        "case_id": "case_546",
+        "as_of": "2026-03-12"
+      },
+      "source_ids": [
+        "ad_197"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_422",
+    "ad-limit_423",
+    "ad_151",
+    "ad_152",
+    "ad_196",
+    "ad_197",
+    "ad_28",
+    "ad_29",
+    "ad_30",
+    "ad_31",
+    "campaign_06",
+    "case_546",
+    "delivery_1849",
+    "delivery_1850",
+    "delivery_1851",
+    "outcome-report_3885",
+    "outcome-report_3886",
+    "outcome-report_3887",
+    "outcome-report_3888",
+    "outcome-report_3889",
+    "outcome-report_3890",
+    "outcome-report_3891",
+    "scope_1008",
+    "scope_1009",
+    "secondary-report_1918",
+    "secondary-report_1919",
+    "secondary-report_1920"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_546",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_29",
+            "scope": {
+              "scope_id": "scope_1008"
+            },
+            "allocation_usd": 72.0
+          },
+          {
+            "ad_variant_id": "ad_29",
+            "scope": {
+              "scope_id": "scope_1009"
+            },
+            "allocation_usd": 35.0
+          }
+        ],
+        "unallocated_budget_usd": 38.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_28",
+            "scope": {
+              "scope_id": "scope_1008"
+            },
+            "spend_usd": 362.88,
+            "qualifying_outcomes": 64,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.67,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "number_transfer_failure_rate",
+              "value": 8.06,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 40,
+              "denominator": 496
+            }
+          },
+          {
+            "ad_variant_id": "ad_29",
+            "scope": {
+              "scope_id": "scope_1008"
+            },
+            "spend_usd": 362.88,
+            "qualifying_outcomes": 88,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.12,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "number_transfer_failure_rate",
+              "value": 8.51,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 16,
+              "denominator": 188
+            }
+          },
+          {
+            "ad_variant_id": "ad_29",
+            "scope": {
+              "scope_id": "scope_1009"
+            },
+            "spend_usd": 385.6,
+            "qualifying_outcomes": 52,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.42,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "number_transfer_failure_rate",
+              "value": 5.88,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 12,
+              "denominator": 204
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "campaign_06",
+            "detail": "Objective is cost_per_outcome, secondary is number_transfer_failure_rate <= 10%, budget is 145 USD for this case."
+          },
+          {
+            "source_id": "scope_1008",
+            "detail": "Eligible scope with max_spend_usd 72.0, ad_limit remaining_capacity null (72.0 cap)."
+          },
+          {
+            "source_id": "scope_1009",
+            "detail": "Eligible scope with max_spend_usd 35.0, no ad_limit constraints."
+          },
+          {
+            "source_id": "ad-limit_422",
+            "detail": "Active ad limit for ad_28 in scope_1008, max_spend_usd 72.0."
+          },
+          {
+            "source_id": "ad-limit_423",
+            "detail": "Active ad limit for ad_29 in scope_1008, max_spend_usd 72.0."
+          },
+          {
+            "source_id": "ad_28",
+            "detail": "Historical spend 362.88, 64 qualifying outcomes, cost per outcome 5.67 USD, secondary 8.06% <= 10%."
+          },
+          {
+            "source_id": "ad_29",
+            "detail": "Historical spend 362.88 in scope_1008 with 88 outcomes (4.12 USD CPA) and 385.60 in scope_1009 with 52 outcomes (7.42 USD CPA); all secondary rates <= 10%."
+          },
+          {
+            "source_id": "outcome-report_3887",
+            "detail": "Outcome report for ad_29 in scope_1008 showing 188 household_switch_started."
+          },
+          {
+            "source_id": "outcome-report_3890",
+            "detail": "Outcome report for ad_29 in scope_1009 showing 204 household_switch_started."
+          },
+          {
+            "source_id": "secondary-report_1919",
+            "detail": "Secondary report for ad_29 in scope_1008 showing 16/188 transfer failures (8.51%)."
+          },
+          {
+            "source_id": "secondary-report_1920",
+            "detail": "Secondary report for ad_29 in scope_1009 showing 12/204 transfer failures (5.88%)."
+          }
+        ],
+        "rationale": "The objective is cost_per_outcome. Among eligible, passing placements with confirmed secondary metrics, ad_29 in scope_1008 has the lowest cost per outcome at 4.12 USD (88 outcomes, 8.51% transfer failure rate <= 10%). It is capped at scope_1008 max_spend_usd of 72.0 USD, so allocate 72.0 USD. Next lowest is ad_29 in scope_1009 at 7.42 USD (52 outcomes, 5.88% failure rate <= 10%), capped at 35.0 USD, so allocate 35.0 USD. ad_28 in scope_1008 at 5.67 USD is higher CPA than ad_29 in scope_1008, so it is skipped. Total allocated is 107.0 USD, leaving 38.0 USD unallocated. The remaining budget cannot be allocated to ad_28 because its scope headroom is 0 after cap and ad_29 scope_1008 is already fully funded; ad_28 would need to be funded in a different scope but none exists. No creative recommendations or comparisons are requested. All data is as of 2026-03-12."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "unallocated_budget_usd",
+            "description": "The sum of allocations (72.0 + 35.0 = 107.0) plus unallocated_budget_usd (38.0) equals 145.0, which matches budget_usd, so arithmetic is correct. However, the deeper issue: the Planner allocated to ad_29 in scope_1008 and scope_1009, yet left 38.0 unallocated even though ad_28 in scope_1008 has a confirmed lower CPA (5.67) than ad_29 in scope_1009 (7.42). The objective is cost_per_outcome and the Planner should pick the lowest CPA among all eligible, passing placements. ad_29 in scope_1008 is best (4.12), then ad_28 in scope_1008 is next (5.67), which is lower than ad_29 in scope_1009 (7.42). The Planner incorrectly skipped ad_28, claiming its scope headroom is 0 after cap, but ad_28's scope_cap_usd is 72.0 and max_fundable_usd is 72.0, meaning the scope can still accept 72.0 more. There is eligible headroom. Because unallocated_budget_usd > 0 and an eligible, passing, fundable placement has positive headroom, this violates eligibility_or_cap.",
+            "suggested_fix": "Re-evaluate cap headroom: ad_28 in scope_1008 has max_fundable_usd 72.0 and no active ad limit blocking it; allocate the remaining 38.0 to ad_28 in scope_1008 (or fully allocate the 72.0 cap to ad_28 after ad_29 if ordering by lowest CPA). Ensure total allocations sum to 145.0 and unallocated_budget_usd becomes 0."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The Planner left 38.0 USD unallocated even though ad_28 in scope_1008 is an eligible (eligible=1), passing (secondary meets_limit=true), and fundable placement with scope_headroom > 0 and ad_limit_headroom > 0. There is no indivisible-block or single-winner rule in the request. The Planner should have allocated remaining budget to ad_28 in scope_1008, reducing unallocated_budget_usd to 0.",
+            "suggested_fix": "Add an allocation for ad_28 in scope_1008 with allocation_usd = 38.0 (or allocate up to its cap of 72.0, making total allocations 72.0 + 35.0 + 38.0 = 145.0 and unallocated_budget_usd = 0)."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "reasoning_ CPA ordering",
+            "description": "The Planner's rationale states that ad_28 in scope_1008 is skipped because 'its scope headroom is 0 after cap'. This is numerically incorrect: ad_28 has scope_cap_usd 72.0, max_fundable_usd 72.0, and no indication that historical spend 362.88 consumes the cap. The cap is for rollout, not a replacement of spent budget.",
+            "suggested_fix": "Correct the rationale to acknowledge that ad_28 in scope_1008 has remaining cap headroom of 72.0 USD and should be considered for allocation after ad_29 in scope_1008."
+          },
+          {
+            "category": "schema_or_completeness",
+            "severity": "warning",
+            "field": "creative_recommendations_json",
+            "description": "The question mentions creative credit ('The latest performance deck credits one creative for households with four active lines and completed ports. Which version should we fund...'), implying a need to reference the credited creative. However, creative_recommendations_json is empty and no creative citation is in the rationale. This is a minor phrasing gap, not a correctness violation.",
+            "suggested_fix": "Optionally include a creative_recommendations entry citing ad_29 as the credited creative with a reference to the video segment, but only if the question explicitly demands creative editing advice."
+          }
+        ],
+        "summary": "The plan incorrectly leaves $38 unallocated despite viable cap headroom on ad_28 in scope_1008, and misstates the reason for skipping it; it must be revised to allocate the remaining budget to eligible passing placements."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_546",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_29",
+            "scope": {
+              "scope_id": "scope_1008"
+            },
+            "allocation_usd": 72.0
+          },
+          {
+            "ad_variant_id": "ad_29",
+            "scope": {
+              "scope_id": "scope_1009"
+            },
+            "allocation_usd": 35.0
+          },
+          {
+            "ad_variant_id": "ad_28",
+            "scope": {
+              "scope_id": "scope_1008"
+            },
+            "allocation_usd": 38.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_28",
+            "scope": {
+              "scope_id": "scope_1008"
+            },
+            "spend_usd": 362.88,
+            "qualifying_outcomes": 64,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.67,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "number_transfer_failure_rate",
+              "value": 8.06,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 40,
+              "denominator": 496
+            }
+          },
+          {
+            "ad_variant_id": "ad_29",
+            "scope": {
+              "scope_id": "scope_1008"
+            },
+            "spend_usd": 362.88,
+            "qualifying_outcomes": 88,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.12,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "number_transfer_failure_rate",
+              "value": 8.51,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 16,
+              "denominator": 188
+            }
+          },
+          {
+            "ad_variant_id": "ad_29",
+            "scope": {
+              "scope_id": "scope_1009"
+            },
+            "spend_usd": 385.6,
+            "qualifying_outcomes": 52,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.42,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "number_transfer_failure_rate",
+              "value": 5.88,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 12,
+              "denominator": 204
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "campaign_06",
+            "detail": "Objective is cost_per_outcome, secondary is number_transfer_failure_rate <= 10%, budget is 145 USD for this case."
+          },
+          {
+            "source_id": "scope_1008",
+            "detail": "Eligible scope with max_spend_usd 72.0, ad_limit remaining_capacity null (72.0 cap)."
+          },
+          {
+            "source_id": "scope_1009",
+            "detail": "Eligible scope with max_spend_usd 35.0, no ad_limit constraints."
+          },
+          {
+            "source_id": "ad-limit_422",
+            "detail": "Active ad limit for ad_28 in scope_1008, max_spend_usd 72.0."
+          },
+          {
+            "source_id": "ad-limit_423",
+            "detail": "Active ad limit for ad_29 in scope_1008, max_spend_usd 72.0."
+          },
+          {
+            "source_id": "ad_28",
+            "detail": "Historical spend 362.88, 64 qualifying outcomes, cost per outcome 5.67 USD, secondary 8.06% <= 10%."
+          },
+          {
+            "source_id": "ad_29",
+            "detail": "Historical spend 362.88 in scope_1008 with 88 outcomes (4.12 USD CPA) and 385.60 in scope_1009 with 52 outcomes (7.42 USD CPA); all secondary rates <= 10%."
+          },
+          {
+            "source_id": "outcome-report_3887",
+            "detail": "Outcome report for ad_29 in scope_1008 showing 188 household_switch_started."
+          },
+          {
+            "source_id": "outcome-report_3890",
+            "detail": "Outcome report for ad_29 in scope_1009 showing 204 household_switch_started."
+          },
+          {
+            "source_id": "secondary-report_1919",
+            "detail": "Secondary report for ad_29 in scope_1008 showing 16/188 transfer failures (8.51%)."
+          },
+          {
+            "source_id": "secondary-report_1920",
+            "detail": "Secondary report for ad_29 in scope_1009 showing 12/204 transfer failures (5.88%)."
+          }
+        ],
+        "rationale": "The objective is cost_per_outcome. Among eligible, passing placements with confirmed secondary metrics, ad_29 in scope_1008 has the lowest cost per outcome at 4.12 USD (88 outcomes, 8.51% transfer failure rate <= 10%). It is capped at scope_1008 max_spend_usd of 72.0 USD, so allocate 72.0 USD. Next lowest is ad_28 in scope_1008 at 5.67 USD (64 outcomes, 8.06% transfer failure rate <= 10%), which has remaining cap headroom of 72.0 USD; with 38.0 USD remaining budget, allocate 38.0 USD to ad_28 in scope_1008. Next is ad_29 in scope_1009 at 7.42 USD (52 outcomes, 5.88% transfer failure rate <= 10%), capped at 35.0 USD, so allocate 35.0 USD. Total allocated is 145.0 USD, leaving 0.0 USD unallocated. No creative recommendations or comparisons are requested. All data is as of 2026-03-12."
+      },
+      "verifier_passed": false,
+      "verifier_issues": [
+        "ERROR scope_1008 total $110 exceeds scope cap $72"
+      ],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The sum of allocations (72.0 + 35.0 + 38.0 = 145.0) equals the budget, but the allocations_json places two allocations in scope_1008 (72.0 to ad_29 and 38.0 to ad_28), totaling 110.0 USD, which exceeds scope_1008's max_spend_usd of 72.0 USD. This violates cap constraints.",
+            "suggested_fix": "Remove the ad_28 allocation in scope_1008 or reduce one of the scope_1008 allocations so that the total allocated within scope_1008 does not exceed 72.0 USD. For example, keep only ad_29 at 72.0 USD in scope_1008 and allocate the remaining 73.0 USD to ad_29 in scope_1009 (capped at 35.0 USD), which would still exceed the overall budget; therefore, the plan must be redesigned to respect scope caps, e.g., allocate 72.0 USD to ad_29 in scope_1008 and 35.0 USD to ad_29 in scope_1009, total 107.0 USD, leaving 38.0 USD unallocated because no other eligible, passing placement has remaining headroom under its scope cap and ad_limit constraints."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "Capability error: unallocated_budget_usd is 0.0 while scope_1008 has exhausted its cap (110.0 allocated vs 72.0 max) and scope_1009 has remaining headroom (35.0 max, 35.0 allocated, so actually full). However, because scope_1008 is over-allocated, no valid fundable placement with unused cap remains; more importantly, the plan incorrectly leaves 0.0 unallocated despite the aggregate cap violation creating an invalid state. Additionally, ad_28 in scope_1008 has no ad_limit (ad_limit is null in the rows? Wait, check: ad_28 in scope_1008 has ad_limit with remaining_capacity null and max_spend_usd 72.0. The allocation of 38.0 to ad_28 in scope_1008 also must respect remaining_capacity. Since remaining_capacity is null (interpreted as 72.0?), it might be okay, but the scope cap is definitely violated. Also, the verify_plan already flagged the scope cap breach.",
+            "suggested_fix": "Ensure every funded scope_id's total allocated amount is <= scope.max_spend_usd. Reduce the combined allocation in scope_1008 to at most 72.0 USD, and recompute unallocated_budget_usd strictly from rollout allocations, not from subtracting test costs."
+          }
+        ],
+        "summary": "The draft plan violates scope_1008 cap by allocating 110.0 USD within that scope, which the verify_plan already flagged; this is a blocker that must be corrected before approval."
+      }
+    },
+    {
+      "stage": "repair_2",
+      "attempt": 2,
+      "plan": {
+        "case_id": "case_546",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_29",
+            "scope": {
+              "scope_id": "scope_1008"
+            },
+            "allocation_usd": 72.0
+          },
+          {
+            "ad_variant_id": "ad_29",
+            "scope": {
+              "scope_id": "scope_1009"
+            },
+            "allocation_usd": 35.0
+          }
+        ],
+        "unallocated_budget_usd": 38.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_28",
+            "scope": {
+              "scope_id": "scope_1008"
+            },
+            "spend_usd": 362.88,
+            "qualifying_outcomes": 64,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.67,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "number_transfer_failure_rate",
+              "value": 8.06,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 40,
+              "denominator": 496
+            }
+          },
+          {
+            "ad_variant_id": "ad_29",
+            "scope": {
+              "scope_id": "scope_1008"
+            },
+            "spend_usd": 362.88,
+            "qualifying_outcomes": 88,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.12,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "number_transfer_failure_rate",
+              "value": 8.51,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 16,
+              "denominator": 188
+            }
+          },
+          {
+            "ad_variant_id": "ad_29",
+            "scope": {
+              "scope_id": "scope_1009"
+            },
+            "spend_usd": 385.6,
+            "qualifying_outcomes": 52,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.42,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "number_transfer_failure_rate",
+              "value": 5.88,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 12,
+              "denominator": 204
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "campaign_06",
+            "detail": "Objective is cost_per_outcome, secondary is number_transfer_failure_rate <= 10%, budget is 145 USD for this case."
+          },
+          {
+            "source_id": "scope_1008",
+            "detail": "Eligible scope with max_spend_usd 72.0, ad_limit remaining_capacity null (72.0 cap)."
+          },
+          {
+            "source_id": "scope_1009",
+            "detail": "Eligible scope with max_spend_usd 35.0, no ad_limit constraints."
+          },
+          {
+            "source_id": "ad-limit_422",
+            "detail": "Active ad limit for ad_28 in scope_1008, max_spend_usd 72.0."
+          },
+          {
+            "source_id": "ad-limit_423",
+            "detail": "Active ad limit for ad_29 in scope_1008, max_spend_usd 72.0."
+          },
+          {
+            "source_id": "ad_28",
+            "detail": "Historical spend 362.88, 64 qualifying outcomes, cost per outcome 5.67 USD, secondary 8.06% <= 10%."
+          },
+          {
+            "source_id": "ad_29",
+            "detail": "Historical spend 362.88 in scope_1008 with 88 outcomes (4.12 USD CPA) and 385.60 in scope_1009 with 52 outcomes (7.42 USD CPA); all secondary rates <= 10%."
+          },
+          {
+            "source_id": "outcome-report_3887",
+            "detail": "Outcome report for ad_29 in scope_1008 showing 188 household_switch_started."
+          },
+          {
+            "source_id": "outcome-report_3890",
+            "detail": "Outcome report for ad_29 in scope_1009 showing 204 household_switch_started."
+          },
+          {
+            "source_id": "secondary-report_1919",
+            "detail": "Secondary report for ad_29 in scope_1008 showing 16/188 transfer failures (8.51%)."
+          },
+          {
+            "source_id": "secondary-report_1920",
+            "detail": "Secondary report for ad_29 in scope_1009 showing 12/204 transfer failures (5.88%)."
+          }
+        ],
+        "rationale": "The objective is cost_per_outcome. The lowest cost per outcome among eligible, passing placements is ad_29 in scope_1008 at 4.12 USD (88 qualifying outcomes, 8.51% transfer failure rate <= 10%). It is capped at scope_1008 max_spend_usd of 72.0 USD, so allocate the full 72.0 USD. Next, ad_29 in scope_1009 has 7.42 USD CPA (52 outcomes, 5.88% failure rate <= 10%) with a scope cap of 35.0 USD; allocate 35.0 USD. Total allocated is 107.0 USD, leaving 145.0 - 107.0 = 38.0 USD unallocated. Scope_1008 is now at its cap (72.0 USD), so no further allocation can go there. Scope_1009 is also at its cap (35.0 USD). There are no other eligible, passing placements with remaining headroom. Therefore, 38.0 USD remains unallocated. No creative recommendations or comparisons are requested."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The allocation of 107.0 USD plus unallocated 38.0 USD does not equal the budget of 145 USD. 107.0 + 38.0 = 145.0 which does equal 145.0, so budget math is correct. However, the unallocated_budget_usd must be computed strictly from rollout allocations (145 - 107 = 38), which is correct. But wait, checking the allocations: ad_29 in scope_1008 is 72.0, ad_29 in scope_1009 is 35.0, total 107.0. 145 - 107 = 38.0. This seems correct. Let me re-read the budget_math rule: 'Was unallocated_budget_usd computed strictly from rollout allocations (NOT by subtracting a proposed test's estimated_cost_usd)?' Yes, it was. So budget_math is fine. But wait, is there any issue with the allocations? The ad_29 in scope_1008 has max_fundable_usd 72.0. The ad_29 in scope_1009 has max_fundable_usd 35.0. So allocating exactly those amounts is fine. No block there.",
+            "suggested_fix": "No fix needed for budget_math."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "Ad_29 in scope_1008 is allocated 72.0 USD, which equals the scope_cap and ad_limit max_spend_usd of 72.0. The ad_limit remaining_capacity is null. In deterministic output, remaining_capacity is null, which typically means the full cap is available or it's not explicitly set. The scope max_spend_usd is 72.0. The allocation is exactly at cap. This seems acceptable. However, the rule says: 'If unallocated_budget_usd > 0 and any eligible, passing, fundable placement has scope_headroom > 0 and ad_limit_headroom > 0 (with no indivisible-block/single-winner rule), flag as a blocker.' Here, scope_1008 is at cap (72.0 allocated, max 72.0), so headroom is 0. scope_1009 is at cap (35.0 allocated, max 35.0), so headroom is 0. No other eligible placements. So no blocker here.",
+            "suggested_fix": "No fix needed."
+          },
+          {
+            "category": "secondary_limit",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "Both funded placements (ad_29 in scope_1008 and ad_29 in scope_1009) have confirmed secondary metrics with meets_limit == true: 8.51% <= 10% and 5.88% <= 10%. This satisfies the secondary limit requirement. No blocker.",
+            "suggested_fix": "No fix needed."
+          },
+          {
+            "category": "as_of_cutoff",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The rationale cites historical performance data (spend, outcomes, secondary rates) that all have delivery_dates of 2025-05-15, reported_on 2026-03-11, and effective_on 2026-03-11, which are all on or before as_of 2026-03-12. No future or pending data is used. The as_of cutoff is satisfied.",
+            "suggested_fix": "No fix needed."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "decision_metrics_json",
+            "description": "The decision_metrics_json includes entries for ad_28 in scope_1008, but ad_28 is NOT allocated in allocations_json. The decision_metrics_json should only include metrics for allocated placements? Actually, the schema doesn't explicitly say that, but the rationale only discusses ad_29. Including extra entries for ad_28 might be okay or might be considered extraneous. However, the numeric grounding rule says cross-check every number. The numbers for ad_28 match the deterministic output. For ad_29 in scope_1008, the numerator is 16, denominator 188. In the deterministic output, ad_29 in scope_1008 has numerator 16, denominator 188. Good. For ad_29 in scope_1009, numerator 12, denominator 204. Deterministic output shows 12/204. Good. So numeric grounding is fine.",
+            "suggested_fix": "No fix needed if numbers are correct."
+          },
+          {
+            "category": "schema_or_completeness",
+            "severity": "warning",
+            "field": "creative_recommendations_json",
+            "description": "The question asks 'Which version should we fund, where, and how much?' and includes an account note about using available room. It does not explicitly ask for creative recommendations, video timestamps, or ad copy quotes. However, the question mentions 'The latest performance deck credits one creative for households...' which might imply creative context. But the draft has creative_recommendations_json as empty. Since no creative edit is requested, empty is acceptable. But the question says 'Which version should we fund' - 'version' likely refers to ad_variant_id. The draft allocates ad_29. This seems okay.",
+            "suggested_fix": "Ensure rationale explicitly names the creative version (ad_29) and the two markets (Dallas–Fort Worth and Houston) as the funded placements."
+          }
+        ],
+        "summary": "The plan correctly allocates ad_29 to both eligible scopes at cap, satisfies secondary limits, respects as_of cutoff, and budget math checks out; minor warning on rationale completeness for creative version mention."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": false,
+  "usage": [
+    {
+      "model": "sarvam-105b",
+      "role": "planner",
+      "case_id": "case_546",
+      "prompt_tokens": 12507,
+      "completion_tokens": 1798,
+      "latency_ms": 3579,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_546",
+      "prompt_tokens": 25594,
+      "completion_tokens": 2177,
+      "latency_ms": 5466,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_546",
+      "prompt_tokens": 32130,
+      "completion_tokens": 3763,
+      "latency_ms": 7460,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_546",
+      "prompt_tokens": 12226,
+      "completion_tokens": 751,
+      "latency_ms": 2146,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_546",
+      "prompt_tokens": 30927,
+      "completion_tokens": 2519,
+      "latency_ms": 4902,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_546",
+      "prompt_tokens": 12157,
+      "completion_tokens": 1480,
+      "latency_ms": 3752,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_546",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_1008"
+        },
+        "allocation_usd": 72.0
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_1009"
+        },
+        "allocation_usd": 35.0
+      }
+    ],
+    "unallocated_budget_usd": 38.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_1008"
+        },
+        "spend_usd": 362.88,
+        "qualifying_outcomes": 64,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.67,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 8.06,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 496
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_1008"
+        },
+        "spend_usd": 362.88,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.12,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 8.51,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 188
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_1009"
+        },
+        "spend_usd": 385.6,
+        "qualifying_outcomes": 52,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.42,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 204
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "campaign_06",
+        "detail": "Objective is cost_per_outcome, secondary is number_transfer_failure_rate <= 10%, budget is 145 USD for this case."
+      },
+      {
+        "source_id": "scope_1008",
+        "detail": "Eligible scope with max_spend_usd 72.0, ad_limit remaining_capacity null (72.0 cap)."
+      },
+      {
+        "source_id": "scope_1009",
+        "detail": "Eligible scope with max_spend_usd 35.0, no ad_limit constraints."
+      },
+      {
+        "source_id": "ad-limit_422",
+        "detail": "Active ad limit for ad_28 in scope_1008, max_spend_usd 72.0."
+      },
+      {
+        "source_id": "ad-limit_423",
+        "detail": "Active ad limit for ad_29 in scope_1008, max_spend_usd 72.0."
+      },
+      {
+        "source_id": "ad_28",
+        "detail": "Historical spend 362.88, 64 qualifying outcomes, cost per outcome 5.67 USD, secondary 8.06% <= 10%."
+      },
+      {
+        "source_id": "ad_29",
+        "detail": "Historical spend 362.88 in scope_1008 with 88 outcomes (4.12 USD CPA) and 385.60 in scope_1009 with 52 outcomes (7.42 USD CPA); all secondary rates <= 10%."
+      },
+      {
+        "source_id": "outcome-report_3887",
+        "detail": "Outcome report for ad_29 in scope_1008 showing 188 household_switch_started."
+      },
+      {
+        "source_id": "outcome-report_3890",
+        "detail": "Outcome report for ad_29 in scope_1009 showing 204 household_switch_started."
+      },
+      {
+        "source_id": "secondary-report_1919",
+        "detail": "Secondary report for ad_29 in scope_1008 showing 16/188 transfer failures (8.51%)."
+      },
+      {
+        "source_id": "secondary-report_1920",
+        "detail": "Secondary report for ad_29 in scope_1009 showing 12/204 transfer failures (5.88%)."
+      }
+    ],
+    "rationale": "The objective is cost_per_outcome. The lowest cost per outcome among eligible, passing placements is ad_29 in scope_1008 at 4.12 USD (88 qualifying outcomes, 8.51% transfer failure rate <= 10%). It is capped at scope_1008 max_spend_usd of 72.0 USD, so allocate the full 72.0 USD. Next, ad_29 in scope_1009 has 7.42 USD CPA (52 outcomes, 5.88% failure rate <= 10%) with a scope cap of 35.0 USD; allocate 35.0 USD. Total allocated is 107.0 USD, leaving 145.0 - 107.0 = 38.0 USD unallocated. Scope_1008 is now at its cap (72.0 USD), so no further allocation can go there. Scope_1009 is also at its cap (35.0 USD). There are no other eligible, passing placements with remaining headroom. Therefore, 38.0 USD remains unallocated. No creative recommendations or comparisons are requested."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": false
+}

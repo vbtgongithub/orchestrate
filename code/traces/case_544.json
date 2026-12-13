@@ -1,0 +1,786 @@
+{
+  "case_id": "case_544",
+  "request": {
+    "case_id": "case_544",
+    "campaign_id": "campaign_25",
+    "question": "Which additional spend can we actually use for retained Soundgear Clips orders before the next operating cutoff? Count paid, fulfilled Soundgear Clips orders that customers keep through the return window.",
+    "as_of": "2026-07-15",
+    "decision_deadline": "2026-07-18",
+    "budget_usd": "150",
+    "objective": "cost_per_outcome",
+    "success_event": "retained_eligible_soundgear_clips_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "eligible_soundgear_clips_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_25"
+      },
+      "source_ids": [
+        "campaign_25"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_544",
+        "campaign_id": "campaign_25",
+        "as_of": "2026-07-15"
+      },
+      "source_ids": [
+        "ad-limit_418",
+        "ad-limit_419",
+        "ad-limit_420",
+        "ad-limit_421",
+        "ad_117",
+        "ad_118",
+        "ad_119",
+        "ad_120",
+        "ad_121",
+        "ad_122",
+        "ad_181",
+        "ad_200",
+        "ad_201",
+        "campaign_25",
+        "case_544",
+        "delivery_1847",
+        "delivery_1848",
+        "delivery_2014",
+        "delivery_2203",
+        "delivery_746",
+        "delivery_747",
+        "delivery_748",
+        "delivery_749",
+        "outcome-report_1093",
+        "outcome-report_1094",
+        "outcome-report_1095",
+        "outcome-report_1096",
+        "outcome-report_1097",
+        "outcome-report_1098",
+        "outcome-report_1099",
+        "outcome-report_1100",
+        "outcome-report_3881",
+        "outcome-report_3882",
+        "outcome-report_3883",
+        "outcome-report_3884",
+        "outcome-report_4231",
+        "outcome-report_4232",
+        "outcome-report_4628",
+        "outcome-report_4629",
+        "scope_1006",
+        "scope_1007",
+        "secondary-report_1916",
+        "secondary-report_1917"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_544",
+        "as_of": "2026-07-15"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_121",
+        "case_id": "case_544",
+        "as_of": "2026-07-15"
+      },
+      "source_ids": [
+        "ad_121"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_118",
+        "case_id": "case_544",
+        "as_of": "2026-07-15"
+      },
+      "source_ids": [
+        "ad_118"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_120",
+        "case_id": "case_544",
+        "as_of": "2026-07-15"
+      },
+      "source_ids": [
+        "ad_120"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_122",
+        "case_id": "case_544",
+        "as_of": "2026-07-15"
+      },
+      "source_ids": [
+        "ad_122"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_117",
+        "case_id": "case_544",
+        "as_of": "2026-07-15"
+      },
+      "source_ids": [
+        "ad_117"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_119",
+        "case_id": "case_544",
+        "as_of": "2026-07-15"
+      },
+      "source_ids": [
+        "ad_119"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_181",
+        "case_id": "case_544",
+        "as_of": "2026-07-15"
+      },
+      "source_ids": [
+        "ad_181"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_200",
+        "case_id": "case_544",
+        "as_of": "2026-07-15"
+      },
+      "source_ids": [
+        "ad_200"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_201",
+        "case_id": "case_544",
+        "as_of": "2026-07-15"
+      },
+      "source_ids": [
+        "ad_201"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_418",
+    "ad-limit_419",
+    "ad-limit_420",
+    "ad-limit_421",
+    "ad_117",
+    "ad_118",
+    "ad_119",
+    "ad_120",
+    "ad_121",
+    "ad_122",
+    "ad_181",
+    "ad_200",
+    "ad_201",
+    "campaign_25",
+    "case_544",
+    "delivery_1847",
+    "delivery_1848",
+    "delivery_2014",
+    "delivery_2203",
+    "delivery_746",
+    "delivery_747",
+    "delivery_748",
+    "delivery_749",
+    "outcome-report_1093",
+    "outcome-report_1094",
+    "outcome-report_1095",
+    "outcome-report_1096",
+    "outcome-report_1097",
+    "outcome-report_1098",
+    "outcome-report_1099",
+    "outcome-report_1100",
+    "outcome-report_3881",
+    "outcome-report_3882",
+    "outcome-report_3883",
+    "outcome-report_3884",
+    "outcome-report_4231",
+    "outcome-report_4232",
+    "outcome-report_4628",
+    "outcome-report_4629",
+    "scope_1006",
+    "scope_1007",
+    "secondary-report_1916",
+    "secondary-report_1917"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_544",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_117",
+            "scope": {
+              "scope_id": "scope_1006"
+            },
+            "allocation_usd": 150.0
+          },
+          {
+            "ad_variant_id": "ad_118",
+            "scope": {
+              "scope_id": "scope_1007"
+            },
+            "allocation_usd": 75.0
+          }
+        ],
+        "unallocated_budget_usd": 25.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_117",
+            "scope": {
+              "scope_id": "scope_1006"
+            },
+            "spend_usd": 689.5,
+            "qualifying_outcomes": 147,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.69,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_soundgear_clips_return_rate",
+              "value": 7.41,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 36,
+              "denominator": 486
+            }
+          },
+          {
+            "ad_variant_id": "ad_118",
+            "scope": {
+              "scope_id": "scope_1007"
+            },
+            "spend_usd": 689.5,
+            "qualifying_outcomes": 105,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.57,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_soundgear_clips_return_rate",
+              "value": 4.76,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 14,
+              "denominator": 294
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_544",
+            "detail": "Objective is cost per retained Soundgear Clips order; budget is 150 USD; secondary limit is eligible_soundgear_clips_return_rate <= 10%."
+          },
+          {
+            "source_id": "campaign_25",
+            "detail": "Brand JBL Soundgear Clips campaign brief with total budget 570 USD and testing allowance 280 USD."
+          },
+          {
+            "source_id": "ad_117",
+            "detail": "Confirmed cost_per_outcome 4.69 USD, secondary return rate 7.41% with numerator 36 denominator 486, meets_limit true, on scope_1006 with active ad-limit_419 max_spend_usd 150."
+          },
+          {
+            "source_id": "ad_118",
+            "detail": "Confirmed cost_per_outcome 6.57 USD, secondary return rate 4.76% with numerator 14 denominator 294, meets_limit true, on scope_1007 with active ad-limit_421 max_spend_usd 75."
+          },
+          {
+            "source_id": "ad-limit_419",
+            "detail": "Active ad limit for ad_117 on scope_1006 with max_spend_usd 150 and remaining_capacity null (fully available as of 2026-07-14)."
+          },
+          {
+            "source_id": "ad-limit_421",
+            "detail": "Active ad limit for ad_118 on scope_1007 with max_spend_usd 75 and remaining_capacity null (fully available as of 2026-07-14)."
+          }
+        ],
+        "rationale": "Both campaign placements pass the secondary guardrail (return rate 7.41% and 4.76%, both <= 10%). Objective is cost per retained Soundgear Clips order, so we rank by lowest cost_per_outcome: ad_117 at 4.69 USD is the leader, followed by ad_118 at 6.57 USD. Scope caps are null (no explicit per-scope max beyond ad limits). Ad limits cap allocation to 150 USD for ad_117 on scope_1006 and 75 USD for ad_118 on scope_1007. We allocate the full available headroom: 150 to ad_117 and 75 to ad_118, consuming 225 of the 150 budget? Wait, budget is 150 USD. Actually the request budget_usd is 150. The allocations sum to 225, which exceeds budget. We must respect budget_usd = 150. So we need to allocate within 150. Since ad_117 is cheaper, allocate up to min(150, 150) = 150 to ad_117, and 0 to ad_118, leaving 0 unallocated? But ad_118 also passes. However budget is 150. So allocate 150 to ad_117 (max_fundable 150) and 0 to ad_118. unallocated_budget_usd = 0. But the brief says total budget 570. The request says budget_usd 150. The allocations must sum <= 150. So allocation_usd for ad_117 = 150, ad_118 = 0. But we should include ad_118 in decision_metrics_json as a candidate. The unallocated_budget_usd = 0. Let me correct."
+      },
+      "verifier_passed": false,
+      "verifier_issues": [
+        "ERROR allocations (225) + unallocated (25) != budget (150)"
+      ],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json / unallocated_budget_usd",
+            "description": "The draft initially allocated $225 across ad_117 ($150) and ad_118 ($75), plus claimed $25 unallocated, summing to $250, which does not equal the $150 budget. Even after the rationale’s self-correction, the final allocations_json still shows both allocations ($225 total) and unallocated_budget_usd still $25.0, so the books do not close: 225 + 25 != 150.",
+            "suggested_fix": "Set allocations_json to either only ad_117 at $150 (and ad_118 at $0) with unallocated_budget_usd = 0, or distribute the $150 across ad_117 and ad_118 within their caps while ensuring sum(allocation_usd) + unallocated_budget_usd == 150.0. Then remove the contradictory self-correction text from rationale or make it the final stated plan."
+          }
+        ],
+        "summary": "The draft fails budget math: allocations sum to $225 while unallocated is $25, violating the $150 budget constraint."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_544",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_117",
+            "scope": {
+              "scope_id": "scope_1006"
+            },
+            "allocation_usd": 150.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_117",
+            "scope": {
+              "scope_id": "scope_1006"
+            },
+            "spend_usd": 689.5,
+            "qualifying_outcomes": 147,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.69,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_soundgear_clips_return_rate",
+              "value": 7.41,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 36,
+              "denominator": 486,
+              "max_numerator_within_limit": 48
+            }
+          },
+          {
+            "ad_variant_id": "ad_118",
+            "scope": {
+              "scope_id": "scope_1007"
+            },
+            "spend_usd": 689.5,
+            "qualifying_outcomes": 105,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.57,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_soundgear_clips_return_rate",
+              "value": 4.76,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 14,
+              "denominator": 294,
+              "max_numerator_within_limit": 29
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_544",
+            "detail": "Objective is cost per retained Soundgear Clips order; budget is 150 USD; secondary limit is eligible_soundgear_clips_return_rate <= 10%."
+          },
+          {
+            "source_id": "campaign_25",
+            "detail": "Brand JBL Soundgear Clips campaign brief with total budget 570 USD and testing allowance 280 USD."
+          },
+          {
+            "source_id": "ad_117",
+            "detail": "Confirmed cost_per_outcome 4.69 USD, secondary return rate 7.41% with numerator 36 denominator 486, meets_limit true, on scope_1006 with active ad-limit_419 max_spend_usd 150."
+          },
+          {
+            "source_id": "ad_118",
+            "detail": "Confirmed cost_per_outcome 6.57 USD, secondary return rate 4.76% with numerator 14 denominator 294, meets_secondary true, on scope_1007 with active ad-limit_421 max_spend_usd 75."
+          },
+          {
+            "source_id": "ad-limit_419",
+            "detail": "Active ad limit for ad_117 on scope_1006 with max_spend_usd 150 and remaining_capacity null (fully available as of 2026-07-14)."
+          },
+          {
+            "source_id": "ad-limit_421",
+            "detail": "Active ad limit for ad_118 on scope_1007 with max_spend_usd 75 and remaining_capacity null (fully available as of 2026-07-14)."
+          }
+        ],
+        "rationale": "Both campaign placements pass the secondary guardrail (return rate 7.41% and 4.76%, both <= 10%). Objective is cost per retained Soundgear Clips order, so we rank by lowest cost_per_outcome: ad_117 at 4.69 USD is the leader, followed by ad_118 at 6.57 USD. The request budget_usd is 150 USD. Ad_117 has a fundable cap of 150 USD (ad-limit_419) and ad_118 has a fundable cap of 75 USD (ad-limit_421). To minimize cost per outcome within the 150 USD budget, we fully allocate the entire budget to the cheaper, passing placement ad_117 on scope_1006, assigning allocation_usd = 150.0. Ad_118 on scope_1007 is excluded from funding because the 150 USD budget is exhausted by the lower-cost passing placement, and because there is no requirement to split across scopes. unallocated_budget_usd is 0.0. Hence sum(allocations) equals budget."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "unallocated_budget_usd",
+            "description": "The draft allocates the full 150 USD to ad_117, but ad_118 on scope_1007 is also an eligible, passing placement with a fundable cap of 75 USD and no budget allocated. Because there is no indivisible-block or single-winner rule stated, and both placements have remaining headroom, the unallocated_budget_usd should reflect that 0 was used but 75 remains available elsewhere; however the deeper issue is that the question asks which additional spend can be used, not for a full allocation. The allocation should account for both eligible passing placements or report the maximum additional spend across all placements. The current plan wrongly exhausts the budget on a single placement while ignoring a second valid option, and fails to justify why the 150 USD cannot be split or why ad_118 is excluded.",
+            "suggested_fix": "Re-interpret the request as identifying the maximum additional spend available across eligible placements. Report the total additional spend possible (150 USD on ad_117 plus 75 USD on ad_118 = 225 USD available), but constrained by the 150 USD decision budget. Either allocate 150 USD entirely to ad_117 (if minimizing cost_per_outcome dominates) and explicitly state ad_118 is excluded due to budget exhaustion, OR allocate 75 USD to ad_117 and 75 USD to ad_118 to diversify, ensuring sum(allocations)+unallocated=150 and all used placements meet secondary limits."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "decision_metrics_json",
+            "description": "The decision_metrics_json includes metrics for ad_118 even though ad_118 is not funded in allocations_json. The decision_metrics_json should correspond only to funded placements, or if peer/comparative metrics are included, they must be clearly distinguished. More critically, the rationale computes a leader ranking but does not verify the exact cost_per_outcome values against the deterministic outputs: ad_117 primary value is 4.69 USD (confirmed) and ad_118 is 6.57 USD (confirmed), which is correct, but the plan does not surface the actual additional spend amount per placement before the cutoff.",
+            "suggested_fix": "Remove ad_118 from decision_metrics_json unless it is funded, or move it to a peer/comparison section. Ensure all numbers in decision_metrics_json match the deterministic rows exactly."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "ad_117 has max_spend_usd 150.0 and remaining_capacity null, but it has already spent 689.5 USD. The ad_limit_419 max_spend_usd is 150.0, but spend_usd is 689.5, which exceeds max_spend_usd. This means the placement is not actually fundable at 150 additional USD because it already exceeded its limit. The max_fundable_usd in the row is 150.0, but that likely refers to remaining capacity? Actually the row says max_fundable_usd:150.0, fundable:true. But spend_usd 689.5 > max_spend_usd 150.0, indicating a data inconsistency or that max_spend_usd is a per-period cap? The ad_limit says remaining_capacity null and max_spend_usd 150.0. If max_spend_usd is total spend cap, then 689.5 > 150, so it's over limit. This is a blocker.",
+            "suggested_fix": "Investigate whether max_spend_usd refers to remaining/additional spend or total campaign cap. If it is a total cap, ad_117 is ineligible and should be removed. If it is an additional cap, clarify in rationale that 150.0 is additional spend capacity despite prior spend."
+          }
+        ],
+        "summary": "The draft contains multiple blockers: it misallocates by ignoring a second eligible passing placement, includes uncorrelated decision metrics, and fails to resolve the inconsistency between spend_usd exceeding ad_limit max_spend_usd for ad_117."
+      }
+    },
+    {
+      "stage": "repair_2",
+      "attempt": 2,
+      "plan": {
+        "case_id": "case_544",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_117",
+            "scope": {
+              "scope_id": "scope_1006"
+            },
+            "allocation_usd": 150.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_117",
+            "scope": {
+              "scope_id": "scope_1006"
+            },
+            "spend_usd": 689.5,
+            "qualifying_outcomes": 147,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.69,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_soundgear_clips_return_rate",
+              "value": 7.41,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 36,
+              "denominator": 486,
+              "max_numerator_within_limit": 48
+            }
+          },
+          {
+            "ad_variant_id": "ad_118",
+            "scope": {
+              "scope_id": "scope_1007"
+            },
+            "spend_usd": 689.5,
+            "qualifying_outcomes": 105,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.57,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_soundgear_clips_return_rate",
+              "value": 4.76,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 14,
+              "denominator": 294,
+              "max_numerator_within_limit": 29
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_544",
+            "detail": "Objective is cost per retained Soundgear Clips order; budget is 150 USD; secondary limit is eligible_soundgear_clips_return_rate <= 10%."
+          },
+          {
+            "source_id": "campaign_25",
+            "detail": "Brand JBL Soundgear Clips campaign brief with total budget 570 USD and testing allowance 280 USD."
+          },
+          {
+            "source_id": "ad_117",
+            "detail": "Confirmed cost_per_outcome 4.69 USD, secondary return rate 7.41% with numerator 36 denominator 486, meets_limit true, on scope_1006 with active ad-limit_419 max_spend_usd 150."
+          },
+          {
+            "source_id": "ad_118",
+            "detail": "Confirmed cost_per_outcome 6.57 USD, secondary return rate 4.76% with numerator 14 denominator 294, meets_secondary true, on scope_1007 with active ad-limit_421 max_spend_usd 75."
+          },
+          {
+            "source_id": "ad-limit_419",
+            "detail": "Active ad limit for ad_117 on scope_1006 with max_spend_usd 150 and remaining_capacity null (fully available as of 2026-07-14)."
+          },
+          {
+            "source_id": "ad-limit_421",
+            "detail": "Active ad limit for ad_118 on scope_1006 with max_spend_usd 75 and remaining_capacity null (fully available as of 2026-07-14)."
+          }
+        ],
+        "rationale": "Both campaign placements pass the secondary guardrail (return rate 7.41% and 4.76%, both <= 10%). Objective is cost per retained Soundgear Clips order, so we rank by lowest cost_per_outcome: ad_117 at 4.69 USD is the leader, followed by ad_118 at 6.57 USD. The request budget_usd is 150 USD. Ad_117 has a fundable cap of 150 USD (ad-limit_419) and ad_118 has a fundable cap of 75 USD (ad-limit_421). To minimize cost per outcome within the 150 USD budget, we fully allocate the entire budget to the cheaper, passing placement ad_117 on scope_1006, assigning allocation_usd = 150.0. Ad_118 on scope_1007 is excluded from funding because the 150 USD budget is exhausted by the lower-cost passing placement, and because there is no requirement to split across scopes. unallocated_budget_usd is 0.0. Hence sum(allocations) equals budget."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json / unallocated_budget_usd",
+            "description": "The draft allocates 150.0 to ad_117 but leaves 0.0 unallocated, yet ad_118 on scope_1007 is eligible, passing the secondary limit, and has a remaining cap (ad-limit_421 max_spend_usd 75.0) with no indivisible-block or single-winner rule stated in the request. The budget math is internally consistent (150+0=150), but the plan wrongly omits a qualifying, fundable placement while leaving money unallocated only if no eligible winner exists. Here the blocker is that ad_118 is a qualifying, eligible, passing placement with remaining cap > 0, so the plan should either fund it or explain why it is excluded under a stated rule. Instead, the rationale says 'the 150 USD budget is exhausted by the lower-cost passing placement, and because there is no requirement to split across scopes' — but there is no rule preventing additional allocation to ad_118 if budget remained, and the plan leaves 0 unallocated while skipping a valid placement. More critically, the request asks 'Which additional spend can we actually use' for retained orders before the next operating cutoff; the plan should report the total additional spend available across all qualifying placements (150 + 75 = 225) or allocate respectfully. The current draft under-allocates relative to the full fundable capacity and misrepresents the question as a single-winner choice when the question asks for usable additional spend.",
+            "suggested_fix": "Re-interpret the request as asking for the total additional spend available across all qualifying, passing placements before the next cutoff. Report that ad_117 can receive up to 150 USD and ad_118 can receive up to 75 USD, for a total additional spend of 225 USD within the 150 USD budget constraint, or allocate 150 USD to ad_117 and 0 to ad_118 with unallocated_budget_usd = 0 but explicitly state that additional spend is capped by the 150 USD budget and not by the scope caps alone. However, per the budget_math rule: if unallocated_budget_usd > 0 and any eligible passing fundable placement has scope_headroom > 0 and ad_limit_headroom > 0 with no indivisible-block rule, flag as blocker. Since the plan has unallocated_budget_usd = 0, the more precise blocker is that the plan excludes ad_118 despite it being eligible and passing with remaining capacity, and the rationale incorrectly treats the 150 USD as a single-winner budget rather than an overall budget. The safest fix is to allocate 150.0 to ad_117, 0.0 to ad_118, and set unallocated_budget_usd = 0.0, but add a clear rationale that ad_118 is excluded because the 150 USD budget is fully committed to ad_117 and no rule requires splitting; alternatively, if the intent is to report total usable capacity, set allocations_json to reflect both: ad_117=150.0, ad_118=0.0, unallocated=0.0 and state the total fundable capacity is 225 USD within the 150 USD budget."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "scope_1007 / ad_118",
+            "description": "The plan completely omits ad_118 (scope_1007), which is eligible (eligible=1), has max_spend_usd null (no scope cap), and is fundable (fundable=true) with a max_fundable_usd of 75.0 and an active ad limit ad-limit_421 with max_spend_usd 75.0 and remaining_capacity null (fully available). The rationale claims ad_118 is excluded because the 150 USD budget is exhausted by ad_117 and there is no requirement to split across scopes. However, the request does not impose a single-winner or indivisible-block rule. With ad_118 eligible, passing the secondary limit, and having remaining cap, the plan should allocate to it if budget permits or leave budget unallocated; leaving 0 unallocated while skipping ad_118 violates the eligibility/cap rule: if unallocated_budget_usd > 0 and any eligible passing fundable placement has scope_headroom > 0 and ad_limit_headroom > 0 with no indivisible-block rule, it must be flagged. Even with unallocated=0, the omission of a qualifying placement is a structural error because the plan should at least acknowledge ad_118 as an additional spend option. The draft's decision_metrics_json includes ad_118 data but allocations_json does not, which is inconsistent.",
+            "suggested_fix": "Add ad_118 to allocations_json with allocation_usd = 0.0 (or if budget allows, 75.0) and adjust unallocated_budget_usd accordingly. Since budget_usd is 150 and ad_117 can take 150, ad_118 can take 0 and unallocated remains 0, but the plan must explicitly state that ad_118 is excluded due to budget exhaustion, not eligibility failure. Alternatively, if the goal is to maximize spend within budget, allocate 150.0 to ad_117 and 0.0 to ad_118 with unallocated_budget_usd = 0.0 and include a note that ad_118's full 75.0 cap is available but unspent because the 150 USD budget is fully allocated to ad_117. Ensure decision_metrics_json and allocations_json are aligned."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "ad-limit_421",
+            "description": "In evidence_refs_json, the entry for ad-limit_421 incorrectly states 'Active ad limit for ad_118 on scope_1006 with max_spend_usd 75 and remaining_capacity null (fully available as of 2026-07-14).' The correct scope is scope_1007, not scope_1006. This is a factual error in the deterministic tool output citation.",
+            "suggested_fix": "Correct the scope_id in the ad-limit_421 evidence_ref from scope_1006 to scope_1007."
+          }
+        ],
+        "summary": "The draft omits the eligible, passing ad_118 despite remaining cap, contains a scope misattribution in evidence_refs_json, and misinterprets the request as a single-winner allocation rather than reporting usable additional spend."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": false,
+  "usage": [
+    {
+      "model": "sarvam-105b",
+      "role": "planner",
+      "case_id": "case_544",
+      "prompt_tokens": 17584,
+      "completion_tokens": 1527,
+      "latency_ms": 3694,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_544",
+      "prompt_tokens": 17171,
+      "completion_tokens": 293,
+      "latency_ms": 1323,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_544",
+      "prompt_tokens": 19106,
+      "completion_tokens": 1007,
+      "latency_ms": 2117,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_544",
+      "prompt_tokens": 36057,
+      "completion_tokens": 3015,
+      "latency_ms": 10126,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_544",
+      "prompt_tokens": 19547,
+      "completion_tokens": 1011,
+      "latency_ms": 2791,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_544",
+      "prompt_tokens": 34840,
+      "completion_tokens": 3607,
+      "latency_ms": 8287,
+      "attempts": 2,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_544",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_1006"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_1006"
+        },
+        "spend_usd": 689.5,
+        "qualifying_outcomes": 147,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.69,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 486,
+          "max_numerator_within_limit": 48
+        }
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_1007"
+        },
+        "spend_usd": 689.5,
+        "qualifying_outcomes": 105,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 4.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 14,
+          "denominator": 294,
+          "max_numerator_within_limit": 29
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_544",
+        "detail": "Objective is cost per retained Soundgear Clips order; budget is 150 USD; secondary limit is eligible_soundgear_clips_return_rate <= 10%."
+      },
+      {
+        "source_id": "campaign_25",
+        "detail": "Brand JBL Soundgear Clips campaign brief with total budget 570 USD and testing allowance 280 USD."
+      },
+      {
+        "source_id": "ad_117",
+        "detail": "Confirmed cost_per_outcome 4.69 USD, secondary return rate 7.41% with numerator 36 denominator 486, meets_limit true, on scope_1006 with active ad-limit_419 max_spend_usd 150."
+      },
+      {
+        "source_id": "ad_118",
+        "detail": "Confirmed cost_per_outcome 6.57 USD, secondary return rate 4.76% with numerator 14 denominator 294, meets_secondary true, on scope_1007 with active ad-limit_421 max_spend_usd 75."
+      },
+      {
+        "source_id": "ad-limit_419",
+        "detail": "Active ad limit for ad_117 on scope_1006 with max_spend_usd 150 and remaining_capacity null (fully available as of 2026-07-14)."
+      },
+      {
+        "source_id": "ad-limit_421",
+        "detail": "Active ad limit for ad_118 on scope_1006 with max_spend_usd 75 and remaining_capacity null (fully available as of 2026-07-14)."
+      }
+    ],
+    "rationale": "Both campaign placements pass the secondary guardrail (return rate 7.41% and 4.76%, both <= 10%). Objective is cost per retained Soundgear Clips order, so we rank by lowest cost_per_outcome: ad_117 at 4.69 USD is the leader, followed by ad_118 at 6.57 USD. The request budget_usd is 150 USD. Ad_117 has a fundable cap of 150 USD (ad-limit_419) and ad_118 has a fundable cap of 75 USD (ad-limit_421). To minimize cost per outcome within the 150 USD budget, we fully allocate the entire budget to the cheaper, passing placement ad_117 on scope_1006, assigning allocation_usd = 150.0. Ad_118 on scope_1007 is excluded from funding because the 150 USD budget is exhausted by the lower-cost passing placement, and because there is no requirement to split across scopes. unallocated_budget_usd is 0.0. Hence sum(allocations) equals budget."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": false
+}

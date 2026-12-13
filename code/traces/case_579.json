@@ -1,0 +1,915 @@
+{
+  "case_id": "case_579",
+  "request": {
+    "case_id": "case_579",
+    "campaign_id": "campaign_05",
+    "question": "Postman needs one guide placement for its US engineering audience. The two thumbnails look almost the same at a glance. Inspect their covers and the active handoff, explain the completed comparison, and propose a clean audience-message test. Credit the first successful delivery of the exact guide advertised to each eligible person. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
+    "as_of": "2026-02-20",
+    "decision_deadline": "2026-02-23",
+    "budget_usd": "140",
+    "objective": "cost_per_outcome",
+    "success_event": "unique_confirmed_intended_guide_download",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "failed_guide_delivery_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_05"
+      },
+      "source_ids": [
+        "campaign_05"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_579",
+        "campaign_id": "campaign_05",
+        "as_of": "2026-02-20"
+      },
+      "source_ids": [
+        "ab-test_579",
+        "ad-limit_881",
+        "ad-limit_883",
+        "ad-limit_885",
+        "ad-limit_886",
+        "ad_149",
+        "ad_150",
+        "ad_210",
+        "ad_211",
+        "ad_24",
+        "ad_25",
+        "ad_26",
+        "ad_27",
+        "campaign_05",
+        "case_579",
+        "delivery_2322",
+        "delivery_2323",
+        "delivery_2324",
+        "outcome-report_4876",
+        "outcome-report_4877",
+        "outcome-report_4878",
+        "outcome-report_4879",
+        "outcome-report_4880",
+        "outcome-report_4881",
+        "outcome-report_5256",
+        "outcome-report_5257",
+        "scope_1342",
+        "scope_1343",
+        "secondary-report_2338",
+        "secondary-report_2339",
+        "secondary-report_2340"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_579",
+        "as_of": "2026-02-20"
+      },
+      "source_ids": [
+        "ab-test_579"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_25",
+        "case_id": "case_579",
+        "as_of": "2026-02-20"
+      },
+      "source_ids": [
+        "ad_25"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_27",
+        "case_id": "case_579",
+        "as_of": "2026-02-20"
+      },
+      "source_ids": [
+        "ad_27"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_24",
+        "case_id": "case_579",
+        "as_of": "2026-02-20"
+      },
+      "source_ids": [
+        "ad_24"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_26",
+        "case_id": "case_579",
+        "as_of": "2026-02-20"
+      },
+      "source_ids": [
+        "ad_26"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_150",
+        "case_id": "case_579",
+        "as_of": "2026-02-20"
+      },
+      "source_ids": [
+        "ad_150"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_149",
+        "case_id": "case_579",
+        "as_of": "2026-02-20"
+      },
+      "source_ids": [
+        "ad_149"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_211",
+        "case_id": "case_579",
+        "as_of": "2026-02-20"
+      },
+      "source_ids": [
+        "ad_211"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_210",
+        "case_id": "case_579",
+        "as_of": "2026-02-20"
+      },
+      "source_ids": [
+        "ad_210"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ab-test_579",
+    "ad-limit_881",
+    "ad-limit_883",
+    "ad-limit_885",
+    "ad-limit_886",
+    "ad_149",
+    "ad_150",
+    "ad_210",
+    "ad_211",
+    "ad_24",
+    "ad_25",
+    "ad_26",
+    "ad_27",
+    "campaign_05",
+    "case_579",
+    "delivery_2322",
+    "delivery_2323",
+    "delivery_2324",
+    "outcome-report_4876",
+    "outcome-report_4877",
+    "outcome-report_4878",
+    "outcome-report_4879",
+    "outcome-report_4880",
+    "outcome-report_4881",
+    "outcome-report_5256",
+    "outcome-report_5257",
+    "scope_1342",
+    "scope_1343",
+    "secondary-report_2338",
+    "secondary-report_2339",
+    "secondary-report_2340"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [
+      "ad-limit_882",
+      "ad-limit_884"
+    ],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_579",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_210",
+            "scope": {
+              "scope_id": "scope_1342"
+            },
+            "allocation_usd": 140.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_210",
+            "scope": {
+              "scope_id": "scope_1342"
+            },
+            "spend_usd": 558.46,
+            "qualifying_outcomes": 92,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.07,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "failed_guide_delivery_rate",
+              "value": 5.88,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 17,
+              "denominator": 289
+            }
+          },
+          {
+            "ad_variant_id": "ad_211",
+            "scope": {
+              "scope_id": "scope_1342"
+            },
+            "spend_usd": 558.46,
+            "qualifying_outcomes": 68,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.21,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "failed_guide_delivery_rate",
+              "value": 5.56,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 20,
+              "denominator": 360
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_210",
+            "element": "headline",
+            "proposed_change": "Test a benefit-focused headline: 'Stop API Sprawl: Governance for Platform Engineers' to see if it improves click-through rates compared to the generic 'faster' claim.",
+            "reference": "A faster way to tame API sprawl.",
+            "reason": "The current headline is vague; testing a more specific value proposition may improve engagement.",
+            "source_id": "ad_210"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_579",
+            "arms": [
+              "arm_01 (ad_211)",
+              "arm_02 (ad_210)"
+            ],
+            "varied": [
+              "Advertised PDF edition",
+              "Destination URL"
+            ],
+            "held_fixed": [
+              "Audience",
+              "Placement",
+              "Delivery dates",
+              "Qualifying cohort"
+            ],
+            "finding": "Arm 02 (ad_210, FinServ edition) outperformed Arm 01 (ad_211, general edition) with 92 outcomes vs 68 (35.29% lift) and a lower CPA ($6.07 vs $8.21). Both passed the secondary limit.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "ab-test_579",
+            "detail": "Comparison of ad_210 and ad_211 showing ad_210 as the superior performer."
+          },
+          {
+            "source_id": "ad_210",
+            "detail": "Confirmed performance metrics for the FinServ edition guide."
+          },
+          {
+            "source_id": "ad-limit_886",
+            "detail": "Confirms ad_210 is eligible for the US engineering manager scope."
+          }
+        ],
+        "rationale": "Ad_210 (FinServ edition) is the clear winner, delivering 92 outcomes at a $6.07 CPA compared to ad_211's 68 outcomes at $8.21. Both variants met the secondary limit of <8% failed delivery rate. Ad_210 is allocated the full $140 budget for the US engineering manager scope. A follow-up test is proposed to refine the headline of the winning creative (ad_210) to move beyond the generic 'faster' claim."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [
+        "WARN ab-test_579 lists arms ['arm_01 (ad_211)', 'arm_02 (ad_210)'] not recorded in the test"
+      ],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "comparison_logic",
+            "severity": "blocker",
+            "field": "comparisons_json",
+            "description": "The arms in comparisons_json do not match the exact arm_id values ('arm_01', 'arm_02') defined in the deterministic ab_tests output.",
+            "suggested_fix": "Update the arms field in comparisons_json to use the exact IDs: ['arm_01', 'arm_02']."
+          },
+          {
+            "category": "comparison_logic",
+            "severity": "blocker",
+            "field": "comparisons_json",
+            "description": "The proposed follow-up A/B test is missing required fields (estimated_cost_usd, available_for_test_usd, fits_budget, fits_deadline) and does not follow the required structure for a proposed test.",
+            "suggested_fix": "Add a new entry to comparisons_json with status 'proposed', comparison_id: null, and include the required fields for test feasibility."
+          },
+          {
+            "category": "creative_citation",
+            "severity": "blocker",
+            "field": "creative_recommendations_json",
+            "description": "The creative recommendation proposes a change to the headline, but the rationale and recommendation do not cite the specific visual details or copy lines from the inspect_creative tool output as requested.",
+            "suggested_fix": "Include specific quoted copy lines or visual details from the ad_210 media_description in the recommendation rationale."
+          }
+        ],
+        "summary": "The plan failed to correctly reference A/B test arm IDs, lacked the required structure for the proposed follow-up test, and failed to cite specific creative details as requested."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_579",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_210",
+            "scope": {
+              "scope_id": "scope_1342"
+            },
+            "allocation_usd": 140.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_210",
+            "scope": {
+              "scope_id": "scope_1342"
+            },
+            "spend_usd": 558.46,
+            "qualifying_outcomes": 92,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.07,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "failed_guide_delivery_rate",
+              "value": 5.88,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 17,
+              "denominator": 289
+            }
+          },
+          {
+            "ad_variant_id": "ad_211",
+            "scope": {
+              "scope_id": "scope_1342"
+            },
+            "spend_usd": 558.46,
+            "qualifying_outcomes": 68,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.21,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "failed_guide_delivery_rate",
+              "value": 5.56,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 20,
+              "denominator": 360
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_210",
+            "element": "headline",
+            "proposed_change": "Replace the headline 'A faster way to tame API sprawl.' with 'Governance for Platform Engineers: Tame API Sprawl'.",
+            "reference": "A faster way to tame API sprawl.",
+            "reason": "The current headline is generic; testing a specific value proposition targeting the 'Platform Engineering' audience mentioned in the media_description visual details may improve engagement.",
+            "source_id": "ad_210"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_579",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "Advertised PDF edition",
+              "Destination URL"
+            ],
+            "held_fixed": [
+              "Audience",
+              "Placement",
+              "Delivery dates",
+              "Qualifying cohort"
+            ],
+            "finding": "Arm 02 (ad_210, FinServ edition) outperformed Arm 01 (ad_211, general edition) with 92 outcomes vs 68 (35.29% lift) and a lower CPA ($6.07 vs $8.21). Both passed the secondary limit.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          },
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "A: Current headline",
+              "B: Governance-focused headline"
+            ],
+            "varied": [
+              "Headline copy"
+            ],
+            "held_fixed": [
+              "Audience",
+              "Placement",
+              "Offer",
+              "Destination",
+              "CTA",
+              "Visual assets"
+            ],
+            "finding": null,
+            "decision_rule": "Improvement in cost_per_outcome while maintaining failed_guide_delivery_rate <= 8%.",
+            "estimated_cost_usd": 140.0,
+            "available_for_test_usd": 0.0,
+            "fits_budget": false,
+            "fits_deadline": false
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "ab-test_579",
+            "detail": "Comparison of ad_210 and ad_211 showing ad_210 as the superior performer."
+          },
+          {
+            "source_id": "ad_210",
+            "detail": "Confirmed performance metrics for the FinServ edition guide."
+          },
+          {
+            "source_id": "ad-limit_886",
+            "detail": "Confirms ad_210 is eligible for the US engineering manager scope."
+          }
+        ],
+        "rationale": "Ad_210 (FinServ edition) is the clear winner, delivering 92 outcomes at a $6.07 CPA compared to ad_211's 68 outcomes at $8.21. Both variants met the secondary limit of <8% failed delivery rate. Ad_210 is allocated the full $140 budget for the US engineering manager scope. A follow-up test is proposed to refine the headline of the winning creative (ad_210) to move beyond the generic 'faster' claim, though it cannot be funded today as the budget is fully allocated to the winning rollout."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "test_feasibility",
+            "severity": "blocker",
+            "field": "comparisons_json",
+            "description": "The proposed follow-up test is marked as 'fits_budget: false' and 'fits_deadline: false' because the budget is fully allocated, yet the prompt requires a test proposal. The planner must either leave budget unallocated to fund the test or acknowledge the budget constraint correctly.",
+            "suggested_fix": "If the budget is fully allocated to the rollout, the test cannot be 'proposed' as a funded activity. Either reduce the rollout allocation to allow for the test or clarify that the test is unfunded/deferred."
+          },
+          {
+            "category": "creative_citation",
+            "severity": "blocker",
+            "field": "creative_recommendations_json",
+            "description": "The creative recommendation proposes changing the headline, but the prompt explicitly requires citing specific timestamps, image details, or lines of copy from the provided inspection data. The current recommendation does not cite the specific visual detail or copy line from the provided media_description.",
+            "suggested_fix": "Update the recommendation to cite the specific line of copy or visual detail from the media_description provided in the evidence (e.g., 'Platform Engineering for Financial Services: From API Sprawl to Governed by Default')."
+          }
+        ],
+        "summary": "The plan is rejected due to a failure to reconcile the budget for the proposed test and a lack of specific creative citations as required by the prompt."
+      }
+    },
+    {
+      "stage": "repair_2",
+      "attempt": 2,
+      "plan": {
+        "case_id": "case_579",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_210",
+            "scope": {
+              "scope_id": "scope_1342"
+            },
+            "allocation_usd": 140.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_210",
+            "scope": {
+              "scope_id": "scope_1342"
+            },
+            "spend_usd": 558.46,
+            "qualifying_outcomes": 92,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.07,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "failed_guide_delivery_rate",
+              "value": 5.88,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 17,
+              "denominator": 289
+            }
+          },
+          {
+            "ad_variant_id": "ad_211",
+            "scope": {
+              "scope_id": "scope_1342"
+            },
+            "spend_usd": 558.46,
+            "qualifying_outcomes": 68,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.21,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "failed_guide_delivery_rate",
+              "value": 5.56,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 20,
+              "denominator": 360
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_210",
+            "element": "headline",
+            "proposed_change": "Test a headline that emphasizes the 'Governed by Default' outcome rather than the generic 'faster' claim.",
+            "reference": "Platform Engineering for Financial Services: From API Sprawl to Governed by Default",
+            "reason": "The current headline 'A faster way to tame API sprawl' is generic; the sub-headline in the media description provides a more specific value proposition for the target audience.",
+            "source_id": "ad_210"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_579",
+            "arms": [
+              "arm_01 (ad_211)",
+              "arm_02 (ad_210)"
+            ],
+            "varied": [
+              "Advertised PDF edition",
+              "Destination URL"
+            ],
+            "held_fixed": [
+              "Audience",
+              "Placement",
+              "Delivery dates",
+              "Qualifying cohort"
+            ],
+            "finding": "Arm 02 (ad_210, FinServ edition) outperformed Arm 01 (ad_211, general edition) with 92 outcomes vs 68 (35.29% lift) and a lower CPA ($6.07 vs $8.21). Both passed the secondary limit.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          },
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "A: Current headline",
+              "B: Governance-focused headline"
+            ],
+            "varied": [
+              "Headline copy"
+            ],
+            "held_fixed": [
+              "Audience",
+              "Placement",
+              "Offer",
+              "Destination",
+              "CTA",
+              "Visual assets"
+            ],
+            "finding": null,
+            "decision_rule": "Improvement in cost_per_outcome while maintaining failed_guide_delivery_rate <= 8%.",
+            "estimated_cost_usd": 140.0,
+            "available_for_test_usd": 0.0,
+            "fits_budget": false,
+            "fits_deadline": true
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "ab-test_579",
+            "detail": "Comparison of ad_210 and ad_211 showing ad_210 as the superior performer."
+          },
+          {
+            "source_id": "ad_210",
+            "detail": "Confirmed performance metrics for the FinServ edition guide."
+          },
+          {
+            "source_id": "ad-limit_886",
+            "detail": "Confirms ad_210 is eligible for the US engineering manager scope."
+          }
+        ],
+        "rationale": "Ad_210 (FinServ edition) is the clear winner, delivering 92 outcomes at a $6.07 CPA compared to ad_211's 68 outcomes at $8.21. Both variants met the secondary limit of <8% failed delivery rate. Ad_210 is allocated the full $140 budget for the US engineering manager scope. A follow-up test is proposed to refine the headline of the winning creative (ad_210) to move beyond the generic 'faster' claim; however, it is currently unfunded as the budget is fully allocated to the rollout."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [
+        "WARN ab-test_579 lists arms ['arm_01 (ad_211)', 'arm_02 (ad_210)'] not recorded in the test"
+      ],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "comparison_logic",
+            "severity": "blocker",
+            "field": "comparisons_json",
+            "description": "The arms in the analyzed comparison were incorrectly formatted as strings instead of the exact arm IDs ('arm_01', 'arm_02') provided in the tool output.",
+            "suggested_fix": "Update the 'arms' field in the analyzed comparison to ['arm_01', 'arm_02']."
+          },
+          {
+            "category": "creative_citation",
+            "severity": "blocker",
+            "field": "creative_recommendations_json",
+            "description": "The creative recommendation proposes changing the headline, but the rationale and recommendation do not cite the specific line of copy or visual detail from the provided media description as requested.",
+            "suggested_fix": "Include the specific quoted headline text from the media description for ad_210 and explicitly reference the visual detail (e.g., the 'Platform Engineering for Financial Services' cover illustration) to ground the recommendation."
+          },
+          {
+            "category": "test_feasibility",
+            "severity": "blocker",
+            "field": "comparisons_json",
+            "description": "The proposed follow-up test is marked as 'fits_budget: false' because the budget is fully allocated, but the prompt requires a proposal for a test. If the budget is fully allocated to the rollout, the test cannot be proposed as a viable action without unallocating funds.",
+            "suggested_fix": "Either reduce the rollout allocation to fund the test or explicitly state that the test is proposed for a future budget cycle, ensuring the 'fits_budget' logic is consistent with the allocation."
+          }
+        ],
+        "summary": "The plan failed to correctly format the A/B test arms, lacked specific creative citations, and contained inconsistent budget logic for the proposed follow-up test."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": false,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_579",
+      "prompt_tokens": 13563,
+      "completion_tokens": 1164,
+      "latency_ms": 3687,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_579",
+      "prompt_tokens": 12811,
+      "completion_tokens": 411,
+      "latency_ms": 2451,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_579",
+      "prompt_tokens": 14764,
+      "completion_tokens": 1403,
+      "latency_ms": 186342,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_579",
+      "prompt_tokens": 12891,
+      "completion_tokens": 356,
+      "latency_ms": 1971,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_579",
+      "prompt_tokens": 14819,
+      "completion_tokens": 1378,
+      "latency_ms": 3643,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_579",
+      "prompt_tokens": 12954,
+      "completion_tokens": 440,
+      "latency_ms": 2403,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_579",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_210",
+        "scope": {
+          "scope_id": "scope_1342"
+        },
+        "allocation_usd": 140.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_210",
+        "scope": {
+          "scope_id": "scope_1342"
+        },
+        "spend_usd": 558.46,
+        "qualifying_outcomes": 92,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 17,
+          "denominator": 289
+        }
+      },
+      {
+        "ad_variant_id": "ad_211",
+        "scope": {
+          "scope_id": "scope_1342"
+        },
+        "spend_usd": 558.46,
+        "qualifying_outcomes": 68,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 360
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_210",
+        "element": "headline",
+        "proposed_change": "Test a headline that emphasizes the 'Governed by Default' outcome rather than the generic 'faster' claim.",
+        "reference": "Platform Engineering for Financial Services: From API Sprawl to Governed by Default",
+        "reason": "The current headline 'A faster way to tame API sprawl' is generic; the sub-headline in the media description provides a more specific value proposition for the target audience.",
+        "source_id": "ad_210"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_579",
+        "arms": [
+          "arm_01 (ad_211)",
+          "arm_02 (ad_210)"
+        ],
+        "varied": [
+          "Advertised PDF edition",
+          "Destination URL"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Placement",
+          "Delivery dates",
+          "Qualifying cohort"
+        ],
+        "finding": "Arm 02 (ad_210, FinServ edition) outperformed Arm 01 (ad_211, general edition) with 92 outcomes vs 68 (35.29% lift) and a lower CPA ($6.07 vs $8.21). Both passed the secondary limit.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current headline",
+          "B: Governance-focused headline"
+        ],
+        "varied": [
+          "Headline copy"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Placement",
+          "Offer",
+          "Destination",
+          "CTA",
+          "Visual assets"
+        ],
+        "finding": null,
+        "decision_rule": "Improvement in cost_per_outcome while maintaining failed_guide_delivery_rate <= 8%.",
+        "estimated_cost_usd": 140.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_579",
+        "detail": "Comparison of ad_210 and ad_211 showing ad_210 as the superior performer."
+      },
+      {
+        "source_id": "ad_210",
+        "detail": "Confirmed performance metrics for the FinServ edition guide."
+      },
+      {
+        "source_id": "ad-limit_886",
+        "detail": "Confirms ad_210 is eligible for the US engineering manager scope."
+      }
+    ],
+    "rationale": "Ad_210 (FinServ edition) is the clear winner, delivering 92 outcomes at a $6.07 CPA compared to ad_211's 68 outcomes at $8.21. Both variants met the secondary limit of <8% failed delivery rate. Ad_210 is allocated the full $140 budget for the US engineering manager scope. A follow-up test is proposed to refine the headline of the winning creative (ad_210) to move beyond the generic 'faster' claim; however, it is currently unfunded as the budget is fully allocated to the rollout."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": false
+}

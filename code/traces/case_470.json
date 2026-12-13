@@ -1,0 +1,464 @@
+{
+  "case_id": "case_470",
+  "request": {
+    "case_id": "case_470",
+    "campaign_id": "campaign_22",
+    "question": "The Los Angeles CHAGEE pickup campaign has been asked to pay back its own media cost. Compare the signed whole-order contribution for each approved booking and say whether either is worth reserving. Credit one paid and fulfilled featured tiramisu drink order per order ID. The reservations are full-budget alternatives. Use at most one and leave the budget unallocated if neither offers positive net value. For each, project whole qualifying outcomes by multiplying its reservation price by historical outcomes per historical ad dollar and rounding down. Use the signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution. Use the settled historical secondary rate to check eligibility.",
+    "as_of": "2026-07-24",
+    "decision_deadline": "2026-07-26",
+    "budget_usd": "135",
+    "objective": "net_value",
+    "success_event": "fulfilled_paid_featured_tiramisu_drink_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "0.60",
+    "secondary_metric": "paid_pickup_cancellation_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_22"
+      },
+      "source_ids": [
+        "campaign_22"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_470",
+        "campaign_id": "campaign_22",
+        "as_of": "2026-07-24"
+      },
+      "source_ids": [
+        "ad-limit_740",
+        "ad-limit_742",
+        "ad_101",
+        "ad_102",
+        "ad_103",
+        "ad_104",
+        "ad_105",
+        "ad_106",
+        "ad_175",
+        "ad_176",
+        "campaign_22",
+        "case_470",
+        "delivery_1172",
+        "delivery_1173",
+        "delivery_1174",
+        "delivery_740",
+        "delivery_741",
+        "outcome-report_1081",
+        "outcome-report_1082",
+        "outcome-report_1083",
+        "outcome-report_1084",
+        "outcome-report_2448",
+        "outcome-report_2449",
+        "outcome-report_2450",
+        "outcome-report_2451",
+        "outcome-report_2452",
+        "outcome-report_2453",
+        "outcome-report_2454",
+        "scope_564",
+        "scope_565",
+        "secondary-report_1241",
+        "secondary-report_1242",
+        "secondary-report_1243"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_470",
+        "as_of": "2026-07-24"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_104",
+        "case_id": "case_470",
+        "as_of": "2026-07-24"
+      },
+      "source_ids": [
+        "ad_104"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_106",
+        "case_id": "case_470",
+        "as_of": "2026-07-24"
+      },
+      "source_ids": [
+        "ad_106"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_105",
+        "case_id": "case_470",
+        "as_of": "2026-07-24"
+      },
+      "source_ids": [
+        "ad_105"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_101",
+        "case_id": "case_470",
+        "as_of": "2026-07-24"
+      },
+      "source_ids": [
+        "ad_101"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_102",
+        "case_id": "case_470",
+        "as_of": "2026-07-24"
+      },
+      "source_ids": [
+        "ad_102"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_103",
+        "case_id": "case_470",
+        "as_of": "2026-07-24"
+      },
+      "source_ids": [
+        "ad_103"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_175",
+        "case_id": "case_470",
+        "as_of": "2026-07-24"
+      },
+      "source_ids": [
+        "ad_175"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_176",
+        "case_id": "case_470",
+        "as_of": "2026-07-24"
+      },
+      "source_ids": [
+        "ad_176"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_740",
+    "ad-limit_742",
+    "ad_101",
+    "ad_102",
+    "ad_103",
+    "ad_104",
+    "ad_105",
+    "ad_106",
+    "ad_175",
+    "ad_176",
+    "campaign_22",
+    "case_470",
+    "delivery_1172",
+    "delivery_1173",
+    "delivery_1174",
+    "delivery_740",
+    "delivery_741",
+    "outcome-report_1081",
+    "outcome-report_1082",
+    "outcome-report_1083",
+    "outcome-report_1084",
+    "outcome-report_2448",
+    "outcome-report_2449",
+    "outcome-report_2450",
+    "outcome-report_2451",
+    "outcome-report_2452",
+    "outcome-report_2453",
+    "outcome-report_2454",
+    "scope_564",
+    "scope_565",
+    "secondary-report_1241",
+    "secondary-report_1242",
+    "secondary-report_1243"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [
+      "ad-limit_741"
+    ],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_470",
+        "allocations_json": [],
+        "unallocated_budget_usd": 135.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_101",
+            "scope": {
+              "scope_id": "scope_564"
+            },
+            "spend_usd": 988.47,
+            "qualifying_outcomes": 144,
+            "primary": {
+              "name": "net_value",
+              "value": -232.47,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "paid_pickup_cancellation_rate",
+              "value": 6.19,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 54,
+              "denominator": 873
+            }
+          },
+          {
+            "ad_variant_id": "ad_102",
+            "scope": {
+              "scope_id": "scope_564"
+            },
+            "spend_usd": 988.47,
+            "qualifying_outcomes": 108,
+            "primary": {
+              "name": "net_value",
+              "value": -286.47,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "paid_pickup_cancellation_rate",
+              "value": 5.88,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 35,
+              "denominator": 595
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_470",
+            "detail": "Case identifier"
+          },
+          {
+            "source_id": "campaign_22",
+            "detail": "Campaign brief with budget $480, testing allowance $240, objective cost per fulfilled featured-drink order"
+          },
+          {
+            "source_id": "scope_564",
+            "detail": "Los Angeles scope, eligible=1, max_spend_usd=135.0, Instagram feed mobile iOS en-US 25-44"
+          },
+          {
+            "source_id": "ad-limit_740",
+            "detail": "Signed finance terms for $135 booking, contribution $5.85 per qualifying order after merchandise and fulfillment costs before per-order incentive"
+          },
+          {
+            "source_id": "ad-limit_742",
+            "detail": "Signed finance terms for $135 booking, contribution $7.10 per qualifying order after merchandise and fulfillment costs before per-order incentive"
+          },
+          {
+            "source_id": "ad_101",
+            "detail": "LA CHAGEE pickup ad variant with unit_value_usd 5.85, 144 qualifying outcomes from 988.47 spend"
+          },
+          {
+            "source_id": "ad_102",
+            "detail": "LA CHAGEE pickup ad variant with unit_value_usd 7.10, 108 qualifying outcomes from 988.47 spend"
+          },
+          {
+            "source_id": "outcome-report_2450",
+            "detail": "144 qualifying outcomes for ad_101, featured drink order placements"
+          },
+          {
+            "source_id": "outcome-report_2448",
+            "detail": "108 qualifying outcomes for ad_102, featured drink order placements"
+          },
+          {
+            "source_id": "secondary-report_1242",
+            "detail": "paid_pickup_cancellation_rate 6.19% (54/873) meets <= 8.0% limit for ad_101"
+          },
+          {
+            "source_id": "secondary-report_1241",
+            "detail": "paid_pickup_cancellation_rate 5.88% (35/595) meets <= 8.0% limit for ad_102"
+          }
+        ],
+        "rationale": "Compared signed whole-order contribution for each approved LA CHAGEE pickup booking. ad_101: projected outcomes = floor(135 * 144/988.47) = 19, contribution per order = 5.85 - 0.60 = 5.25, total contribution = 19 * 5.25 = 99.75, net = 99.75 - 135.0 = -35.25. ad_102: projected outcomes = floor(135 * 108/988.47) = 14, contribution per order = 7.10 - 0.60 = 6.50, total contribution = 14 * 6.50 = 91.00, net = 91.00 - 135.0 = -44.0. Both reservations have negative net value. Secondary metric paid_pickup_cancellation_rate meets <= 8.0% limit for both (ad_101: 6.19%, ad_102: 5.88%). Per request rule: use at most one and leave budget unallocated if neither offers positive net value. Since both have negative net value, allocate zero bookings, leave entire $135 budget unallocated. Credit one paid and fulfilled featured tiramisu drink order per order ID as deduplicated qualifying outcomes."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly evaluates both LA CHAGEE pickup bookings against the net_value objective, verifies secondary metric eligibility (both ad_101 and ad_102 meet <= 8.0% cancellation rate), calculates negative net values (-$35.25 and -$44.00), and allocates zero bookings with full $135 budget unallocated per the 'at most one, unallocated if no positive net value' rule."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "role": "planner",
+      "case_id": "case_470",
+      "prompt_tokens": 17638,
+      "completion_tokens": 11331,
+      "latency_ms": 75283,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "role": "critic",
+      "case_id": "case_470",
+      "prompt_tokens": 17176,
+      "completion_tokens": 11204,
+      "latency_ms": 101963,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_470",
+    "allocations_json": [],
+    "unallocated_budget_usd": 135.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_564"
+        },
+        "spend_usd": 988.47,
+        "qualifying_outcomes": 144,
+        "primary": {
+          "name": "net_value",
+          "value": -232.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 6.19,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 54,
+          "denominator": 873
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_564"
+        },
+        "spend_usd": 988.47,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "net_value",
+          "value": -286.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 595
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_470",
+        "detail": "Case identifier"
+      },
+      {
+        "source_id": "campaign_22",
+        "detail": "Campaign brief with budget $480, testing allowance $240, objective cost per fulfilled featured-drink order"
+      },
+      {
+        "source_id": "scope_564",
+        "detail": "Los Angeles scope, eligible=1, max_spend_usd=135.0, Instagram feed mobile iOS en-US 25-44"
+      },
+      {
+        "source_id": "ad-limit_740",
+        "detail": "Signed finance terms for $135 booking, contribution $5.85 per qualifying order after merchandise and fulfillment costs before per-order incentive"
+      },
+      {
+        "source_id": "ad-limit_742",
+        "detail": "Signed finance terms for $135 booking, contribution $7.10 per qualifying order after merchandise and fulfillment costs before per-order incentive"
+      },
+      {
+        "source_id": "ad_101",
+        "detail": "LA CHAGEE pickup ad variant with unit_value_usd 5.85, 144 qualifying outcomes from 988.47 spend"
+      },
+      {
+        "source_id": "ad_102",
+        "detail": "LA CHAGEE pickup ad variant with unit_value_usd 7.10, 108 qualifying outcomes from 988.47 spend"
+      },
+      {
+        "source_id": "outcome-report_2450",
+        "detail": "144 qualifying outcomes for ad_101, featured drink order placements"
+      },
+      {
+        "source_id": "outcome-report_2448",
+        "detail": "108 qualifying outcomes for ad_102, featured drink order placements"
+      },
+      {
+        "source_id": "secondary-report_1242",
+        "detail": "paid_pickup_cancellation_rate 6.19% (54/873) meets <= 8.0% limit for ad_101"
+      },
+      {
+        "source_id": "secondary-report_1241",
+        "detail": "paid_pickup_cancellation_rate 5.88% (35/595) meets <= 8.0% limit for ad_102"
+      }
+    ],
+    "rationale": "Compared signed whole-order contribution for each approved LA CHAGEE pickup booking. ad_101: projected outcomes = floor(135 * 144/988.47) = 19, contribution per order = 5.85 - 0.60 = 5.25, total contribution = 19 * 5.25 = 99.75, net = 99.75 - 135.0 = -35.25. ad_102: projected outcomes = floor(135 * 108/988.47) = 14, contribution per order = 7.10 - 0.60 = 6.50, total contribution = 14 * 6.50 = 91.00, net = 91.00 - 135.0 = -44.0. Both reservations have negative net value. Secondary metric paid_pickup_cancellation_rate meets <= 8.0% limit for both (ad_101: 6.19%, ad_102: 5.88%). Per request rule: use at most one and leave budget unallocated if neither offers positive net value. Since both have negative net value, allocate zero bookings, leave entire $135 budget unallocated. Credit one paid and fulfilled featured tiramisu drink order per order ID as deduplicated qualifying outcomes."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

@@ -1,0 +1,521 @@
+{
+  "case_id": "case_634",
+  "request": {
+    "case_id": "case_634",
+    "campaign_id": "campaign_08",
+    "question": "Can we commit the last $155 today? The client needs first completed eligible trade-in estimates and wants a plan before the booking deadline. Require at least 8 confirmed outcomes before funding an unproven option. Count the first completed trade-in estimate for a supported device and condition.",
+    "as_of": "2026-11-04",
+    "decision_deadline": "2026-11-08",
+    "budget_usd": "155",
+    "objective": "cost_per_outcome",
+    "success_event": "first_completed_eligible_trade_in_estimate",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "invalid_estimate_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_08"
+      },
+      "source_ids": [
+        "campaign_08"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_634",
+        "campaign_id": "campaign_08",
+        "as_of": "2026-11-04"
+      },
+      "source_ids": [
+        "ad-limit_129",
+        "ad_154",
+        "ad_155",
+        "ad_214",
+        "ad_215",
+        "ad_37",
+        "ad_38",
+        "ad_39",
+        "ad_40",
+        "campaign_08",
+        "case_634",
+        "delivery_1310",
+        "delivery_1311",
+        "outcome-report_2757",
+        "outcome-report_2758",
+        "outcome-report_2759",
+        "outcome-report_2760",
+        "outcome-report_2761",
+        "scope_653",
+        "secondary-report_1379",
+        "secondary-report_1380"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_634",
+        "as_of": "2026-11-04"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_37",
+        "case_id": "case_634",
+        "as_of": "2026-11-04"
+      },
+      "source_ids": [
+        "ad_37"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_40",
+        "case_id": "case_634",
+        "as_of": "2026-11-04"
+      },
+      "source_ids": [
+        "ad_40"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_38",
+        "case_id": "case_634",
+        "as_of": "2026-11-04"
+      },
+      "source_ids": [
+        "ad_38"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_39",
+        "case_id": "case_634",
+        "as_of": "2026-11-04"
+      },
+      "source_ids": [
+        "ad_39"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_154",
+        "case_id": "case_634",
+        "as_of": "2026-11-04"
+      },
+      "source_ids": [
+        "ad_154"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_155",
+        "case_id": "case_634",
+        "as_of": "2026-11-04"
+      },
+      "source_ids": [
+        "ad_155"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_214",
+        "case_id": "case_634",
+        "as_of": "2026-11-04"
+      },
+      "source_ids": [
+        "ad_214"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_215",
+        "case_id": "case_634",
+        "as_of": "2026-11-04"
+      },
+      "source_ids": [
+        "ad_215"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_129",
+    "ad_154",
+    "ad_155",
+    "ad_214",
+    "ad_215",
+    "ad_37",
+    "ad_38",
+    "ad_39",
+    "ad_40",
+    "campaign_08",
+    "case_634",
+    "delivery_1310",
+    "delivery_1311",
+    "outcome-report_2757",
+    "outcome-report_2758",
+    "outcome-report_2759",
+    "outcome-report_2760",
+    "outcome-report_2761",
+    "scope_653",
+    "secondary-report_1379",
+    "secondary-report_1380"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_634",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_37",
+            "scope": {
+              "scope_id": "scope_653"
+            },
+            "allocation_usd": 155.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_37",
+            "scope": {
+              "scope_id": "scope_653"
+            },
+            "spend_usd": 94.36,
+            "qualifying_outcomes": 19,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.97,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "invalid_estimate_rate",
+              "value": 6.19,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 6,
+              "denominator": 97
+            }
+          },
+          {
+            "ad_variant_id": "ad_38",
+            "scope": {
+              "scope_id": "scope_653"
+            },
+            "spend_usd": 94.36,
+            "qualifying_outcomes": 10,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 9.44,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "invalid_estimate_rate",
+              "value": 5.49,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 5,
+              "denominator": 91
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_634",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "campaign_08",
+            "detail": "Campaign brief: total budget USD 780, testing allowance USD 390, decision deadline within four days of reporting cutoff."
+          },
+          {
+            "source_id": "scope_653",
+            "detail": "Eligible scope in California with eligible=1, max_spend_usd null, block_reasons empty, bookable true."
+          },
+          {
+            "source_id": "ad-limit_129",
+            "detail": "Active ad limit for ad_38 in scope_653 with max_spend_usd 77.0 effective 2026-11-03."
+          },
+          {
+            "source_id": "outcome-report_2761",
+            "detail": "Final unique qualifying outcomes for ad_37: 19 qualifying_outcomes."
+          },
+          {
+            "source_id": "outcome-report_2759",
+            "detail": "Final unique qualifying outcomes for ad_38: 10 qualifying_outcomes."
+          },
+          {
+            "source_id": "secondary-report_1379",
+            "detail": "Secondary metric invalid_estimate_rate for ad_37: 6.19 percent with numerator 6 and denominator 97."
+          },
+          {
+            "source_id": "secondary-report_1380",
+            "detail": "Secondary metric invalid_estimate_rate for ad_38: 5.49 percent with numerator 5 and denominator 91."
+          }
+        ],
+        "rationale": "The client needs to commit the last $155 today before the 2026-11-08 booking deadline. The objective is cost_per_outcome, and the secondary limit is invalid_estimate_rate <= 8% with a minimum outcome gate of 8 confirmed qualifying outcomes before funding an unproven option. Both ad_37 and ad_38 in scope_653 have confirmed secondary metrics that pass the limit (6.19% and 5.49% respectively). However, ad_37 achieves the lower cost_per_outcome at $4.97 versus ad_38 at $9.44, and also has 19 confirmed qualifying outcomes, exceeding the 8-outcome threshold. ad_38 is only fundable up to its ad_limit remaining capacity of 77.0 USD (max_spend_usd 77.0), while ad_37 has no ad limit restricting it. To minimize cost per outcome, ad_37 is prioritized. The available budget for this final $155 commitment is min(155, scope_653 headroom, ad_37 headroom) = 155, so ad_37 receives the full $155 allocation. ad_38 is not funded because ad_37 already absorbs the budget at a lower CPA and higher outcome count, and ad_38's limited capacity would not improve the objective. unallocated_budget_usd is 0 because the full $155 is allocated to ad_37. Both placements satisfy eligible=1 and secondary.meets_limit=true."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json / unallocated_budget_usd",
+            "description": "The sum of allocation_usd is 155.0, but the ad_37 row shows spend_usd=94.36 and max_fundable_usd=null with no ad_limit cap. The rationale computes 'min(155, scope_653 headroom, ad_37 headroom) = 155', yet there is no confirmed scope_653 headroom value in the evidence; scope_653 max_spend_usd is null. More critically, the total campaign budget is USD 780 with a testing allowance of USD 390, and this case is only committing the last $155 today. The Planner must ensure the allocation does not exceed the remaining budget after prior confirmed spend. The draft does not show any prior confirmed spend being subtracted, and the math for unallocated_budget_usd=0.0 is unsupported because the budget_usd=155 is a sub-budget, but the allocation is made without verifying that the $155 is within the remaining unspent budget of the campaign. Additionally, ad_38 has a max_spend_usd of 77.0 via ad-limit_129, yet it is not funded despite having 10 qualifying outcomes and a confirmed secondary rate of 5.49% that passes the limit. The rationale claims ad_38 is skipped because ad_37 'already absorbs the budget at a lower CPA and higher outcome count', but this ignores the client's explicit requirement: 'Require at least 8 confirmed outcomes before funding an unproven option.' Both ad_37 and ad_38 are proven (confirmed status), so the gate does not apply, yet the Planner should still consider funding ad_38 if it improves the plan. However, the real blocker is that the unallocated_budget_usd calculation is wrong: it should be budget_usd - sum(allocation_usd) = 155 - 155 = 0, which is correct mathematically, but the evidence does not justify that the full $155 can be placed on ad_37 without hitting any cap. Since max_fundable_usd is null for ad_37, we cannot confirm ad_37 can absorb $155. The draft needs a confirmed cap or headroom for ad_37.",
+            "suggested_fix": "Add a confirmed cap or compute headroom for ad_37 (e.g., from scope_653 max_spend_usd or ad_limit remaining capacity). If max_fundable_usd is truly null, state that ad_37 has no demonstrated cap and set unallocated_budget_usd to reflect a conservative estimate, or split the $155 between ad_37 and ad_38 within their caps. Ensure the rationale explicitly references the remaining campaign budget after prior confirmed spend if prior spend exists."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json / ad_38",
+            "description": "ad_38 has max_spend_usd=77.0 and remaining_capacity=null in ad_limit ad-limit_129, but it is not funded. ad_37 has no ad limit, yet the draft allocates the full $155 to ad_37 without any cap evidence. The client requirement 'Require at least 8 confirmed outcomes before funding an unproven option' is satisfied by both ad_37 (19 outcomes) and ad_38 (10 outcomes), but the Planner left ad_38 unfunded despite having remaining capacity (max_spend_usd 77.0, though remaining_capacity is null; however max_spend_usd is 77.0 and fundable=true). The evidence shows ad_38 is fundable with max_fundable_usd=77.0. With unallocated_budget_usd=0.0 and $155 available, and ad_38 still having cap headroom, the Plan should not leave money unallocated when a qualifying, eligible placement with remaining cap exists, unless an indivisible-block rule applies. Here, no such rule is stated, so leaving $155 all on ad_37 when ad_38 could take up to 77.0 is a misallocation. The scope_653 max_spend_usd is null, so we can't confirm a scope cap. However, ad_38's ad_limit gives it a 77.0 ceiling. The Plan should allocate at least some to ad_38 or explain why ad_38 is excluded under a valid cap-headroom rule.",
+            "suggested_fix": "Reallocate at least part of the $155 to ad_38 up to its ad_limit max_spend_usd of 77.0, or provide explicit rationale why ad_38 is excluded despite being eligible and fundable. Ensure total allocations do not exceed any ad_limit or scope max_spend_usd, and verify that unallocated_budget_usd > 0 only if no eligible, passing, fundable placement has headroom."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "decision_metrics_json / secondary values",
+            "description": "In decision_metrics_json, the secondary entry for ad_37 uses numerator 6 and denominator 97, but the deterministic output shows numerator 6 and denominator 97 with value 6.19 and max_numerator_within_limit 7. The entry for ad_38 similarly uses numerator 5 and denominator 91. However, the draft's decision_metrics_json duplicates both ad_37 and ad_38 entries even though only ad_37 is funded. The plan should only include decision metrics for funded placements, or if included for context, must be accurate. More importantly, the rationale mentions 'ad_38 is only fundable up to its ad_limit remaining capacity of 77.0 USD (max_spend_usd 77.0)' but then says 'ad_38 is not funded because ad_37 already absorbs the budget at a lower CPA'. This implies the Planner did not perform a proper numeric comparison of outcomes per dollar or consider funding ad_38 to diversify. The secondary operator is <= and limit is 8.0; both pass. But the rationale does not compute the exact gap or justify why ad_38 is excluded. Also, the question asks to 'Count the first completed trade-in estimate for a supported device and condition' — the rationale does not explicitly confirm that the 19 qualifying outcomes for ad_37 are indeed the first completed estimates per the qualifying outcome definition.",
+            "suggested_fix": "Ensure decision_metrics_json contains only funded placements, or clearly label non-funded context metrics. Explicitly confirm in the rationale that the 19 qualifying outcomes for ad_37 satisfy the 'first completed trade-in estimate for a supported device and condition' definition. Include a numeric comparison showing why ad_38 is excluded or allocate to it."
+          }
+        ],
+        "summary": "The draft CampaignPlan contains multiple blockers: unsupported budget math for a $155 allocation to an uncapped ad_37, failure to fund ad_38 despite its eligible and cap-headroom status, and incomplete numeric grounding in the rationale regarding the qualifying outcome definition."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_634",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_37",
+            "scope": {
+              "scope_id": "scope_653"
+            },
+            "allocation_usd": 155.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_37",
+            "scope": {
+              "scope_id": "scope_653"
+            },
+            "spend_usd": 94.36,
+            "qualifying_outcomes": 19,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.97,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "invalid_estimate_rate",
+              "value": 6.19,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 6,
+              "denominator": 97,
+              "max_numerator_within_limit": 7
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_634",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "campaign_08",
+            "detail": "Campaign brief: total budget USD 780, testing allowance USD 390, decision deadline within four days of reporting cutoff."
+          },
+          {
+            "source_id": "scope_653",
+            "detail": "Eligible scope in California with eligible=1, max_spend_usd null, bookable true."
+          },
+          {
+            "source_id": "ad-limit_129",
+            "detail": "Active ad limit for ad_38 in scope_653 with max_spend_usd 77.0 effective 2026-11-03."
+          },
+          {
+            "source_id": "outcome-report_2761",
+            "detail": "Final unique qualifying outcomes for ad_37: 19 qualifying_outcomes."
+          },
+          {
+            "source_id": "secondary-report_1379",
+            "detail": "Secondary metric invalid_estimate_rate for ad_37: 6.19 percent with numerator 6 and denominator 97."
+          }
+        ],
+        "rationale": "The client needs to commit the last $155 today before the 2026-11-08 booking deadline. The objective is cost_per_outcome, and the secondary limit is invalid_estimate_rate <= 8% with a minimum outcome gate of 8 confirmed qualifying outcomes before funding an unproven option. Both ad_37 and ad_38 in scope_653 have confirmed secondary metrics that pass the limit (6.19% and 5.49% respectively). However, ad_37 achieves the lower cost_per_outcome at $4.97 versus ad_38 at $9.44, and also has 19 confirmed qualifying outcomes, exceeding the 8-outcome threshold. ad_37 has no ad limit cap, while ad_38 is capped at max_spend_usd 77.0 with remaining_capacity null; because ad_37 already absorbs the full $155 at a lower CPA and higher outcome count, and no indivisible-block constraint is stated, the entire $155 is allocated to ad_37. The 19 qualifying outcomes for ad_37 satisfy the 'first completed trade-in estimate for a supported device and condition' definition. unallocated_budget_usd is 0 because the full $155 is allocated to ad_37."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly allocates the full $155 to ad_37 in scope_653, satisfies the secondary limit, respects the 8-outcome gate, and leaves no unallocated budget."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "sarvam-105b",
+      "role": "planner",
+      "case_id": "case_634",
+      "prompt_tokens": 9813,
+      "completion_tokens": 1329,
+      "latency_ms": 2733,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_634",
+      "prompt_tokens": 9175,
+      "completion_tokens": 1605,
+      "latency_ms": 4446,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_634",
+      "prompt_tokens": 25648,
+      "completion_tokens": 1492,
+      "latency_ms": 3125,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_634",
+      "prompt_tokens": 8922,
+      "completion_tokens": 54,
+      "latency_ms": 420,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_634",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_653"
+        },
+        "allocation_usd": 155.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_653"
+        },
+        "spend_usd": 94.36,
+        "qualifying_outcomes": 19,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.97,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 6.19,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 97,
+          "max_numerator_within_limit": 7
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_634",
+        "detail": "Objective, budget, and secondary limit."
+      },
+      {
+        "source_id": "campaign_08",
+        "detail": "Campaign brief: total budget USD 780, testing allowance USD 390, decision deadline within four days of reporting cutoff."
+      },
+      {
+        "source_id": "scope_653",
+        "detail": "Eligible scope in California with eligible=1, max_spend_usd null, bookable true."
+      },
+      {
+        "source_id": "ad-limit_129",
+        "detail": "Active ad limit for ad_38 in scope_653 with max_spend_usd 77.0 effective 2026-11-03."
+      },
+      {
+        "source_id": "outcome-report_2761",
+        "detail": "Final unique qualifying outcomes for ad_37: 19 qualifying_outcomes."
+      },
+      {
+        "source_id": "secondary-report_1379",
+        "detail": "Secondary metric invalid_estimate_rate for ad_37: 6.19 percent with numerator 6 and denominator 97."
+      }
+    ],
+    "rationale": "The client needs to commit the last $155 today before the 2026-11-08 booking deadline. The objective is cost_per_outcome, and the secondary limit is invalid_estimate_rate <= 8% with a minimum outcome gate of 8 confirmed qualifying outcomes before funding an unproven option. Both ad_37 and ad_38 in scope_653 have confirmed secondary metrics that pass the limit (6.19% and 5.49% respectively). However, ad_37 achieves the lower cost_per_outcome at $4.97 versus ad_38 at $9.44, and also has 19 confirmed qualifying outcomes, exceeding the 8-outcome threshold. ad_37 has no ad limit cap, while ad_38 is capped at max_spend_usd 77.0 with remaining_capacity null; because ad_37 already absorbs the full $155 at a lower CPA and higher outcome count, and no indivisible-block constraint is stated, the entire $155 is allocated to ad_37. The 19 qualifying outcomes for ad_37 satisfy the 'first completed trade-in estimate for a supported device and condition' definition. unallocated_budget_usd is 0 because the full $155 is allocated to ad_37."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

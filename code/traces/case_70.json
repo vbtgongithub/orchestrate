@@ -1,0 +1,721 @@
+{
+  "case_id": "case_70",
+  "request": {
+    "case_id": "case_70",
+    "campaign_id": "campaign_20",
+    "question": "Can we commit the last $125 today? The client needs retained eligible Air Monarch IV orders and wants a plan before the booking deadline. Require at least 8 confirmed outcomes before funding an unproven option. An Air Monarch IV order counts once it is paid for, fulfilled, and kept through the return window.",
+    "as_of": "2026-09-23",
+    "decision_deadline": "2026-09-26",
+    "budget_usd": "125",
+    "objective": "cost_per_outcome",
+    "success_event": "retained_eligible_air_monarch_iv_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "eligible_air_monarch_iv_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_20"
+      },
+      "source_ids": [
+        "campaign_20"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_70",
+        "campaign_id": "campaign_20",
+        "as_of": "2026-09-23"
+      },
+      "source_ids": [
+        "ad-limit_73",
+        "ad_173",
+        "ad_218",
+        "ad_219",
+        "ad_92",
+        "ad_93",
+        "ad_94",
+        "ad_95",
+        "ad_96",
+        "campaign_20",
+        "case_70",
+        "delivery_1977",
+        "delivery_2225",
+        "delivery_738",
+        "delivery_739",
+        "delivery_846",
+        "delivery_847",
+        "outcome-report_1077",
+        "outcome-report_1078",
+        "outcome-report_1079",
+        "outcome-report_1080",
+        "outcome-report_1699",
+        "outcome-report_1700",
+        "outcome-report_1701",
+        "outcome-report_1702",
+        "outcome-report_1703",
+        "outcome-report_4154",
+        "outcome-report_4155",
+        "outcome-report_4676",
+        "outcome-report_4677",
+        "scope_351",
+        "secondary-report_915",
+        "secondary-report_916"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_70",
+        "as_of": "2026-09-23"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_95",
+        "case_id": "case_70",
+        "as_of": "2026-09-23"
+      },
+      "source_ids": [
+        "ad_95"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_94",
+        "case_id": "case_70",
+        "as_of": "2026-09-23"
+      },
+      "source_ids": [
+        "ad_94"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_96",
+        "case_id": "case_70",
+        "as_of": "2026-09-23"
+      },
+      "source_ids": [
+        "ad_96"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_92",
+        "case_id": "case_70",
+        "as_of": "2026-09-23"
+      },
+      "source_ids": [
+        "ad_92"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_93",
+        "case_id": "case_70",
+        "as_of": "2026-09-23"
+      },
+      "source_ids": [
+        "ad_93"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_173",
+        "case_id": "case_70",
+        "as_of": "2026-09-23"
+      },
+      "source_ids": [
+        "ad_173"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_219",
+        "case_id": "case_70",
+        "as_of": "2026-09-23"
+      },
+      "source_ids": [
+        "ad_219"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_218",
+        "case_id": "case_70",
+        "as_of": "2026-09-23"
+      },
+      "source_ids": [
+        "ad_218"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_73",
+    "ad_173",
+    "ad_218",
+    "ad_219",
+    "ad_92",
+    "ad_93",
+    "ad_94",
+    "ad_95",
+    "ad_96",
+    "campaign_20",
+    "case_70",
+    "delivery_1977",
+    "delivery_2225",
+    "delivery_738",
+    "delivery_739",
+    "delivery_846",
+    "delivery_847",
+    "outcome-report_1077",
+    "outcome-report_1078",
+    "outcome-report_1079",
+    "outcome-report_1080",
+    "outcome-report_1699",
+    "outcome-report_1700",
+    "outcome-report_1701",
+    "outcome-report_1702",
+    "outcome-report_1703",
+    "outcome-report_4154",
+    "outcome-report_4155",
+    "outcome-report_4676",
+    "outcome-report_4677",
+    "scope_351",
+    "secondary-report_915",
+    "secondary-report_916"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_70",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_92",
+            "scope": {
+              "scope_id": "scope_351"
+            },
+            "allocation_usd": 125.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_92",
+            "scope": {
+              "scope_id": "scope_351"
+            },
+            "spend_usd": 79.45,
+            "qualifying_outcomes": 19,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.18,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_air_monarch_iv_return_rate",
+              "value": 7.89,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 3,
+              "denominator": 38
+            }
+          },
+          {
+            "ad_variant_id": "ad_93",
+            "scope": {
+              "scope_id": "scope_351"
+            },
+            "spend_usd": 79.45,
+            "qualifying_outcomes": 10,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.95,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_air_monarch_iv_return_rate",
+              "value": 7.69,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 3,
+              "denominator": 39
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_70",
+            "detail": "Budget ($125), objective (cost_per_outcome), secondary limit (<= 10%), and outcome gate (min 8)."
+          },
+          {
+            "source_id": "scope_351",
+            "detail": "Eligibility and scope configuration."
+          },
+          {
+            "source_id": "ad-limit_73",
+            "detail": "Spend cap of $62.0 for ad_93."
+          },
+          {
+            "source_id": "outcome-report_1703",
+            "detail": "Confirmed outcomes for ad_92."
+          },
+          {
+            "source_id": "outcome-report_1701",
+            "detail": "Confirmed outcomes for ad_93."
+          },
+          {
+            "source_id": "secondary-report_915",
+            "detail": "Return rate for ad_92."
+          },
+          {
+            "source_id": "secondary-report_916",
+            "detail": "Return rate for ad_93."
+          }
+        ],
+        "rationale": "The total budget of $125 is fully allocated to ad_92, which is the most efficient eligible placement with a CPA of $4.18. Both ad_92 and ad_93 passed the secondary return rate limit (7.89% and 7.69% respectively, against a limit of <= 10%) and the minimum outcome gate of 8 confirmed outcomes (19 and 10 respectively). While ad_93 is a passing candidate, it is capped by ad-limit_73 with a max spend of $62.0; since it has already spent $79.45, it has no remaining capacity. ad_92 has no spend limits and is the sole fundable winner."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The allocation of $125.0 to ad_92 exceeds the total campaign budget of $125.0 when considering the existing spend of $79.45 already incurred by that ad variant.",
+            "suggested_fix": "The total spend for ad_92 would become $204.45 ($79.45 + $125.0). Ensure the allocation does not exceed the total budget of $125.0, or clarify if the $125 is the *remaining* budget to be added to the campaign."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The plan allocates $125.0 to ad_92, but the total budget for the campaign is $125.0. The planner failed to account for the fact that $79.45 has already been spent on ad_92, meaning only $45.55 of the $125.0 budget remains unallocated.",
+            "suggested_fix": "Adjust the allocation to $45.55 to match the remaining unallocated budget."
+          }
+        ],
+        "summary": "The plan incorrectly allocates the full $125 budget to a placement that has already incurred $79.45 in spend, violating the total budget constraint."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_70",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_92",
+            "scope": {
+              "scope_id": "scope_351"
+            },
+            "allocation_usd": 45.55
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_92",
+            "scope": {
+              "scope_id": "scope_351"
+            },
+            "spend_usd": 79.45,
+            "qualifying_outcomes": 19,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.18,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_air_monarch_iv_return_rate",
+              "value": 7.89,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 3,
+              "denominator": 38
+            }
+          },
+          {
+            "ad_variant_id": "ad_93",
+            "scope": {
+              "scope_id": "scope_351"
+            },
+            "spend_usd": 79.45,
+            "qualifying_outcomes": 10,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.95,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_air_monarch_iv_return_rate",
+              "value": 7.69,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 3,
+              "denominator": 39
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_70",
+            "detail": "Budget ($125), objective (cost_per_outcome), secondary limit (<= 10%), and outcome gate (min 8)."
+          },
+          {
+            "source_id": "scope_351",
+            "detail": "Eligibility and scope configuration."
+          },
+          {
+            "source_id": "ad-limit_73",
+            "detail": "Spend cap of $62.0 for ad_93; already exceeded by historical spend of $79.45."
+          },
+          {
+            "source_id": "outcome-report_1703",
+            "detail": "Confirmed outcomes for ad_92."
+          },
+          {
+            "source_id": "outcome-report_1701",
+            "detail": "Confirmed outcomes for ad_93."
+          },
+          {
+            "source_id": "secondary-report_915",
+            "detail": "Return rate for ad_92."
+          },
+          {
+            "source_id": "secondary-report_916",
+            "detail": "Return rate for ad_93."
+          }
+        ],
+        "rationale": "The remaining budget of $45.55 is allocated to ad_92, which is the most efficient eligible placement (CPA $4.18). Both ad_92 and ad_93 passed the secondary return rate limit (7.89% and 7.69% respectively, against a limit of <= 10%) and the minimum outcome gate of 8 confirmed outcomes. ad_93 is ineligible for further funding because its historical spend of $79.45 already exceeds its ad-limit_73 ceiling of $62.0. ad_92 has no active ad-limit or scope-cap constraints, making it the sole fundable winner."
+      },
+      "verifier_passed": false,
+      "verifier_issues": [
+        "ERROR allocations (45.55) + unallocated (0) != budget (125)"
+      ],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The sum of allocations ($45.55) and unallocated budget ($0.0) equals $45.55, which does not match the requested budget of $125.0.",
+            "suggested_fix": "Allocate the full $125.0 to ad_92, as it is the only eligible, passing, and fundable placement, or explain why the remaining $79.45 cannot be allocated."
+          }
+        ],
+        "summary": "The plan failed to allocate the full budget of $125, leaving $79.45 unaccounted for."
+      }
+    },
+    {
+      "stage": "repair_2",
+      "attempt": 2,
+      "plan": {
+        "case_id": "case_70",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_92",
+            "scope": {
+              "scope_id": "scope_351"
+            },
+            "allocation_usd": 125.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_92",
+            "scope": {
+              "scope_id": "scope_351"
+            },
+            "spend_usd": 79.45,
+            "qualifying_outcomes": 19,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.18,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_air_monarch_iv_return_rate",
+              "value": 7.89,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 3,
+              "denominator": 38
+            }
+          },
+          {
+            "ad_variant_id": "ad_93",
+            "scope": {
+              "scope_id": "scope_351"
+            },
+            "spend_usd": 79.45,
+            "qualifying_outcomes": 10,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.95,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_air_monarch_iv_return_rate",
+              "value": 7.69,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 3,
+              "denominator": 39
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_70",
+            "detail": "Budget ($125), objective (cost_per_outcome), secondary limit (<= 10%), and outcome gate (min 8)."
+          },
+          {
+            "source_id": "scope_351",
+            "detail": "Eligibility and scope configuration."
+          },
+          {
+            "source_id": "ad-limit_73",
+            "detail": "Spend cap of $62.0 for ad_93; already exceeded by historical spend of $79.45."
+          },
+          {
+            "source_id": "outcome-report_1703",
+            "detail": "Confirmed outcomes for ad_92."
+          },
+          {
+            "source_id": "outcome-report_1701",
+            "detail": "Confirmed outcomes for ad_93."
+          }
+        ],
+        "rationale": "The full $125 budget is allocated to ad_92, which is the most efficient eligible placement (CPA $4.18). Both ad_92 and ad_93 passed the secondary return rate limit (7.89% and 7.69% respectively, against a limit of <= 10%) and the minimum outcome gate of 8 confirmed outcomes. ad_93 is ineligible for further funding because its historical spend of $79.45 already exceeds its ad-limit_73 ceiling of $62.0. ad_92 has no active ad-limit or scope-cap constraints, making it the sole fundable winner for the remaining budget."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The allocation of $125.0 to ad_92 exceeds the total campaign budget of $125.0 when considering the historical spend of $79.45 already incurred by that ad variant.",
+            "suggested_fix": "The total budget is $125.0. Since $79.45 has already been spent on ad_92, the maximum additional allocation possible for ad_92 is $45.55 ($125.0 - $79.45). The remaining $79.45 should be marked as unallocated_budget_usd."
+          }
+        ],
+        "summary": "The plan attempts to allocate the full $125 budget to an ad that has already spent $79.45, violating the total budget constraint."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": false,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_70",
+      "prompt_tokens": 26395,
+      "completion_tokens": 2028,
+      "latency_ms": 120316,
+      "attempts": 3,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_70",
+      "prompt_tokens": 10619,
+      "completion_tokens": 374,
+      "latency_ms": 6529,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_70",
+      "prompt_tokens": 12561,
+      "completion_tokens": 1018,
+      "latency_ms": 4031,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_70",
+      "prompt_tokens": 10643,
+      "completion_tokens": 188,
+      "latency_ms": 3133,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_70",
+      "prompt_tokens": 12431,
+      "completion_tokens": 944,
+      "latency_ms": 4252,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_70",
+      "prompt_tokens": 10575,
+      "completion_tokens": 234,
+      "latency_ms": 3672,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_70",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_351"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_351"
+        },
+        "spend_usd": 79.45,
+        "qualifying_outcomes": 19,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 38
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_351"
+        },
+        "spend_usd": 79.45,
+        "qualifying_outcomes": 10,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.95,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 39
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_70",
+        "detail": "Budget ($125), objective (cost_per_outcome), secondary limit (<= 10%), and outcome gate (min 8)."
+      },
+      {
+        "source_id": "scope_351",
+        "detail": "Eligibility and scope configuration."
+      },
+      {
+        "source_id": "ad-limit_73",
+        "detail": "Spend cap of $62.0 for ad_93; already exceeded by historical spend of $79.45."
+      },
+      {
+        "source_id": "outcome-report_1703",
+        "detail": "Confirmed outcomes for ad_92."
+      },
+      {
+        "source_id": "outcome-report_1701",
+        "detail": "Confirmed outcomes for ad_93."
+      }
+    ],
+    "rationale": "The full $125 budget is allocated to ad_92, which is the most efficient eligible placement (CPA $4.18). Both ad_92 and ad_93 passed the secondary return rate limit (7.89% and 7.69% respectively, against a limit of <= 10%) and the minimum outcome gate of 8 confirmed outcomes. ad_93 is ineligible for further funding because its historical spend of $79.45 already exceeds its ad-limit_73 ceiling of $62.0. ad_92 has no active ad-limit or scope-cap constraints, making it the sole fundable winner for the remaining budget."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": false
+}

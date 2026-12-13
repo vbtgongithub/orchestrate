@@ -1,0 +1,647 @@
+{
+  "case_id": "case_531",
+  "request": {
+    "case_id": "case_531",
+    "campaign_id": "campaign_23",
+    "question": "The account team credits a single creative edit for the improvement in first completed assigned test-mode checkouts. What can we claim and where could we repeat it? Credit the merchant’s first completed checkout on the assigned Payment Link in test mode.",
+    "as_of": "2026-10-24",
+    "decision_deadline": "2026-10-27",
+    "budget_usd": "140",
+    "objective": "cost_per_outcome",
+    "success_event": "first_completed_assigned_test_mode_checkout",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "live_mode_misrouting_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "2"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_23"
+      },
+      "source_ids": [
+        "campaign_23"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_531",
+        "campaign_id": "campaign_23",
+        "as_of": "2026-10-24"
+      },
+      "source_ids": [
+        "ab-test_531",
+        "ad_107",
+        "ad_108",
+        "ad_109",
+        "ad_110",
+        "ad_111",
+        "ad_112",
+        "ad_177",
+        "ad_178",
+        "ad_191",
+        "ad_204",
+        "ad_205",
+        "campaign_23",
+        "case_531",
+        "delivery_2057",
+        "delivery_2159",
+        "delivery_663",
+        "delivery_664",
+        "delivery_665",
+        "delivery_742",
+        "delivery_743",
+        "delivery_744",
+        "delivery_745",
+        "outcome-report_1085",
+        "outcome-report_1086",
+        "outcome-report_1087",
+        "outcome-report_1088",
+        "outcome-report_1089",
+        "outcome-report_1090",
+        "outcome-report_1091",
+        "outcome-report_1092",
+        "outcome-report_1381",
+        "outcome-report_1382",
+        "outcome-report_1383",
+        "outcome-report_1384",
+        "outcome-report_1385",
+        "outcome-report_1386",
+        "outcome-report_4322",
+        "outcome-report_4323",
+        "outcome-report_4535",
+        "outcome-report_4536",
+        "scope_219",
+        "scope_220",
+        "secondary-report_758",
+        "secondary-report_759",
+        "secondary-report_760"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_531",
+        "as_of": "2026-10-24"
+      },
+      "source_ids": [
+        "ab-test_531"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_107",
+        "case_id": "case_531",
+        "as_of": "2026-10-24"
+      },
+      "source_ids": [
+        "ad_107"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_108",
+        "case_id": "case_531",
+        "as_of": "2026-10-24"
+      },
+      "source_ids": [
+        "ad_108"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_111",
+        "case_id": "case_531",
+        "as_of": "2026-10-24"
+      },
+      "source_ids": [
+        "ad_111"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_110",
+        "case_id": "case_531",
+        "as_of": "2026-10-24"
+      },
+      "source_ids": [
+        "ad_110"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_112",
+        "case_id": "case_531",
+        "as_of": "2026-10-24"
+      },
+      "source_ids": [
+        "ad_112"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_109",
+        "case_id": "case_531",
+        "as_of": "2026-10-24"
+      },
+      "source_ids": [
+        "ad_109"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_177",
+        "case_id": "case_531",
+        "as_of": "2026-10-24"
+      },
+      "source_ids": [
+        "ad_177"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_178",
+        "case_id": "case_531",
+        "as_of": "2026-10-24"
+      },
+      "source_ids": [
+        "ad_178"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_191",
+        "case_id": "case_531",
+        "as_of": "2026-10-24"
+      },
+      "source_ids": [
+        "ad_191"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_205",
+        "case_id": "case_531",
+        "as_of": "2026-10-24"
+      },
+      "source_ids": [
+        "ad_205"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_204",
+        "case_id": "case_531",
+        "as_of": "2026-10-24"
+      },
+      "source_ids": [
+        "ad_204"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ab-test_531",
+    "ad_107",
+    "ad_108",
+    "ad_109",
+    "ad_110",
+    "ad_111",
+    "ad_112",
+    "ad_177",
+    "ad_178",
+    "ad_191",
+    "ad_204",
+    "ad_205",
+    "campaign_23",
+    "case_531",
+    "delivery_2057",
+    "delivery_2159",
+    "delivery_663",
+    "delivery_664",
+    "delivery_665",
+    "delivery_742",
+    "delivery_743",
+    "delivery_744",
+    "delivery_745",
+    "outcome-report_1085",
+    "outcome-report_1086",
+    "outcome-report_1087",
+    "outcome-report_1088",
+    "outcome-report_1089",
+    "outcome-report_1090",
+    "outcome-report_1091",
+    "outcome-report_1092",
+    "outcome-report_1381",
+    "outcome-report_1382",
+    "outcome-report_1383",
+    "outcome-report_1384",
+    "outcome-report_1385",
+    "outcome-report_1386",
+    "outcome-report_4322",
+    "outcome-report_4323",
+    "outcome-report_4535",
+    "outcome-report_4536",
+    "scope_219",
+    "scope_220",
+    "secondary-report_758",
+    "secondary-report_759",
+    "secondary-report_760"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_531",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_177",
+            "scope": {
+              "scope_id": "scope_219"
+            },
+            "allocation_usd": 140.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_107",
+            "scope": {
+              "scope_id": "scope_219"
+            },
+            "spend_usd": 689.7,
+            "qualifying_outcomes": 84,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.21,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "live_mode_misrouting_rate",
+              "value": 0.99,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 2.0,
+              "meets_limit": true,
+              "numerator": 6,
+              "denominator": 606,
+              "max_numerator_within_limit": 12
+            }
+          },
+          {
+            "ad_variant_id": "ad_177",
+            "scope": {
+              "scope_id": "scope_219"
+            },
+            "spend_usd": 689.7,
+            "qualifying_outcomes": 168,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.11,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "live_mode_misrouting_rate",
+              "value": 1.18,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 2.0,
+              "meets_limit": true,
+              "numerator": 6,
+              "denominator": 510,
+              "max_numerator_within_limit": 10
+            }
+          },
+          {
+            "ad_variant_id": "ad_108",
+            "scope": {
+              "scope_id": "scope_220"
+            },
+            "spend_usd": 586.26,
+            "qualifying_outcomes": 198,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.96,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "live_mode_misrouting_rate",
+              "value": 1.12,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 2.0,
+              "meets_limit": true,
+              "numerator": 6,
+              "denominator": 534,
+              "max_numerator_within_limit": 10
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_531",
+            "arms": [
+              "A: ad_107 control (opening: 'Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your…')",
+              "B: ad_177 treatment (opening: 'Open the assigned Payment Link in test mode before starting checkout.')"
+            ],
+            "varied": [
+              "Opening line of ad copy"
+            ],
+            "held_fixed": [
+              "Audience eligibility, platform and placement (LinkedIn feed), delivery dates (2026-01-02), media asset, offer, original body copy, CTA label ('Sign Up'), and total arm spend"
+            ],
+            "finding": "Arm B (ad_177) generated 168 qualifying outcomes vs Arm A (ad_107) 84, a 100% lift. Both arms passed the secondary limit (live_mode_misrouting_rate 0.99% and 1.18%, both <= 2%). The improvement is credited to the opening line change: Arm B opens with 'Open the assigned Payment Link in test mode before starting checkout.' while Arm A opens with 'Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your…'. The video and CTA are otherwise identical. Repeating this edit would mean using an opening line that frames the assigned Payment Link in test mode before checkout for small merchants in US Eastern on LinkedIn feed.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_531",
+            "detail": "Objective is cost_per_outcome, success_event is first_completed_assigned_test_mode_checkout, secondary_metric is live_mode_misrouting_rate with limit 2% and operator <=."
+          },
+          {
+            "source_id": "campaign_23",
+            "detail": "Campaign brief: brand Stripe, headline Get merchants to complete their first Payment Link checkout, total budget USD 620, testing allowance USD 310."
+          },
+          {
+            "source_id": "scope_219",
+            "detail": "Eligible scope for US Eastern small merchants on LinkedIn feed, max_spend_usd 140, eligible 1."
+          },
+          {
+            "source_id": "scope_220",
+            "detail": "Scope marked not eligible (eligible 0) for US Pacific; excluded from booking."
+          },
+          {
+            "source_id": "ad_107",
+            "detail": "Control arm of ab-test_531, spend_usd 689.7, qualifying_outcomes 84, cost_per_outcome 8.21 USD, secondary live_mode_misrouting_rate 0.99%."
+          },
+          {
+            "source_id": "ad_177",
+            "detail": "Treatment arm of ab-test_531, spend_usd 689.7, qualifying_outcomes 168, cost_per_outcome 4.11 USD, secondary live_mode_misrouting_rate 1.18%."
+          },
+          {
+            "source_id": "ad_108",
+            "detail": "US Pacific variant spend_usd 586.26, qualifying_outcomes 198, cost_per_outcome 2.96 USD; excluded because scope_220 is ineligible."
+          },
+          {
+            "source_id": "ab-test_531",
+            "detail": "AB test comparing ad_107 control vs ad_177 treatment in US Eastern LinkedIn feed on 2026-01-02, holding audience, platform, media, offer, CTA, and spend fixed; only opening line varied."
+          },
+          {
+            "source_id": "ad_107",
+            "detail": "Ad copy: 'Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.' CTA: Sign Up. Media: video share-a-payment-link-1683921193299585.mp4."
+          },
+          {
+            "source_id": "ad_177",
+            "detail": "Ad copy: 'Open the assigned Payment Link in test mode before starting checkout. Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.' CTA: Sign Up. Media: video share-a-payment-link-1683921193299585.mp4."
+          },
+          {
+            "source_id": "secondary-report_758",
+            "detail": "Secondary report for ad_107 confirming live_mode_misrouting_rate 0.99% with numerator 6 denominator 606."
+          },
+          {
+            "source_id": "secondary-report_759",
+            "detail": "Secondary report for ad_177 confirming live_mode_misrouting_rate 1.18% with numerator 6 denominator 510."
+          }
+        ],
+        "rationale": "The question asks what creative edit can be credited for the improvement in first completed assigned test-mode checkouts and where it could be repeated. The deterministic performance evidence (as_of 2026-10-24) shows an AB test (ab-test_531) in US Eastern on LinkedIn feed with equal spend (689.7 USD each). Arm A (ad_107) uses opening copy 'Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your…' and produced 84 qualifying outcomes at 8.21 USD per outcome. Arm B (ad_177) uses opening copy 'Open the assigned Payment Link in test mode before starting checkout.' and produced 168 qualifying outcomes at 4.11 USD per outcome, a 100% lift. Both arms passed the secondary guardrail (live_mode_misrouting_rate 0.99% and 1.18%, both <= 2%). The only varied element was the opening line, so the improvement is credited to that single creative edit. The scope is scope_219 (US Eastern, eligible=1, max_spend_usd=140). Because the objective is cost_per_outcome and we must minimize it among eligible passing placements, ad_177 is the winner. Its cost_per_outcome is 4.11 USD vs ad_107's 8.21 USD, and it has the highest qualifying outcomes among eligible scopes. It is fundable (max_fundable_usd=140, fundable=true, no ad limits blocking). We allocate the full 140 USD to ad_177 in scope_219, leaving 0 unallocated. ad_108 in scope_220 has a lower cost_per_outcome (2.96 USD) but scope_220 is ineligible (eligible=0), so it is excluded per eligibility rules. No other eligible, passing placements exist. The total campaign budget is 620 USD, but the visible/bookable budget for this decision context is 140 USD (scope_219 cap), and 140 is fully allocated."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [
+        "WARN ab-test_531 lists arms [\"A: ad_107 control (opening: 'Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your…')\", \"B: ad_177 treatment (opening: 'Open the assigned Payment Link in test mode before starting checkout.')\"] not recorded in the test"
+      ],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly allocates the full 140 USD to the eligible, passing ad_177 in scope_219, correctly excludes the ineligible scope_220, and accurately attributes the 100% outcome lift to the opening-line creative edit from the analyzed A/B test."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "sarvam-105b",
+      "role": "planner",
+      "case_id": "case_531",
+      "prompt_tokens": 40253,
+      "completion_tokens": 4052,
+      "latency_ms": 9332,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_531",
+      "prompt_tokens": 19530,
+      "completion_tokens": 76,
+      "latency_ms": 804,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_531",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_177",
+        "scope": {
+          "scope_id": "scope_219"
+        },
+        "allocation_usd": 140.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_219"
+        },
+        "spend_usd": 689.7,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.99,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 606,
+          "max_numerator_within_limit": 12
+        }
+      },
+      {
+        "ad_variant_id": "ad_177",
+        "scope": {
+          "scope_id": "scope_219"
+        },
+        "spend_usd": 689.7,
+        "qualifying_outcomes": 168,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.11,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 1.18,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 510,
+          "max_numerator_within_limit": 10
+        }
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_220"
+        },
+        "spend_usd": 586.26,
+        "qualifying_outcomes": 198,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.96,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 1.12,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 534,
+          "max_numerator_within_limit": 10
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_531",
+        "arms": [
+          "A: ad_107 control (opening: 'Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your…')",
+          "B: ad_177 treatment (opening: 'Open the assigned Payment Link in test mode before starting checkout.')"
+        ],
+        "varied": [
+          "Opening line of ad copy"
+        ],
+        "held_fixed": [
+          "Audience eligibility, platform and placement (LinkedIn feed), delivery dates (2026-01-02), media asset, offer, original body copy, CTA label ('Sign Up'), and total arm spend"
+        ],
+        "finding": "Arm B (ad_177) generated 168 qualifying outcomes vs Arm A (ad_107) 84, a 100% lift. Both arms passed the secondary limit (live_mode_misrouting_rate 0.99% and 1.18%, both <= 2%). The improvement is credited to the opening line change: Arm B opens with 'Open the assigned Payment Link in test mode before starting checkout.' while Arm A opens with 'Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your…'. The video and CTA are otherwise identical. Repeating this edit would mean using an opening line that frames the assigned Payment Link in test mode before checkout for small merchants in US Eastern on LinkedIn feed.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_531",
+        "detail": "Objective is cost_per_outcome, success_event is first_completed_assigned_test_mode_checkout, secondary_metric is live_mode_misrouting_rate with limit 2% and operator <=."
+      },
+      {
+        "source_id": "campaign_23",
+        "detail": "Campaign brief: brand Stripe, headline Get merchants to complete their first Payment Link checkout, total budget USD 620, testing allowance USD 310."
+      },
+      {
+        "source_id": "scope_219",
+        "detail": "Eligible scope for US Eastern small merchants on LinkedIn feed, max_spend_usd 140, eligible 1."
+      },
+      {
+        "source_id": "scope_220",
+        "detail": "Scope marked not eligible (eligible 0) for US Pacific; excluded from booking."
+      },
+      {
+        "source_id": "ad_107",
+        "detail": "Control arm of ab-test_531, spend_usd 689.7, qualifying_outcomes 84, cost_per_outcome 8.21 USD, secondary live_mode_misrouting_rate 0.99%."
+      },
+      {
+        "source_id": "ad_177",
+        "detail": "Treatment arm of ab-test_531, spend_usd 689.7, qualifying_outcomes 168, cost_per_outcome 4.11 USD, secondary live_mode_misrouting_rate 1.18%."
+      },
+      {
+        "source_id": "ad_108",
+        "detail": "US Pacific variant spend_usd 586.26, qualifying_outcomes 198, cost_per_outcome 2.96 USD; excluded because scope_220 is ineligible."
+      },
+      {
+        "source_id": "ab-test_531",
+        "detail": "AB test comparing ad_107 control vs ad_177 treatment in US Eastern LinkedIn feed on 2026-01-02, holding audience, platform, media, offer, CTA, and spend fixed; only opening line varied."
+      },
+      {
+        "source_id": "ad_107",
+        "detail": "Ad copy: 'Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.' CTA: Sign Up. Media: video share-a-payment-link-1683921193299585.mp4."
+      },
+      {
+        "source_id": "ad_177",
+        "detail": "Ad copy: 'Open the assigned Payment Link in test mode before starting checkout. Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.' CTA: Sign Up. Media: video share-a-payment-link-1683921193299585.mp4."
+      },
+      {
+        "source_id": "secondary-report_758",
+        "detail": "Secondary report for ad_107 confirming live_mode_misrouting_rate 0.99% with numerator 6 denominator 606."
+      },
+      {
+        "source_id": "secondary-report_759",
+        "detail": "Secondary report for ad_177 confirming live_mode_misrouting_rate 1.18% with numerator 6 denominator 510."
+      }
+    ],
+    "rationale": "The question asks what creative edit can be credited for the improvement in first completed assigned test-mode checkouts and where it could be repeated. The deterministic performance evidence (as_of 2026-10-24) shows an AB test (ab-test_531) in US Eastern on LinkedIn feed with equal spend (689.7 USD each). Arm A (ad_107) uses opening copy 'Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your…' and produced 84 qualifying outcomes at 8.21 USD per outcome. Arm B (ad_177) uses opening copy 'Open the assigned Payment Link in test mode before starting checkout.' and produced 168 qualifying outcomes at 4.11 USD per outcome, a 100% lift. Both arms passed the secondary guardrail (live_mode_misrouting_rate 0.99% and 1.18%, both <= 2%). The only varied element was the opening line, so the improvement is credited to that single creative edit. The scope is scope_219 (US Eastern, eligible=1, max_spend_usd=140). Because the objective is cost_per_outcome and we must minimize it among eligible passing placements, ad_177 is the winner. Its cost_per_outcome is 4.11 USD vs ad_107's 8.21 USD, and it has the highest qualifying outcomes among eligible scopes. It is fundable (max_fundable_usd=140, fundable=true, no ad limits blocking). We allocate the full 140 USD to ad_177 in scope_219, leaving 0 unallocated. ad_108 in scope_220 has a lower cost_per_outcome (2.96 USD) but scope_220 is ineligible (eligible=0), so it is excluded per eligibility rules. No other eligible, passing placements exist. The total campaign budget is 620 USD, but the visible/bookable budget for this decision context is 140 USD (scope_219 cap), and 140 is fully allocated."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

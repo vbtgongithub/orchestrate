@@ -1,0 +1,498 @@
+{
+  "case_id": "case_400",
+  "request": {
+    "case_id": "case_400",
+    "campaign_id": "campaign_10",
+    "question": "Which additional spend can we actually use for unique confirmed AI factory guide downloads before the next operating cutoff? Credit the first confirmed delivery of the assigned AI factory guide after an eligible ad click.",
+    "as_of": "2026-08-20",
+    "decision_deadline": "2026-08-23",
+    "budget_usd": "120",
+    "objective": "cost_per_outcome",
+    "success_event": "unique_confirmed_ai_factory_guide_download",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "failed_guide_delivery_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_10"
+      },
+      "source_ids": [
+        "campaign_10"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_400",
+        "campaign_id": "campaign_10",
+        "as_of": "2026-08-20"
+      },
+      "source_ids": [
+        "ad-limit_324",
+        "ad-limit_325",
+        "ad-limit_326",
+        "ad-limit_327",
+        "ad_157",
+        "ad_158",
+        "ad_46",
+        "ad_47",
+        "ad_48",
+        "ad_49",
+        "campaign_10",
+        "case_400",
+        "delivery_1698",
+        "delivery_1699",
+        "outcome-report_3568",
+        "outcome-report_3569",
+        "outcome-report_3570",
+        "outcome-report_3571",
+        "scope_902",
+        "scope_903",
+        "secondary-report_1767",
+        "secondary-report_1768"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_400",
+        "as_of": "2026-08-20"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_49",
+        "case_id": "case_400",
+        "as_of": "2026-08-20"
+      },
+      "source_ids": [
+        "ad_49"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_47",
+        "case_id": "case_400",
+        "as_of": "2026-08-20"
+      },
+      "source_ids": [
+        "ad_47"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_48",
+        "case_id": "case_400",
+        "as_of": "2026-08-20"
+      },
+      "source_ids": [
+        "ad_48"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_46",
+        "case_id": "case_400",
+        "as_of": "2026-08-20"
+      },
+      "source_ids": [
+        "ad_46"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_158",
+        "case_id": "case_400",
+        "as_of": "2026-08-20"
+      },
+      "source_ids": [
+        "ad_158"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_157",
+        "case_id": "case_400",
+        "as_of": "2026-08-20"
+      },
+      "source_ids": [
+        "ad_157"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_324",
+    "ad-limit_325",
+    "ad-limit_326",
+    "ad-limit_327",
+    "ad_157",
+    "ad_158",
+    "ad_46",
+    "ad_47",
+    "ad_48",
+    "ad_49",
+    "campaign_10",
+    "case_400",
+    "delivery_1698",
+    "delivery_1699",
+    "outcome-report_3568",
+    "outcome-report_3569",
+    "outcome-report_3570",
+    "outcome-report_3571",
+    "scope_902",
+    "scope_903",
+    "secondary-report_1767",
+    "secondary-report_1768"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_400",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_46",
+            "scope": {
+              "scope_id": "scope_902"
+            },
+            "allocation_usd": 120.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_46",
+            "scope": {
+              "scope_id": "scope_902"
+            },
+            "spend_usd": 631.86,
+            "qualifying_outcomes": 108,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.85,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "failed_guide_delivery_rate",
+              "value": 5.56,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 24,
+              "denominator": 432
+            }
+          },
+          {
+            "ad_variant_id": "ad_47",
+            "scope": {
+              "scope_id": "scope_903"
+            },
+            "spend_usd": 631.86,
+            "qualifying_outcomes": 72,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.78,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "failed_guide_delivery_rate",
+              "value": 5.73,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 33,
+              "denominator": 576
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "ad-limit_325",
+            "detail": "Active capacity limit for ad_46 in scope_902 is 120 USD."
+          },
+          {
+            "source_id": "ad-limit_327",
+            "detail": "Active capacity limit for ad_47 in scope_903 is 60 USD."
+          },
+          {
+            "source_id": "campaign_10",
+            "detail": "Total budget is 800 USD, with 120 USD requested for allocation."
+          }
+        ],
+        "rationale": "The objective is to minimize cost per outcome while adhering to the failed_guide_delivery_rate limit of 8%. Ad_46 (Northeast) has a lower cost per outcome (5.85 USD) compared to ad_47 (West Coast, 8.78 USD). Ad_46 has an active capacity limit of 120 USD (ad-limit_325), which matches the requested budget. Ad_47 is eligible but less efficient; therefore, the entire 120 USD budget is allocated to ad_46 to maximize outcomes within the current operational cutoff."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "unallocated_budget_usd",
+            "description": "The budget_usd provided in the request is 120, but the rationale and allocations imply the total budget for the campaign is 800. The planner allocated 120, leaving 0 unallocated, but failed to account for the fact that the request budget is 120, not 800.",
+            "suggested_fix": "Ensure the sum of allocations equals the requested budget_usd (120) and correctly identify unallocated_budget_usd based on the provided budget_usd constraint."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The planner ignored the available capacity for ad_47 (scope_903), which has 60 USD of active capacity. Since the objective is to maximize outcomes (cost_per_outcome), and ad_47 is a qualifying, eligible placement, the planner should have allocated the remaining budget to the most efficient placements until caps were reached.",
+            "suggested_fix": "Allocate the 120 USD budget by prioritizing the most efficient ad (ad_46) up to its cap (120 USD), and if budget remained, allocate to the next most efficient ad (ad_47) up to its cap (60 USD)."
+          }
+        ],
+        "summary": "The plan failed to correctly allocate the budget across eligible placements, ignoring available capacity in scope_903 and misinterpreting the total budget constraint."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_400",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_46",
+            "scope": {
+              "scope_id": "scope_902"
+            },
+            "allocation_usd": 120.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_46",
+            "scope": {
+              "scope_id": "scope_902"
+            },
+            "spend_usd": 631.86,
+            "qualifying_outcomes": 108,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.85,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "failed_guide_delivery_rate",
+              "value": 5.56,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 24,
+              "denominator": 432
+            }
+          },
+          {
+            "ad_variant_id": "ad_47",
+            "scope": {
+              "scope_id": "scope_903"
+            },
+            "spend_usd": 631.86,
+            "qualifying_outcomes": 72,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.78,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "failed_guide_delivery_rate",
+              "value": 5.73,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 33,
+              "denominator": 576
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "ad-limit_325",
+            "detail": "Active capacity limit for ad_46 in scope_902 is 120 USD."
+          },
+          {
+            "source_id": "ad-limit_327",
+            "detail": "Active capacity limit for ad_47 in scope_903 is 60 USD."
+          },
+          {
+            "source_id": "case_400",
+            "detail": "Requested budget is 120 USD."
+          }
+        ],
+        "rationale": "The objective is to minimize cost per outcome. Ad_46 (Northeast) is the most efficient placement with a cost per outcome of 5.85 USD, compared to 8.78 USD for ad_47 (West Coast). Both placements meet the secondary guardrail (failed_guide_delivery_rate <= 8%). Ad_46 has an active capacity limit of 120 USD, which fully consumes the requested 120 USD budget. Consequently, the entire budget is allocated to ad_46, leaving no remaining budget for ad_47."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the most efficient placement (ad_46) and allocates the full budget within the active capacity limit."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_400",
+      "prompt_tokens": 9006,
+      "completion_tokens": 849,
+      "latency_ms": 2683,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_400",
+      "prompt_tokens": 7955,
+      "completion_tokens": 394,
+      "latency_ms": 41181,
+      "attempts": 7,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_400",
+      "prompt_tokens": 9920,
+      "completion_tokens": 833,
+      "latency_ms": 2996,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_400",
+      "prompt_tokens": 7940,
+      "completion_tokens": 48,
+      "latency_ms": 1188,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_400",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_902"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_902"
+        },
+        "spend_usd": 631.86,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.85,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 432
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_903"
+        },
+        "spend_usd": 631.86,
+        "qualifying_outcomes": 72,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.78,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.73,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 33,
+          "denominator": 576
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_325",
+        "detail": "Active capacity limit for ad_46 in scope_902 is 120 USD."
+      },
+      {
+        "source_id": "ad-limit_327",
+        "detail": "Active capacity limit for ad_47 in scope_903 is 60 USD."
+      },
+      {
+        "source_id": "case_400",
+        "detail": "Requested budget is 120 USD."
+      }
+    ],
+    "rationale": "The objective is to minimize cost per outcome. Ad_46 (Northeast) is the most efficient placement with a cost per outcome of 5.85 USD, compared to 8.78 USD for ad_47 (West Coast). Both placements meet the secondary guardrail (failed_guide_delivery_rate <= 8%). Ad_46 has an active capacity limit of 120 USD, which fully consumes the requested 120 USD budget. Consequently, the entire budget is allocated to ad_46, leaving no remaining budget for ad_47."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

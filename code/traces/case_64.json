@@ -1,0 +1,383 @@
+{
+  "case_id": "case_64",
+  "request": {
+    "case_id": "case_64",
+    "campaign_id": "campaign_28",
+    "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Should the draft-to-publish step appear before the high-level benefit? Placement approval requires the shipped creative to use views-without-conversions creative and copy. Count each eligible organization once when its first campaign is verified as published in the sandbox.",
+    "as_of": "2026-08-27",
+    "decision_deadline": "2026-08-30",
+    "budget_usd": "120",
+    "objective": "cost_per_outcome",
+    "success_event": "verified_first_sandbox_campaign_published",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "first_sandbox_publish_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_28"
+      },
+      "source_ids": [
+        "campaign_28"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_64",
+        "campaign_id": "campaign_28",
+        "as_of": "2026-08-27"
+      },
+      "source_ids": [
+        "ad_131",
+        "ad_132",
+        "ad_133",
+        "ad_134",
+        "ad_184",
+        "campaign_28",
+        "case_64",
+        "delivery_1971",
+        "delivery_1972",
+        "delivery_1973",
+        "outcome-report_4141",
+        "outcome-report_4142",
+        "outcome-report_4143",
+        "outcome-report_4144",
+        "outcome-report_4145",
+        "outcome-report_4146",
+        "scope_1089",
+        "scope_1090",
+        "secondary-report_2038",
+        "secondary-report_2039",
+        "secondary-report_2040"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_64",
+        "as_of": "2026-08-27"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_132",
+        "case_id": "case_64",
+        "as_of": "2026-08-27"
+      },
+      "source_ids": [
+        "ad_132"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_133",
+        "case_id": "case_64",
+        "as_of": "2026-08-27"
+      },
+      "source_ids": [
+        "ad_133"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_134",
+        "case_id": "case_64",
+        "as_of": "2026-08-27"
+      },
+      "source_ids": [
+        "ad_134"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_131",
+        "case_id": "case_64",
+        "as_of": "2026-08-27"
+      },
+      "source_ids": [
+        "ad_131"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_184",
+        "case_id": "case_64",
+        "as_of": "2026-08-27"
+      },
+      "source_ids": [
+        "ad_184"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_131",
+    "ad_132",
+    "ad_133",
+    "ad_134",
+    "ad_184",
+    "campaign_28",
+    "case_64",
+    "delivery_1971",
+    "delivery_1972",
+    "delivery_1973",
+    "outcome-report_4141",
+    "outcome-report_4142",
+    "outcome-report_4143",
+    "outcome-report_4144",
+    "outcome-report_4145",
+    "outcome-report_4146",
+    "scope_1089",
+    "scope_1090",
+    "secondary-report_2038",
+    "secondary-report_2039",
+    "secondary-report_2040"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_64",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_132",
+            "scope": {
+              "scope_id": "scope_1089"
+            },
+            "allocation_usd": 120.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_132",
+            "scope": {
+              "scope_id": "scope_1089"
+            },
+            "spend_usd": 294.12,
+            "qualifying_outcomes": 36,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.17,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_sandbox_publish_failure_rate",
+              "value": 6.35,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 16,
+              "denominator": 252
+            }
+          },
+          {
+            "ad_variant_id": "ad_131",
+            "scope": {
+              "scope_id": "scope_1089"
+            },
+            "spend_usd": 294.12,
+            "qualifying_outcomes": 36,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.17,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_sandbox_publish_failure_rate",
+              "value": 7.84,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 16,
+              "denominator": 204
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_132",
+            "element": "copy and visual structure",
+            "proposed_change": "Maintain the current 'views-without-conversions' creative. Ensure the draft-to-publish step is presented as the immediate action following the benefit statement.",
+            "reference": "views-without-conversions-1132163459198338.jpg",
+            "reason": "Ad 132 meets the placement requirement for 'views-without-conversions' creative and has a lower failure rate (6.35%) than Ad 131 (7.84%). The draft-to-publish step should follow the benefit to maintain logical flow for the user.",
+            "source_id": "ad_132"
+          }
+        ],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_64",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "scope_1089",
+            "detail": "Eligible scope for Texas with $120 max spend."
+          },
+          {
+            "source_id": "ad_132",
+            "detail": "Ad variant using views-without-conversions creative with 6.35% failure rate."
+          },
+          {
+            "source_id": "ad_131",
+            "detail": "Ad variant using designed-to-work creative with 7.84% failure rate."
+          }
+        ],
+        "rationale": "Ad 132 is selected for funding because it utilizes the required 'views-without-conversions' creative and demonstrates a superior secondary metric (6.35% failure rate) compared to Ad 131 (7.84%). Both ads are eligible in scope_1089, but Ad 132 is the optimal choice. The full $120 budget is allocated to Ad 132, exhausting the scope cap. The draft-to-publish step should follow the high-level benefit to ensure the user understands the value proposition before being asked to perform the sandbox task."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the eligible ad variant (ad_132) that meets the creative requirement and secondary metric limit, allocates the full budget within the scope cap, and addresses the user's questions regarding creative structure."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_64",
+      "prompt_tokens": 9260,
+      "completion_tokens": 1069,
+      "latency_ms": 3419,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_64",
+      "prompt_tokens": 8386,
+      "completion_tokens": 67,
+      "latency_ms": 1410,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_64",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1089"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1089"
+        },
+        "spend_usd": 294.12,
+        "qualifying_outcomes": 36,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 6.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 252
+        }
+      },
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1089"
+        },
+        "spend_usd": 294.12,
+        "qualifying_outcomes": 36,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 204
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_132",
+        "element": "copy and visual structure",
+        "proposed_change": "Maintain the current 'views-without-conversions' creative. Ensure the draft-to-publish step is presented as the immediate action following the benefit statement.",
+        "reference": "views-without-conversions-1132163459198338.jpg",
+        "reason": "Ad 132 meets the placement requirement for 'views-without-conversions' creative and has a lower failure rate (6.35%) than Ad 131 (7.84%). The draft-to-publish step should follow the benefit to maintain logical flow for the user.",
+        "source_id": "ad_132"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_64",
+        "detail": "Objective, budget, and secondary limit."
+      },
+      {
+        "source_id": "scope_1089",
+        "detail": "Eligible scope for Texas with $120 max spend."
+      },
+      {
+        "source_id": "ad_132",
+        "detail": "Ad variant using views-without-conversions creative with 6.35% failure rate."
+      },
+      {
+        "source_id": "ad_131",
+        "detail": "Ad variant using designed-to-work creative with 7.84% failure rate."
+      }
+    ],
+    "rationale": "Ad 132 is selected for funding because it utilizes the required 'views-without-conversions' creative and demonstrates a superior secondary metric (6.35% failure rate) compared to Ad 131 (7.84%). Both ads are eligible in scope_1089, but Ad 132 is the optimal choice. The full $120 budget is allocated to Ad 132, exhausting the scope cap. The draft-to-publish step should follow the high-level benefit to ensure the user understands the value proposition before being asked to perform the sandbox task."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

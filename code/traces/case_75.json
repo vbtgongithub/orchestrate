@@ -1,0 +1,529 @@
+{
+  "case_id": "case_75",
+  "request": {
+    "case_id": "case_75",
+    "campaign_id": "campaign_12",
+    "question": "The Northeast Ramp account has room for another demo push. Which paid unit would you put into the reserved placement once you reconcile the signed placement note with the actual art and button? Say what visual cue must survive a refresh. Credit one attended Token Spend Management demo per qualifying company.",
+    "as_of": "2026-01-15",
+    "decision_deadline": "2026-01-19",
+    "budget_usd": "130",
+    "objective": "cost_per_outcome",
+    "success_event": "attended_qualified_token_spend_demo",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "qualified_demo_no_show_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "20"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_12"
+      },
+      "source_ids": [
+        "campaign_12"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_75",
+        "campaign_id": "campaign_12",
+        "as_of": "2026-01-15"
+      },
+      "source_ids": [
+        "ad-limit_637",
+        "ad-limit_638",
+        "ad-limit_640",
+        "ad-limit_641",
+        "ad_160",
+        "ad_161",
+        "ad_54",
+        "ad_55",
+        "ad_56",
+        "ad_57",
+        "campaign_12",
+        "case_75",
+        "delivery_1989",
+        "delivery_1990",
+        "delivery_1991",
+        "outcome-report_4179",
+        "outcome-report_4180",
+        "outcome-report_4181",
+        "outcome-report_4182",
+        "outcome-report_4183",
+        "outcome-report_4184",
+        "scope_1102",
+        "scope_1103",
+        "secondary-report_2053",
+        "secondary-report_2054",
+        "secondary-report_2055"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_75",
+        "as_of": "2026-01-15"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_57",
+        "case_id": "case_75",
+        "as_of": "2026-01-15"
+      },
+      "source_ids": [
+        "ad_57"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_54",
+        "case_id": "case_75",
+        "as_of": "2026-01-15"
+      },
+      "source_ids": [
+        "ad_54"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_56",
+        "case_id": "case_75",
+        "as_of": "2026-01-15"
+      },
+      "source_ids": [
+        "ad_56"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_55",
+        "case_id": "case_75",
+        "as_of": "2026-01-15"
+      },
+      "source_ids": [
+        "ad_55"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_161",
+        "case_id": "case_75",
+        "as_of": "2026-01-15"
+      },
+      "source_ids": [
+        "ad_161"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_160",
+        "case_id": "case_75",
+        "as_of": "2026-01-15"
+      },
+      "source_ids": [
+        "ad_160"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_637",
+    "ad-limit_638",
+    "ad-limit_640",
+    "ad-limit_641",
+    "ad_160",
+    "ad_161",
+    "ad_54",
+    "ad_55",
+    "ad_56",
+    "ad_57",
+    "campaign_12",
+    "case_75",
+    "delivery_1989",
+    "delivery_1990",
+    "delivery_1991",
+    "outcome-report_4179",
+    "outcome-report_4180",
+    "outcome-report_4181",
+    "outcome-report_4182",
+    "outcome-report_4183",
+    "outcome-report_4184",
+    "scope_1102",
+    "scope_1103",
+    "secondary-report_2053",
+    "secondary-report_2054",
+    "secondary-report_2055"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [
+      "ad-limit_639",
+      "ad-limit_642"
+    ],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_75",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_55",
+            "scope": {
+              "scope_id": "scope_1102"
+            },
+            "allocation_usd": 130.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_55",
+            "scope": {
+              "scope_id": "scope_1102"
+            },
+            "spend_usd": 503.2,
+            "qualifying_outcomes": 40,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 12.58,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "qualified_demo_no_show_rate",
+              "value": 16.98,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 20.0,
+              "meets_limit": true,
+              "numerator": 27,
+              "denominator": 159
+            }
+          },
+          {
+            "ad_variant_id": "ad_54",
+            "scope": {
+              "scope_id": "scope_1102"
+            },
+            "spend_usd": 503.2,
+            "qualifying_outcomes": 40,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 12.58,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "qualified_demo_no_show_rate",
+              "value": 17.74,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 20.0,
+              "meets_limit": true,
+              "numerator": 22,
+              "denominator": 124
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_55",
+            "element": "visual cue",
+            "proposed_change": "Ensure the 'AI token spend' dashboard UI mockup remains the central visual focus.",
+            "reference": "AI token spend dashboard UI mockup",
+            "reason": "The placement note requires artwork showing team, project, or key-level ownership breakdown; this UI mockup provides the necessary data visualization for cost ownership.",
+            "source_id": "ad_55"
+          }
+        ],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "scope_1102",
+            "detail": "Scope is eligible for Northeast region with $130 remaining capacity."
+          },
+          {
+            "source_id": "ad-limit_641",
+            "detail": "Ad 55 placement note requires artwork showing team/project/key-level ownership breakdown."
+          },
+          {
+            "source_id": "ad_55",
+            "detail": "Ad 55 has a lower no-show rate (16.98%) compared to Ad 54 (17.74%)."
+          }
+        ],
+        "rationale": "Both ad_54 and ad_55 are eligible for the Northeast scope (scope_1102) and meet the secondary no-show rate limit of 20%. Ad_55 is selected for the $130 budget allocation because it demonstrates a superior secondary metric (16.98% no-show rate vs 17.74%). The artwork for ad_55 (media/ramp/ai-spend-visibility-29895819873336825.jpg) satisfies the placement note requirement to show team, project, or key-level ownership breakdown via the 'AI token spend' dashboard UI. The 'Learn More' action is maintained as requested."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "creative_citation",
+            "severity": "blocker",
+            "field": "creative_recommendations_json",
+            "description": "The selected ad (ad_55) does not contain the required visual elements specified in the placement note (team, project, or key-level ownership breakdown).",
+            "suggested_fix": "Re-evaluate the ad variants. Ad_54 (and ad_56/ad_160/ad_161) explicitly features the 'AI costs' and 'See spend by team, project or key' messaging and visualization required by the placement note, whereas ad_55 focuses on 'AI token spend' metrics. Select ad_54 instead."
+          }
+        ],
+        "summary": "The selected ad (ad_55) fails to meet the specific creative requirements defined in the placement note (ad-limit_641), which mandates artwork showing team, project, or key-level ownership breakdown."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_75",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_54",
+            "scope": {
+              "scope_id": "scope_1102"
+            },
+            "allocation_usd": 130.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_54",
+            "scope": {
+              "scope_id": "scope_1102"
+            },
+            "spend_usd": 503.2,
+            "qualifying_outcomes": 40,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 12.58,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "qualified_demo_no_show_rate",
+              "value": 17.74,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 20.0,
+              "meets_limit": true,
+              "numerator": 22,
+              "denominator": 124
+            }
+          },
+          {
+            "ad_variant_id": "ad_55",
+            "scope": {
+              "scope_id": "scope_1102"
+            },
+            "spend_usd": 503.2,
+            "qualifying_outcomes": 40,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 12.58,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "qualified_demo_no_show_rate",
+              "value": 16.98,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 20.0,
+              "meets_limit": true,
+              "numerator": 27,
+              "denominator": 159
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_54",
+            "element": "visual cue",
+            "proposed_change": "Ensure the central data visualization card showing 'AI costs' and 'See spend by team, project or key' remains the primary visual focus.",
+            "reference": "See spend by team, project or key where available",
+            "reason": "The placement note for ad_54 explicitly requires artwork showing team, project, or key-level ownership breakdown, which this visual cue provides.",
+            "source_id": "ad_54"
+          }
+        ],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "ad-limit_638",
+            "detail": "Placement note requires artwork showing team, project, or key-level ownership breakdown."
+          },
+          {
+            "source_id": "ad_54",
+            "detail": "Ad 54 media features the required 'See spend by team, project or key' visualization."
+          },
+          {
+            "source_id": "scope_1102",
+            "detail": "Northeast scope is eligible with $130 remaining capacity."
+          }
+        ],
+        "rationale": "Ad 54 is selected for the $130 reserved placement because its creative content aligns with the specific placement note requirement to show team, project, or key-level ownership breakdown. While ad 55 has a slightly lower no-show rate, it fails the creative requirement specified in the ad-limit_641 note. Ad 54 meets the secondary no-show rate limit (17.74% <= 20%) and is fully eligible for the Northeast scope."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies ad_54 as the compliant unit for the Northeast placement based on the specific creative requirements in the ad_limit notes, while adhering to all budget and performance constraints."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_75",
+      "prompt_tokens": 11584,
+      "completion_tokens": 1005,
+      "latency_ms": 5670,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_75",
+      "prompt_tokens": 10658,
+      "completion_tokens": 236,
+      "latency_ms": 7244,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_75",
+      "prompt_tokens": 12472,
+      "completion_tokens": 949,
+      "latency_ms": 6821,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_75",
+      "prompt_tokens": 10607,
+      "completion_tokens": 60,
+      "latency_ms": 1826,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_75",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_1102"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_1102"
+        },
+        "spend_usd": 503.2,
+        "qualifying_outcomes": 40,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 12.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 17.74,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true,
+          "numerator": 22,
+          "denominator": 124
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_1102"
+        },
+        "spend_usd": 503.2,
+        "qualifying_outcomes": 40,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 12.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 16.98,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true,
+          "numerator": 27,
+          "denominator": 159
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_54",
+        "element": "visual cue",
+        "proposed_change": "Ensure the central data visualization card showing 'AI costs' and 'See spend by team, project or key' remains the primary visual focus.",
+        "reference": "See spend by team, project or key where available",
+        "reason": "The placement note for ad_54 explicitly requires artwork showing team, project, or key-level ownership breakdown, which this visual cue provides.",
+        "source_id": "ad_54"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_638",
+        "detail": "Placement note requires artwork showing team, project, or key-level ownership breakdown."
+      },
+      {
+        "source_id": "ad_54",
+        "detail": "Ad 54 media features the required 'See spend by team, project or key' visualization."
+      },
+      {
+        "source_id": "scope_1102",
+        "detail": "Northeast scope is eligible with $130 remaining capacity."
+      }
+    ],
+    "rationale": "Ad 54 is selected for the $130 reserved placement because its creative content aligns with the specific placement note requirement to show team, project, or key-level ownership breakdown. While ad 55 has a slightly lower no-show rate, it fails the creative requirement specified in the ad-limit_641 note. Ad 54 meets the secondary no-show rate limit (17.74% <= 20%) and is fully eligible for the Northeast scope."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

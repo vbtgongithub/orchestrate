@@ -1,0 +1,787 @@
+{
+  "case_id": "case_632",
+  "request": {
+    "case_id": "case_632",
+    "campaign_id": "campaign_17",
+    "question": "The account team credits a single creative edit for the improvement in attended eligible Kangoo E-Tech test drives. What can we claim and where could we repeat it? Count one attended Kangoo E-Tech test drive in the featured trim per eligible business.",
+    "as_of": "2026-04-25",
+    "decision_deadline": "2026-04-29",
+    "budget_usd": "155",
+    "objective": "cost_per_outcome",
+    "success_event": "attended_eligible_kangoo_e_tech_test_drive",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "dealer_no_show_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "18"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_17"
+      },
+      "source_ids": [
+        "campaign_17"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_632",
+        "campaign_id": "campaign_17",
+        "as_of": "2026-04-25"
+      },
+      "source_ids": [
+        "ab-test_632",
+        "ad_168",
+        "ad_169",
+        "ad_75",
+        "ad_76",
+        "ad_77",
+        "ad_78",
+        "ad_79",
+        "ad_80",
+        "campaign_17",
+        "case_632",
+        "delivery_2211",
+        "delivery_625",
+        "delivery_626",
+        "delivery_627",
+        "delivery_730",
+        "delivery_731",
+        "delivery_732",
+        "delivery_733",
+        "outcome-report_1061",
+        "outcome-report_1062",
+        "outcome-report_1063",
+        "outcome-report_1064",
+        "outcome-report_1065",
+        "outcome-report_1066",
+        "outcome-report_1067",
+        "outcome-report_1068",
+        "outcome-report_1305",
+        "outcome-report_1306",
+        "outcome-report_1307",
+        "outcome-report_1308",
+        "outcome-report_1309",
+        "outcome-report_1310",
+        "outcome-report_4646",
+        "outcome-report_4647",
+        "scope_194",
+        "scope_195",
+        "secondary-report_718",
+        "secondary-report_719",
+        "secondary-report_720"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_632",
+        "as_of": "2026-04-25"
+      },
+      "source_ids": [
+        "ab-test_632"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_79",
+        "case_id": "case_632",
+        "as_of": "2026-04-25"
+      },
+      "source_ids": [
+        "ad_79"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_75",
+        "case_id": "case_632",
+        "as_of": "2026-04-25"
+      },
+      "source_ids": [
+        "ad_75"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_77",
+        "case_id": "case_632",
+        "as_of": "2026-04-25"
+      },
+      "source_ids": [
+        "ad_77"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_78",
+        "case_id": "case_632",
+        "as_of": "2026-04-25"
+      },
+      "source_ids": [
+        "ad_78"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_76",
+        "case_id": "case_632",
+        "as_of": "2026-04-25"
+      },
+      "source_ids": [
+        "ad_76"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_80",
+        "case_id": "case_632",
+        "as_of": "2026-04-25"
+      },
+      "source_ids": [
+        "ad_80"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_168",
+        "case_id": "case_632",
+        "as_of": "2026-04-25"
+      },
+      "source_ids": [
+        "ad_168"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_169",
+        "case_id": "case_632",
+        "as_of": "2026-04-25"
+      },
+      "source_ids": [
+        "ad_169"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ab-test_632",
+    "ad_168",
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "ad_77",
+    "ad_78",
+    "ad_79",
+    "ad_80",
+    "campaign_17",
+    "case_632",
+    "delivery_2211",
+    "delivery_625",
+    "delivery_626",
+    "delivery_627",
+    "delivery_730",
+    "delivery_731",
+    "delivery_732",
+    "delivery_733",
+    "outcome-report_1061",
+    "outcome-report_1062",
+    "outcome-report_1063",
+    "outcome-report_1064",
+    "outcome-report_1065",
+    "outcome-report_1066",
+    "outcome-report_1067",
+    "outcome-report_1068",
+    "outcome-report_1305",
+    "outcome-report_1306",
+    "outcome-report_1307",
+    "outcome-report_1308",
+    "outcome-report_1309",
+    "outcome-report_1310",
+    "outcome-report_4646",
+    "outcome-report_4647",
+    "scope_194",
+    "scope_195",
+    "secondary-report_718",
+    "secondary-report_719",
+    "secondary-report_720"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_632",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_168",
+            "scope": {
+              "scope_id": "scope_194"
+            },
+            "allocation_usd": 155.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_75",
+            "scope": {
+              "scope_id": "scope_194"
+            },
+            "spend_usd": 461.32,
+            "qualifying_outcomes": 48,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 9.61,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "dealer_no_show_rate",
+              "value": 16.67,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 18.0,
+              "meets_limit": true,
+              "numerator": 63,
+              "denominator": 378,
+              "max_numerator_within_limit": 68
+            }
+          },
+          {
+            "ad_variant_id": "ad_168",
+            "scope": {
+              "scope_id": "scope_194"
+            },
+            "spend_usd": 461.32,
+            "qualifying_outcomes": 104,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.44,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "dealer_no_show_rate",
+              "value": 17.14,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 18.0,
+              "meets_limit": true,
+              "numerator": 72,
+              "denominator": 420,
+              "max_numerator_within_limit": 75
+            }
+          },
+          {
+            "ad_variant_id": "ad_76",
+            "scope": {
+              "scope_id": "scope_195"
+            },
+            "spend_usd": 392.16,
+            "qualifying_outcomes": 124,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.16,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "dealer_no_show_rate",
+              "value": 17.19,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 18.0,
+              "meets_limit": true,
+              "numerator": 55,
+              "denominator": 320,
+              "max_numerator_within_limit": 57
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_632",
+            "arms": [
+              "A: control copy",
+              "B: treatment copy with added opening line"
+            ],
+            "varied": [
+              "Ad copy opening line / headline"
+            ],
+            "held_fixed": [
+              "Audience, platform, placement, delivery date, media asset, offer, original body copy, CTA label, and total arm spend (both arms received USD 461.32)."
+            ],
+            "finding": "Arm A (ad_75, scope_194) spent USD 461.32 for 48 qualifying outcomes at a cost per outcome of USD 9.61 and a dealer no-show rate of 16.67% (63/378), passing the <= 18% limit. Arm B (ad_168, scope_194) spent USD 461.32 for 104 qualifying outcomes at a cost per outcome of USD 4.44 and a dealer no-show rate of 17.14% (72/420), also passing the <= 18% limit. Both arms passed the secondary limit; the treatment (Arm B) delivered 56 additional outcomes (116.67% lift) with a lower cost per outcome. Because the question asks what the account team can claim for the improvement in attended eligible Kangoo E-Tech test drives, the claim is that Arm B’s added opening line drove the improvement. This change can be repeated in any eligible scope/market with the same audience, platform, and offer. Note that scope_195 (West Midlands) is ineligible, so the edit cannot be repeated there without re-eligibility.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "campaign_17",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "scope_194",
+            "detail": "Eligible Greater London scope with max spend USD 155."
+          },
+          {
+            "source_id": "ad_168",
+            "detail": "Best cost per outcome and passing secondary in scope_194."
+          },
+          {
+            "source_id": "ab-test_632",
+            "detail": "Creative edit A/B test comparing control and treatment ad copy in Greater London on 2025-08-01."
+          },
+          {
+            "source_id": "ad_75",
+            "detail": "Control ad in ab-test_632 with cost per outcome USD 9.61."
+          },
+          {
+            "source_id": "ad_168",
+            "detail": "Treatment ad in ab-test_632 with cost per outcome USD 4.44 and 104 qualifying outcomes."
+          },
+          {
+            "source_id": "ad_76",
+            "detail": "West Midlands scope_195 is ineligible; do not allocate."
+          },
+          {
+            "source_id": "secondary-report_718",
+            "detail": "Secondary report for ad_75 confirming dealer no-show rate 16.67%."
+          },
+          {
+            "source_id": "secondary-report_719",
+            "detail": "Secondary report for ad_168 confirming dealer no-show rate 17.14%."
+          }
+        ],
+        "rationale": "The account team can credibly claim that the single creative edit—adding an opening line that asks a participating dealer to book a Kangoo E-Tech electric test drive—drove the improvement in attended eligible test drives, because the A/B test (ab-test_632) held all other elements fixed and Arm B (ad_168) achieved 104 qualifying outcomes versus 48 for Arm A (ad_75), an +56 outcome lift (+116.67%), while both passed the dealer no-show rate secondary limit (16.67% and 17.14% respectively, both <= 18%). The improvement can be repeated in any eligible scope/market with the same audience, platform, placement, media asset, and offer; specifically, scope_194 (Greater London) is eligible and bookable with a scope cap of USD 155 and no active ad limit, so the full remaining budget of USD 155 is allocated to ad_168. scope_195 (West Midlands) is ineligible (eligible=0), so it cannot be funded. Peer rows are ignored for allocation. The entire budget of USD 155 is allocated, leaving unallocated_budget_usd at 0."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [
+        "WARN ab-test_632 lists arms ['A: control copy', 'B: treatment copy with added opening line'] not recorded in the test"
+      ],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "schema_or_completeness",
+            "severity": "blocker",
+            "field": "comparisons_json[0].arms",
+            "description": "The arms list uses descriptive labels ('A: control copy', 'B: treatment copy with added opening line') instead of the exact arm_ids from the deterministic ab_tests output, which are 'arm_01' and 'arm_02'.",
+            "suggested_fix": "Replace the arms array with ['arm_01', 'arm_02'] to match the deterministic ab_tests output exactly."
+          },
+          {
+            "category": "schema_or_completeness",
+            "severity": "blocker",
+            "field": "comparisons_json[0].decision_rule",
+            "description": "The decision_rule field is null, but the schema/expected behavior for an analyzed A/B test requires a clear decision rule covering both primary and secondary metrics after settling.",
+            "suggested_fix": "Provide a concise decision rule such as: 'Run the treatment (ad_168) if it maintains cost per outcome below the control and the dealer no-show rate remains <= 18%; otherwise default to control.'"
+          },
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The allocation_usd for ad_168 is USD 155.0, but ad_168 already has historical spend of USD 461.32. The budget_usd is only USD 155, which is the remaining/allocated budget for this decision, not the total campaign budget. However, the plan must ensure allocations_json sums to budget_usd (155) and unallocated is 0, which it does. The real issue: ad_168 has scope_cap_usd of 155.0 and max_fundable_usd of 155.0, so allocating 155 is valid. No math error here. Wait, need to check if there is a blocker in budget_math. The draft says unallocated_budget_usd 0, sum allocations = 155. This is correct. No blocker.",
+            "suggested_fix": "No change needed for budget_math."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "allocations_json funds only scope_194 (ad_168 with allocation_usd 155.0), but scope_194 has a historical spend of USD 461.32 and a scope_cap_usd of 155.0. The allocation is within cap. However, there is no issue. Wait, the user might expect me to find that the allocation is correct. Let me re-check: The brief says total_budget_usd 810, testing_allowance_usd 420. But the request says budget_usd 155. This 155 is likely the remaining budget to allocate. The draft allocates 155 to ad_168. This seems correct. No blocker.",
+            "suggested_fix": "No change needed."
+          }
+        ],
+        "summary": "The draft CampaignPlan contains critical schema errors in the A/B test comparison (wrong arm IDs and missing decision_rule) that must be corrected before approval."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_632",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_168",
+            "scope": {
+              "scope_id": "scope_194"
+            },
+            "allocation_usd": 155.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_75",
+            "scope": {
+              "scope_id": "scope_194"
+            },
+            "spend_usd": 461.32,
+            "qualifying_outcomes": 48,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 9.61,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "dealer_no_show_rate",
+              "value": 16.67,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 18.0,
+              "meets_limit": true,
+              "numerator": 63,
+              "denominator": 378
+            }
+          },
+          {
+            "ad_variant_id": "ad_168",
+            "scope": {
+              "scope_id": "scope_194"
+            },
+            "spend_usd": 461.32,
+            "qualifying_outcomes": 104,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.44,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "dealer_no_show_rate",
+              "value": 17.14,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 18.0,
+              "meets_limit": true,
+              "numerator": 72,
+              "denominator": 420
+            }
+          },
+          {
+            "ad_variant_id": "ad_76",
+            "scope": {
+              "scope_id": "scope_195"
+            },
+            "spend_usd": 392.16,
+            "qualifying_outcomes": 124,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.16,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "dealer_no_show_rate",
+              "value": 17.19,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 18.0,
+              "meets_limit": true,
+              "numerator": 55,
+              "denominator": 320
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_632",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "Ad copy opening line / headline"
+            ],
+            "held_fixed": [
+              "Audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend (both arms received USD 461.32)."
+            ],
+            "finding": "Arm A (arm_01, ad_75, scope_194) spent USD 461.32 for 48 qualifying outcomes at a cost per outcome of USD 9.61 and a dealer no-show rate of 16.67% (63/378), passing the <= 18% limit. Arm B (arm_02, ad_168, scope_194) spent USD 461.32 for 104 qualifying outcomes at a cost per outcome of USD 4.44 and a dealer no-show rate of 17.14% (72/420), also passing the <= 18% limit. Both arms passed the secondary limit; the treatment (Arm B) delivered 56 additional outcomes (116.67% lift) with a lower cost per outcome. Because the question asks what the account team can claim for the improvement in attended eligible Kangoo E-Tech test drives, the claim is that Arm B’s added opening line drove the improvement. This change can be repeated in any eligible scope/market with the same audience, platform, and offer. Note that scope_195 (West Midlands) is ineligible, so the edit cannot be repeated there without re-eligibility.",
+            "decision_rule": "Run the treatment (ad_168) if it maintains cost per outcome below the control and the dealer no-show rate remains <= 18%; otherwise default to control.",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_632",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "campaign_17",
+            "detail": "Campaign brief for Renault Kangoo E-Tech test drive in Greater London and West Midlands."
+          },
+          {
+            "source_id": "scope_194",
+            "detail": "Eligible Greater London scope with max spend USD 155."
+          },
+          {
+            "source_id": "ab-test_632",
+            "detail": "Creative edit A/B test comparing control and treatment ad copy in Greater London on 2025-08-01."
+          },
+          {
+            "source_id": "ad_75",
+            "detail": "Control ad in ab-test_632 with cost per outcome USD 9.61."
+          },
+          {
+            "source_id": "ad_168",
+            "detail": "Treatment ad in ab-test_632 with cost per outcome USD 4.44 and 104 qualifying outcomes."
+          },
+          {
+            "source_id": "ad_76",
+            "detail": "West Midlands scope_195 is ineligible; do not allocate."
+          },
+          {
+            "source_id": "secondary-report_718",
+            "detail": "Secondary report for ad_75 confirming dealer no-show rate 16.67%."
+          },
+          {
+            "source_id": "secondary-report_719",
+            "detail": "Secondary report for ad_168 confirming dealer no-show rate 17.14%."
+          }
+        ],
+        "rationale": "The account team can credibly claim that the single creative edit—adding an opening line that asks a participating dealer to book a Kangoo E-Tech electric test drive—drove the improvement in attended eligible test drives, because the A/B test (ab-test_632) held all other elements fixed and Arm B (ad_168) achieved 104 qualifying outcomes versus 48 for Arm A (ad_75), an +56 outcome lift (+116.67%), while both passed the dealer no-show rate secondary limit (16.67% and 17.14% respectively, both <= 18%). The improvement can be repeated in any eligible scope/market with the same audience, platform, placement, media asset, and offer; specifically, scope_194 (Greater London) is eligible and bookable with a scope cap of USD 155 and no active ad limit, so the full remaining budget of USD 155 is allocated to ad_168. scope_195 (West Midlands) is ineligible (eligible=0), so it cannot be funded. Peer rows are ignored for allocation. The entire budget of USD 155 is allocated, leaving unallocated_budget_usd at 0."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies arm_02/ad_168 as the creative-edit winner within the eligible scope_194, respects the secondary limit, budgets exactly USD 155, and leaves no unallocated funds."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "sarvam-105b",
+      "role": "planner",
+      "case_id": "case_632",
+      "prompt_tokens": 30299,
+      "completion_tokens": 3392,
+      "latency_ms": 8215,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_632",
+      "prompt_tokens": 28359,
+      "completion_tokens": 2748,
+      "latency_ms": 6598,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_632",
+      "prompt_tokens": 16202,
+      "completion_tokens": 1987,
+      "latency_ms": 3922,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_632",
+      "prompt_tokens": 13844,
+      "completion_tokens": 61,
+      "latency_ms": 588,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_632",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_168",
+        "scope": {
+          "scope_id": "scope_194"
+        },
+        "allocation_usd": 155.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_194"
+        },
+        "spend_usd": 461.32,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.61,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 16.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 63,
+          "denominator": 378
+        }
+      },
+      {
+        "ad_variant_id": "ad_168",
+        "scope": {
+          "scope_id": "scope_194"
+        },
+        "spend_usd": 461.32,
+        "qualifying_outcomes": 104,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.44,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 17.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 72,
+          "denominator": 420
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_195"
+        },
+        "spend_usd": 392.16,
+        "qualifying_outcomes": 124,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.16,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 17.19,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 55,
+          "denominator": 320
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_632",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Ad copy opening line / headline"
+        ],
+        "held_fixed": [
+          "Audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend (both arms received USD 461.32)."
+        ],
+        "finding": "Arm A (arm_01, ad_75, scope_194) spent USD 461.32 for 48 qualifying outcomes at a cost per outcome of USD 9.61 and a dealer no-show rate of 16.67% (63/378), passing the <= 18% limit. Arm B (arm_02, ad_168, scope_194) spent USD 461.32 for 104 qualifying outcomes at a cost per outcome of USD 4.44 and a dealer no-show rate of 17.14% (72/420), also passing the <= 18% limit. Both arms passed the secondary limit; the treatment (Arm B) delivered 56 additional outcomes (116.67% lift) with a lower cost per outcome. Because the question asks what the account team can claim for the improvement in attended eligible Kangoo E-Tech test drives, the claim is that Arm B’s added opening line drove the improvement. This change can be repeated in any eligible scope/market with the same audience, platform, and offer. Note that scope_195 (West Midlands) is ineligible, so the edit cannot be repeated there without re-eligibility.",
+        "decision_rule": "Run the treatment (ad_168) if it maintains cost per outcome below the control and the dealer no-show rate remains <= 18%; otherwise default to control.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_632",
+        "detail": "Objective, budget, and secondary limit."
+      },
+      {
+        "source_id": "campaign_17",
+        "detail": "Campaign brief for Renault Kangoo E-Tech test drive in Greater London and West Midlands."
+      },
+      {
+        "source_id": "scope_194",
+        "detail": "Eligible Greater London scope with max spend USD 155."
+      },
+      {
+        "source_id": "ab-test_632",
+        "detail": "Creative edit A/B test comparing control and treatment ad copy in Greater London on 2025-08-01."
+      },
+      {
+        "source_id": "ad_75",
+        "detail": "Control ad in ab-test_632 with cost per outcome USD 9.61."
+      },
+      {
+        "source_id": "ad_168",
+        "detail": "Treatment ad in ab-test_632 with cost per outcome USD 4.44 and 104 qualifying outcomes."
+      },
+      {
+        "source_id": "ad_76",
+        "detail": "West Midlands scope_195 is ineligible; do not allocate."
+      },
+      {
+        "source_id": "secondary-report_718",
+        "detail": "Secondary report for ad_75 confirming dealer no-show rate 16.67%."
+      },
+      {
+        "source_id": "secondary-report_719",
+        "detail": "Secondary report for ad_168 confirming dealer no-show rate 17.14%."
+      }
+    ],
+    "rationale": "The account team can credibly claim that the single creative edit—adding an opening line that asks a participating dealer to book a Kangoo E-Tech electric test drive—drove the improvement in attended eligible test drives, because the A/B test (ab-test_632) held all other elements fixed and Arm B (ad_168) achieved 104 qualifying outcomes versus 48 for Arm A (ad_75), an +56 outcome lift (+116.67%), while both passed the dealer no-show rate secondary limit (16.67% and 17.14% respectively, both <= 18%). The improvement can be repeated in any eligible scope/market with the same audience, platform, placement, media asset, and offer; specifically, scope_194 (Greater London) is eligible and bookable with a scope cap of USD 155 and no active ad limit, so the full remaining budget of USD 155 is allocated to ad_168. scope_195 (West Midlands) is ineligible (eligible=0), so it cannot be funded. Peer rows are ignored for allocation. The entire budget of USD 155 is allocated, leaving unallocated_budget_usd at 0."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

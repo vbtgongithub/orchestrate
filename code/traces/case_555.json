@@ -1,0 +1,380 @@
+{
+  "case_id": "case_555",
+  "request": {
+    "case_id": "case_555",
+    "campaign_id": "campaign_14",
+    "question": "Can we commit the last $140 today? The client needs eligible attributed first app opens and wants a plan before the booking deadline. Require at least 10 confirmed outcomes before funding an unproven option. Count one eligible first app open following a new install attributed to the ad.",
+    "as_of": "2026-09-15",
+    "decision_deadline": "2026-09-17",
+    "budget_usd": "140",
+    "objective": "cost_per_outcome",
+    "success_event": "eligible_attributed_first_app_open",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "install_eligibility_rejection_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "5"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_14"
+      },
+      "source_ids": [
+        "campaign_14"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_555",
+        "campaign_id": "campaign_14",
+        "as_of": "2026-09-15"
+      },
+      "source_ids": [
+        "ad-limit_120",
+        "ad_164",
+        "ad_165",
+        "ad_63",
+        "ad_64",
+        "ad_65",
+        "ad_66",
+        "campaign_14",
+        "case_555",
+        "delivery_1257",
+        "delivery_1258",
+        "outcome-report_2636",
+        "outcome-report_2637",
+        "outcome-report_2638",
+        "outcome-report_2639",
+        "scope_619",
+        "secondary-report_1326",
+        "secondary-report_1327"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_555",
+        "as_of": "2026-09-15"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_66",
+        "case_id": "case_555",
+        "as_of": "2026-09-15"
+      },
+      "source_ids": [
+        "ad_66"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_65",
+        "case_id": "case_555",
+        "as_of": "2026-09-15"
+      },
+      "source_ids": [
+        "ad_65"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_64",
+        "case_id": "case_555",
+        "as_of": "2026-09-15"
+      },
+      "source_ids": [
+        "ad_64"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_63",
+        "case_id": "case_555",
+        "as_of": "2026-09-15"
+      },
+      "source_ids": [
+        "ad_63"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_165",
+        "case_id": "case_555",
+        "as_of": "2026-09-15"
+      },
+      "source_ids": [
+        "ad_165"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_164",
+        "case_id": "case_555",
+        "as_of": "2026-09-15"
+      },
+      "source_ids": [
+        "ad_164"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_120",
+    "ad_164",
+    "ad_165",
+    "ad_63",
+    "ad_64",
+    "ad_65",
+    "ad_66",
+    "campaign_14",
+    "case_555",
+    "delivery_1257",
+    "delivery_1258",
+    "outcome-report_2636",
+    "outcome-report_2637",
+    "outcome-report_2638",
+    "outcome-report_2639",
+    "scope_619",
+    "secondary-report_1326",
+    "secondary-report_1327"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [
+      "outcome-report_2640"
+    ],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_555",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_64",
+            "scope": {
+              "scope_id": "scope_619"
+            },
+            "allocation_usd": 70.0
+          }
+        ],
+        "unallocated_budget_usd": 70.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_63",
+            "scope": {
+              "scope_id": "scope_619"
+            },
+            "spend_usd": 110.92,
+            "qualifying_outcomes": null,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": null,
+              "unit": "USD",
+              "status": "pending"
+            },
+            "secondary": {
+              "name": "install_eligibility_rejection_rate",
+              "value": 2.31,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 5.0,
+              "meets_limit": true,
+              "numerator": 3,
+              "denominator": 130
+            }
+          },
+          {
+            "ad_variant_id": "ad_64",
+            "scope": {
+              "scope_id": "scope_619"
+            },
+            "spend_usd": 110.92,
+            "qualifying_outcomes": 12,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 9.24,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "install_eligibility_rejection_rate",
+              "value": 2.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 5.0,
+              "meets_limit": true,
+              "numerator": 2,
+              "denominator": 100
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_555",
+            "detail": "Objective, budget, and secondary limit: minimize cost per eligible first app open with install_eligibility_rejection_rate <= 5%."
+          },
+          {
+            "source_id": "scope_619",
+            "detail": "Eligible scope with max_spend_usd 140.0 and eligible=1, bookable=true."
+          },
+          {
+            "source_id": "ad-limit_120",
+            "detail": "Ad limit for ad_64 on scope_619 with max_spend_usd 70.0, effective_on 2026-09-14 and reported_on 2026-09-14; remaining_capacity is null."
+          },
+          {
+            "source_id": "outcome-report_2637",
+            "detail": "Qualifying outcomes for ad_64: 12 confirmed qualifying outcomes."
+          },
+          {
+            "source_id": "secondary-report_1327",
+            "detail": "Secondary metric install_eligibility_rejection_rate for ad_64: 2.0% with numerator 2 and denominator 100, meets limit."
+          }
+        ],
+        "rationale": "The client asks to commit the last $140 today for eligible attributed first app opens, requiring at least 10 confirmed outcomes before funding an unproven option, with a decision deadline of 2026-09-15. Scope_619 is eligible with max_spend_usd 140.0. Two ad variants map to this scope: ad_63 and ad_64. ad_63 has primary metric pending and qualifying_outcomes null, so it fails the 10-outcome gate and is unproven. ad_64 has 12 confirmed qualifying outcomes, primary cost_per_outcome 9.24 USD confirmed, and secondary install_eligibility_rejection_rate 2.0% confirmed, meeting the <= 5% limit. ad_64 is fundable with ad-limit_120 allowing up to 70.0 USD (remaining_capacity null means full 70.0 available). We allocate the full ad_64 block of 70 USD because the brief and logic favor funding the proven option within its cap. The remaining 70 USD stays unallocated because ad_63 cannot be funded (pending primary, fails 10-outcome gate) and no other eligible passing placements exist; the scope cap of 140 prevents adding more than 140 total, and ad_64 is capped at 70 by its ad limit. No creative recommendations or comparisons are needed."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "All checks pass: only ad_64 is funded at its 70 USD ad-limit cap, unallocated 70 USD is correctly left because ad_63 fails the 10-outcome gate and ad_64 has no remaining capacity, secondary limits are met, and as_of cutoff is respected."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "sarvam-105b",
+      "role": "planner",
+      "case_id": "case_555",
+      "prompt_tokens": 12310,
+      "completion_tokens": 1196,
+      "latency_ms": 2761,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_555",
+      "prompt_tokens": 11576,
+      "completion_tokens": 79,
+      "latency_ms": 1047,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_555",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_619"
+        },
+        "allocation_usd": 70.0
+      }
+    ],
+    "unallocated_budget_usd": 70.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_619"
+        },
+        "spend_usd": 110.92,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.31,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 130
+        }
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_619"
+        },
+        "spend_usd": 110.92,
+        "qualifying_outcomes": 12,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.24,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true,
+          "numerator": 2,
+          "denominator": 100
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_555",
+        "detail": "Objective, budget, and secondary limit: minimize cost per eligible first app open with install_eligibility_rejection_rate <= 5%."
+      },
+      {
+        "source_id": "scope_619",
+        "detail": "Eligible scope with max_spend_usd 140.0 and eligible=1, bookable=true."
+      },
+      {
+        "source_id": "ad-limit_120",
+        "detail": "Ad limit for ad_64 on scope_619 with max_spend_usd 70.0, effective_on 2026-09-14 and reported_on 2026-09-14; remaining_capacity is null."
+      },
+      {
+        "source_id": "outcome-report_2637",
+        "detail": "Qualifying outcomes for ad_64: 12 confirmed qualifying outcomes."
+      },
+      {
+        "source_id": "secondary-report_1327",
+        "detail": "Secondary metric install_eligibility_rejection_rate for ad_64: 2.0% with numerator 2 and denominator 100, meets limit."
+      }
+    ],
+    "rationale": "The client asks to commit the last $140 today for eligible attributed first app opens, requiring at least 10 confirmed outcomes before funding an unproven option, with a decision deadline of 2026-09-15. Scope_619 is eligible with max_spend_usd 140.0. Two ad variants map to this scope: ad_63 and ad_64. ad_63 has primary metric pending and qualifying_outcomes null, so it fails the 10-outcome gate and is unproven. ad_64 has 12 confirmed qualifying outcomes, primary cost_per_outcome 9.24 USD confirmed, and secondary install_eligibility_rejection_rate 2.0% confirmed, meeting the <= 5% limit. ad_64 is fundable with ad-limit_120 allowing up to 70.0 USD (remaining_capacity null means full 70.0 available). We allocate the full ad_64 block of 70 USD because the brief and logic favor funding the proven option within its cap. The remaining 70 USD stays unallocated because ad_63 cannot be funded (pending primary, fails 10-outcome gate) and no other eligible passing placements exist; the scope cap of 140 prevents adding more than 140 total, and ad_64 is capped at 70 by its ad limit. No creative recommendations or comparisons are needed."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

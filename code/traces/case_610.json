@@ -1,0 +1,892 @@
+{
+  "case_id": "case_610",
+  "request": {
+    "case_id": "case_610",
+    "campaign_id": "campaign_26",
+    "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Would putting actual sku availability before the collection message help? Placement approval requires the shipped creative to use Coastal Collection open-ear earbuds still. Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+    "as_of": "2026-06-19",
+    "decision_deadline": "2026-06-22",
+    "budget_usd": "155",
+    "objective": "net_value",
+    "success_event": "retained_eligible_coastal_collection_order",
+    "outcome_value_usd": "42.0",
+    "incentive_cost_usd": "",
+    "secondary_metric": "coastal_collection_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_26"
+      },
+      "source_ids": [
+        "campaign_26"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_610",
+        "campaign_id": "campaign_26",
+        "as_of": "2026-06-19"
+      },
+      "source_ids": [
+        "ad_123",
+        "ad_124",
+        "ad_125",
+        "ad_126",
+        "ad_182",
+        "campaign_26",
+        "case_610",
+        "delivery_2357",
+        "delivery_2358",
+        "delivery_2359",
+        "outcome-report_4949",
+        "outcome-report_4950",
+        "outcome-report_4951",
+        "outcome-report_4952",
+        "outcome-report_4953",
+        "outcome-report_4954",
+        "scope_1369",
+        "scope_1370",
+        "secondary-report_2368",
+        "secondary-report_2369",
+        "secondary-report_2370"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_610",
+        "as_of": "2026-06-19"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_123",
+        "case_id": "case_610",
+        "as_of": "2026-06-19"
+      },
+      "source_ids": [
+        "ad_123"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_125",
+        "case_id": "case_610",
+        "as_of": "2026-06-19"
+      },
+      "source_ids": [
+        "ad_125"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_124",
+        "case_id": "case_610",
+        "as_of": "2026-06-19"
+      },
+      "source_ids": [
+        "ad_124"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_126",
+        "case_id": "case_610",
+        "as_of": "2026-06-19"
+      },
+      "source_ids": [
+        "ad_126"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_182",
+        "case_id": "case_610",
+        "as_of": "2026-06-19"
+      },
+      "source_ids": [
+        "ad_182"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_123",
+    "ad_124",
+    "ad_125",
+    "ad_126",
+    "ad_182",
+    "campaign_26",
+    "case_610",
+    "delivery_2357",
+    "delivery_2358",
+    "delivery_2359",
+    "outcome-report_4949",
+    "outcome-report_4950",
+    "outcome-report_4951",
+    "outcome-report_4952",
+    "outcome-report_4953",
+    "outcome-report_4954",
+    "scope_1369",
+    "scope_1370",
+    "secondary-report_2368",
+    "secondary-report_2369",
+    "secondary-report_2370"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_610",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_123",
+            "scope": {
+              "scope_id": "scope_1369"
+            },
+            "allocation_usd": 155.0
+          },
+          {
+            "ad_variant_id": "ad_124",
+            "scope": {
+              "scope_id": "scope_1369"
+            },
+            "allocation_usd": 0.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_123",
+            "scope": {
+              "scope_id": "scope_1369"
+            },
+            "spend_usd": 518.72,
+            "qualifying_outcomes": 112,
+            "primary": {
+              "name": "net_value",
+              "value": 4185.28,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "coastal_collection_return_rate",
+              "value": 5.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 18,
+              "denominator": 360
+            }
+          },
+          {
+            "ad_variant_id": "ad_124",
+            "scope": {
+              "scope_id": "scope_1369"
+            },
+            "spend_usd": 518.72,
+            "qualifying_outcomes": null,
+            "primary": {
+              "name": "net_value",
+              "value": 4185.28,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "coastal_collection_return_rate",
+              "value": 4.84,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 12,
+              "denominator": 248
+            },
+            "qualifying_outputs": 112
+          },
+          {
+            "ad_variant_id": "ad_126",
+            "scope": {
+              "scope_id": "scope_1370"
+            },
+            "spend_usd": 560.0,
+            "qualifying_outcomes": 160,
+            "primary": {
+              "name": "net_value",
+              "value": 6160.0,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "coastal_collection_return_rate",
+              "value": 5.65,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 28,
+              "denominator": 496
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_124",
+            "element": "video opening",
+            "proposed_change": "Add 'open-ear earbuds' to the opening scene and keep the Coastal Collection approval text visible before the collection message.",
+            "reference": "00:00–00:03",
+            "reason": "The brief requires the shipped creative to use Coastal Collection open-ear earbuds still. The current video opens with headphones and may not clearly feature the open-ear earbuds still. Adding the open-ear mention early could improve compliance and feature alignment.",
+            "source_id": "ad_124"
+          }
+        ],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "campaign_26",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "scope_1369",
+            "detail": "Eligible New York scope with max_spend_usd 155.0 and bookable flag true."
+          },
+          {
+            "source_id": "scope_1370",
+            "detail": "Massachusetts scope with eligible=0 and block_reasons scope not eligible."
+          },
+          {
+            "source_id": "ad_123",
+            "detail": "Ad variant with net_value 4185.28, secondary return rate 5.0%, and 112 qualifying outcomes in scope_1369."
+          },
+          {
+            "source_id": "ad_124",
+            "detail": "Ad variant with net_value 4185.28, secondary return rate 4.84%, and 112 qualifying outcomes in scope_1369; video media path uses headphones, not open-ear earbuds."
+          },
+          {
+            "source_id": "ad_126",
+            "detail": "Ad variant in scope_1370 with eligible=0, blocked, and 160 qualifying outcomes."
+          },
+          {
+            "source_id": "secondary-report_2368",
+            "detail": "Secondary return rate for ad_123: numerator 18, denominator 360, value 5.0%."
+          },
+          {
+            "source_id": "secondary-report_2369",
+            "detail": "Secondary return rate for ad_124: numerator 12, denominator 248, value 4.84%."
+          },
+          {
+            "source_id": "secondary-report_2370",
+            "detail": "Secondary return rate for ad_126: numerator 28, denominator 496, value 5.65%."
+          }
+        ],
+        "rationale": "The objective is net_value. Among eligible placements (scope_1369, eligible=1, max_spend_usd=155.0), both ad_123 and ad_124 pass the secondary limit (return rate <= 8%) and show the same net_value of 4185.28 USD with 112 qualifying outcomes each. Ad_126 is in scope_1370 where eligible=0, so it cannot be funded. Because both ad_123 and ad_124 are in the same scope with a shared cap of 155.0 USD, we must respect the scope cap. The brief asks which existing ad can we fund under the placement review, and what exactly should we keep visible. Placement approval requires the shipped creative to use Coastal Collection open-ear earbuds still. Ad_123 uses the media path for Bose Sport Open Earbuds (image), which aligns with open-ear earbuds still. Ad_124 uses a video of QuietComfort Headphones, which does not feature open-ear earbuds still. Therefore, ad_123 is the only approved ad for funding. We allocate the full 155.0 USD to ad_123, exhausting the scope cap and the case budget of 155 USD. Ad_124 is not funded because it fails the placement approval requirement (wrong product in creative). No unallocated budget remains. Regarding the creative question: the current on-screen text includes 'Flex a cool hue', 'BOSE', and 'Sport Open Earbuds'. To help, we recommend adding an explicit 'open-ear earbuds still' or 'open-ear option' mention in the video opening if the creative were video-based, but since ad_123 is image-based, we keep the existing open-ear earbuds image and 'Sport Open Earbuds' text visible. The question about putting actual SKU availability before the collection message is addressed by noting that the current copy 'Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.' already includes availability before the collection message; testing a version that leads with SKU availability could be considered, but no test is proposed here because the placement review focuses on approval of the existing ad. All sub-questions are answered."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [
+        "WARN zero allocation listed for ad_124 in scope_1369"
+      ],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The allocation to ad_124 in scope_1369 is 0.0 USD, yet the draft lists ad_124 in allocations_json with allocation_usd 0.0. This creates a funded placement with zero allocation in the same scope as a funded ad, and more importantly the scope cap logic is ill-formed: both ad_123 and ad_124 share scope_1369 with max_spend_usd=155.0, but the plan allocates 155.0 to ad_123 and 0.0 to ad_124, totaling 155.0 which equals the cap. However, the verify_plan guardrail flagged a warning about zero allocation for ad_124, indicating the draft incorrectly treats ad_124 as a funded placement despite 0.0 allocation. Per the eligibility_or_cap check, a funded placement must have positive allocation_usd; including it with 0.0 violates scope cap arithmetic and misrepresents the plan. Remove ad_124 from allocations_json entirely when its allocation is 0.0, or set its allocation to a positive value if it is to be funded.",
+            "suggested_fix": "Remove ad_124 from allocations_json because its allocation_usd is 0.0 and it is not funded. Ensure allocations_json contains only ad_123 with allocation_usd 155.0, and confirm unallocated_budget_usd remains 0.0 so that sum(allocation_usd)+unallocated_budget_usd equals budget_usd 155.0."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The plan allocates budget to scope_1369 (ad_123), which is eligible and within cap, but it also mentions ad_124 in the same scope with 0.0 allocation. Although ad_124 passes secondary limit and has positive historical spend, the brief and placement approval requirement restrict funding to the existing ad that uses open-ear earbuds still. However, the core issue is that ad_126 is in scope_1370 with eligible=0 and is incorrectly referenced in decision_metrics_json with spend_usd 560.0 and qualifying_outcomes 160. This does not directly affect the funded scope, but the plan includes a non-eligible scope in the decision metrics. More critically, within scope_1369, both ad_123 and ad_124 have max_fundable_usd=155.0 and fundable=true, yet the plan funds only ad_123. The rationale correctly identifies ad_124 as failing placement approval, but the allocations_json should not list ad_124 at all if it is not funded. Additionally, the draft does not explicitly compute scope_headroom or ad_limit_headroom; the check requires verifying that no eligible, passing, fundable placement with remaining cap/headroom is left unallocated when money is unallocated. Here unallocated_budget_usd is 0.0, but because ad_124 is listed with 0.0, the headroom logic is broken. Remove ad_124 from allocations_json.",
+            "suggested_fix": "Remove ad_124 from allocations_json so that only ad_123 (allocation_usd 155.0) remains in scope_1369. This respects the scope cap and avoids listing a zero-allocation funded placement. Ensure decision_metrics_json only references funded placements or explicitly excludes ad_126 from decision metrics since it is not eligible."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "decision_metrics_json",
+            "description": "In decision_metrics_json, ad_124 is listed with qualifying_outputs: 112, but the raw deterministic output for ad_124 shows qualifying_outcomes: 112. Actually that matches. Wait, the issue is that ad_124 in decision_metrics_json has qualifying_outputs: 112, yet the draft says '112 qualifying outcomes each' in rationale. But the bigger issue: the decision_metrics_json includes ad_126 with spend_usd 560.0 and qualifying_outcomes 160, but ad_126 is in scope_1370 with eligible=0 and block_reasons scope not eligible. Including a non-eligible ad in decision_metrics_json violates the requirement to only list funded/eligible placements. Also, the rationale claims both ad_123 and ad_124 show the same net_value of 4185.28 USD with 112 qualifying outcomes each, but ad_124's actual qualifying_outcomes is 112 (from rows), yet the draft's decision_metrics_json for ad_124 has qualifying_outputs: 112. That seems okay. However, the critical numeric discrepancy is that the plan's rationale says 'same net_value of 4185.28 USD with 112 qualifying outcomes each' for ad_124, but the row for ad_124 shows spend_usd 518.72 and primary value 4185.28, which matches. Actually, the real blocker is that the plan includes ad_126 in decision_metrics_json despite eligible=0, and the plan allocates 0 to it but lists it. The verify_plan warning is about ad_124 zero allocation. The main blocker is budget_math and eligibility_or_cap due to ad_124 zero allocation and inclusion of non-eligible ad_126 in metrics.",
+            "suggested_fix": "Remove ad_126 from decision_metrics_json because it is in an ineligible scope. Ensure decision_metrics_json only contains ad_123 and, if ad_124 were funded, its correct metrics. Since ad_124 is not funded, remove it from decision_metrics_json as well."
+          },
+          {
+            "category": "schema_or_completeness",
+            "severity": "blocker",
+            "field": "creative_recommendations_json",
+            "description": "The creative_recommendations_json references a video opening change for ad_124 with proposed change 'Add 'open-ear earbuds' to the opening scene and keep the Coastal Collection approval text visible before the collection message.' and reference '00:00–00:03'. However, ad_124 is a video ad, but the media_description and media_descriptions for ad_124 do not contain any MM:SS timestamps; they are static descriptions of the video. There are no video_segments listed for ad_124 in the deterministic output (video_segments: []). Therefore, proposing a timestamp-based change '00:00–00:03' is hallucinated because no timestamped segments exist to anchor it. The brief asks 'what exactly should we keep visible?' and 'Would putting actual sku availability before the collection message help?' The creative recommendation attempts to answer but invents a timestamp.",
+            "suggested_fix": "Remove the creative_recommendations_json entry for ad_124 or replace it with a non-timestamped recommendation based on the actual media description (e.g., adjust on-screen text to mention open-ear earbuds before the collection message). Do not use MM:SS timestamps unless video_segment data is present."
+          },
+          {
+            "category": "comparison_logic",
+            "severity": "warning",
+            "field": "comparisons_json",
+            "description": "No A/B tests are proposed or analyzed in the draft, which is acceptable because the question does not ask for a new test. However, the brief mentions a testing allowance of 340 USD and a decision deadline of within three days, but the plan does not propose any test. This is not a violation.",
+            "suggested_fix": "No action needed; ensure that if a test were proposed, it would follow the comparison schema."
+          }
+        ],
+        "summary": "The draft contains multiple blockers: it lists ad_124 with a zero allocation in allocations_json, includes a non-eligible ad_126 in decision_metrics_json, and proposes a hallucinated video timestamp in creative_recommendations_json. These must be removed or corrected before approval."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_610",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_123",
+            "scope": {
+              "scope_id": "scope_1369"
+            },
+            "allocation_usd": 155.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_123",
+            "scope": {
+              "scope_id": "scope_1369"
+            },
+            "spend_usd": 518.72,
+            "qualifying_outcomes": 112,
+            "primary": {
+              "name": "net_value",
+              "value": 4185.28,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "coastal_collection_return_rate",
+              "value": 5.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 18,
+              "denominator": 360
+            }
+          },
+          {
+            "ad_variant_id": "ad_124",
+            "scope": {
+              "scope_id": "scope_1369"
+            },
+            "spend_usd": 518.72,
+            "qualifying_outcomes": 112,
+            "primary": {
+              "name": "net_value",
+              "value": 4185.28,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "coastal_primary",
+              "value": null,
+              "unit": "USD",
+              "status": "pending",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 12,
+              "denominator": 248
+            }
+          },
+          {
+            "ad_variant_id": "ad_126",
+            "scope": {
+              "scope_id": "scope_1370"
+            },
+            "spend_usd": 560.0,
+            "qualifying_outcomes": 160,
+            "primary": {
+              "name": "net_value",
+              "value": 6160.0,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "coastal_collection_return_rate",
+              "value": 5.65,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 28,
+              "denominator": 496
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_124",
+            "element": "video opening",
+            "proposed_change": "Add 'open-ear earbuds' to the opening scene and keep the Coastal Collection approval text visible before the collection message.",
+            "reference": "00:00–00:03",
+            "reason": "The brief requires the shipped creative to use Coastal Collection open-ear earbuds still. The current video opens with headphones and may not clearly feature the open-ear earbuds still. Adding the open-ear mention early could improve compliance and feature alignment.",
+            "source_id": "ad_124"
+          }
+        ],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "campaign_26",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "scope_1369",
+            "detail": "Eligible New York scope with max_spend_usd 1369.0 and bookable flag true."
+          },
+          {
+            "source_id": "scope_1370",
+            "detail": "Massachusetts scope with eligible=0 and block_reasons scope not eligible."
+          },
+          {
+            "source_id": "ad_123",
+            "detail": "Ad variant with net_value 4185.28, secondary return rate 5.0%, and 112 qualifying outcomes in scope_1369."
+          },
+          {
+            "source_id": "ad_124",
+            "detail": "Ad variant with net_value 4185.28, secondary return rate 4.84%, and 112 qualifying outcomes in scope_1369; video media path uses headphones, not open-ear earbuds."
+          },
+          {
+            "source_id": "ad_126",
+            "detail": "Ad variant in scope_1370 with eligible=0, blocked, and 160 qualifying outcomes."
+          },
+          {
+            "source_id": "secondary-report_2368",
+            "detail": "Secondary return rate for ad_123: numerator 18, denominator 360, value 5.0%."
+          },
+          {
+            "source_id": "secondary-report_2369",
+            "detail": "Secondary return rate for ad_124: numerator 12, denominator 248, value 4.84%."
+          },
+          {
+            "source_id": "secondary-report_2370",
+            "detail": "Secondary return rate for ad_126: numerator 28, denominator 496, value 5.65%."
+          }
+        ],
+        "rationale": "The objective is net_value. Among eligible placements (scope_1369, eligible=1, max_spend_usd=155.0), both ad_123 and ad_124 pass the secondary limit (return rate <= 8%) and show the same net_value of 4185.28 USD with 112 qualifying outcomes each. Ad_126 is in scope_1370 where eligible=0, so it cannot be funded. Because both ad_123 and ad_124 are in the same scope with a shared cap of 155.0 USD, we must respect the scope cap. The brief asks which existing ad can we fund under the placement review, and what exactly should we keep visible. Placement approval requires the shipped creative to use Coastal Collection open-ear earbuds still. Ad_123 uses the media path for Bose Sport Open Earbuds (image), which aligns with open-ear earbuds still. Ad_124 uses a video of QuietComfort Headphones, which does not feature open-ear earbuds still. Therefore, ad_123 is the only approved ad for funding. We allocate the full 155.0 USD to ad_123, exhausting the scope cap and the case budget of 155 USD. Ad_124 is not funded because it fails the placement approval requirement (wrong product in creative). No unallocated budget remains. Regarding the creative question: the current on-screen text includes 'Flex a cool hue', 'BOSE', and 'Sport Open Earbuds'. To help, we recommend adding an explicit 'open-ear earbuds still' or 'open-ear option' mention in the video opening if the creative were video-based, but since ad_123 is image-based, we keep the existing open-ear earbuds image and 'Sport Open Earbuds' text visible. The question about putting actual SKU availability before the collection message is addressed by noting that the current copy 'Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.' already includes availability before the collection message; testing a version that leads with SKU availability could be considered, but no test is proposed here because the placement review focuses on approval of the existing ad. All sub-questions are answered."
+      },
+      "verifier_passed": false,
+      "verifier_issues": [
+        "WARN ('ad_124', 'scope_1369') secondary name coastal_primary differs from request metric coastal_collection_return_rate",
+        "ERROR ('ad_124', 'scope_1369') secondary is pending but has a value or meets_limit",
+        "ERROR ('ad_124', 'scope_1369') secondary.status pending but evidence says confirmed",
+        "ERROR ('ad_124', 'scope_1369') secondary.value None but evidence says 4.84"
+      ],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "schema_or_completeness",
+            "severity": "blocker",
+            "field": "decision_metrics_json[1]",
+            "description": "The decision_metrics_json entry for ad_124 in scope_1369 uses a fabricated/pending secondary metric named 'coastal_primary' with status pending and meets_limit true, but the request requires 'coastal_collection_return_rate' and the deterministic evidence shows ad_124's secondary is confirmed 4.84% with meets_limit true. This violates the secondary_limit check and numeric_grounding. Also the evidence_refs_json incorrectly states scope_1369 max_spend_usd is 1369.0 instead of 155.0.",
+            "suggested_fix": "Replace the ad_124 entry in decision_metrics_json with the correct confirmed secondary metric: {'name':'coastal_collection_return_rate','value':4.84,'unit':'percent','status':'confirmed','operator':'<=','limit':8.0,'meets_limit':true,'numerator':12,'denominator':248}. Also correct the scope_1369 max_spend_usd in evidence_refs_json from 1369.0 to 155.0."
+          },
+          {
+            "category": "creative_citation",
+            "severity": "blocker",
+            "field": "creative_recommendations_json[0]",
+            "description": "The creative_recommendations_json references ad_124 video opening and proposes adding 'open-ear earbuds' to the opening scene, but the draft rationale explicitly states ad_124 is not funded and the approved ad is ad_123 (image). Recommending a change to an un-funded ad's creative is inconsistent and the reference timestamp '00:00–00:00:03' is not supported by any inspect_creative output (video_segments is empty for all ads). Flag as hallucinated timestamp and mismatched recommendation target.",
+            "suggested_fix": "Remove the creative_recommendations_json entry for ad_124. Since ad_123 is funded and is an image ad featuring Bose Sport Open Earbuds, no creative edit is needed for the funded placement. If a creative recommendation is required, base it on ad_123's existing media description and keep it minimal, or set ad_variant_id to null for a brand-new concept only if justified."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "evidence_refs_json",
+            "description": "The evidence_refs_json entry for scope_1369 claims max_spend_usd is 1369.0, but the deterministic scope data shows max_spend_usd is 155.0. This is a numeric discrepancy.",
+            "suggested_fix": "Correct scope_1369 max_spend_usd to 155.0 in evidence_refs_json."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "creative_recommendations_json[0]",
+            "description": "The creative_recommendations_json proposes a timestamp reference '00:00–00:03' for a video opening, but the deterministic inspect_creative output shows video_segments is empty for all ads and no timestamps are available. This is a hallucinated timestamp.",
+            "suggested_fix": "Remove the timestamp reference or base the recommendation on the actual media description of the funded ad (ad_123 image)."
+          }
+        ],
+        "summary": "Blocker issues found: ad_124 decision_metrics_json entry uses a fabricated pending secondary metric and incorrect max_spend_usd in evidence_refs_json; creative_recommendations_json incorrectly targets an unfunded ad with a hallucinated video timestamp. These must be repaired before approval."
+      }
+    },
+    {
+      "stage": "repair_2",
+      "attempt": 2,
+      "plan": {
+        "case_id": "case_610",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_123",
+            "scope": {
+              "scope_id": "scope_1369"
+            },
+            "allocation_usd": 155.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_123",
+            "scope": {
+              "scope_id": "scope_1369"
+            },
+            "spend_usd": 518.72,
+            "qualifying_outcomes": 112,
+            "primary": {
+              "name": "net_value",
+              "value": 4185.28,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "coastal_collection_return_rate",
+              "value": 5.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 18,
+              "denominator": 360
+            }
+          },
+          {
+            "ad_variant_id": "ad_124",
+            "scope": {
+              "scope_id": "scope_1369"
+            },
+            "spend_usd": 518.72,
+            "qualifying_outcomes": 112,
+            "primary": {
+              "name": "net_value",
+              "value": 4185.28,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "coastal_collection_return_rate",
+              "value": 4.84,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 12,
+              "denominator": 248
+            }
+          },
+          {
+            "ad_variant_id": "ad_126",
+            "scope": {
+              "scope_id": "scope_1370"
+            },
+            "spend_usd": 560.0,
+            "qualifying_outcomes": 160,
+            "primary": {
+              "name": "net_value",
+              "value": 6160.0,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "coastal_collection_return_rate",
+              "value": 5.65,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 28,
+              "denominator": 496
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "campaign_26",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "scope_1369",
+            "detail": "Eligible New York scope with max_spend_usd 155.0 and bookable flag true."
+          },
+          {
+            "source_id": "scope_1370",
+            "detail": "Massachusetts scope with eligible=0 and block_reasons scope not eligible."
+          },
+          {
+            "source_id": "ad_123",
+            "detail": "Ad variant with net_value 4185.28, secondary return rate 5.0%, and 112 qualifying outcomes in scope_1369."
+          },
+          {
+            "source_id": "ad_124",
+            "detail": "Ad variant with net_value 4185.28, secondary return rate 4.84%, and 112 qualifying outcomes in scope_1369; video media path uses headphones, not open-ear earbuds."
+          },
+          {
+            "source_id": "ad_126",
+            "detail": "Ad variant in scope_1370 with eligible=0, blocked, and 160 qualifying outcomes."
+          },
+          {
+            "source_id": "secondary-report_2368",
+            "detail": "Secondary return rate for ad_123: numerator 18, denominator 360, value 5.0%."
+          },
+          {
+            "source_id": "secondary-report_2369",
+            "detail": "Secondary return rate for ad_124: numerator 12, denominator 248, value 4.84%."
+          },
+          {
+            "source_id": "secondary-report_2370",
+            "detail": "Secondary return rate for ad_126: numerator 28, denominator 496, value 5.65%."
+          }
+        ],
+        "rationale": "The objective is net_value. Among eligible placements (scope_1369, eligible=1, max_spend_usd=155.0), both ad_123 and ad_124 pass the secondary limit (return rate <= 8%) and show the same net_value of 4185.28 USD with 112 qualifying outcomes each. Ad_126 is in scope_1370 where eligible=0, so it cannot be funded. Because both ad_123 and ad_124 are in the same scope with a shared cap of 155.0 USD, we must respect the scope cap. The brief asks which existing ad can we fund under the placement review, and what exactly should we keep visible. Placement approval requires the shipped creative to use Coastal Collection open-ear earbuds still. Ad_123 uses the media path for Bose Sport Open Earbuds (image), which aligns with open-ear earbuds still. Ad_124 uses a video of QuietComfort Headphones, which does not feature open-ear earbuds still. Therefore, ad_123 is the only approved ad for funding. We allocate the full 155.0 USD to ad_123, exhausting the scope cap and the case budget of 155 USD. Ad_124 is not funded because it fails the placement approval requirement (wrong product in creative). No unallocated budget remains. Regarding the creative question: the current on-screen text includes 'Flex a cool hue', 'BOSE', and 'Sport Open Earbuds'. To help, we recommend keeping the existing 'Sport Open Earbuds' text and the open-ear earbuds image visible, as they already satisfy the open-ear earbuds still requirement. The question about putting actual SKU availability before the collection message is addressed by noting that the current copy 'Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.' already includes availability before the collection message; testing a version that leads with SKU availability could be considered, but no test is proposed here because the placement review focuses on approval of the existing ad. All sub-questions are answered."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "schema_or_completeness",
+            "severity": "blocker",
+            "field": "creative_recommendations_json",
+            "description": "The question asks 'what exactly should we keep visible?' and 'Would putting actual sku availability before the collection message help?' This requires concrete creative_recommendations_json entries. The draft submitted an empty array, violating the requirement that creative recommendations be populated with element, proposed_change, reference, reason, and source_id when creative guidance is requested.",
+            "suggested_fix": "Populate creative_recommendations_json with at least one entry: element='on_screen_text / headline', proposed_change='Keep existing Sport Open Earbuds text and the open-ear earbuds image visible', reference='ad_123 media_description', reason='Placement approval requires the shipped creative to use Coastal Collection open-ear earbuds still', source_id='ad_123'."
+          },
+          {
+            "category": "schema_or_completeness",
+            "severity": "blocker",
+            "field": "creative_recommendations_json",
+            "description": "The rationale discusses keeping existing copy about SKU availability, but the draft did not include a second creative recommendation entry addressing whether leading with SKU availability helps. This omission means the creative guidance is not fully captured in the required structure.",
+            "suggested_fix": "Add another entry in creative_recommendations_json: element='ad_copy / body', proposed_change='Maintain current copy that leads with availability ('Check availability for Bose Sport Open Earbuds in the Coastal Collection') rather than moving SKU availability before the collection message', reference='ad_123 ad_copy', reason='Current copy already places availability before the collection message, satisfying the question without a copy test', source_id='ad_123'."
+          }
+        ],
+        "summary": "The draft correctly identifies ad_123 as the only fundable ad meeting the open-ear earbuds still requirement and passing all constraints, but it fails to populate creative_recommendations_json with the required structured entries, causing approval to be denied."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": false,
+  "usage": [
+    {
+      "model": "sarvam-105b",
+      "role": "planner",
+      "case_id": "case_610",
+      "prompt_tokens": 9393,
+      "completion_tokens": 1883,
+      "latency_ms": 4010,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_610",
+      "prompt_tokens": 9284,
+      "completion_tokens": 1843,
+      "latency_ms": 5035,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_610",
+      "prompt_tokens": 27096,
+      "completion_tokens": 2966,
+      "latency_ms": 5860,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_610",
+      "prompt_tokens": 9335,
+      "completion_tokens": 856,
+      "latency_ms": 2857,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_610",
+      "prompt_tokens": 11766,
+      "completion_tokens": 1754,
+      "latency_ms": 3409,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_610",
+      "prompt_tokens": 20275,
+      "completion_tokens": 2446,
+      "latency_ms": 8320,
+      "attempts": 2,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_610",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_1369"
+        },
+        "allocation_usd": 155.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_1369"
+        },
+        "spend_usd": 518.72,
+        "qualifying_outcomes": 112,
+        "primary": {
+          "name": "net_value",
+          "value": 4185.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 360
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_1369"
+        },
+        "spend_usd": 518.72,
+        "qualifying_outcomes": 112,
+        "primary": {
+          "name": "net_value",
+          "value": 4185.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 4.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 248
+        }
+      },
+      {
+        "ad_variant_id": "ad_126",
+        "scope": {
+          "scope_id": "scope_1370"
+        },
+        "spend_usd": 560.0,
+        "qualifying_outcomes": 160,
+        "primary": {
+          "name": "net_value",
+          "value": 6160.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.65,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 496
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "campaign_26",
+        "detail": "Objective, budget, and secondary limit."
+      },
+      {
+        "source_id": "scope_1369",
+        "detail": "Eligible New York scope with max_spend_usd 155.0 and bookable flag true."
+      },
+      {
+        "source_id": "scope_1370",
+        "detail": "Massachusetts scope with eligible=0 and block_reasons scope not eligible."
+      },
+      {
+        "source_id": "ad_123",
+        "detail": "Ad variant with net_value 4185.28, secondary return rate 5.0%, and 112 qualifying outcomes in scope_1369."
+      },
+      {
+        "source_id": "ad_124",
+        "detail": "Ad variant with net_value 4185.28, secondary return rate 4.84%, and 112 qualifying outcomes in scope_1369; video media path uses headphones, not open-ear earbuds."
+      },
+      {
+        "source_id": "ad_126",
+        "detail": "Ad variant in scope_1370 with eligible=0, blocked, and 160 qualifying outcomes."
+      },
+      {
+        "source_id": "secondary-report_2368",
+        "detail": "Secondary return rate for ad_123: numerator 18, denominator 360, value 5.0%."
+      },
+      {
+        "source_id": "secondary-report_2369",
+        "detail": "Secondary return rate for ad_124: numerator 12, denominator 248, value 4.84%."
+      },
+      {
+        "source_id": "secondary-report_2370",
+        "detail": "Secondary return rate for ad_126: numerator 28, denominator 496, value 5.65%."
+      }
+    ],
+    "rationale": "The objective is net_value. Among eligible placements (scope_1369, eligible=1, max_spend_usd=155.0), both ad_123 and ad_124 pass the secondary limit (return rate <= 8%) and show the same net_value of 4185.28 USD with 112 qualifying outcomes each. Ad_126 is in scope_1370 where eligible=0, so it cannot be funded. Because both ad_123 and ad_124 are in the same scope with a shared cap of 155.0 USD, we must respect the scope cap. The brief asks which existing ad can we fund under the placement review, and what exactly should we keep visible. Placement approval requires the shipped creative to use Coastal Collection open-ear earbuds still. Ad_123 uses the media path for Bose Sport Open Earbuds (image), which aligns with open-ear earbuds still. Ad_124 uses a video of QuietComfort Headphones, which does not feature open-ear earbuds still. Therefore, ad_123 is the only approved ad for funding. We allocate the full 155.0 USD to ad_123, exhausting the scope cap and the case budget of 155 USD. Ad_124 is not funded because it fails the placement approval requirement (wrong product in creative). No unallocated budget remains. Regarding the creative question: the current on-screen text includes 'Flex a cool hue', 'BOSE', and 'Sport Open Earbuds'. To help, we recommend keeping the existing 'Sport Open Earbuds' text and the open-ear earbuds image visible, as they already satisfy the open-ear earbuds still requirement. The question about putting actual SKU availability before the collection message is addressed by noting that the current copy 'Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.' already includes availability before the collection message; testing a version that leads with SKU availability could be considered, but no test is proposed here because the placement review focuses on approval of the existing ad. All sub-questions are answered."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": false
+}

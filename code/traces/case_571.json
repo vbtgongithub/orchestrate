@@ -1,0 +1,444 @@
+{
+  "case_id": "case_571",
+  "request": {
+    "case_id": "case_571",
+    "campaign_id": "campaign_04",
+    "question": "The client asks whether to revise the next creative after a disappointing launch for confirmed free-gift claims. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_21 only if the current cohort has a settled count of zero. A gift claim counts once an eligible participant receives confirmation that their bar will be sent.",
+    "as_of": "2026-12-09",
+    "decision_deadline": "2026-12-11",
+    "budget_usd": "135",
+    "objective": "cost_per_outcome",
+    "success_event": "confirmed_eligible_gift_claim",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "rejected_eligible_area_claim_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_04"
+      },
+      "source_ids": [
+        "campaign_04"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_571",
+        "campaign_id": "campaign_04",
+        "as_of": "2026-12-09"
+      },
+      "source_ids": [
+        "ad-limit_123",
+        "ad_147",
+        "ad_148",
+        "ad_18",
+        "ad_19",
+        "ad_20",
+        "ad_21",
+        "ad_22",
+        "ad_23",
+        "campaign_04",
+        "case_571",
+        "delivery_1272",
+        "delivery_1273",
+        "delivery_1274",
+        "delivery_2050",
+        "delivery_2096",
+        "delivery_726",
+        "delivery_727",
+        "outcome-report_1053",
+        "outcome-report_1054",
+        "outcome-report_1055",
+        "outcome-report_1056",
+        "outcome-report_2670",
+        "outcome-report_2671",
+        "outcome-report_2672",
+        "outcome-report_2673",
+        "outcome-report_2674",
+        "outcome-report_2675",
+        "outcome-report_2676",
+        "outcome-report_2677",
+        "outcome-report_4307",
+        "outcome-report_4308",
+        "outcome-report_4403",
+        "outcome-report_4404",
+        "scope_628",
+        "scope_629",
+        "secondary-report_1341",
+        "secondary-report_1342",
+        "secondary-report_1343"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_571",
+        "as_of": "2026-12-09"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_23",
+        "case_id": "case_571",
+        "as_of": "2026-12-09"
+      },
+      "source_ids": [
+        "ad_23"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_21",
+        "case_id": "case_571",
+        "as_of": "2026-12-09"
+      },
+      "source_ids": [
+        "ad_21"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_18",
+        "case_id": "case_571",
+        "as_of": "2026-12-09"
+      },
+      "source_ids": [
+        "ad_18"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_19",
+        "case_id": "case_571",
+        "as_of": "2026-12-09"
+      },
+      "source_ids": [
+        "ad_19"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_20",
+        "case_id": "case_571",
+        "as_of": "2026-12-09"
+      },
+      "source_ids": [
+        "ad_20"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_22",
+        "case_id": "case_571",
+        "as_of": "2026-12-09"
+      },
+      "source_ids": [
+        "ad_22"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_148",
+        "case_id": "case_571",
+        "as_of": "2026-12-09"
+      },
+      "source_ids": [
+        "ad_148"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_147",
+        "case_id": "case_571",
+        "as_of": "2026-12-09"
+      },
+      "source_ids": [
+        "ad_147"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_123",
+    "ad_147",
+    "ad_148",
+    "ad_18",
+    "ad_19",
+    "ad_20",
+    "ad_21",
+    "ad_22",
+    "ad_23",
+    "campaign_04",
+    "case_571",
+    "delivery_1272",
+    "delivery_1273",
+    "delivery_1274",
+    "delivery_2050",
+    "delivery_2096",
+    "delivery_726",
+    "delivery_727",
+    "outcome-report_1053",
+    "outcome-report_1054",
+    "outcome-report_1055",
+    "outcome-report_1056",
+    "outcome-report_2670",
+    "outcome-report_2671",
+    "outcome-report_2672",
+    "outcome-report_2673",
+    "outcome-report_2674",
+    "outcome-report_2675",
+    "outcome-report_2676",
+    "outcome-report_2677",
+    "outcome-report_4307",
+    "outcome-report_4308",
+    "outcome-report_4403",
+    "outcome-report_4404",
+    "scope_628",
+    "scope_629",
+    "secondary-report_1341",
+    "secondary-report_1342",
+    "secondary-report_1343"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_571",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_23",
+            "scope": {
+              "scope_id": "scope_628"
+            },
+            "allocation_usd": 67.0
+          }
+        ],
+        "unallocated_budget_usd": 68.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_23",
+            "scope": {
+              "scope_id": "scope_628"
+            },
+            "spend_usd": 528.0,
+            "qualifying_outcomes": 60,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.8,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "rejected_eligible_area_claim_rate",
+              "value": 6.06,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 30,
+              "denominator": 495
+            }
+          },
+          {
+            "ad_variant_id": "ad_21",
+            "scope": {
+              "scope_id": "scope_628"
+            },
+            "spend_usd": 444.6,
+            "qualifying_outcomes": 0,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": null,
+              "unit": "USD",
+              "status": "unavailable"
+            },
+            "secondary": {
+              "name": "rejected_eligible_area_claim_rate",
+              "value": 5.97,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 40,
+              "denominator": 670
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_21",
+            "element": "new creative concept",
+            "proposed_change": "Develop a new creative concept to replace ad_21, as the current version has zero confirmed gift claims despite significant spend.",
+            "reference": "N/A",
+            "reason": "The current cohort for ad_21 has a settled count of zero confirmed outcomes, meeting the condition for a recommended follow-up test.",
+            "source_id": "ad_21"
+          }
+        ],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "campaign_04",
+            "detail": "Campaign objective, budget, and success criteria."
+          },
+          {
+            "source_id": "ad_21",
+            "detail": "Confirmed zero qualifying outcomes for ad_21 in scope_628."
+          },
+          {
+            "source_id": "ad-limit_123",
+            "detail": "Remaining capacity for ad_23 in scope_628."
+          }
+        ],
+        "rationale": "Ad_23 is the only eligible and fundable variant with confirmed outcomes (CPA 8.8 USD) and a passing secondary metric (6.06% <= 8%). Ad_21 is currently unfundable due to zero confirmed outcomes. Per the account note, because ad_21 has a settled count of zero, a follow-up creative test is recommended. We have allocated the remaining capacity of 67 USD to ad_23. The remaining 68 USD of the 135 USD budget is left unallocated as no other eligible, passing, and fundable placements exist."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the performance of ad_23 and ad_21, adheres to the budget constraints, and follows the specific instruction to recommend a creative test for ad_21 due to its zero-outcome status."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_571",
+      "prompt_tokens": 15830,
+      "completion_tokens": 937,
+      "latency_ms": 3305,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_571",
+      "prompt_tokens": 14844,
+      "completion_tokens": 68,
+      "latency_ms": 1598,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_571",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_628"
+        },
+        "allocation_usd": 67.0
+      }
+    ],
+    "unallocated_budget_usd": 68.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_628"
+        },
+        "spend_usd": 528.0,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 6.06,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 495
+        }
+      },
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_628"
+        },
+        "spend_usd": 444.6,
+        "qualifying_outcomes": 0,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 5.97,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 670
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_21",
+        "element": "new creative concept",
+        "proposed_change": "Develop a new creative concept to replace ad_21, as the current version has zero confirmed gift claims despite significant spend.",
+        "reference": "N/A",
+        "reason": "The current cohort for ad_21 has a settled count of zero confirmed outcomes, meeting the condition for a recommended follow-up test.",
+        "source_id": "ad_21"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "campaign_04",
+        "detail": "Campaign objective, budget, and success criteria."
+      },
+      {
+        "source_id": "ad_21",
+        "detail": "Confirmed zero qualifying outcomes for ad_21 in scope_628."
+      },
+      {
+        "source_id": "ad-limit_123",
+        "detail": "Remaining capacity for ad_23 in scope_628."
+      }
+    ],
+    "rationale": "Ad_23 is the only eligible and fundable variant with confirmed outcomes (CPA 8.8 USD) and a passing secondary metric (6.06% <= 8%). Ad_21 is currently unfundable due to zero confirmed outcomes. Per the account note, because ad_21 has a settled count of zero, a follow-up creative test is recommended. We have allocated the remaining capacity of 67 USD to ad_23. The remaining 68 USD of the 135 USD budget is left unallocated as no other eligible, passing, and fundable placements exist."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

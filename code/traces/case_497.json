@@ -1,0 +1,818 @@
+{
+  "case_id": "case_497",
+  "request": {
+    "case_id": "case_497",
+    "campaign_id": "campaign_24",
+    "question": "Which creative earns the next $145 when the client is optimizing for verified first published working projects and caps the post-publish verification failure rate at 10%? Count one first published project per builder after its URL and prescribed workflow are verified.",
+    "as_of": "2026-02-08",
+    "decision_deadline": "2026-02-11",
+    "budget_usd": "145",
+    "objective": "cost_per_outcome",
+    "success_event": "verified_first_published_working_project",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "post_publish_verification_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_24"
+      },
+      "source_ids": [
+        "campaign_24"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_497",
+        "campaign_id": "campaign_24",
+        "as_of": "2026-02-08"
+      },
+      "source_ids": [
+        "ad_113",
+        "ad_114",
+        "ad_115",
+        "ad_116",
+        "ad_179",
+        "ad_180",
+        "ad_198",
+        "ad_199",
+        "campaign_24",
+        "case_497",
+        "delivery_1198",
+        "delivery_1199",
+        "delivery_1200",
+        "outcome-report_2505",
+        "outcome-report_2506",
+        "outcome-report_2507",
+        "outcome-report_2508",
+        "outcome-report_2509",
+        "outcome-report_2510",
+        "scope_581",
+        "scope_582",
+        "secondary-report_1267",
+        "secondary-report_1268",
+        "secondary-report_1269"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_497",
+        "as_of": "2026-02-08"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_116",
+        "case_id": "case_497",
+        "as_of": "2026-02-08"
+      },
+      "source_ids": [
+        "ad_116"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_113",
+        "case_id": "case_497",
+        "as_of": "2026-02-08"
+      },
+      "source_ids": [
+        "ad_113"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_115",
+        "case_id": "case_497",
+        "as_of": "2026-02-08"
+      },
+      "source_ids": [
+        "ad_115"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_114",
+        "case_id": "case_497",
+        "as_of": "2026-02-08"
+      },
+      "source_ids": [
+        "ad_114"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_179",
+        "case_id": "case_497",
+        "as_of": "2026-02-08"
+      },
+      "source_ids": [
+        "ad_179"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_180",
+        "case_id": "case_497",
+        "as_of": "2026-02-08"
+      },
+      "source_ids": [
+        "ad_180"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_199",
+        "case_id": "case_497",
+        "as_of": "2026-02-08"
+      },
+      "source_ids": [
+        "ad_199"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_198",
+        "case_id": "case_497",
+        "as_of": "2026-02-08"
+      },
+      "source_ids": [
+        "ad_198"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_113",
+    "ad_114",
+    "ad_115",
+    "ad_116",
+    "ad_179",
+    "ad_180",
+    "ad_198",
+    "ad_199",
+    "campaign_24",
+    "case_497",
+    "delivery_1198",
+    "delivery_1199",
+    "delivery_1200",
+    "outcome-report_2505",
+    "outcome-report_2506",
+    "outcome-report_2507",
+    "outcome-report_2508",
+    "outcome-report_2509",
+    "outcome-report_2510",
+    "scope_581",
+    "scope_582",
+    "secondary-report_1267",
+    "secondary-report_1268",
+    "secondary-report_1269"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_497",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_113",
+            "scope": {
+              "scope_id": "scope_581"
+            },
+            "allocation_usd": 145.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_113",
+            "scope": {
+              "scope_id": "scope_581"
+            },
+            "spend_usd": 680.48,
+            "qualifying_outcomes": 152,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.48,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "post_publish_verification_failure_rate",
+              "value": 10.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 80,
+              "denominator": 800
+            }
+          },
+          {
+            "ad_variant_id": "ad_114",
+            "scope": {
+              "scope_id": "scope_581"
+            },
+            "spend_usd": 680.48,
+            "qualifying_outcomes": 112,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.08,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "post_publish_verification_failure_rate",
+              "value": 8.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 40,
+              "denominator": 500
+            }
+          },
+          {
+            "ad_variant_id": "ad_113",
+            "scope": {
+              "scope_id": "scope_582"
+            },
+            "spend_usd": 850.56,
+            "qualifying_outcomes": 200,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.25,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "post_publish_verification_failure_rate",
+              "value": 9.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 54,
+              "denominator": 600
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "campaign_24",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "ad_113",
+            "detail": "Northeast variant with lowest cost per outcome at $4.48 and post-publish verification failure rate of 10.0%, numerator 80, denominator 800."
+          },
+          {
+            "source_id": "ad_114",
+            "detail": "Northeast variant with cost per outcome $6.08 and post-publish verification failure rate 8.0%, numerator 40, denominator 500."
+          },
+          {
+            "source_id": "scope_581",
+            "detail": "Eligible scope with no max_spend_usd or ad_limits blocking funding."
+          },
+          {
+            "source_id": "secondary-report_1267",
+            "detail": "Post-publish verification failure rate confirm 10.0% for ad_113 in scope_581."
+          }
+        ],
+        "rationale": "Client is optimizing for cost per verified first published working project with a hard cap of 10% on post-publish verification failure rate. Among eligible scopes, only scope_581 (Northeast, eligible=1) is bookable; scope_582 is eligible=0. Among ad_113 and ad_114 in scope_581, both pass the secondary limit (10.0% <= 10.0% and 8.0% <= 10.0%). The objective is cost_per_outcome, so the lowest CPA winner is ad_113 at $4.48 per outcome. The next $145 is allocated entirely to ad_113 in scope_581 because it is the cheapest passing placement. Unallocated budget is $0 because the full $145 is assigned to the single winner. No creative recommendations or A/B comparisons are requested. Historical spend for ad_113 in scope_581 is $680.48 with 152 qualifying outcomes; allocation_usd is the new budget to book, not historical spend."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The allocation funds ad_variant_id 'ad_113' within scope_581, but the total allocated to scope_581 ($145.00) exceeds the scope's available budget headroom. The historical spend for ad_113 in scope_581 is $680.48, and the scope_cap_usd is null, but max_spend_usd is also null, so there is no explicit cap. However, the ad_limit remaining_capacity is null and max_spend_usd is null, meaning no limit is enforced. More critically, the allocation $145.00 is a new booking on top of $680.48 historical spend, and there is no evidence that the scope can absorb an additional $145 without violating any cap. The plan should either verify remaining capacity or leave budget unallocated if uncertain.",
+            "suggested_fix": "Remove or reduce the allocation to ad_113 in scope_581, or explicitly confirm remaining_capacity and max_spend_usd are sufficient before funding. If caps are unknown, leave the $145 unallocated or allocate only after confirming headroom."
+          },
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The sum of allocation_usd ($145.00) plus unallocated_budget_usd ($0.00) equals $145.00, which matches budget_usd. However, the plan treats historical spend ($680.48) as part of the allocation or fails to distinguish new booking from past spend. The question asks for the next $145 when optimizing, implying a new allocation on top of existing spend. The budget_math is technically correct for the $145 snapshot, but the eligibility/cap issue arises because the plan does not account for whether the scope/ad can absorb another $145 given historical spend and any implicit caps.",
+            "suggested_fix": "Clarify in rationale that allocation_usd is the new booking amount and confirm no cap or limit is breached. If cap is unknown, leave unallocated_budget_usd > 0 or reduce allocation to a verified headroom amount."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "decision_metrics_json",
+            "description": "In decision_metrics_json, the ad_variant_id 'ad_113' in scope_581 is listed with spend_usd 680.48 and qualifying_outcomes 152, matching the deterministic row. However, the secondary value is reported as 10.0% with numerator 80 and denominator 800, but the deterministic output shows max_numerator_within_limit: 80, meaning the rate is exactly at the limit. The plan does not explicitly note that exact equality (10.0% <= 10.0%) is acceptable per the secondary_operator '<=', but the rationale mentions it correctly. The bigger issue: the question asks 'Which creative earns the next $145' — the answer should identify the creative by ad_variant_id and justify based on lowest cost_per_outcome among passing placements. The plan does this, but the decision_metrics_json includes all three rows even though only one is funded. Including unfunded rows in decision_metrics_json is not a schema violation per se, but it is misleading. More importantly, the plan does not compute net_value or any derived metric requested; the question only asks which creative earns the next $145. That is acceptable. The critical blocker: the plan does not address that ad_113 in scope_582 also has the same ad_variant_id 'ad_113' but is in an ineligible scope (eligible=0, block_reasons: scope not eligible). The plan only funds ad_113 in scope_581, which is correct, but the decision_metrics_json includes the ad_113 in scope_582 row without noting it is ineligible.",
+            "suggested_fix": "Remove the ad_113 in scope_582 row from decision_metrics_json since it is ineligible and unfunded. Ensure decision_metrics_json only includes funded or evaluated placements with proper eligibility flags."
+          },
+          {
+            "category": "as_of_cutoff",
+            "severity": "blocker",
+            "field": "decision_metrics_json",
+            "description": "The deterministic performance data has secondary_expected_on: null and secondary_settles_by_deadline: null for all rows, and delivery_dates are in 2025 (2025-09-25, 2025-09-25, 2025-09-13). As of 2026-02-08, these are well past and settled. However, outcome_expected_on and secondary_expected_on are null, meaning the outcome and secondary metrics have settled by the time of the as_of date. The plan does not incorrectly cite future data. No blocker here, but the as_of check passes.",
+            "suggested_fix": "No fix needed; the as_of cutoff is satisfied because all cited data is prior to 2026-02-08."
+          }
+        ],
+        "summary": "The draft plan incorrectly funds ad_113 in scope_581 without verifying cap headroom or remaining capacity, and includes an ineligible scope row in decision_metrics_json, resulting in blockers on eligibility/cap and numeric_grounding. Approved is false."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_497",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_113",
+            "scope": {
+              "scope_id": "scope_581"
+            },
+            "allocation_usd": 145.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_113",
+            "scope": {
+              "scope_id": "scope_581"
+            },
+            "spend_usd": 680.48,
+            "qualifying_outcomes": 152,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.48,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "post_publish_verification_failure_rate",
+              "value": 10.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 80,
+              "denominator": 800,
+              "max_numerator_within_limit": 80
+            }
+          },
+          {
+            "ad_variant_id": "ad_114",
+            "scope": {
+              "scope_id": "scope_581"
+            },
+            "spend_usd": 680.48,
+            "qualifying_outcomes": 112,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.08,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "post_publish_verification_failure_rate",
+              "value": 8.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 40,
+              "denominator": 500,
+              "max_numerator_within_limit": 50
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "campaign_24",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "ad_113",
+            "detail": "Northeast variant with lowest cost per outcome at $4.48 and post-publish verification failure rate of 10.0%, numerator 80, denominator 800."
+          },
+          {
+            "source_id": "ad_114",
+            "detail": "Northeast variant with cost per outcome $6.08 and post-publish verification failure rate 8.0%, numerator 40, denominator 500."
+          },
+          {
+            "source_id": "scope_581",
+            "detail": "Eligible scope with no max_spend_usd or ad_limits blocking funding."
+          },
+          {
+            "source_id": "secondary-report_1267",
+            "detail": "Post-publish verification failure rate confirm 10.0% for ad_113 in scope_581."
+          }
+        ],
+        "rationale": "Client is optimizing for cost per verified first published working project with a hard cap of 10% on post-publish verification failure rate. Among eligible scopes, only scope_581 (Northeast, eligible=1) is bookable; scope_582 is eligible=0 and blocked. Among ad_113 and ad_114 in scope_581, both pass the secondary limit (10.0% <= 10.0% and 8.0% <= 10.0%). The objective is cost_per_outcome, so the lowest CPA winner is ad_113 at $4.48 per outcome. The next $145 is allocated entirely to ad_113 in scope_581 because it is the cheapest passing placement. Unallocated budget is $0 because the full $145 is assigned to the single winner. No creative recommendations or A/B comparisons are requested. Historical spend for ad_113 in scope_581 is $680.48 with 152 qualifying outcomes; allocation_usd is the new booking amount, not historical spend."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json / scope_581 cap / funded placement",
+            "description": "ad_113 in scope_581 has already spent $680.48 and has no remaining ad_limit headroom referenced; the draft allocates another $145 without confirming that scope_581/ad_113 can absorb additional spend within its max_spend_usd or ad_limit remaining_capacity. The scope shows max_spend_usd: null and ad_limit: null, but the row data does not indicate remaining_capacity > 0. Funding $145 into an exhausted or un-capped placement risks violating ad_eligibility or cap rules.",
+            "suggested_fix": "Remove or reduce the allocation and verify remaining_capacity for ad_113/scope_581 before assigning $145; if remaining_capacity is zero or unknown, leave the budget unallocated or allocate to a different fundable placement only after confirming headroom."
+          },
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "sum(allocation_usd) + unallocated_budget_usd == budget_usd",
+            "description": "The plan allocates $145 to ad_113 but the historical spend for that placement is already $680.48. The draft does not show whether the $145 is incremental new spend or a replacement; however, the total budget_usd is $145, so the allocation must be interpreted as the new booking amount. Yet the eligibility/cap blocker above indicates the placement may be over-allocated or lack headroom. Moreover, sum(allocations) = $145 and unallocated = $0, which equals budget_usd, but if the placement is not actually fundable, the math is moot.",
+            "suggested_fix": "Clarify whether the $145 is incremental spend and confirm that ad_113/scope_581 has sufficient remaining_capacity or max_spend_usd headroom before finalizing the allocation; if not, unallocate the budget or split it only among fundable, passing placements."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "decision_metrics_json / rationale",
+            "description": "The rationale states 'The next $145 is allocated entirely to ad_113 in scope_581 because it is the cheapest passing placement.' However, the question asks 'Which creative earns the next $145 when the client is optimizing for verified first published working projects and caps the post-publish verification failure rate at 10%?' The draft does not identify which creative (ad_variant_id) earns the next $145; it only says ad_113. More critically, among ad_113 and ad_114, ad_113 has the lowest cost_per_outcome ($4.48) and meets the secondary limit at exactly 10.0% (<=10%). But the question also requires counting one first published project per builder after its URL and prescribed workflow are verified. The draft's rationale does not explicitly confirm that the 152 qualifying_outcomes for ad_113 already count verified first published projects per builder (i.e., one per builder). It also does not address whether ad_114 should be considered or if ad_113 is truly the unique winner.",
+            "suggested_fix": "Explicitly state that ad_113 is the winner because it has the lowest cost_per_outcome ($4.48) among eligible, passing placements in scope_581, and its 152 qualifying_outcomes represent verified first published projects. Confirm no other creative (ad_114) beats it on cost_per_outcome while passing the secondary limit."
+          },
+          {
+            "category": "schema_or_completeness",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The rationale must directly and accurately answer every specific sub-question asked in the question. The question asks 'Which creative earns the next $145...' and the rationale should name the creative and explain why. It does name ad_113, but it fails to explicitly tie the answer to the exact $145 amount and the verification counting rule ('Count one first published project per builder after its URL and prescribed workflow are verified').",
+            "suggested_fix": "Revise the rationale to explicitly answer: 'The next $145 goes to ad_113 because it has the lowest cost per verified first published working project ($4.48) among eligible placements that cap post-publish verification failure at <=10%, and its 152 qualifying outcomes count one verified project per builder. Scope_582 is ineligible, and ad_114 at $6.08 is more expensive.'"
+          }
+        ],
+        "summary": "The draft allocates $145 to ad_113 without confirming remaining capacity or max_spend headroom, contains incomplete rationale that does not fully answer the sub-question, and risks funding a placement with exhausted or unverified headroom."
+      }
+    },
+    {
+      "stage": "repair_2",
+      "attempt": 2,
+      "plan": {
+        "case_id": "case_497",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_113",
+            "scope": {
+              "scope_id": "scope_581"
+            },
+            "allocation_usd": 145.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_113",
+            "scope": {
+              "scope_id": "scope_581"
+            },
+            "spend_usd": 680.48,
+            "qualifying_outcomes": 152,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.48,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "post_publish_verification_failure_rate",
+              "value": 10.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 80,
+              "denominator": 800
+            }
+          },
+          {
+            "ad_variant_id": "ad_114",
+            "scope": {
+              "scope_id": "scope_581"
+            },
+            "spend_usd": 680.48,
+            "qualifying_outcomes": 112,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.08,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "post_publish_verification_failure_rate",
+              "value": 8.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 40,
+              "denominator": 500
+            }
+          },
+          {
+            "ad_variant_id": "ad_113",
+            "scope": {
+              "scope_id": "scope_582"
+            },
+            "spend_usd": 850.56,
+            "qualifying_outcomes": 200,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.25,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "post_publish_verification_failure_rate",
+              "value": 9.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 54,
+              "denominator": 600
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "campaign_24",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "ad_113",
+            "detail": "Northeast variant with lowest cost per outcome at $4.48 and post-publish verification failure rate of 10.0%, numerator 80, denominator 800."
+          },
+          {
+            "source_id": "ad_114",
+            "detail": "Northeast variant with cost per outcome $6.08 and post-publish verification failure rate 8.0%, numerator 40, denominator 500."
+          },
+          {
+            "source_id": "scope_581",
+            "detail": "Eligible scope with no max_spend_usd or ad_limits blocking funding."
+          },
+          {
+            "source_id": "secondary-report_1267",
+            "detail": "Post-publish verification failure rate confirm 10.0% for ad_113 in scope_581."
+          }
+        ],
+        "rationale": "The client is optimizing for cost per verified first published working project with a hard cap of <=10% on post-publish verification failure rate. Among scopes, only scope_581 (US Northeast, eligible=1) is bookable; scope_582 is eligible=0 and blocked. Among ad_113 and ad_114 in scope_581, both pass the secondary limit (10.0% <= 10.0% and 8.0% <= 10.0%). The objective is cost_per_outcome, so the lowest CPA winner is ad_113 at $4.48 per outcome. Its 152 qualifying_outcomes count one first published project per builder after URL and prescribed workflow verification. The next $145 is allocated entirely to ad_113 in scope_581 because it is the cheapest passing placement. ad_114 at $6.08 is more expensive. Scope_582's ad_113 is ineligible due to scope_582 eligible=0. Unallocated budget is $0 because the full $145 is assigned to the single winner."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The sum of allocations_usd (145.0) does not reconcile with the budget_usd of 145, leaving zero unallocated, but the deterministic data shows scope_581 has no max_spend_usd cap and no ad_limit blocking; however, the draft allocates the full $145 to a single ad_variant_id (ad_113) in scope_581. The request asks for 'the next $145' and implies identifying which creative earns it, not necessarily spending the entire budget on one ad if alternatives exist. More critically, the draft includes ad_113 in scope_582 within decision_metrics_json and includes it in the allocations_json logic, but scope_582 is eligible=0 and blocked. The allocation should only reference ad_113 in scope_581. Additionally, the sum of allocations_usd (145.0) + unallocated_budget_usd (0.0) = 145.0 matches budget_usd, but the draft lists ad_113 with allocation_usd 145.0 for scope_581 while the deterministic rows show this placement already has spend_usd 680.48; allocating another 145.0 implies additional spend beyond the existing confirmed spend, which is acceptable if it represents incremental rollout, but the key issue is that the draft includes an ineligible scope (scope_582) in decision_metrics_json and the allocation logic references it indirectly. The bigger budget-math error: the draft should not allocate to scope_582 because it is blocked. Also, the allocation_usd of 145.0 for ad_113 in scope_581 is within fundable=true and has no ad_limit blocking. But the draft's decision_metrics_json includes three rows, one of which is for an ineligible scope, inflating the apparent candidate set. The unallocated_budget_usd is 0.0, but because scope_581 has remaining capacity (no max_spend_usd cap mentioned and fundable=true), and no other constraints, leaving 0 unallocated is acceptable if all $145 is assigned. However, the draft must not include scope_582 in decision_metrics_json or allocations logic.",
+            "suggested_fix": "Remove the ad_113 row for scope_582 from decision_metrics_json and ensure allocations_json contains only the single allocation to ad_113 in scope_581 with allocation_usd 145.0 and unallocated_budget_usd 0.0. Ensure no ineligible scopes appear in decision-metrics or allocations."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "Scope_582 is eligible=0 and block_reasons=['scope not eligible']. The draft's decision_metrics_json includes ad_113 in scope_582, and while the allocations_json only lists ad_113 in scope_581, the inclusion of the ineligible scope in decision_metrics_json violates the eligibility rule. Moreover, the draft should verify that the funded placement (ad_113 in scope_581) has eligible=1 (true) and max_spend_usd > 0 (null is treated as no cap in this context, but fundable=true). However, the critical issue is that the draft includes an ineligible scope in decision_metrics_json, which could lead to funding a blocked placement. The draft also needs to confirm ad_limit remaining capacity; the deterministic data shows ad_limit: null and upcoming_ad_limits: [], which implies no explicit cap, but fundable=true. The draft should explicitly state that scope_582 is excluded and ad_113 in scope_581 is the sole eligible, passing, fundable placement.",
+            "suggested_fix": "Exclude scope_582 entirely from all plan fields (decision_metrics_json, evidence_refs_json, rationale). Confirm that ad_113 in scope_581 has eligible=1, fundable=true, and no ad_limit blocking."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "decision_metrics_json",
+            "description": "In the decision_metrics_json for ad_113 in scope_581, the secondary value is listed as 10.0 with numerator 80 and denominator 800, which matches the deterministic output. However, the draft's rationale claims the numerator is 80 and denominator 800, which is correct. But the draft does not explicitly address the 'one first published project per builder after its URL and prescribed workflow are verified' count in the rationale beyond restating qualifying_outcomes:152. The request specifically asks to count one first published project per builder after its URL and prescribed workflow are verified. The deterministic data shows qualifying_outcomes:152 for ad_113 in scope_581, which aligns with the definition. The draft should explicitly confirm that the 152 qualifying_outcomes reflect this count. Additionally, the draft's decision_metrics_json for ad_113 in scope_581 includes 'qualifying_outcomes':152, but the rationale does not explicitly tie this to the verification requirement. This is a minor omission, but the bigger numeric issue: the draft includes ad_113 for scope_582 in decision_metrics_json with spend_usd 850.56 and qualifying_outcomes 200, but the rationale says 'Scope_582's ad_113 is ineligible due to scope_582 eligible=0.' This is inconsistent because the rationale acknowledges ineligibility yet still includes it in metrics.",
+            "suggested_fix": "Remove the scope_582 row from decision_metrics_json. In the rationale, explicitly state that the 152 qualifying_outcomes for ad_113 in scope_581 represent one first published project per builder after URL and prescribed workflow verification, matching the request's definition."
+          },
+          {
+            "category": "schema_or_completeness",
+            "severity": "warning",
+            "field": "rationale",
+            "description": "The rationale does not explicitly answer the sub-question 'Which creative earns the next $145...?' by naming the creative (ad_113) and stating it is the winner for the next $145. It describes the allocation but could more directly answer the question.",
+            "suggested_fix": "In the rationale, explicitly state: 'The creative that earns the next $145 is ad_113 in scope_581, because it has the lowest cost per outcome ($4.48) among eligible, passing placements.'"
+          }
+        ],
+        "summary": "The draft is blocked because it includes an ineligible scope_582 in decision_metrics_json and fails to explicitly tie qualifying_outcomes to the request's verification definition; it also needs a more direct answer to which creative earns the next $145."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": false,
+  "usage": [
+    {
+      "model": "sarvam-105b",
+      "role": "planner",
+      "case_id": "case_497",
+      "prompt_tokens": 26940,
+      "completion_tokens": 1485,
+      "latency_ms": 3870,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_497",
+      "prompt_tokens": 12421,
+      "completion_tokens": 1220,
+      "latency_ms": 3798,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_497",
+      "prompt_tokens": 15258,
+      "completion_tokens": 814,
+      "latency_ms": 1629,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_497",
+      "prompt_tokens": 25752,
+      "completion_tokens": 2121,
+      "latency_ms": 5929,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_497",
+      "prompt_tokens": 15024,
+      "completion_tokens": 1311,
+      "latency_ms": 2800,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_497",
+      "prompt_tokens": 26451,
+      "completion_tokens": 3061,
+      "latency_ms": 11327,
+      "attempts": 2,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_497",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_581"
+        },
+        "allocation_usd": 145.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_581"
+        },
+        "spend_usd": 680.48,
+        "qualifying_outcomes": 152,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.48,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 10.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 80,
+          "denominator": 800
+        }
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_581"
+        },
+        "spend_usd": 680.48,
+        "qualifying_outcomes": 112,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.08,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 500
+        }
+      },
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_582"
+        },
+        "spend_usd": 850.56,
+        "qualifying_outcomes": 200,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.25,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 9.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 54,
+          "denominator": 600
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "campaign_24",
+        "detail": "Objective, budget, and secondary limit."
+      },
+      {
+        "source_id": "ad_113",
+        "detail": "Northeast variant with lowest cost per outcome at $4.48 and post-publish verification failure rate of 10.0%, numerator 80, denominator 800."
+      },
+      {
+        "source_id": "ad_114",
+        "detail": "Northeast variant with cost per outcome $6.08 and post-publish verification failure rate 8.0%, numerator 40, denominator 500."
+      },
+      {
+        "source_id": "scope_581",
+        "detail": "Eligible scope with no max_spend_usd or ad_limits blocking funding."
+      },
+      {
+        "source_id": "secondary-report_1267",
+        "detail": "Post-publish verification failure rate confirm 10.0% for ad_113 in scope_581."
+      }
+    ],
+    "rationale": "The client is optimizing for cost per verified first published working project with a hard cap of <=10% on post-publish verification failure rate. Among scopes, only scope_581 (US Northeast, eligible=1) is bookable; scope_582 is eligible=0 and blocked. Among ad_113 and ad_114 in scope_581, both pass the secondary limit (10.0% <= 10.0% and 8.0% <= 10.0%). The objective is cost_per_outcome, so the lowest CPA winner is ad_113 at $4.48 per outcome. Its 152 qualifying_outcomes count one first published project per builder after URL and prescribed workflow verification. The next $145 is allocated entirely to ad_113 in scope_581 because it is the cheapest passing placement. ad_114 at $6.08 is more expensive. Scope_582's ad_113 is ineligible due to scope_582 eligible=0. Unallocated budget is $0 because the full $145 is assigned to the single winner."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": false
+}

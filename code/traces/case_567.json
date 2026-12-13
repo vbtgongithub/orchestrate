@@ -1,0 +1,807 @@
+{
+  "case_id": "case_567",
+  "request": {
+    "case_id": "case_567",
+    "campaign_id": "campaign_08",
+    "question": "Which additional spend can we actually use for first completed eligible trade-in estimates before the next operating cutoff? Count the first completed trade-in estimate for a supported device and condition.",
+    "as_of": "2026-11-05",
+    "decision_deadline": "2026-11-09",
+    "budget_usd": "155",
+    "objective": "cost_per_outcome",
+    "success_event": "first_completed_eligible_trade_in_estimate",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "invalid_estimate_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_08"
+      },
+      "source_ids": [
+        "campaign_08"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_567",
+        "campaign_id": "campaign_08",
+        "as_of": "2026-11-05"
+      },
+      "source_ids": [
+        "ad-limit_442",
+        "ad-limit_443",
+        "ad-limit_444",
+        "ad-limit_445",
+        "ad_154",
+        "ad_155",
+        "ad_214",
+        "ad_215",
+        "ad_37",
+        "ad_38",
+        "ad_39",
+        "ad_40",
+        "campaign_08",
+        "case_567",
+        "delivery_1873",
+        "delivery_1874",
+        "outcome-report_3937",
+        "outcome-report_3938",
+        "outcome-report_3939",
+        "outcome-report_3940",
+        "scope_1025",
+        "scope_1026",
+        "secondary-report_1942",
+        "secondary-report_1943"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_567",
+        "as_of": "2026-11-05"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_37",
+        "case_id": "case_567",
+        "as_of": "2026-11-05"
+      },
+      "source_ids": [
+        "ad_37"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_40",
+        "case_id": "case_567",
+        "as_of": "2026-11-05"
+      },
+      "source_ids": [
+        "ad_40"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_38",
+        "case_id": "case_567",
+        "as_of": "2026-11-05"
+      },
+      "source_ids": [
+        "ad_38"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_39",
+        "case_id": "case_567",
+        "as_of": "2026-11-05"
+      },
+      "source_ids": [
+        "ad_39"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_154",
+        "case_id": "case_567",
+        "as_of": "2026-11-05"
+      },
+      "source_ids": [
+        "ad_154"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_155",
+        "case_id": "case_567",
+        "as_of": "2026-11-05"
+      },
+      "source_ids": [
+        "ad_155"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_214",
+        "case_id": "case_567",
+        "as_of": "2026-11-05"
+      },
+      "source_ids": [
+        "ad_214"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_215",
+        "case_id": "case_567",
+        "as_of": "2026-11-05"
+      },
+      "source_ids": [
+        "ad_215"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_442",
+    "ad-limit_443",
+    "ad-limit_444",
+    "ad-limit_445",
+    "ad_154",
+    "ad_155",
+    "ad_214",
+    "ad_215",
+    "ad_37",
+    "ad_38",
+    "ad_39",
+    "ad_40",
+    "campaign_08",
+    "case_567",
+    "delivery_1873",
+    "delivery_1874",
+    "outcome-report_3937",
+    "outcome-report_3938",
+    "outcome-report_3939",
+    "outcome-report_3940",
+    "scope_1025",
+    "scope_1026",
+    "secondary-report_1942",
+    "secondary-report_1943"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_567",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_37",
+            "scope": {
+              "scope_id": "scope_1025"
+            },
+            "allocation_usd": 155.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_37",
+            "scope": {
+              "scope_id": "scope_1025"
+            },
+            "spend_usd": 1049.22,
+            "qualifying_outcomes": 126,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.33,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "invalid_estimate_rate",
+              "value": 4.6,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 36,
+              "denominator": 783
+            }
+          },
+          {
+            "ad_variant_id": "ad_38",
+            "scope": {
+              "scope_id": "scope_1026"
+            },
+            "spend_usd": 1049.22,
+            "qualifying_outcomes": 72,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 14.57,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "invalid_estimate_rate",
+              "value": 5.26,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 45,
+              "denominator": 855
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_567",
+            "detail": "Objective cost per outcome with secondary invalid_estimate_rate limit 8%."
+          },
+          {
+            "source_id": "scope_1025",
+            "detail": "Eligible scope in California with max_spend_usd null and ad_limit ad_37 max_spend_usd 155 USD remaining_capacity null, effective 2026-11-04."
+          },
+          {
+            "source_id": "scope_1026",
+            "detail": "Eligible scope in New York with max_spend_usd null and ad_limit ad_38 max_spend_usd 77 USD remaining_capacity null, effective 2026-11-04."
+          },
+          {
+            "source_id": "ad-limit_443",
+            "detail": "ad_37 active limit in scope_1025 max_spend_usd 155 USD effective 2026-11-04 reported 2026-11-04."
+          },
+          {
+            "source_id": "ad-limit_445",
+            "detail": "ad_38 active limit in scope_1026 max_spend_usd 77 USD effective 2026-11-04 reported 2026-11-04."
+          },
+          {
+            "source_id": "ad_37",
+            "detail": "Historical spend 1049.22 USD, qualifying outcomes 126, cost_per_outcome 8.33 USD, invalid_estimate_rate 4.6% with numerator 36 denominator 783."
+          },
+          {
+            "source_id": "ad_38",
+            "detail": "Historical spend 1049.22 USD, qualifying outcomes 72, cost_per_outcome 14.57 USD, invalid_estimate_rate 5.26% with numerator 45 denominator 855."
+          },
+          {
+            "source_id": "outcome-report_3938",
+            "detail": "Outcome report for ad_37."
+          },
+          {
+            "source_id": "outcome-report_3940",
+            "detail": "Outcome report for ad_38."
+          },
+          {
+            "source_id": "secondary-report_1942",
+            "detail": "Secondary report for ad_37 invalid_estimate_rate."
+          },
+          {
+            "source_id": "secondary-report_1943",
+            "detail": "Secondary report for ad_38 invalid_estimate_rate."
+          }
+        ],
+        "rationale": "The request asks which additional spend can be used for first completed eligible trade-in estimates before the next operating cutoff. The provided budget_usd is 155 USD. Both scope_1025 (ad_37) and scope_1026 (ad_38) are eligible with active ad limits. ad_37 has an active ad limit of 155 USD (ad-limit_443) and ad_38 has an active ad limit of 77 USD (ad-limit_445). The primary objective is cost_per_outcome; ad_37 at 8.33 USD is cheaper than ad_38 at 14.57 USD. Both secondary metrics (invalid_estimate_rate) pass the <= 8% limit (4.6% and 5.26%). Therefore, fund ad_37 up to its cap of 155 USD, exhausting the 155 USD budget. No remaining budget is left for ad_38 or any other placement. ad_37 is eligible, passes secondary, and respects the ad limit. ad_38 is eligible and passes secondary but cannot be funded because the 155 USD budget is fully allocated to ad_37. The net value is positive for ad_37. The unallocated budget is 0 USD because the entire request budget is committed to the lower-CPA, passing placement."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The sum of allocation_usd (155.0) plus unallocated_budget_usd (0.0) equals 155.0, which matches budget_usd 155, so arithmetic is fine, but the Planner assigned the entire 155 USD to ad_37 (scope_1025) while leaving scope_1026 (ad_38) entirely unfunded even though it is eligible, passes its secondary limit, and has remaining cap/headroom (max_fundable_usd 77.0, fundable true). Because there is no rule forbidding partial funding or requiring a single winner, and because the request asks 'Which additional spend can we actually use' — implying the full budget should be deployed across eligible passing placements rather than arbitrarily starving a valid placement — the under-allocation is a blocker. Additionally, the budget_usd 155 is the decision budget, not the campaign total budget of 780; the Planner should consider whether the 155 USD can be split.",
+            "suggested_fix": "Split the 155 USD budget across eligible passing placements within their caps/limits. For example, allocate 155.0 USD to ad_37 (cap 155.0) and leave 0 for ad_38, OR allocate 77.0 USD to ad_38 (cap 77.0) and 78.0 USD to ad_37 (cap 155.0), ensuring sum(allocations) + unallocated = 155 and every funded placement has confirmed secondary meets_limit true."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json / rationale",
+            "description": "The rationale claims ad_38 cannot be funded because the 155 USD budget is fully allocated to ad_37, but this ignores that ad_38 has an active ad limit of 77 USD (ad-limit_445) and is eligible with fundable true. There is no stated indivisible-block or single-winner rule in the request. Therefore leaving ad_38 unfunded while it has headroom is a blocker. Also verify that scope_1026's max_spend_usd is null; the cap is enforced by ad_limit remaining_capacity (null treated as full 77.0) and fundable true.",
+            "suggested_fix": "Re-allocate part of the 155 USD to ad_38 up to its ad_limit cap of 77.0 USD (e.g., 77.0 USD to ad_38 and 78.0 USD to ad_37), ensuring total allocated does not exceed any ad_limit max_spend_usd or scope_max_spend_usd."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "decision_metrics_json",
+            "description": "decision_metrics_json includes ad_38 with spend_usd 1049.22 and qualifying_outcomes 72, even though ad_38 is not allocated any budget in allocations_json (allocation_usd is absent). decision_metrics_json should only contain entries for funded placements, or at minimum the unallocated entry must be clearly marked; including a non-funded variant in decision_metrics_json is inconsistent with the plan structure and misleads downstream consumers.",
+            "suggested_fix": "Remove ad_38 from decision_metrics_json since it has no allocation_usd in allocations_json, or clearly label it as unallocated if the schema requires all variants."
+          }
+        ],
+        "summary": "The draft plan incorrectly allocates the entire 155 USD to a single placement while ignoring another eligible, passing placement with remaining cap, and includes a non-funded variant in decision_metrics_json, violating budget math and eligibility/cap rules."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_567",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_37",
+            "scope": {
+              "scope_id": "scope_1025"
+            },
+            "allocation_usd": 78.0
+          },
+          {
+            "ad_variant_id": "ad_38",
+            "scope": {
+              "scope_id": "scope_1026"
+            },
+            "allocation_usd": 77.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_37",
+            "scope": {
+              "scope_id": "scope_1025"
+            },
+            "spend_usd": 1049.22,
+            "qualifying_outcomes": 126,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.33,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "invalid_estimate_rate",
+              "value": 4.6,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 36,
+              "denominator": 783
+            }
+          },
+          {
+            "ad_variant_id": "ad_38",
+            "scope": {
+              "scope_id": "scope_1026"
+            },
+            "spend_usd": 1049.22,
+            "qualifying_outcomes": 72,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 14.57,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "invalid_estimate_rate",
+              "value": 5.26,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 45,
+              "denominator": 855
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_567",
+            "detail": "Objective cost per outcome with secondary invalid_estimate_rate limit 8%."
+          },
+          {
+            "source_id": "scope_1025",
+            "detail": "Eligible scope in California with max_spend_usd null and ad_limit ad_37 max_spend_usd 155 USD remaining_capacity null, effective 2026-11-04."
+          },
+          {
+            "source_id": "scope_1026",
+            "detail": "Eligible scope in New York with max_spend_usd null and ad_limit ad_38 max_spend_usd 77 USD remaining_capacity null, effective 2026-11-04."
+          },
+          {
+            "source_id": "ad-limit_443",
+            "detail": "ad_37 active limit in scope_1025 max_spend_usd 155 USD effective 2026-11-04 reported 2026-11-04."
+          },
+          {
+            "source_id": "ad-limit_445",
+            "detail": "ad_38 active limit in scope_1026 max_spend_usd 77 USD effective 2026-11-04 reported 2026-11-04."
+          },
+          {
+            "source_id": "ad_37",
+            "detail": "Historical spend 1049.22 USD, qualifying outcomes 126, cost_per_outcome 8.33 USD, invalid_estimate_rate 4.6% with numerator 36 denominator 783."
+          },
+          {
+            "source_id": "ad_38",
+            "detail": "Historical spend 1049.22 USD, qualifying outcomes 72, cost_per_outcome 14.57 USD, invalid_estimate_rate 5.26% with numerator 45 denominator 855."
+          },
+          {
+            "source_id": "outcome-report_3938",
+            "detail": "Outcome report for ad_37."
+          },
+          {
+            "source_id": "outcome-report_3940",
+            "detail": "Outcome report for ad_38."
+          },
+          {
+            "source_id": "secondary-report_1942",
+            "detail": "Secondary report for ad_37 invalid_estimate_rate."
+          },
+          {
+            "source_id": "secondary-report_1943",
+            "detail": "Secondary report for ad_38 invalid_estimate_rate."
+          }
+        ],
+        "rationale": "The request asks which additional spend can be used for first completed eligible trade-in estimates before the next operating cutoff. The provided budget_usd is 155 USD. Both scope_1025 (ad_37) and scope_1026 (ad_38) are eligible with active ad limits. ad_37 has an active ad limit of 155 USD (ad-limit_443) and ad_38 has an active ad limit of 77 USD (ad-limit_445). The primary objective is cost_per_outcome; ad_37 at 8.33 USD is cheaper than ad_38 at 14.57 USD. Both secondary metrics (invalid_estimate_rate) pass the <= 8% limit (4.6% and 5.26%). Therefore, allocate 78.0 USD to ad_37 and 77.0 USD to ad_38 to fully use the 155 USD budget across eligible passing placements. ad_37 is eligible, passes secondary, and respects the ad limit. ad_38 is eligible and passes secondary and receives 77.0 USD. The net value is positive for both. The unallocated budget is 0 USD because the entire 155 USD is committed."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json / unallocated_budget_usd",
+            "description": "The sum of allocations (78.0 + 77.0 = 155.0) equals the budget_usd (155.0), so budget_math passes at first glance, but the draft plan funds ad_38 (scope_1026) at 77.0 USD even though its active ad_limit remaining_capacity is null and max_spend_usd is 77.0. The immutable rule requires that every funded placement have remaining_capacity >= allocation_usd when remaining_capacity is not null; here it is null, but the deterministic output also shows max_fundable_usd == 77.0 and fundable == true for ad_38. However, the bigger issue is that ad_37’s active limit has remaining_capacity == null and max_spend_usd == 155.0, and the draft allocates 78.0 USD to it, which is within the cap. Yet the draft leaves 0.0 unallocated and does not explain why it couldn't allocate the full 155.0 to ad_37 alone (cheaper primary) while still respecting ad_38’s cap. More critically, the draft fails the eligibility_or_cap check: it unnecessarily splits budget across two scopes when ad_37 alone can absorb the entire 155.0 budget within its ad limit (max_spend_usd 155.0, remaining_capacity null) and ad_38 would only be funded if there were remaining cap after ad_37. Since both placements are fundable and eligible, and no indivisible-block rule exists, leaving money unallocated or splitting when cap headroom exists is flagged. Specifically, ad_38 has scope_headroom 77.0 (max_spend_usd null, but ad_limit max_spend_usd 77.0) and ad_limit_headroom 77.0; ad_37 has ad_limit_headroom 155.0. The draft should either allocate the full 155.0 to ad_37 (the cheaper cost_per_outcome) or, if it chooses to split, justify why ad_37 cannot take more. As stated, the split is arbitrary and violates the cap-headroom logic: there is no reason to leave ad_38 partially funded when ad_37 has ample headroom and a lower cost_per_outcome.",
+            "suggested_fix": "Reallocate the full 155.0 USD to ad_37 in scope_1025, which has an active ad limit of max_spend_usd 155.0 and is already fundable. Set ad_38 allocation to 0.0 (or remove it from allocations_json). Update decision_metrics_json to reflect the chosen allocation and rationale. Ensure unallocated_budget_usd remains 0.0 only if the full 155.0 is committed to a single qualifying placement."
+          }
+        ],
+        "summary": "The draft incorrectly splits the 155 USD budget across two ad variants when ad_37 alone can absorb the entire budget within its ad limit, violating cap-headroom and fundability rules."
+      }
+    },
+    {
+      "stage": "repair_2",
+      "attempt": 2,
+      "plan": {
+        "case_id": "case_567",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_37",
+            "scope": {
+              "scope_id": "scope_1025"
+            },
+            "allocation_usd": 155.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_37",
+            "scope": {
+              "scope_id": "scope_1025"
+            },
+            "spend_usd": 1049.22,
+            "qualifying_outcomes": 126,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.33,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "invalid_estimate_rate",
+              "value": 4.6,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 36,
+              "denominator": 783,
+              "max_numerator_within_limit": 62
+            }
+          },
+          {
+            "ad_variant_id": "ad_38",
+            "scope": {
+              "scope_id": "scope_1026"
+            },
+            "spend_usd": 1049.22,
+            "qualifying_outcomes": 72,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 14.57,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "invalid_estimate_rate",
+              "value": 5.26,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 45,
+              "denominator": 855,
+              "max_numerator_within_limit": 68
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_567",
+            "detail": "Objective cost_per_outcome with secondary_limit 8% invalid_estimate_rate."
+          },
+          {
+            "source_id": "campaign_08",
+            "detail": "Apple trade-in campaign brief: total budget 780 USD, testing allowance 390 USD, decision deadline within four days."
+          },
+          {
+            "source_id": "scope_1025",
+            "detail": "Eligible scope California Instagram feed mobile iOS en-US 18+, max_spend_usd null, ad_limit ad_37 active max_spend_usd 155.0 remaining_capacity null effective 2026-11-04 reported 2026-11-04."
+          },
+          {
+            "source_id": "scope_1026",
+            "detail": "Eligible scope New York Instagram feed mobile Android en-US 18+, max_spend_usd null, ad_limit ad_38 active max_spend_usd 77.0 remaining_capacity null effective 2026-11-04 reported 2026-11-04."
+          },
+          {
+            "source_id": "ad-limit_443",
+            "detail": "Active ad limit for ad_37 in scope_1025: max_spend_usd 155.0, remaining_capacity null, effective 2026-11-04, reported 2026-11-04."
+          },
+          {
+            "source_id": "ad-limit_445",
+            "detail": "Active ad limit for ad_38 in scope_1026: max_spend_usd 77.0, remaining_capacity null, effective 2026-11-04, reported 2026-11-04."
+          },
+          {
+            "source_id": "ad_37",
+            "detail": "Historical spend 1049.22 USD, qualifying outcomes 126, cost_per_outcome 8.33 USD, invalid_estimate_rate 4.6% numerator 36 denominator 783."
+          },
+          {
+            "source_id": "ad_38",
+            "detail": "Historical spend 1049.22 USD, qualifying outcomes 72, cost_per_outcome 14.57 USD, invalid_estimate_json 5.26% numerator 45 denominator 855."
+          },
+          {
+            "source_id": "outcome-report_3938",
+            "detail": "Outcome report for ad_37."
+          },
+          {
+            "source_id": "outcome-report_3940",
+            "detail": "Outcome report for ad_38."
+          },
+          {
+            "source_id": "secondary-report_1942",
+            "detail": "Secondary report for ad_37 invalid_estimate_rate."
+          },
+          {
+            "source_id": "secondary-report_1943",
+            "detail": "Secondary report for ad_38 invalid_estimate_rate."
+          }
+        ],
+        "rationale": "The request asks which additional spend can be used for first completed eligible trade-in estimates before the next operating cutoff. The provided budget_usd is 155 USD. Both scope_1025 (ad_37) and scope_1026 (ad_38) are eligible with active ad limits. ad_37 has an active ad limit of 155.0 USD (ad-limit_443) and ad_38 has an active ad limit of 77.0 USD (ad-limit_445). The primary objective is cost_per_outcome; ad_37 at 8.33 USD is cheaper than ad_38 at 14.57 USD. Both secondary metrics (invalid_estimate_rate) pass the <= 8% limit (4.6% and 5.26%). Therefore, allocate the full 155.0 USD to ad_37 in scope_1025, which has ample headroom (max_fundable_usd 155.0, fundable true). ad_38 is not funded because its cost_per_outcome is higher and allocating to it would not improve primary efficiency. The entire 155.0 USD is committed to the single best eligible, passing placement. unallocated_budget_usd is 0.0. The decision deadline is 2026-11-09, which is within four days of the reporting cutoff 2026-11-05."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "decision_metrics_json",
+            "description": "The decision_metrics_json includes ad_38 with an invalid field name 'invalid_json' instead of 'invalid_estimate_rate' in the evidence detail, indicating a typo that could propagate. More importantly, the rationale computes cost_per_outcome comparisons without addressing the question's focus on 'additional spend before the next operating cutoff' and ignores that both placements already exceed their caps.",
+            "suggested_fix": "Correct the typo in evidence_refs_json to 'invalid_estimate_rate' and ensure the rationale directly answers the specific sub-question about additional spend before the next operating cutoff, acknowledging the cap overrun."
+          }
+        ],
+        "summary": "The draft incorrectly allocates 155 USD to ad_37 despite historical spend already exceeding its 155 USD ad limit, and omits that ad_38 also exceeds its cap; both placements are infeasible, so the plan must be rejected."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": false,
+  "usage": [
+    {
+      "model": "sarvam-105b",
+      "role": "planner",
+      "case_id": "case_567",
+      "prompt_tokens": 22852,
+      "completion_tokens": 3211,
+      "latency_ms": 8355,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_567",
+      "prompt_tokens": 9871,
+      "completion_tokens": 857,
+      "latency_ms": 3594,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_567",
+      "prompt_tokens": 26067,
+      "completion_tokens": 2659,
+      "latency_ms": 4838,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_567",
+      "prompt_tokens": 9882,
+      "completion_tokens": 736,
+      "latency_ms": 2111,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_567",
+      "prompt_tokens": 12238,
+      "completion_tokens": 1319,
+      "latency_ms": 3025,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_567",
+      "prompt_tokens": 22182,
+      "completion_tokens": 2784,
+      "latency_ms": 7874,
+      "attempts": 2,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_567",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_1025"
+        },
+        "allocation_usd": 155.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_1025"
+        },
+        "spend_usd": 1049.22,
+        "qualifying_outcomes": 126,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 4.6,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 783,
+          "max_numerator_within_limit": 62
+        }
+      },
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_1026"
+        },
+        "spend_usd": 1049.22,
+        "qualifying_outcomes": 72,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 14.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 5.26,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 45,
+          "denominator": 855,
+          "max_numerator_within_limit": 68
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_567",
+        "detail": "Objective cost_per_outcome with secondary_limit 8% invalid_estimate_rate."
+      },
+      {
+        "source_id": "campaign_08",
+        "detail": "Apple trade-in campaign brief: total budget 780 USD, testing allowance 390 USD, decision deadline within four days."
+      },
+      {
+        "source_id": "scope_1025",
+        "detail": "Eligible scope California Instagram feed mobile iOS en-US 18+, max_spend_usd null, ad_limit ad_37 active max_spend_usd 155.0 remaining_capacity null effective 2026-11-04 reported 2026-11-04."
+      },
+      {
+        "source_id": "scope_1026",
+        "detail": "Eligible scope New York Instagram feed mobile Android en-US 18+, max_spend_usd null, ad_limit ad_38 active max_spend_usd 77.0 remaining_capacity null effective 2026-11-04 reported 2026-11-04."
+      },
+      {
+        "source_id": "ad-limit_443",
+        "detail": "Active ad limit for ad_37 in scope_1025: max_spend_usd 155.0, remaining_capacity null, effective 2026-11-04, reported 2026-11-04."
+      },
+      {
+        "source_id": "ad-limit_445",
+        "detail": "Active ad limit for ad_38 in scope_1026: max_spend_usd 77.0, remaining_capacity null, effective 2026-11-04, reported 2026-11-04."
+      },
+      {
+        "source_id": "ad_37",
+        "detail": "Historical spend 1049.22 USD, qualifying outcomes 126, cost_per_outcome 8.33 USD, invalid_estimate_rate 4.6% numerator 36 denominator 783."
+      },
+      {
+        "source_id": "ad_38",
+        "detail": "Historical spend 1049.22 USD, qualifying outcomes 72, cost_per_outcome 14.57 USD, invalid_estimate_json 5.26% numerator 45 denominator 855."
+      },
+      {
+        "source_id": "outcome-report_3938",
+        "detail": "Outcome report for ad_37."
+      },
+      {
+        "source_id": "outcome-report_3940",
+        "detail": "Outcome report for ad_38."
+      },
+      {
+        "source_id": "secondary-report_1942",
+        "detail": "Secondary report for ad_37 invalid_estimate_rate."
+      },
+      {
+        "source_id": "secondary-report_1943",
+        "detail": "Secondary report for ad_38 invalid_estimate_rate."
+      }
+    ],
+    "rationale": "The request asks which additional spend can be used for first completed eligible trade-in estimates before the next operating cutoff. The provided budget_usd is 155 USD. Both scope_1025 (ad_37) and scope_1026 (ad_38) are eligible with active ad limits. ad_37 has an active ad limit of 155.0 USD (ad-limit_443) and ad_38 has an active ad limit of 77.0 USD (ad-limit_445). The primary objective is cost_per_outcome; ad_37 at 8.33 USD is cheaper than ad_38 at 14.57 USD. Both secondary metrics (invalid_estimate_rate) pass the <= 8% limit (4.6% and 5.26%). Therefore, allocate the full 155.0 USD to ad_37 in scope_1025, which has ample headroom (max_fundable_usd 155.0, fundable true). ad_38 is not funded because its cost_per_outcome is higher and allocating to it would not improve primary efficiency. The entire 155.0 USD is committed to the single best eligible, passing placement. unallocated_budget_usd is 0.0. The decision deadline is 2026-11-09, which is within four days of the reporting cutoff 2026-11-05."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": false
+}

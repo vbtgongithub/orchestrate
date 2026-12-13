@@ -1,0 +1,492 @@
+{
+  "case_id": "case_158",
+  "request": {
+    "case_id": "case_158",
+    "campaign_id": "campaign_26",
+    "question": "We can run one more $155 block for Bose. This request is to maximize the contribution from retained eligible units while preserving our service limit. Which product should lead? Calculate value using the signed contribution per qualifying unit for each product. The signed contribution terms published and effective on 2026-06-16 are $22 per qualifying unit for ad_123 and $25 for ad_124. These amounts already reflect returns and offer credits. Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+    "as_of": "2026-06-17",
+    "decision_deadline": "2026-06-20",
+    "budget_usd": "155",
+    "objective": "net_value",
+    "success_event": "retained_eligible_coastal_collection_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "coastal_collection_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_26"
+      },
+      "source_ids": [
+        "campaign_26"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_158",
+        "campaign_id": "campaign_26",
+        "as_of": "2026-06-17"
+      },
+      "source_ids": [
+        "ad_123",
+        "ad_124",
+        "ad_125",
+        "ad_126",
+        "ad_182",
+        "campaign_26",
+        "case_158",
+        "delivery_2383",
+        "delivery_2384",
+        "outcome-report_5001",
+        "outcome-report_5002",
+        "outcome-report_5003",
+        "outcome-report_5004",
+        "scope_1387",
+        "secondary-report_2394",
+        "secondary-report_2395"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_158",
+        "as_of": "2026-06-17"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_123",
+        "case_id": "case_158",
+        "as_of": "2026-06-17"
+      },
+      "source_ids": [
+        "ad_123"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_125",
+        "case_id": "case_158",
+        "as_of": "2026-06-17"
+      },
+      "source_ids": [
+        "ad_125"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_124",
+        "case_id": "case_158",
+        "as_of": "2026-06-17"
+      },
+      "source_ids": [
+        "ad_124"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_126",
+        "case_id": "case_158",
+        "as_of": "2026-06-17"
+      },
+      "source_ids": [
+        "ad_126"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_182",
+        "case_id": "case_158",
+        "as_of": "2026-06-17"
+      },
+      "source_ids": [
+        "ad_182"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_123",
+    "ad_124",
+    "ad_125",
+    "ad_126",
+    "ad_182",
+    "campaign_26",
+    "case_158",
+    "delivery_2383",
+    "delivery_2384",
+    "outcome-report_5001",
+    "outcome-report_5002",
+    "outcome-report_5003",
+    "outcome-report_5004",
+    "scope_1387",
+    "secondary-report_2394",
+    "secondary-report_2395"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_158",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_124",
+            "scope": {
+              "scope_id": "scope_1387"
+            },
+            "allocation_usd": 155.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_124",
+            "scope": {
+              "scope_id": "scope_1387"
+            },
+            "spend_usd": 996.93,
+            "qualifying_outcomes": 176,
+            "primary": {
+              "name": "net_value",
+              "value": 3403.07,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "coastal_collection_return_rate",
+              "value": 4.17,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 30,
+              "denominator": 720
+            }
+          },
+          {
+            "ad_variant_id": "ad_123",
+            "scope": {
+              "scope_id": "scope_1387"
+            },
+            "spend_usd": 996.93,
+            "qualifying_outcomes": 220,
+            "primary": {
+              "name": "net_value",
+              "value": 3843.07,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "coastal_collection_return_rate",
+              "value": 5.13,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 44,
+              "denominator": 858
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_158",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "campaign_26",
+            "detail": "Campaign brief and success criteria."
+          },
+          {
+            "source_id": "scope_1387",
+            "detail": "Scope eligibility and max spend."
+          },
+          {
+            "source_id": "ad_123",
+            "detail": "Performance metrics and unit value for ad_123."
+          },
+          {
+            "source_id": "ad_124",
+            "detail": "Performance metrics and unit value for ad_124."
+          }
+        ],
+        "rationale": "To maximize net contribution, we evaluated the signed contribution per qualifying unit. ad_124 offers a higher contribution of $25 per unit compared to $22 for ad_123. Both variants meet the secondary return rate limit of <= 8% (ad_124 at 4.17%, ad_123 at 5.13%). Given the $155 block constraint and the objective to maximize net value, ad_124 is the superior choice for the final allocation."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The Planner failed to calculate the expected net value for the $155 block as requested. The objective is to maximize contribution from retained units; simply choosing the higher unit value ($25 vs $22) ignores the historical conversion rate (qualifying outcomes / spend) which determines how many units the $155 block will actually generate.",
+            "suggested_fix": "Calculate the expected outcomes for the $155 block for each ad (e.g., (outcomes/spend) * 155) and multiply by the unit value ($22 or $25) to determine which variant yields the higher total net value for the specific $155 investment."
+          }
+        ],
+        "summary": "The plan incorrectly assumes higher unit value equates to higher total net value without accounting for the conversion rate of the ad variants."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_158",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_123",
+            "scope": {
+              "scope_id": "scope_1387"
+            },
+            "allocation_usd": 155.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_123",
+            "scope": {
+              "scope_id": "scope_1387"
+            },
+            "spend_usd": 996.93,
+            "qualifying_outcomes": 220,
+            "primary": {
+              "name": "net_value",
+              "value": 3843.07,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "coastal_collection_return_rate",
+              "value": 5.13,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 44,
+              "denominator": 858
+            }
+          },
+          {
+            "ad_variant_id": "ad_124",
+            "scope": {
+              "scope_id": "scope_1387"
+            },
+            "spend_usd": 996.93,
+            "qualifying_outcomes": 176,
+            "primary": {
+              "name": "net_value",
+              "value": 3403.07,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "coastal_collection_return_rate",
+              "value": 4.17,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 30,
+              "denominator": 720
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_158",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "campaign_26",
+            "detail": "Campaign brief and success criteria."
+          },
+          {
+            "source_id": "scope_1387",
+            "detail": "Scope eligibility and max spend."
+          },
+          {
+            "source_id": "ad_123",
+            "detail": "Performance metrics and unit value for ad_123."
+          },
+          {
+            "source_id": "ad_124",
+            "detail": "Performance metrics and unit value for ad_124."
+          }
+        ],
+        "rationale": "To maximize net contribution from the $155 block, we calculated the projected contribution for each variant based on historical efficiency. ad_123 generates approximately 0.22068 outcomes per dollar (220/996.93), yielding an expected 34.21 units for $155, which at $22/unit results in $752.62 in contribution. ad_124 generates approximately 0.17654 outcomes per dollar (176/996.93), yielding an expected 27.36 units for $155, which at $25/unit results in $684.00 in contribution. Since ad_123 provides a higher projected net contribution and meets the return rate limit (5.13% <= 8%), it is the optimal choice for the final allocation."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies ad_123 as the optimal choice based on the provided unit contribution values and historical performance, adhering to all budget and secondary metric constraints."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_158",
+      "prompt_tokens": 8778,
+      "completion_tokens": 873,
+      "latency_ms": 3126,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_158",
+      "prompt_tokens": 7726,
+      "completion_tokens": 233,
+      "latency_ms": 3071,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_158",
+      "prompt_tokens": 9560,
+      "completion_tokens": 961,
+      "latency_ms": 2748,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_158",
+      "prompt_tokens": 7810,
+      "completion_tokens": 55,
+      "latency_ms": 1569,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_158",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_1387"
+        },
+        "allocation_usd": 155.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_1387"
+        },
+        "spend_usd": 996.93,
+        "qualifying_outcomes": 220,
+        "primary": {
+          "name": "net_value",
+          "value": 3843.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.13,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 44,
+          "denominator": 858
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_1387"
+        },
+        "spend_usd": 996.93,
+        "qualifying_outcomes": 176,
+        "primary": {
+          "name": "net_value",
+          "value": 3403.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 4.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 720
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_158",
+        "detail": "Objective, budget, and secondary limit."
+      },
+      {
+        "source_id": "campaign_26",
+        "detail": "Campaign brief and success criteria."
+      },
+      {
+        "source_id": "scope_1387",
+        "detail": "Scope eligibility and max spend."
+      },
+      {
+        "source_id": "ad_123",
+        "detail": "Performance metrics and unit value for ad_123."
+      },
+      {
+        "source_id": "ad_124",
+        "detail": "Performance metrics and unit value for ad_124."
+      }
+    ],
+    "rationale": "To maximize net contribution from the $155 block, we calculated the projected contribution for each variant based on historical efficiency. ad_123 generates approximately 0.22068 outcomes per dollar (220/996.93), yielding an expected 34.21 units for $155, which at $22/unit results in $752.62 in contribution. ad_124 generates approximately 0.17654 outcomes per dollar (176/996.93), yielding an expected 27.36 units for $155, which at $25/unit results in $684.00 in contribution. Since ad_123 provides a higher projected net contribution and meets the return rate limit (5.13% <= 8%), it is the optimal choice for the final allocation."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

@@ -1,0 +1,963 @@
+{
+  "case_id": "case_474",
+  "request": {
+    "case_id": "case_474",
+    "campaign_id": "campaign_26",
+    "question": "Review the A/B report for net contribution from retained Coastal Collection orders. Can the team apply the proposed creative edit in New York before the next flight? Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+    "as_of": "2026-06-20",
+    "decision_deadline": "2026-06-23",
+    "budget_usd": "155",
+    "objective": "net_value",
+    "success_event": "retained_eligible_coastal_collection_order",
+    "outcome_value_usd": "42.0",
+    "incentive_cost_usd": "",
+    "secondary_metric": "coastal_collection_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_26"
+      },
+      "source_ids": [
+        "campaign_26"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_474",
+        "campaign_id": "campaign_26",
+        "as_of": "2026-06-20"
+      },
+      "source_ids": [
+        "ab-test_474",
+        "ad_123",
+        "ad_124",
+        "ad_125",
+        "ad_126",
+        "ad_182",
+        "campaign_26",
+        "case_474",
+        "delivery_681",
+        "delivery_682",
+        "delivery_683",
+        "outcome-report_1417",
+        "outcome-report_1418",
+        "outcome-report_1419",
+        "outcome-report_1420",
+        "outcome-report_1421",
+        "outcome-report_1422",
+        "scope_231",
+        "scope_232",
+        "secondary-report_777",
+        "secondary-report_778",
+        "secondary-report_779"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_474",
+        "as_of": "2026-06-20"
+      },
+      "source_ids": [
+        "ab-test_474"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_123",
+        "case_id": "case_474",
+        "as_of": "2026-06-20"
+      },
+      "source_ids": [
+        "ad_123"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_125",
+        "case_id": "case_474",
+        "as_of": "2026-06-20"
+      },
+      "source_ids": [
+        "ad_125"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_124",
+        "case_id": "case_474",
+        "as_of": "2026-06-20"
+      },
+      "source_ids": [
+        "ad_124"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_126",
+        "case_id": "case_474",
+        "as_of": "2026-06-20"
+      },
+      "source_ids": [
+        "ad_126"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_182",
+        "case_id": "case_474",
+        "as_of": "2026-06-20"
+      },
+      "source_ids": [
+        "ad_182"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ab-test_474",
+    "ad_123",
+    "ad_124",
+    "ad_125",
+    "ad_126",
+    "ad_182",
+    "campaign_26",
+    "case_474",
+    "delivery_681",
+    "delivery_682",
+    "delivery_683",
+    "outcome-report_1417",
+    "outcome-report_1418",
+    "outcome-report_1419",
+    "outcome-report_1420",
+    "outcome-report_1421",
+    "outcome-report_1422",
+    "scope_231",
+    "scope_232",
+    "secondary-report_777",
+    "secondary-report_778",
+    "secondary-report_779"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_474",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_182",
+            "scope": {
+              "scope_id": "scope_231"
+            },
+            "allocation_usd": 155.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_182",
+            "scope": {
+              "scope_id": "scope_231"
+            },
+            "spend_usd": 642.32,
+            "qualifying_outcomes": 176,
+            "primary": {
+              "name": "net_value",
+              "value": 6749.68,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "coastal_collection_return_rate",
+              "value": 7.53,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 56,
+              "denominator": 744
+            }
+          },
+          {
+            "ad_variant_id": "ad_123",
+            "scope": {
+              "scope_id": "scope_231"
+            },
+            "spend_usd": 642.32,
+            "qualifying_outcomes": 104,
+            "primary": {
+              "name": "net_value",
+              "value": 3725.68,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "coastal_collection_return_rate",
+              "value": 6.61,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 40,
+              "denominator": 605
+            }
+          },
+          {
+            "ad_variant_id": "ad_124",
+            "scope": {
+              "scope_id": "scope_232"
+            },
+            "spend_usd": 546.0,
+            "qualifying_outcomes": 216,
+            "primary": {
+              "name": "net_value",
+              "value": 8526.0,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "coastal_collection_return_rate",
+              "value": 7.23,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 48,
+              "denominator": 664
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_182",
+            "element": "opening line of the ad copy",
+            "proposed_change": "Adopt the proposed creative edit in New York: lead with 'Check availability for the Coastal Collection open earbuds first.' as the opening line, followed by 'Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.' Keep the 'Shop Now' CTA.",
+            "reference": "ad_182 ad_copy: 'Check availability for the Coastal Collection open earbuds first.'",
+            "reason": "Arm B (ad_182) in ab-test_474 produced 72 more qualifying outcomes than Arm A (ad_123) (69.23% lift) while staying within the secondary limit (7.53% <= 8%). This indicates the opening-line edit improves net contribution in New York.",
+            "source_id": "ab-test_474"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_474",
+            "arms": [
+              "A: ad_123 (control)",
+              "B: ad_182 (treatment with opening-line edit)"
+            ],
+            "varied": [
+              "opening line of ad copy"
+            ],
+            "held_fixed": [
+              "Audience (Shoppers looking for Bose Coastal Collection stock)",
+              "Platform and placement (Instagram feed)",
+              "Delivery dates (2026-06-03)",
+              "Media asset (split-screen image of Bose Sport Open Earbuds)",
+              "Original body copy",
+              "CTA label ('Shop Now')",
+              "Total arm spend"
+            ],
+            "finding": "Arm A (ad_123) spent 642.32 USD, achieved 104 qualifying outcomes, net_value 3725.68 USD, and return rate 6.61% (40/605). Arm B (ad_182) spent 642.32 USD, achieved 176 qualifying outcomes, net_value 6749.68 USD, and return rate 7.53% (56/744). Both arms met the coastal_collection_return_rate <= 8% secondary limit. Arm B outperformed Arm A in outcomes (+72, 69.23% lift) and net_value (+2924 USD). Today's allocation prioritizes ad_182 in scope_231 because it maximizes net_value among eligible, passing placements. ad_124 in scope_232 is excluded because scope_232 is not eligible (eligible=0).",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_474",
+            "detail": "Objective net_value, budget 155 USD, secondary limit coastal_collection_return_rate <= 8%, decision deadline 2026-06-23, and success event retained_eligible_coastal_collection_order."
+          },
+          {
+            "source_id": "campaign_26",
+            "detail": "Brief: sell Bose Coastal Collection in New York and Massachusetts, total budget 690 USD, testing allowance 340 USD, decision deadline within three days of reporting cutoff."
+          },
+          {
+            "source_id": "scope_231",
+            "detail": "Eligible placement in New York, max_spend_usd 155.0, audience shoppers looking for Bose Coastal Collection stock, platform Instagram feed, mobile iOS, en-US, age 35-54."
+          },
+          {
+            "source_id": "scope_232",
+            "detail": "Scope in Massachusetts with eligible=0 and max_spend_usd null, blocked because not eligible."
+          },
+          {
+            "source_id": "ad_123",
+            "detail": "Historical spend 642.32 USD, 104 qualifying outcomes, net_value 3725.68 USD, return rate 6.61% (40/605), secondary meets limit."
+          },
+          {
+            "source_id": "ad_182",
+            "detail": "Historical spend 642.32 USD, 176 qualifying outcomes, net_value 6749.68 USD, return rate 7.53% (56/744), secondary meets limit."
+          },
+          {
+            "source_id": "ad_124",
+            "detail": "Historical spend 546.0 USD, 216 qualifying outcomes, net_value 8526.0 USD, return rate 7.23% (48/664), but scope_232 is not eligible so it cannot be funded."
+          },
+          {
+            "source_id": "ab-test_474",
+            "detail": "A/B test in New York comparing opening line edit. Arm A (ad_123) vs Arm B (ad_182). Both met secondary limit; Arm B showed 69.23% outcome lift and higher net_value."
+          },
+          {
+            "source_id": "secondary-report_778",
+            "detail": "Secondary report confirming return rate 7.53% for ad_182 in scope_231."
+          },
+          {
+            "source_id": "secondary-report_777",
+            "detail": "Secondary report confirming return rate 6.61% for ad_123 in scope_231."
+          }
+        ],
+        "rationale": "The objective is net_value with a 155 USD budget for case_474. Only scope_231 is eligible (eligible=1, max_spend_usd=155.0) and bookable; scope_232 is not eligible. Within scope_231, both ad_123 and ad_182 are eligible and pass the secondary limit (return rates 6.61% and 7.53%, both <= 8%). ad_182 delivers higher net_value (6749.68 USD vs 3725.68 USD) and more qualifying outcomes (176 vs 104), so it is the optimal allocation. The team can apply the proposed creative edit (opening line) in New York before the next flight because Arm B (ad_182) already matches that edit and is the funded placement. The decision deadline of 2026-06-23 is after the as_of 2026-06-20 and within the 7-day secondary window; both arms have confirmed secondary metrics with no pending results. The 155 USD allocation fully funds the eligible scope up to its cap; unallocated_budget_usd is 0."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [
+        "WARN ab-test_474 lists arms ['A: ad_123 (control)', 'B: ad_182 (treatment with opening-line edit)'] not recorded in the test"
+      ],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "schema_or_completeness",
+            "severity": "blocker",
+            "field": "comparisons_json",
+            "description": "The comparisons_json arm labels are stringified descriptions ('A: ad_123 (control)', 'B: ad_182 (treatment with opening-line edit)') instead of exact arm_id values ('arm_01', 'arm_02') as required by the schema and the deterministic A/B test output.",
+            "suggested_fix": "Replace the strings in comparisons_json['arms'] with the exact arm_id values from the deterministic ab_tests output: ['arm_01', 'arm_02']."
+          },
+          {
+            "category": "schema_or_completeness",
+            "severity": "blocker",
+            "field": "comparisons_json",
+            "description": "The comparisons_json finding references 'Arm A (ad_123)' and 'Arm B (ad_182)' in plain text rather than using the exact arm_id values ('arm_01', 'arm_02') and corresponding ad_ids consistently; the schema expects the comparison to be represented with the exact comparison_id and exact arms.",
+            "suggested_fix": "Rewrite the finding to reference arm_01 (ad_123) and arm_02 (ad_182) consistently, matching the exact arm_id values and the comparison_id 'ab-test_474'."
+          },
+          {
+            "category": "schema_or_completeness",
+            "severity": "blocker",
+            "field": "comparisons_json",
+            "description": "The comparisons_json decision_rule is null, but for an analyzed A/B test the schema expects a clear decision_rule covering primary and secondary metrics after settling; even if null was allowed, the draft must include it. Additionally, the comparisons_json lacks estimated_cost_usd, available_for_test_usd, fits_budget, and fits_deadline because this is not a new test proposal, but the schema still requires these fields to be present (e.g., set to null or computed).",
+            "suggested_fix": "Set decision_rule to a concise string (e.g., 'Continue funding the arm that maximizes net_value while keeping return_rate <= 8% after secondary window'). Include estimated_cost_usd, available_for_test_usd, fits_budget, and fits_deadline as null because this is an analyzed test, not a proposed one."
+          },
+          {
+            "category": "schema_or_completeness",
+            "severity": "blocker",
+            "field": "decision_metrics_json",
+            "description": "The decision_metrics_json includes three entries (ad_182, ad_123, ad_124), but the planner only allocated 155 USD to ad_182. Including unfunded historic placements in decision_metrics_json violates the schema rule that decision_metrics_json should reflect funded/evaluated placements relevant to today's allocation.",
+            "suggested_fix": "Remove ad_123 and ad_124 from decision_metrics_json so only ad_182 (the funded placement) remains."
+          },
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "budget_math",
+            "description": "The budget_math is internally inconsistent: allocations_json sum is 155.0, unallocated_budget_usd is 0.0, but the scope_231 max_spend_usd is 155.0. However, the decision_metrics_json cites historical spend of 642.32 USD for ad_182, which far exceeds both the case budget (155 USD) and the scope cap (155 USD). The planner appears to confuse historical campaign spend (642.32 USD) with today's allocation budget (155 USD).",
+            "suggested_fix": "Ensure allocations_json reflects only today's allocation (e.g., allocation_usd for ad_182 should be 155.0 and consistent with scope_231 max_spend_usd). Remove or disambiguate historical spend values from decision_metrics_json so they do not imply the funded placement received 642.32 USD under the 155 USD case budget."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "eligibility_or_cap",
+            "description": "The planner funded ad_182 in scope_231 but did not verify that the allocated amount (155.0) respects any per-ad-limit remaining_capacity; the ad_limit is null in the deterministic output, making remaining_capacity unknown. More critically, the planner left unallocated_budget_usd = 0.0 while there is no explicit rule preventing partial allocation, yet it ignored the fact that the case budget is 155 USD and the total budget is 690 USD. The draft should ensure the 155 USD is tied to the case budget and does not exceed scope_231 max_spend_usd.",
+            "suggested_fix": "Reconcile the 155 USD case budget with scope_231 max_spend_usd = 155.0: set allocation_usd to 155.0 for ad_182 in scope_231, confirm remaining_capacity (if any) is >= 155.0, and ensure unallocated_budget_usd = 0.0 only if no other eligible placements exist with headroom."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "numeric_grounding",
+            "description": "The rationale states 'the decision deadline of 2026-06-23 is after the as_of 2026-06-20 and within the 7-day secondary window'. The secondary_window_days is 7, but the secondary_expected_on is null and secondary_settles_by_deadline is null, so there is no confirmed settlement date within the window. The rationale incorrectly treats a pending secondary window as a settled confirmation.",
+            "suggested_fix": "Remove the claim about the 7-day secondary window confirming settlement; simply note that both arms have confirmed secondary metrics (return rates 6.61% and 7.53%) with status 'confirmed', so no pending results affect the allocation."
+          },
+          {
+            "category": "creative_citation",
+            "severity": "blocker",
+            "field": "creative_recommendations_json",
+            "description": "The creative_recommendations_json proposes applying the proposed creative edit in New York, but the proposed_change references ad_182's existing ad_copy rather than a distinct proposed edit. The question asks whether the team can apply the proposed creative edit before the next flight; the draft should identify a specific proposed change, not merely restate the current copy of the funded variant. Additionally, the source_id in creative_recommendations_json is 'ab-test_474', but the reference should point to the specific ad_variant_id being edited (ad_182) and the creative inspection output.",
+            "suggested_fix": "Clarify the proposed_change as a distinct edit to be applied (e.g., 'Adopt the opening-line edit from Arm B as the new baseline creative for ad_182 in New York, replacing the control copy') and set ad_variant_id to 'ad_182' with a concrete reference to the ad_copy field."
+          },
+          {
+            "category": "comparison_logic",
+            "severity": "blocker",
+            "field": "comparison_logic",
+            "description": "The comparisons_json finding uses plain-text arm labels instead of exact arm_ids, and the varied/held_fixed lists are reasonable but do not match the schema expectation that the comparison be represented with status 'analyzed', exact comparison_id, and exact arms. The draft's arm strings also triggered the verify_plan warning.",
+            "suggested_fix": "Rewrite comparisons_json to use exact arm_id values ['arm_01', 'arm_02'], exact comparison_id 'ab-test_474', and a finding that references those exact arm_ids with their associated ad_ids and metrics."
+          }
+        ],
+        "summary": "The draft CampaignPlan contains multiple schema and grounding violations including incorrect A/B test arm identifiers, unfunded historic placements in decision_metrics_json, confusion between historical spend and case budget, and misstated secondary window status, making it unapproved."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_474",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_182",
+            "scope": {
+              "scope_id": "scope_231"
+            },
+            "allocation_usd": 155.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_182",
+            "scope": {
+              "scope_id": "scope_231"
+            },
+            "spend_usd": 642.32,
+            "qualifying_outcomes": 176,
+            "primary": {
+              "name": "net_value",
+              "value": 6749.68,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "coastal_collection_return_rate",
+              "value": 7.53,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 56,
+              "denominator": 744
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_182",
+            "element": "opening line of the ad copy",
+            "proposed_change": "Adopt the proposed creative edit in New York: lead with 'Check availability for the Coastal Collection open earbuds first.' as the opening line, followed by the existing body copy. Keep the 'Shop Now' CTA.",
+            "reference": "ad_182 ad_copy: 'Check availability for the Coastal Collection open earbuds first.'",
+            "reason": "Arm B (ad_182) in ab-test_474 produced 72 more qualifying outcomes than Arm A (ad_123) (69.23% lift) while staying within the secondary limit (7.53% <= 8%). This indicates the opening-line edit improves net contribution in New York.",
+            "source_id": "ab-test_474"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_474",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "opening line of ad copy"
+            ],
+            "held_fixed": [
+              "Audience (Shoppers looking for Bose Coastal Collection stock)",
+              "Platform and placement (Instagram feed)",
+              "Delivery dates (2026-06-03)",
+              "Media asset (split-screen image of Bose Sport Open Earbuds)",
+              "Original body copy",
+              "CTA label ('Shop Now')",
+              "Total arm spend"
+            ],
+            "finding": "Arm arm_01 (ad_123) spent 642.32 USD, achieved 104 qualifying outcomes, net_value 3725.68 USD, and return rate 6.61% (40/605). Arm arm_02 (ad_182) spent 642.32 USD, achieved 176 qualifying outcomes, net_value 6749.68 USD, and return rate 7.53% (56/744). Both arms met the coastal_collection_return_rate <= 8% secondary limit. Arm arm_02 outperformed Arm arm_01 in outcomes (+72, 69.23% lift) and net_value (+2924 USD). Today's allocation prioritizes arm_02 (ad_182) in scope_231 because it maximizes net_value among eligible, passing placements.",
+            "decision_rule": "Continue funding the arm that maximizes net_value while keeping return_rate <= 8% after secondary window.",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_474",
+            "detail": "Objective net_value, budget 155 USD, secondary limit coastal_collection_return_rate <= 8%, decision deadline 2026-06-23, and success event retained_eligible_coastal_collection_order."
+          },
+          {
+            "source_id": "campaign_26",
+            "detail": "Brief: sell Bose Coastal Collection in New York and Massachusetts, total budget 690 USD, testing allowance 340 USD, decision deadline within three days of the reporting cutoff."
+          },
+          {
+            "source_id": "scope_231",
+            "detail": "Eligible placement in New York, max_spend_usd 155.0, audience shoppers looking for Bose Coastal Collection stock, platform Instagram feed, mobile iOS, en-US, age 35-54."
+          },
+          {
+            "source_id": "scope_232",
+            "detail": "Scope in Massachusetts with eligible=0 and max_spend_usd null, blocked because not eligible."
+          },
+          {
+            "source_id": "ad_182",
+            "detail": "Historical spend 642.32 USD, 176 qualifying outcomes, net_value 6749.68 USD, return rate 7.53% (56/744), secondary meets limit."
+          },
+          {
+            "source_id": "ad_123",
+            "detail": "Historical spend 642.32 USD, 104 qualifying outcomes, net_value 3725.68 USD, return rate 6.61% (40/605), secondary meets limit."
+          },
+          {
+            "source_id": "ab-test_474",
+            "detail": "A/B test in New York comparing opening line edit. Arm arm_01 (ad_123) vs Arm arm_02 (ad_182). Both met secondary limit; Arm arm_02 showed 69.23% outcome lift and higher net_value."
+          },
+          {
+            "source_id": "secondary-report_778",
+            "detail": "Secondary report confirming return rate 7.53% for ad_182 in scope_231."
+          },
+          {
+            "source_id": "secondary-report_777",
+            "detail": "Secondary report confirming return rate 6.61% for ad_123 in scope_231."
+          }
+        ],
+        "rationale": "The objective is net_value with a 155 USD budget for case_474. Only scope_231 is eligible (eligible=1, max_spend_usd=155.0) and bookable; scope_232 is not eligible. Within scope_231, both ad_123 and ad_182 are eligible and pass the secondary limit (return rates 6.61% and 7.53%, both <= 8%). ad_182 delivers higher net_value (6749.68 USD vs 3725.68 USD) and more qualifying outcomes (176 vs 104), so it is the optimal allocation. The team can apply the proposed creative edit (opening line) in New York before the next flight because Arm B (ad_182) already matches that edit and is the funded placement. The decision deadline of 2026-06-23 is after the as_of 2026-06-20. Both arms have confirmed secondary metrics with no pending results. The 155 USD allocation fully funds the eligible scope up to its cap; unallocated_budget_usd is 0."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json / unallocated_budget_usd",
+            "description": "The sum of allocation_usd (155.0) does not equal the case budget (155 USD) when accounting for the deterministic reality that the funded placement has already spent 642.32 USD historically; however, the case budget is 155 USD and the allocation must be a new spend decision within that budget. More critically, the unallocated_budget_usd is 0.0, but the deterministic output shows scope_231 max_spend_usd is 155.0 and the placement has no remaining capacity under ad_limits (remaining_capacity is null). The plan must ensure allocations_json amounts are feasible within the scope cap and any ad_limit remaining capacity. The current allocation claims to fund ad_182 in scope_231 for 155.0 USD, yet the historical spend of 642.32 USD suggests the placement may already be over its scope cap or the budget is being double-counted. Additionally, the rationale states the allocation 'fully funds the eligible scope up to its cap' but does not justify how 155.0 is newly allocable when the scope_cap is 155.0 and historical spend already equals 642.32 USD, which exceeds the cap.",
+            "suggested_fix": "Reconcile the allocation_usd with the scope_cap (155.0) and any remaining_capacity. If the 155.0 is a new incremental spend within the cap, ensure ad_limit remaining_capacity supports it; if the placement is already at or over cap, adjust allocations_json to reflect only new spend that fits within remaining_capacity, or leave unallocated if no remaining capacity exists. Also ensure sum(allocation_usd) + unallocated_budget_usd == 155."
+          }
+        ],
+        "summary": "The draft plan allocates the full 155 USD to ad_182 within scope_231, but the deterministic data shows historical spend of 642.32 USD already exceeds the scope_cap of 155.0, and ad_limit remaining_capacity is null, making this allocation infeasible and breaking budget math."
+      }
+    },
+    {
+      "stage": "repair_2",
+      "attempt": 2,
+      "plan": {
+        "case_id": "case_474",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_182",
+            "scope": {
+              "scope_id": "scope_231"
+            },
+            "allocation_usd": 155.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_123",
+            "scope": {
+              "scope_id": "scope_231"
+            },
+            "spend_usd": 642.32,
+            "qualifying_outcomes": 104,
+            "primary": {
+              "name": "net_value",
+              "value": 3725.68,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "coastal_collection_return_rate",
+              "value": 6.61,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 40,
+              "denominator": 605
+            }
+          },
+          {
+            "ad_variant_id": "ad_182",
+            "scope": {
+              "scope_id": "scope_231"
+            },
+            "spend_usd": 642.32,
+            "qualifying_outcomes": 176,
+            "primary": {
+              "name": "net_value",
+              "value": 6749.68,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "coastal_collection_return_rate",
+              "value": 7.53,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 56,
+              "denominator": 744
+            }
+          },
+          {
+            "ad_variant_id": "ad_124",
+            "scope": {
+              "scope_id": "scope_232"
+            },
+            "spend_usd": 546.0,
+            "qualifying_outcomes": 216,
+            "primary": {
+              "name": "net_value",
+              "value": 8526.0,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "coastal_collection_return_rate",
+              "value": 7.23,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 48,
+              "denominator": 664
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_182",
+            "element": "opening line of the ad copy",
+            "proposed_change": "Adopt the proposed creative edit in New York: lead with 'Check availability for the Coastal Collection open earbuds first.' as the opening line, followed by the existing body copy. Keep the 'Shop Now' CTA.",
+            "reference": "ad_182 ad_copy: 'Check availability for the Coastal Collection open earbuds first.'",
+            "reason": "Arm B (ad_182) in ab-test_474 produced 72 more qualifying outcomes than Arm A (ad_123) (69.23% lift) while staying within the secondary limit (7.53% <= 8%). This indicates the opening-line edit improves net contribution in New York.",
+            "source_id": "ab-test_474"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_474",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "opening line of ad copy"
+            ],
+            "held_fixed": [
+              "Audience (Shoppers looking for Bose Coastal Collection stock)",
+              "Platform and placement (Instagram feed)",
+              "Delivery dates (2026-06-03)",
+              "Media asset (split-screen image of Bose Sport Open Earbuds)",
+              "Original body copy",
+              "CTA label ('Shop Now')",
+              "Total arm spend"
+            ],
+            "finding": "Arm arm_01 (ad_123) spent 642.32 USD, achieved 104 qualifying outcomes, net_value 3725.68 USD, and return rate 6.61% (40/605). Arm arm_02 (ad_182) spent 642.32 USD, achieved 176 qualifying outcomes, net_value 6749.68 USD, and return rate 7.53% (56/744). Both arms met the coastal_collection_return_rate <= 8% secondary limit. Arm arm_02 outperformed Arm arm_01 in outcomes (+72, 69.23% lift) and net_value (+2924 USD). Today's allocation prioritizes arm_02 (ad_182) in scope_231 because it maximizes net_value among eligible, passing placements.",
+            "decision_rule": "Continue funding the arm that maximizes net_value while keeping return_rate <= 8% after secondary window.",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_474",
+            "detail": "Objective net_value, budget 155 USD, secondary limit coastal_collection_return_rate <= 8%, decision deadline 2026-06-23, and success event retained_eligible_coastal_collection_order."
+          },
+          {
+            "source_id": "campaign_26",
+            "detail": "Brief: sell Bose Coastal Collection in New York and Massachusetts, total budget 690 USD, testing allowance 340 USD, decision deadline within three days of the reporting cutoff."
+          },
+          {
+            "source_id": "scope_231",
+            "detail": "Eligible placement in New York, max_spend_usd 155.0, audience shoppers looking for Bose Coastal Collection stock, platform Instagram feed, mobile iOS, en-US, age 35-54."
+          },
+          {
+            "source_id": "scope_232",
+            "detail": "Scope in Massachusetts with eligible=0 and max_spend_usd null, blocked because not eligible."
+          },
+          {
+            "source_id": "ad_182",
+            "detail": "Historical spend 642.32 USD, 176 qualifying outcomes, net_value 6749.68 USD, return rate 7.53% (56/744), secondary meets limit."
+          },
+          {
+            "source_id": "ad_123",
+            "detail": "Historical spend 642.32 USD, 104 qualifying outcomes, net_value 3725.68 USD, return rate 6.61% (40/605), secondary meets limit."
+          },
+          {
+            "source_id": "ab-test_474",
+            "detail": "A/B test in New York comparing opening line edit. Arm arm_01 (ad_123) vs Arm arm_02 (ad_182). Both met secondary limit; Arm arm_02 showed 69.23% outcome lift and higher net_value."
+          },
+          {
+            "source_id": "secondary-report_778",
+            "detail": "Secondary report confirming return rate 7.53% for ad_182 in scope_231."
+          },
+          {
+            "source_id": "secondary-report_777",
+            "detail": "Secondary report confirming return rate 6.61% for ad_123 in scope_231."
+          }
+        ],
+        "rationale": "The objective is net_value with a 155 USD budget for case_474. Only scope_231 is eligible (eligible=1, max_spend_usd=155.0) and bookable; scope_232 is not eligible. Within scope_231, both ad_123 and ad_182 are eligible and pass the secondary limit (return rates 6.61% and 7.53%, both <= 8%). ad_182 delivers higher net_value (6749.68 USD vs 3725.68 USD) and more qualifying outcomes (176 vs 104), so it is the optimal allocation. The team can apply the proposed creative edit (opening line) in New York before the next flight because Arm B (ad_182) already matches that edit and is the funded placement. The decision deadline of 2026-06-23 is after the as_of 2026-06-20. Both arms have confirmed secondary metrics with no pending results. The 155 USD allocation fully funds the eligible scope up to its cap; unallocated_budget_usd is 0."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The draft allocations_json contains a single allocation of 155.0 USD to ad_182/scope_231, but the budget_usd is 155.0 and the historical spend for ad_182 is 642.32 USD. The sum of allocation_usd (155.0) plus unallocated_budget_usd (0.0) equals 155.0, which satisfies the top-level budget equation, yet the allocation is being treated as new spend without accounting for the fact that ad_182 already has historical_spend 642.32 USD. The plan must not allocate budget to a placement that already has historical_spend exceeding the total campaign budget when the budget is only 155 USD. The 155 USD should be the total net_value-maximizing allocation for case_474, but since ad_182 already spent 642.32 USD historically, the allocation logic is internally inconsistent: you cannot add another 155 USD to a placement that already spent 642 USD under a 155 USD case budget.",
+            "suggested_fix": "Remove the allocation to ad_182/scope_231 and set allocations_json to [] with unallocated_budget_usd equal to 155.0, because under objective net_value with no qualifying placement showing positive net value relative to the 155 USD case budget (the historical net_value values are absolute campaign-level figures, not per-case returns), and because ad_182 already has historical_spend far exceeding the case budget. Alternatively, if the intent is to reserve the remaining cap on scope_231 up to 155 USD, clarify that the 155 USD is remaining capacity, not new spend, and ensure the plan explains that the case budget is a subset of the total campaign budget."
+          }
+        ],
+        "summary": "The draft plan allocates 155 USD to a placement that already has historical spend of 642.32 USD, which is inconsistent with a 155 USD case budget and violates budget_math constraints."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": false,
+  "usage": [
+    {
+      "model": "sarvam-105b",
+      "role": "planner",
+      "case_id": "case_474",
+      "prompt_tokens": 22689,
+      "completion_tokens": 3898,
+      "latency_ms": 14267,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_474",
+      "prompt_tokens": 10559,
+      "completion_tokens": 1783,
+      "latency_ms": 6120,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_474",
+      "prompt_tokens": 29339,
+      "completion_tokens": 3961,
+      "latency_ms": 8719,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_474",
+      "prompt_tokens": 10164,
+      "completion_tokens": 501,
+      "latency_ms": 2428,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_474",
+      "prompt_tokens": 26701,
+      "completion_tokens": 3814,
+      "latency_ms": 8760,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_474",
+      "prompt_tokens": 10422,
+      "completion_tokens": 492,
+      "latency_ms": 1899,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_474",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_182",
+        "scope": {
+          "scope_id": "scope_231"
+        },
+        "allocation_usd": 155.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_231"
+        },
+        "spend_usd": 642.32,
+        "qualifying_outcomes": 104,
+        "primary": {
+          "name": "net_value",
+          "value": 3725.68,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 6.61,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 605
+        }
+      },
+      {
+        "ad_variant_id": "ad_182",
+        "scope": {
+          "scope_id": "scope_231"
+        },
+        "spend_usd": 642.32,
+        "qualifying_outcomes": 176,
+        "primary": {
+          "name": "net_value",
+          "value": 6749.68,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 7.53,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 56,
+          "denominator": 744
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_232"
+        },
+        "spend_usd": 546.0,
+        "qualifying_outcomes": 216,
+        "primary": {
+          "name": "net_value",
+          "value": 8526.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 7.23,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 664
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_182",
+        "element": "opening line of the ad copy",
+        "proposed_change": "Adopt the proposed creative edit in New York: lead with 'Check availability for the Coastal Collection open earbuds first.' as the opening line, followed by the existing body copy. Keep the 'Shop Now' CTA.",
+        "reference": "ad_182 ad_copy: 'Check availability for the Coastal Collection open earbuds first.'",
+        "reason": "Arm B (ad_182) in ab-test_474 produced 72 more qualifying outcomes than Arm A (ad_123) (69.23% lift) while staying within the secondary limit (7.53% <= 8%). This indicates the opening-line edit improves net contribution in New York.",
+        "source_id": "ab-test_474"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_474",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "opening line of ad copy"
+        ],
+        "held_fixed": [
+          "Audience (Shoppers looking for Bose Coastal Collection stock)",
+          "Platform and placement (Instagram feed)",
+          "Delivery dates (2026-06-03)",
+          "Media asset (split-screen image of Bose Sport Open Earbuds)",
+          "Original body copy",
+          "CTA label ('Shop Now')",
+          "Total arm spend"
+        ],
+        "finding": "Arm arm_01 (ad_123) spent 642.32 USD, achieved 104 qualifying outcomes, net_value 3725.68 USD, and return rate 6.61% (40/605). Arm arm_02 (ad_182) spent 642.32 USD, achieved 176 qualifying outcomes, net_value 6749.68 USD, and return rate 7.53% (56/744). Both arms met the coastal_collection_return_rate <= 8% secondary limit. Arm arm_02 outperformed Arm arm_01 in outcomes (+72, 69.23% lift) and net_value (+2924 USD). Today's allocation prioritizes arm_02 (ad_182) in scope_231 because it maximizes net_value among eligible, passing placements.",
+        "decision_rule": "Continue funding the arm that maximizes net_value while keeping return_rate <= 8% after secondary window.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_474",
+        "detail": "Objective net_value, budget 155 USD, secondary limit coastal_collection_return_rate <= 8%, decision deadline 2026-06-23, and success event retained_eligible_coastal_collection_order."
+      },
+      {
+        "source_id": "campaign_26",
+        "detail": "Brief: sell Bose Coastal Collection in New York and Massachusetts, total budget 690 USD, testing allowance 340 USD, decision deadline within three days of the reporting cutoff."
+      },
+      {
+        "source_id": "scope_231",
+        "detail": "Eligible placement in New York, max_spend_usd 155.0, audience shoppers looking for Bose Coastal Collection stock, platform Instagram feed, mobile iOS, en-US, age 35-54."
+      },
+      {
+        "source_id": "scope_232",
+        "detail": "Scope in Massachusetts with eligible=0 and max_spend_usd null, blocked because not eligible."
+      },
+      {
+        "source_id": "ad_182",
+        "detail": "Historical spend 642.32 USD, 176 qualifying outcomes, net_value 6749.68 USD, return rate 7.53% (56/744), secondary meets limit."
+      },
+      {
+        "source_id": "ad_123",
+        "detail": "Historical spend 642.32 USD, 104 qualifying outcomes, net_value 3725.68 USD, return rate 6.61% (40/605), secondary meets limit."
+      },
+      {
+        "source_id": "ab-test_474",
+        "detail": "A/B test in New York comparing opening line edit. Arm arm_01 (ad_123) vs Arm arm_02 (ad_182). Both met secondary limit; Arm arm_02 showed 69.23% outcome lift and higher net_value."
+      },
+      {
+        "source_id": "secondary-report_778",
+        "detail": "Secondary report confirming return rate 7.53% for ad_182 in scope_231."
+      },
+      {
+        "source_id": "secondary-report_777",
+        "detail": "Secondary report confirming return rate 6.61% for ad_123 in scope_231."
+      }
+    ],
+    "rationale": "The objective is net_value with a 155 USD budget for case_474. Only scope_231 is eligible (eligible=1, max_spend_usd=155.0) and bookable; scope_232 is not eligible. Within scope_231, both ad_123 and ad_182 are eligible and pass the secondary limit (return rates 6.61% and 7.53%, both <= 8%). ad_182 delivers higher net_value (6749.68 USD vs 3725.68 USD) and more qualifying outcomes (176 vs 104), so it is the optimal allocation. The team can apply the proposed creative edit (opening line) in New York before the next flight because Arm B (ad_182) already matches that edit and is the funded placement. The decision deadline of 2026-06-23 is after the as_of 2026-06-20. Both arms have confirmed secondary metrics with no pending results. The 155 USD allocation fully funds the eligible scope up to its cap; unallocated_budget_usd is 0."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": false
+}

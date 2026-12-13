@@ -1,0 +1,517 @@
+{
+  "case_id": "case_72",
+  "request": {
+    "case_id": "case_72",
+    "campaign_id": "campaign_19",
+    "question": "Can we use Meesho to set an engagement target for the next creative test? Which client spend still makes sense for first paid delivered eligible app orders? Use delivery_1984 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.",
+    "as_of": "2026-11-21",
+    "decision_deadline": "2026-11-24",
+    "budget_usd": "120",
+    "objective": "cost_per_outcome",
+    "success_event": "first_paid_delivered_eligible_app_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "first_order_delivery_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_19"
+      },
+      "source_ids": [
+        "campaign_19"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_72",
+        "campaign_id": "campaign_19",
+        "as_of": "2026-11-21"
+      },
+      "source_ids": [
+        "ad_171",
+        "ad_172",
+        "ad_189",
+        "ad_190",
+        "ad_216",
+        "ad_217",
+        "ad_85",
+        "ad_86",
+        "ad_87",
+        "ad_88",
+        "ad_89",
+        "ad_90",
+        "ad_91",
+        "campaign_19",
+        "case_72",
+        "delivery_1981",
+        "delivery_1982",
+        "delivery_1983",
+        "delivery_1984",
+        "delivery_2187",
+        "delivery_734",
+        "delivery_735",
+        "delivery_736",
+        "delivery_737",
+        "outcome-report_1069",
+        "outcome-report_1070",
+        "outcome-report_1071",
+        "outcome-report_1072",
+        "outcome-report_1073",
+        "outcome-report_1074",
+        "outcome-report_1075",
+        "outcome-report_1076",
+        "outcome-report_4162",
+        "outcome-report_4163",
+        "outcome-report_4164",
+        "outcome-report_4165",
+        "outcome-report_4166",
+        "outcome-report_4167",
+        "outcome-report_4168",
+        "outcome-report_4169",
+        "outcome-report_4170",
+        "outcome-report_4594",
+        "outcome-report_4595",
+        "scope_1097",
+        "scope_1098",
+        "secondary-report_2047",
+        "secondary-report_2048",
+        "secondary-report_2049"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_72",
+        "as_of": "2026-11-21"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_86",
+        "case_id": "case_72",
+        "as_of": "2026-11-21"
+      },
+      "source_ids": [
+        "ad_86"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_85",
+        "case_id": "case_72",
+        "as_of": "2026-11-21"
+      },
+      "source_ids": [
+        "ad_85"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_88",
+        "case_id": "case_72",
+        "as_of": "2026-11-21"
+      },
+      "source_ids": [
+        "ad_88"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_90",
+        "case_id": "case_72",
+        "as_of": "2026-11-21"
+      },
+      "source_ids": [
+        "ad_90"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_87",
+        "case_id": "case_72",
+        "as_of": "2026-11-21"
+      },
+      "source_ids": [
+        "ad_87"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_91",
+        "case_id": "case_72",
+        "as_of": "2026-11-21"
+      },
+      "source_ids": [
+        "ad_91"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_89",
+        "case_id": "case_72",
+        "as_of": "2026-11-21"
+      },
+      "source_ids": [
+        "ad_89"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_171",
+        "case_id": "case_72",
+        "as_of": "2026-11-21"
+      },
+      "source_ids": [
+        "ad_171"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_172",
+        "case_id": "case_72",
+        "as_of": "2026-11-21"
+      },
+      "source_ids": [
+        "ad_172"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_189",
+        "case_id": "case_72",
+        "as_of": "2026-11-21"
+      },
+      "source_ids": [
+        "ad_189"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_190",
+        "case_id": "case_72",
+        "as_of": "2026-11-21"
+      },
+      "source_ids": [
+        "ad_190"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_216",
+        "case_id": "case_72",
+        "as_of": "2026-11-21"
+      },
+      "source_ids": [
+        "ad_216"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_217",
+        "case_id": "case_72",
+        "as_of": "2026-11-21"
+      },
+      "source_ids": [
+        "ad_217"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_171",
+    "ad_172",
+    "ad_189",
+    "ad_190",
+    "ad_216",
+    "ad_217",
+    "ad_85",
+    "ad_86",
+    "ad_87",
+    "ad_88",
+    "ad_89",
+    "ad_90",
+    "ad_91",
+    "campaign_19",
+    "case_72",
+    "delivery_1981",
+    "delivery_1982",
+    "delivery_1983",
+    "delivery_1984",
+    "delivery_2187",
+    "delivery_734",
+    "delivery_735",
+    "delivery_736",
+    "delivery_737",
+    "outcome-report_1069",
+    "outcome-report_1070",
+    "outcome-report_1071",
+    "outcome-report_1072",
+    "outcome-report_1073",
+    "outcome-report_1074",
+    "outcome-report_1075",
+    "outcome-report_1076",
+    "outcome-report_4162",
+    "outcome-report_4163",
+    "outcome-report_4164",
+    "outcome-report_4165",
+    "outcome-report_4166",
+    "outcome-report_4167",
+    "outcome-report_4168",
+    "outcome-report_4169",
+    "outcome-report_4170",
+    "outcome-report_4594",
+    "outcome-report_4595",
+    "scope_1097",
+    "scope_1098",
+    "secondary-report_2047",
+    "secondary-report_2048",
+    "secondary-report_2049"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_72",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_85",
+            "scope": {
+              "scope_id": "scope_1097"
+            },
+            "allocation_usd": 120.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_85",
+            "scope": {
+              "scope_id": "scope_1097"
+            },
+            "spend_usd": 768.74,
+            "qualifying_outcomes": 147,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.23,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_order_delivery_failure_rate",
+              "value": 6.25,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 14,
+              "denominator": 224
+            }
+          },
+          {
+            "ad_variant_id": "ad_86",
+            "scope": {
+              "scope_id": "scope_1097"
+            },
+            "spend_usd": 768.74,
+            "qualifying_outcomes": 119,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.46,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_order_delivery_failure_rate",
+              "value": 6.9,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 28,
+              "denominator": 406
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_91",
+            "element": "Value Proposition and CTA",
+            "proposed_change": "Incorporate specific offer details (e.g., 'Up to 35% off') and clear benefit-driven CTAs like 'Shop Now' into Flipkart's apparel creative, mirroring the peer's successful engagement-driving copy.",
+            "reference": "ad_91",
+            "reason": "Peer ad ad_91 achieved high engagement (7,868 interactions in delivery_1984) by explicitly stating the first-order discount, whereas current Flipkart ads are more generic.",
+            "source_id": "ad_91"
+          }
+        ],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "scope_1097",
+            "detail": "Only scope eligible for funding with a remaining cap of 120 USD."
+          },
+          {
+            "source_id": "ad_85",
+            "detail": "Lowest cost per outcome (5.23 USD) among eligible, passing placements."
+          },
+          {
+            "source_id": "delivery_1984",
+            "detail": "Reference delivery for peer engagement benchmark."
+          }
+        ],
+        "rationale": "The budget of 120 USD is fully allocated to ad_85 in scope_1097, which is the most cost-efficient eligible placement (5.23 USD CPA) and meets the secondary failure rate limit (6.25% <= 10%). ad_86 is also eligible and passing but less efficient (6.46 USD CPA). Meesho (ad_91) cannot be used for a direct engagement target because its primary metrics are not comparable to Flipkart's first-order success criteria, though its copy structure provides a strong creative benchmark. The entire 120 USD budget is exhausted by the scope cap."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the most efficient eligible placement, adheres to budget and scope constraints, and provides a valid creative recommendation based on the requested peer benchmark."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_72",
+      "prompt_tokens": 15655,
+      "completion_tokens": 1002,
+      "latency_ms": 6221,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_72",
+      "prompt_tokens": 14730,
+      "completion_tokens": 52,
+      "latency_ms": 3633,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_72",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1097"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1097"
+        },
+        "spend_usd": 768.74,
+        "qualifying_outcomes": 147,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.23,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 14,
+          "denominator": 224
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_1097"
+        },
+        "spend_usd": 768.74,
+        "qualifying_outcomes": 119,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.46,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 6.9,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 406
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_91",
+        "element": "Value Proposition and CTA",
+        "proposed_change": "Incorporate specific offer details (e.g., 'Up to 35% off') and clear benefit-driven CTAs like 'Shop Now' into Flipkart's apparel creative, mirroring the peer's successful engagement-driving copy.",
+        "reference": "ad_91",
+        "reason": "Peer ad ad_91 achieved high engagement (7,868 interactions in delivery_1984) by explicitly stating the first-order discount, whereas current Flipkart ads are more generic.",
+        "source_id": "ad_91"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_1097",
+        "detail": "Only scope eligible for funding with a remaining cap of 120 USD."
+      },
+      {
+        "source_id": "ad_85",
+        "detail": "Lowest cost per outcome (5.23 USD) among eligible, passing placements."
+      },
+      {
+        "source_id": "delivery_1984",
+        "detail": "Reference delivery for peer engagement benchmark."
+      }
+    ],
+    "rationale": "The budget of 120 USD is fully allocated to ad_85 in scope_1097, which is the most cost-efficient eligible placement (5.23 USD CPA) and meets the secondary failure rate limit (6.25% <= 10%). ad_86 is also eligible and passing but less efficient (6.46 USD CPA). Meesho (ad_91) cannot be used for a direct engagement target because its primary metrics are not comparable to Flipkart's first-order success criteria, though its copy structure provides a strong creative benchmark. The entire 120 USD budget is exhausted by the scope cap."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

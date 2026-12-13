@@ -1,0 +1,414 @@
+{
+  "case_id": "case_58",
+  "request": {
+    "case_id": "case_58",
+    "campaign_id": "campaign_28",
+    "question": "Decide whether Texas should finance the newer LinkedIn sandbox ad for the next enrollment. Reconstruct the assigned-arm readout and verify what has actually passed the first-publication check. Say how to revise the comparison or what to wait for if the edit is not ready. Count one first sandbox campaign that passes publication verification per eligible marketer.",
+    "as_of": "2026-08-28",
+    "decision_deadline": "2026-08-31",
+    "budget_usd": "120",
+    "objective": "cost_per_outcome",
+    "success_event": "verified_first_sandbox_campaign_published",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "first_sandbox_publish_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_28"
+      },
+      "source_ids": [
+        "campaign_28"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_58",
+        "campaign_id": "campaign_28",
+        "as_of": "2026-08-28"
+      },
+      "source_ids": [
+        "ab-test_58",
+        "ad_131",
+        "ad_132",
+        "ad_133",
+        "ad_134",
+        "ad_184",
+        "campaign_28",
+        "case_58",
+        "delivery_697",
+        "delivery_698",
+        "delivery_699",
+        "delivery_700",
+        "outcome-report_1449",
+        "outcome-report_1450",
+        "outcome-report_1451",
+        "outcome-report_1452",
+        "outcome-report_1453",
+        "outcome-report_1454",
+        "outcome-report_1455",
+        "outcome-report_1456",
+        "outcome-report_5213",
+        "outcome-report_5215",
+        "scope_241",
+        "scope_242",
+        "scope_243",
+        "secondary-report_795",
+        "secondary-report_796",
+        "secondary-report_797",
+        "secondary-report_798"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_58",
+        "as_of": "2026-08-28"
+      },
+      "source_ids": [
+        "ab-test_58"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_132",
+        "case_id": "case_58",
+        "as_of": "2026-08-28"
+      },
+      "source_ids": [
+        "ad_132"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_133",
+        "case_id": "case_58",
+        "as_of": "2026-08-28"
+      },
+      "source_ids": [
+        "ad_133"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_134",
+        "case_id": "case_58",
+        "as_of": "2026-08-28"
+      },
+      "source_ids": [
+        "ad_134"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_131",
+        "case_id": "case_58",
+        "as_of": "2026-08-28"
+      },
+      "source_ids": [
+        "ad_131"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_184",
+        "case_id": "case_58",
+        "as_of": "2026-08-28"
+      },
+      "source_ids": [
+        "ad_184"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ab-test_58",
+    "ad_131",
+    "ad_132",
+    "ad_133",
+    "ad_134",
+    "ad_184",
+    "campaign_28",
+    "case_58",
+    "delivery_697",
+    "delivery_698",
+    "delivery_699",
+    "delivery_700",
+    "outcome-report_1449",
+    "outcome-report_1450",
+    "outcome-report_1451",
+    "outcome-report_1452",
+    "outcome-report_1453",
+    "outcome-report_1454",
+    "outcome-report_1455",
+    "outcome-report_1456",
+    "outcome-report_5213",
+    "outcome-report_5215",
+    "scope_241",
+    "scope_242",
+    "scope_243",
+    "secondary-report_795",
+    "secondary-report_796",
+    "secondary-report_797",
+    "secondary-report_798"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [
+      "outcome-report_5214",
+      "outcome-report_5216"
+    ],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_58",
+        "allocations_json": [],
+        "unallocated_budget_usd": 120.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_131",
+            "scope": {
+              "scope_id": "scope_241"
+            },
+            "spend_usd": 615.9,
+            "qualifying_outcomes": 55,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 11.2,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "first_sandbox_publish_failure_rate",
+              "value": 8.89,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 28,
+              "denominator": 315
+            }
+          },
+          {
+            "ad_variant_id": "ad_184",
+            "scope": {
+              "scope_id": "scope_241"
+            },
+            "spend_usd": 615.9,
+            "qualifying_outcomes": null,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": null,
+              "unit": "USD",
+              "status": "pending"
+            },
+            "secondary": {
+              "name": "first_sandbox_publish_failure_rate",
+              "value": 8.77,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 50,
+              "denominator": 570
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_58",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "Ad copy caption"
+            ],
+            "held_fixed": [
+              "Design controls",
+              "Offer and CTA",
+              "Media",
+              "Market",
+              "Channel",
+              "Delivery dates"
+            ],
+            "finding": "Arm 01 (ad_131) is confirmed with a CPA of 11.2 USD and a failure rate of 8.89%. Arm 02 (ad_184) has a pending primary outcome status (expected 2026-09-01) but meets the secondary failure rate limit (8.77%).",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "campaign_28",
+            "detail": "Campaign objective and budget constraints."
+          },
+          {
+            "source_id": "ab-test_58",
+            "detail": "A/B test results for ad_131 and ad_184."
+          },
+          {
+            "source_id": "scope_241",
+            "detail": "Eligible scope for Texas."
+          }
+        ],
+        "rationale": "Texas (scope_241) is the only eligible scope. While ad_131 is confirmed, ad_184 is currently pending its primary outcome (verified first campaign publication). Per the decision rules, we cannot fund a placement with a pending primary outcome. We must wait for the migration reconciliation and primary outcome settlement for ad_184 (expected 2026-09-01) before deciding on further financing. Both ads currently meet the secondary failure rate limit of 10%."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies that the new sandbox ad (ad_184) has a pending primary outcome and thus cannot be financed, leaving the budget unallocated until the outcome settles."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_58",
+      "prompt_tokens": 10807,
+      "completion_tokens": 942,
+      "latency_ms": 9175,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_58",
+      "prompt_tokens": 9843,
+      "completion_tokens": 59,
+      "latency_ms": 994,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_58",
+    "allocations_json": [],
+    "unallocated_budget_usd": 120.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_241"
+        },
+        "spend_usd": 615.9,
+        "qualifying_outcomes": 55,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 315
+        }
+      },
+      {
+        "ad_variant_id": "ad_184",
+        "scope": {
+          "scope_id": "scope_241"
+        },
+        "spend_usd": 615.9,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.77,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 50,
+          "denominator": 570
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_58",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Ad copy caption"
+        ],
+        "held_fixed": [
+          "Design controls",
+          "Offer and CTA",
+          "Media",
+          "Market",
+          "Channel",
+          "Delivery dates"
+        ],
+        "finding": "Arm 01 (ad_131) is confirmed with a CPA of 11.2 USD and a failure rate of 8.89%. Arm 02 (ad_184) has a pending primary outcome status (expected 2026-09-01) but meets the secondary failure rate limit (8.77%).",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "campaign_28",
+        "detail": "Campaign objective and budget constraints."
+      },
+      {
+        "source_id": "ab-test_58",
+        "detail": "A/B test results for ad_131 and ad_184."
+      },
+      {
+        "source_id": "scope_241",
+        "detail": "Eligible scope for Texas."
+      }
+    ],
+    "rationale": "Texas (scope_241) is the only eligible scope. While ad_131 is confirmed, ad_184 is currently pending its primary outcome (verified first campaign publication). Per the decision rules, we cannot fund a placement with a pending primary outcome. We must wait for the migration reconciliation and primary outcome settlement for ad_184 (expected 2026-09-01) before deciding on further financing. Both ads currently meet the secondary failure rate limit of 10%."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

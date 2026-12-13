@@ -1,0 +1,364 @@
+{
+  "case_id": "case_298",
+  "request": {
+    "case_id": "case_298",
+    "campaign_id": "campaign_07",
+    "question": "Can we commit the last $150 today? The client needs retained eligible case orders and wants a plan before the booking deadline. Require at least 11 confirmed outcomes before funding an unproven option. Count eligible Stack Leatherette orders that were paid for, fulfilled, and kept after the return window.",
+    "as_of": "2026-05-13",
+    "decision_deadline": "2026-05-15",
+    "budget_usd": "150",
+    "objective": "cost_per_outcome",
+    "success_event": "retained_eligible_stack_case_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "eligible_case_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_07"
+      },
+      "source_ids": [
+        "campaign_07"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_298",
+        "campaign_id": "campaign_07",
+        "as_of": "2026-05-13"
+      },
+      "source_ids": [
+        "ad-limit_101",
+        "ad_153",
+        "ad_32",
+        "ad_33",
+        "ad_34",
+        "ad_35",
+        "ad_36",
+        "campaign_07",
+        "case_298",
+        "delivery_1040",
+        "delivery_1041",
+        "outcome-report_2149",
+        "outcome-report_2150",
+        "outcome-report_2151",
+        "outcome-report_2152",
+        "scope_477",
+        "secondary-report_1109",
+        "secondary-report_1110"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_298",
+        "as_of": "2026-05-13"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_36",
+        "case_id": "case_298",
+        "as_of": "2026-05-13"
+      },
+      "source_ids": [
+        "ad_36"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_32",
+        "case_id": "case_298",
+        "as_of": "2026-05-13"
+      },
+      "source_ids": [
+        "ad_32"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_35",
+        "case_id": "case_298",
+        "as_of": "2026-05-13"
+      },
+      "source_ids": [
+        "ad_35"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_34",
+        "case_id": "case_298",
+        "as_of": "2026-05-13"
+      },
+      "source_ids": [
+        "ad_34"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_33",
+        "case_id": "case_298",
+        "as_of": "2026-05-13"
+      },
+      "source_ids": [
+        "ad_33"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_153",
+        "case_id": "case_298",
+        "as_of": "2026-05-13"
+      },
+      "source_ids": [
+        "ad_153"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_101",
+    "ad_153",
+    "ad_32",
+    "ad_33",
+    "ad_34",
+    "ad_35",
+    "ad_36",
+    "campaign_07",
+    "case_298",
+    "delivery_1040",
+    "delivery_1041",
+    "outcome-report_2149",
+    "outcome-report_2150",
+    "outcome-report_2151",
+    "outcome-report_2152",
+    "scope_477",
+    "secondary-report_1109",
+    "secondary-report_1110"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [
+      "outcome-report_2153"
+    ],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_298",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_34",
+            "scope": {
+              "scope_id": "scope_477"
+            },
+            "allocation_usd": 75.0
+          }
+        ],
+        "unallocated_budget_usd": 75.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_34",
+            "scope": {
+              "scope_id": "scope_477"
+            },
+            "spend_usd": 115.66,
+            "qualifying_outcomes": 13,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.9,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "eligible_case_return_rate",
+              "value": 8.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 8,
+              "denominator": 100
+            }
+          },
+          {
+            "ad_variant_id": "ad_33",
+            "scope": {
+              "scope_id": "scope_477"
+            },
+            "spend_usd": 115.66,
+            "qualifying_outcomes": null,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": null,
+              "unit": "USD",
+              "status": "pending"
+            },
+            "secondary": {
+              "name": "eligible_case_return_rate",
+              "value": 7.41,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 8,
+              "denominator": 108
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_298",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "ad-limit_101",
+            "detail": "Ad limit for ad_34 in scope_477 restricts further spend to 75 USD."
+          },
+          {
+            "source_id": "campaign_07",
+            "detail": "Requirement of at least 11 confirmed outcomes for unproven options."
+          }
+        ],
+        "rationale": "We can commit 75 USD of the requested 150 USD. Ad_34 is the only eligible, passing, and proven option (13 confirmed outcomes, meets secondary limit). It is capped by an ad limit of 75 USD. Ad_33 is currently unproven (pending primary metric) and fails the 11-outcome threshold requirement, so it cannot be funded. The remaining 75 USD is left unallocated as there are no other eligible, passing, and proven placements with remaining headroom."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the only fundable ad variant (ad_34) that meets the 11-outcome threshold and respects the ad-limit cap, while correctly leaving the remaining budget unallocated."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_298",
+      "prompt_tokens": 19385,
+      "completion_tokens": 802,
+      "latency_ms": 4549,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_298",
+      "prompt_tokens": 18290,
+      "completion_tokens": 64,
+      "latency_ms": 1477,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_298",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_477"
+        },
+        "allocation_usd": 75.0
+      }
+    ],
+    "unallocated_budget_usd": 75.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_477"
+        },
+        "spend_usd": 115.66,
+        "qualifying_outcomes": 13,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.9,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 8,
+          "denominator": 100
+        }
+      },
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_477"
+        },
+        "spend_usd": 115.66,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 8,
+          "denominator": 108
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_298",
+        "detail": "Objective, budget, and secondary limit."
+      },
+      {
+        "source_id": "ad-limit_101",
+        "detail": "Ad limit for ad_34 in scope_477 restricts further spend to 75 USD."
+      },
+      {
+        "source_id": "campaign_07",
+        "detail": "Requirement of at least 11 confirmed outcomes for unproven options."
+      }
+    ],
+    "rationale": "We can commit 75 USD of the requested 150 USD. Ad_34 is the only eligible, passing, and proven option (13 confirmed outcomes, meets secondary limit). It is capped by an ad limit of 75 USD. Ad_33 is currently unproven (pending primary metric) and fails the 11-outcome threshold requirement, so it cannot be funded. The remaining 75 USD is left unallocated as there are no other eligible, passing, and proven placements with remaining headroom."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

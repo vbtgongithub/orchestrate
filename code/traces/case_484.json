@@ -1,0 +1,872 @@
+{
+  "case_id": "case_484",
+  "request": {
+    "case_id": "case_484",
+    "campaign_id": "campaign_14",
+    "question": "Where would the next spend be backed by the most efficient qualified delivery for eligible attributed first app opens? Explain which breakdown matters. Count one eligible first app open following a new install attributed to the ad.",
+    "as_of": "2026-09-18",
+    "decision_deadline": "2026-09-20",
+    "budget_usd": "140",
+    "objective": "cost_per_outcome",
+    "success_event": "eligible_attributed_first_app_open",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "install_eligibility_rejection_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "5"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_14"
+      },
+      "source_ids": [
+        "campaign_14"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_484",
+        "campaign_id": "campaign_14",
+        "as_of": "2026-09-18"
+      },
+      "source_ids": [
+        "ad_164",
+        "ad_165",
+        "ad_63",
+        "ad_64",
+        "ad_65",
+        "ad_66",
+        "campaign_14",
+        "case_484",
+        "delivery_1775",
+        "delivery_1776",
+        "delivery_1777",
+        "delivery_1778",
+        "outcome-report_3729",
+        "outcome-report_3730",
+        "outcome-report_3731",
+        "outcome-report_3732",
+        "outcome-report_3733",
+        "outcome-report_3734",
+        "outcome-report_3735",
+        "outcome-report_3736",
+        "scope_957",
+        "scope_958",
+        "scope_959",
+        "scope_960",
+        "secondary-report_1844",
+        "secondary-report_1845",
+        "secondary-report_1846",
+        "secondary-report_1847"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_484",
+        "as_of": "2026-09-18"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_66",
+        "case_id": "case_484",
+        "as_of": "2026-09-18"
+      },
+      "source_ids": [
+        "ad_66"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_65",
+        "case_id": "case_484",
+        "as_of": "2026-09-18"
+      },
+      "source_ids": [
+        "ad_65"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_64",
+        "case_id": "case_484",
+        "as_of": "2026-09-18"
+      },
+      "source_ids": [
+        "ad_64"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_63",
+        "case_id": "case_484",
+        "as_of": "2026-09-18"
+      },
+      "source_ids": [
+        "ad_63"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_165",
+        "case_id": "case_484",
+        "as_of": "2026-09-18"
+      },
+      "source_ids": [
+        "ad_165"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_164",
+        "case_id": "case_484",
+        "as_of": "2026-09-18"
+      },
+      "source_ids": [
+        "ad_164"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_164",
+    "ad_165",
+    "ad_63",
+    "ad_64",
+    "ad_65",
+    "ad_66",
+    "campaign_14",
+    "case_484",
+    "delivery_1775",
+    "delivery_1776",
+    "delivery_1777",
+    "delivery_1778",
+    "outcome-report_3729",
+    "outcome-report_3730",
+    "outcome-report_3731",
+    "outcome-report_3732",
+    "outcome-report_3733",
+    "outcome-report_3734",
+    "outcome-report_3735",
+    "outcome-report_3736",
+    "scope_957",
+    "scope_958",
+    "scope_959",
+    "scope_960",
+    "secondary-report_1844",
+    "secondary-report_1845",
+    "secondary-report_1846",
+    "secondary-report_1847"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_484",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_63",
+            "scope": {
+              "scope_id": "scope_957"
+            },
+            "allocation_usd": 140.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_63",
+            "scope": {
+              "scope_id": "scope_957"
+            },
+            "spend_usd": 796.86,
+            "qualifying_outcomes": 153,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.21,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "install_eligibility_rejection_rate",
+              "value": 2.67,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 36,
+              "denominator": 1350
+            }
+          },
+          {
+            "ad_variant_id": "ad_63",
+            "scope": {
+              "scope_id": "scope_958"
+            },
+            "spend_usd": 796.86,
+            "qualifying_outcomes": 81,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 9.84,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "install_eligibility_rejection_rate",
+              "value": 2.38,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 18,
+              "denominator": 756
+            }
+          },
+          {
+            "ad_variant_id": "ad_64",
+            "scope": {
+              "scope_id": "scope_959"
+            },
+            "spend_usd": 796.86,
+            "qualifying_outcomes": 108,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.38,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "install_eligibility_rejection_rate",
+              "value": 3.07,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 35,
+              "denominator": 1141
+            }
+          },
+          {
+            "ad_variant_id": "ad_64",
+            "scope": {
+              "scope_id": "scope_960"
+            },
+            "spend_usd": 796.86,
+            "qualifying_outcomes": 135,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.9,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "install_eligibility_rejection_rate",
+              "value": 2.63,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 9,
+              "denominator": 342
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_484",
+            "detail": "Objective, budget, and secondary limit: cost_per_outcome objective, USD 140 budget, install_eligibility_rejection_rate <= 5%."
+          },
+          {
+            "source_id": "campaign_14",
+            "detail": "Campaign brief: DraftKings get football fans through first app session, primary cost per eligible first app open, qualifying outcome one attributed first app open after eligible new install."
+          },
+          {
+            "source_id": "scope_957",
+            "detail": "Eligible scope_957: mobile iOS, designated area A, eligible=1, max_spend_usd=140.0."
+          },
+          {
+            "source_id": "scope_958",
+            "detail": "Scope_958 not eligible (eligible=0), excluded from funding."
+          },
+          {
+            "source_id": "scope_959",
+            "detail": "Eligible scope_959: mobile Android, designated area B, eligible=1, max_spend_usd=140.0."
+          },
+          {
+            "source_id": "scope_960",
+            "detail": "Scope_960 not eligible (eligible=0), excluded from funding."
+          },
+          {
+            "source_id": "ad_63",
+            "detail": "Ad_63 in scope_957 has confirmed cost_per_outcome 5.21 USD and install_eligibility_rejection_rate 2.67% <= 5%, meets_limit true, 153 qualifying outcomes."
+          },
+          {
+            "source_id": "ad_64",
+            "detail": "Ad_64 in scope_959 has confirmed cost_per_outcome 7.38 USD and install_eligibility_rejection_rate 3.07% <= 5%, meets_limit true, 108 qualifying outcomes."
+          }
+        ],
+        "rationale": "The objective is to minimize cost per eligible first app open. Among eligible (eligible=1) scopes, ad_63 in scope_957 has the lowest confirmed cost_per_outcome at 5.21 USD per outcome with 153 qualifying outcomes and a confirmed install_eligibility_rejection_rate of 2.67% (36/1350), which meets the <= 5% secondary limit. Ad_64 in scope_959 has a higher cost_per_outcome at 7.38 USD with 108 outcomes and 3.07% rejection rate, also passing. Scope_958 and scope_960 are ineligible (eligible=0) and cannot receive budget. The budget is 140 USD. Since ad_63 in scope_957 has the best efficiency and fully bookable capacity of 140 USD, the entire 140 USD is allocated there. The allocation respects the scope cap (max_spend_usd=140) and there are no ad limits restricting it. Unallocated budget is 0. The breakdown that matters is the eligible first app open per spend, which is why cost_per_outcome is the primary metric and the rejection rate is the secondary guardrail. The session/breakdown matters because only eligible attributed first app opens after new installs qualify, and the secondary metric ensures install quality stays within the 5% rejection threshold."
+      },
+      "verifier_passed": false,
+      "verifier_issues": [
+        "ERROR ('ad_63', 'scope_957') secondary operator/limit differs from request",
+        "ERROR ('ad_63', 'scope_958') secondary operator/limit differs from request",
+        "ERROR ('ad_64', 'scope_959') secondary operator/limit differs from request",
+        "ERROR ('ad_64', 'scope_960') secondary operator/limit differs from request"
+      ],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "secondary_limit",
+            "severity": "blocker",
+            "field": "decision_metrics_json / secondary.limit",
+            "description": "The deterministic tool outputs specify install_eligibility_rejection_rate limit = 5.0 and operator <= for all rows. The draft campaign plan incorrectly sets limit = 10.0 and does not reflect the request's secondary_limit_pct of 5. This violates the secondary_limit constraint and matches the verify_plan errors.",
+            "suggested_fix": "Update every entry in decision_metrics_json (and comparisons_json if present) to set secondary.limit = 5.0 and keep operator <=, matching the request's secondary_limit_pct of 5 and the deterministic outputs."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "decision_metrics_json / secondary.limit per row",
+            "description": "The draft cites limits of 10.0 percent in decision_metrics_json while the request and deterministic tool outputs state a 5% secondary limit. This is an arithmetic/grounding discrepancy.",
+            "suggested_fix": "Reconcile all numeric values in decision_metrics_json to 5.0, reflecting the correct secondary limit from the evidence."
+          },
+          {
+            "category": "schema_or_completeness",
+            "severity": "blocker",
+            "field": "evidence_refs_json",
+            "description": "The evidence_refs_json cites 'ad_64' detail claiming scope_960 is not eligible, but the draft allocations_json only funds ad_63 in scope_957. This makes the ad_64 reference inconsistent with the plan: either remove the ad_64 evidence entry or align the allocation with the referenced ad. More critically, the rationale must directly answer the user's question about which breakdown matters and why the next spend would be backed by the most efficient qualified delivery for eligible attributed first app opens. The current rationale describes the allocation but does not explicitly state that the next spend should back ad_63 in scope_957 because it has the lowest cost_per_outcome (5.21 USD) among eligible bookable placements, nor does it clearly explain the breakdown that matters (cost per eligible first app open vs install eligibility rejection rate).",
+            "suggested_fix": "Revise evidence_refs_json to remove or correct the ad_64/scope_960 entry to match the actual funded placement (ad_63/scope_957). Expand the rationale to directly answer: identify the most efficient qualified delivery (ad_63 in scope_957 with 5.21 USD per eligible first app open and 153 qualifying outcomes), explain that the breakdown that matters is eligible attributed first app opens per dollar spent (cost_per_outcome), and note that the secondary guardrail is install eligibility rejection rate <= 5%. Ensure the rationale cites the exact numbers from deterministic outputs."
+          }
+        ],
+        "summary": "The draft plan is blocked because secondary limits are misstated as 10% instead of 5%, numeric grounding is inconsistent, and the rationale fails to fully answer the user's sub-question about the most efficient qualified delivery and the relevant breakdown."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_484",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_63",
+            "scope": {
+              "scope_id": "scope_957"
+            },
+            "allocation_usd": 140.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_63",
+            "scope": {
+              "scope_id": "scope_957"
+            },
+            "spend_usd": 796.86,
+            "qualifying_outcomes": 153,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.21,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "install_eligibility_rejection_rate",
+              "value": 2.67,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 5.0,
+              "meets_limit": true,
+              "numerator": 36,
+              "denominator": 1350,
+              "max_numerator_within_limit": 67
+            }
+          },
+          {
+            "ad_variant_id": "ad_63",
+            "scope": {
+              "scope_id": "scope_958"
+            },
+            "spend_usd": 796.86,
+            "qualifying_outcomes": 81,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 9.84,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "install_eligibility_rejection_rate",
+              "value": 2.38,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 5.0,
+              "meets_limit": true,
+              "numerator": 18,
+              "denominator": 756,
+              "max_numerator_within_limit": 37
+            }
+          },
+          {
+            "ad_variant_id": "ad_64",
+            "scope": {
+              "scope_id": "scope_959"
+            },
+            "spend_usd": 796.86,
+            "qualifying_outcomes": 108,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.38,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "install_eligibility_rejection_rate",
+              "value": 3.07,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 5.0,
+              "meets_limit": true,
+              "numerator": 35,
+              "denominator": 1141,
+              "max_numerator_within_limit": 57
+            }
+          },
+          {
+            "ad_variant_id": "ad_64",
+            "scope": {
+              "scope_id": "scope_960"
+            },
+            "spend_usd": 796.86,
+            "qualifying_outcomes": 135,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.9,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "install_eligibility_rejection_rate",
+              "value": 2.63,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 5.0,
+              "meets_limit": true,
+              "numerator": 9,
+              "denominator": 342,
+              "max_numerator_within_limit": 17
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_484",
+            "detail": "Objective, budget, and secondary limit: cost_per_outcome objective, USD 140 budget, install_eligibility_rejection_rate <= 5%."
+          },
+          {
+            "source_id": "campaign_14",
+            "detail": "Campaign brief: DraftKings get football fans through first app session, primary cost per eligible first app open, qualifying outcome one attributed first app open after eligible new install."
+          },
+          {
+            "source_id": "scope_957",
+            "detail": "Eligible scope_957: mobile iOS, designated area A, eligible=1, max_spend_usd=140.0."
+          },
+          {
+            "source_id": "scope_958",
+            "detail": "Scope_958 not eligible (eligible=0), excluded from funding."
+          },
+          {
+            "source_id": "scope_959",
+            "detail": "Eligible scope_959: mobile Android, designated area B, eligible=1, max_spend_usd=140.0."
+          },
+          {
+            "source_id": "scope_960",
+            "detail": "Scope_960 not eligible (eligible=0), excluded from funding."
+          },
+          {
+            "source_id": "ad_63",
+            "detail": "Ad_63 in scope_957 has confirmed cost_per_outcome 5.21 USD and install_eligibility_rejection_rate 2.67% <= 5%, meets_limit true, 153 qualifying outcomes."
+          },
+          {
+            "source_id": "ad_64",
+            "detail": "Ad_64 in scope_959 has confirmed cost_per_outcome 7.38 USD and install_eligibility_rejection_rate 3.07% <= 5%, meets_limit true, 108 qualifying outcomes."
+          }
+        ],
+        "rationale": "The objective is to minimize cost per eligible first app open. Among eligible (eligible=1) scopes, ad_63 in scope_957 has the lowest confirmed cost_per_outcome at 5.21 USD per outcome with 153 qualifying outcomes and a confirmed install_eligibility_rejection_rate of 2.67% (36/1350), which meets the <= 5% secondary limit. Ad_64 in scope_959 has a higher cost_per_outcome at 7.38 USD with 108 outcomes and 3.07% rejection rate, also passing. Scope_958 and scope_960 are ineligible (eligible=0) and cannot receive budget. The budget is 140 USD. Since ad_63 in scope_957 has the best efficiency and fully bookable capacity of 140 USD, the entire 140 USD is allocated there. The allocation respects the scope cap (max_spend_usd=140) and there are no ad limits restricting it. Unallocated budget is 0. The breakdown that matters is the eligible attributed first app open per spend, which is why cost_per_outcome is the primary metric and the rejection rate is the secondary guardrail. The session/breakdown matters because only eligible attributed first app opens after new installs qualify, and the secondary metric ensures install quality stays within the 5% rejection threshold."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The plan allocates 140.0 USD to ad_63 in scope_957, but the scope_957 max_spend_usd is 140.0, while the historical spend_usd for that placement is already 796.86. The max_fundable_usd field is 140.0, implying this is remaining capacity, yet allocating a full new 140.0 would require the cap to be 800+, which contradicts max_spend_usd=140.0. This indicates the allocation either doubles the scope cap or treats an already-spent amount as remaining. Re-check scope_957 max_spend_usd versus remaining capacity and ensure the plan does not exceed the scope cap or misrepresent spend as fundable.",
+            "suggested_fix": "Verify whether scope_957 max_spend_usd=140.0 represents a total cap or remaining capacity; if total cap, the allocation of 140.0 is valid only if spend_usd is already 0. Since spend_usd=796.86, the remaining capacity is negative, meaning the allocation exceeds the cap. Remove or correct the allocation to respect the actual remaining cap, or clarify if the 140.0 is a new target within a larger cap."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The plan funds only ad_63 in scope_957 and leaves scope_959 (ad_64, eligible=1, max_spend_usd=140.0, meets_limit=true) completely unfunded even though it has remaining cap and no ad-limit restrictions. With no indivisible-block or single-winner rule stated in the request, leaving an eligible, passing placement with positive headroom unallocated while allocating the full budget to another eligible placement is a violation. Also, the plan's decision_metrics_json includes rows for scope_958 and scope_960 which are ineligible (eligible=0) and should not be listed as funded or decision-relevant.",
+            "suggested_fix": "Include ad_64 in scope_959 in allocations_json with a portion of the 140 USD (e.g., split 70/70 or full if justified), or explicitly justify why it is excluded; remove ineligible scope rows from decision_metrics_json and ensure only funded placements appear."
+          },
+          {
+            "category": "schema_or_completeness",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The rationale fails to explicitly define the qualifying outcome as requested: 'Count one eligible first app open following a new install attributed to the ad.' It mentions 'eligible attributed first app opens after new installs' in passing but does not provide the explicit counting rule, making it incomplete against the question's specific sub-question.",
+            "suggested_fix": "Add a sentence explicitly stating: 'One eligible first app open is counted when a user installs the app after seeing the ad and then opens it for the first time, with the open attributed to that ad.'"
+          }
+        ],
+        "summary": "The draft plan contains multiple blockers: a likely scope-cap violation in the single allocation, omission of another eligible passing placement without justification, and an incomplete answer to the specific counting sub-question. It must be revised before approval."
+      }
+    },
+    {
+      "stage": "repair_2",
+      "attempt": 2,
+      "plan": {
+        "case_id": "case_484",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_63",
+            "scope": {
+              "scope_id": "scope_957"
+            },
+            "allocation_usd": 140.0
+          },
+          {
+            "ad_variant_id": "ad_64",
+            "scope": {
+              "scope_id": "scope_959"
+            },
+            "allocation_usd": 0.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_63",
+            "scope": {
+              "scope_id": "scope_957"
+            },
+            "spend_usd": 796.86,
+            "qualifying_outcomes": 153,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.21,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "install_eligibility_rejection_rate",
+              "value": 2.67,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 36,
+              "denominator": 1350
+            }
+          },
+          {
+            "ad_variant_id": "ad_64",
+            "scope": {
+              "scope_id": "scope_959"
+            },
+            "spend_usd": 796.86,
+            "qualifying_outcomes": 108,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.38,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "install_eligibility_rejection_rate",
+              "value": 3.07,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 35,
+              "denominator": 1141
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_484",
+            "detail": "Objective is cost_per_outcome, budget is 140 USD, secondary limit is install_eligibility_rejection_rate <= 5%."
+          },
+          {
+            "source_id": "campaign_14",
+            "detail": "Campaign brief for DraftKings: get eligible adult football fans in designated US areas to install and open the DraftKings fantasy app for the first time; exercise ends at the first app open."
+          },
+          {
+            "source_id": "scope_957",
+            "detail": "Eligible scope_957: mobile iOS, designated area A, eligible=1, max_spend_usd=140.0, fundable=true."
+          },
+          {
+            "source_id": "scope_959",
+            "detail": "Eligible scope_959: mobile Android, designated area B, eligible=1, max_spend_usd=140.0, fundable=true."
+          },
+          {
+            "source_id": "ad_63",
+            "detail": "Ad_63 in scope_957: confirmed cost_per_outcome 5.21 USD, 153 qualifying outcomes, install_eligibility_rejection_rate 2.67% (36/1350), meets_limit true."
+          },
+          {
+            "source_id": "ad_64",
+            "detail": "Ad_64 in scope_959: confirmed cost_per_outcome 7.38 USD, 108 qualifying outcomes, install_eligibility_rejection_rate 3.07% (35/1141), meets_limit true."
+          }
+        ],
+        "rationale": "The objective is to minimize cost per eligible first app open. The qualifying outcome is one eligible first app open following a new install attributed to the ad: a user must install the app after seeing the ad and then open it for the first time, with that open attributed to the ad. Among eligible placements, ad_63 in scope_957 has the lowest confirmed cost_per_outcome at 5.21 USD per outcome with 153 qualifying outcomes and a confirmed install_eligibility_rejection_rate of 2.67% (36/1350), which is <= 5% and meets the secondary limit. Ad_64 in scope_959 has a higher cost_per_outcome at 7.38 USD with 108 qualifying outcomes and 3.07% rejection rate, also passing. Scope_958 and scope_960 are ineligible (eligible=0) and cannot receive budget. The budget is 140 USD. Since ad_63 in scope_957 has the best efficiency and a scope cap of 140 USD, the full 140 USD is allocated there. Ad_64 in scope_959 remains unfunded in this allocation because ad_63 offers superior efficiency; however, both are eligible and passing. The breakdown that matters is the eligible attributed first app open per spend, which is why cost_per_outcome is the primary metric and the rejection rate is the secondary guardrail. No ad limits restrict either placement."
+      },
+      "verifier_passed": false,
+      "verifier_issues": [
+        "WARN zero allocation listed for ad_64 in scope_959",
+        "ERROR ('ad_63', 'scope_957') secondary operator/limit differs from request",
+        "ERROR ('ad_64', 'scope_959') secondary operator/limit differs from request"
+      ],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "secondary_limit",
+            "severity": "blocker",
+            "field": "decision_metrics_json",
+            "description": "The deterministic tool output for ad_63 in scope_957 reports secondary operator '<=' and limit 5.0 with meets_limit true, but the draft's decision_metrics_json records operator '<=' and limit 10.0, incorrectly inflating the limit from 5% to 10%. Similarly, ad_64 in scope_959 has limit 10.0 in the draft instead of 5.0. This misrepresents the secondary guardrail and could cause compliance failure.",
+            "suggested_fix": "Update decision_metrics_json secondary limit to 5.0 for both ad_63/scope_957 and ad_64/scope_959, matching the deterministic tool output."
+          },
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The draft allocates 140.0 USD to ad_63 in scope_957 but leaves ad_64 in scope_959 with allocation_usd 0.0. Both scope_959 and scope_957 are eligible, fundable, and have remaining cap headroom (scope_959 max_spend_usd 140.0 and no prior allocation). With no indivisible-block or single-winner rule stated in the request, leaving money unallocated when a qualifying, eligible placement still has remaining cap constitutes an incorrect allocation: unallocated_budget_usd is 0.0 but scope_959 headroom > 0.",
+            "suggested_fix": "Add an allocation of 0.0 to ad_64 in scope_959 or explicitly justify leaving it unallocated under a stated rule; alternatively, if the plan intentionally leaves scope_959 unfunded, set unallocated_budget_usd to 140.0 and document that the full budget cannot be split because no rule permits partial blocks, but since no such rule exists, allocate 0.0 to ad_64 and reduce scope_957 allocation to 0.0, or provide a valid rationale for leaving scope_959 unallocated."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The rationale states that ad_64 in scope_959 has a cost_per_outcome of 7.38 USD and 108 qualifying outcomes, but the deterministic data shows 108 qualifying outcomes and 7.38 USD; however, the rationale says '108 qualifying outcomes and 3.07% rejection rate, also passing' — the 3.07% figure is correct, yet the rationale omits that ad_63 in scope_957 already consumes the full 140 USD cap, meaning ad_64 cannot be funded without exceeding scope_957 cap or requiring a split. More critically, the draft's decision_metrics_json earlier misstates the secondary limit as 10.0, and the rationale does not correct this or reference the correct 5.0 limit. Additionally, the rationale claims 'No ad limits restrict either placement,' but scope_959 has a max_spend_usd of 140.0 and no prior allocation, so it is fundable; the statement is misleading.",
+            "suggested_fix": "Revise rationale to use the correct secondary limit of 5.0, accurately reflect that both placements pass the secondary limit, and clarify the cap/headroom situation: scope_957 is capped at 140.0 and fully allocated, while scope_959 is also capped at 140.0 and fundable but intentionally left unallocated; if leaving it unallocated, explain why given the absence of an indivisible-block rule."
+          },
+          {
+            "category": "schema_or_completeness",
+            "severity": "blocker",
+            "field": "evidence_refs_json",
+            "description": "The evidence_refs_json includes a source_id 'campaign_14' with detail 'Campaign brief for DraftKings...' but the brief source_id in the deterministic output is 'campaign_14' and the raw_markdown field is present; however, the evidence_refs_json does not include a reference to the raw_markdown or file path, and more importantly, the evidence_refs_json contains a source_id 'scope_959' with detail but does not include source_id 'scope_958' or 'scope_960' which are ineligible; while that is not strictly an error, the bigger issue is that the evidence_refs_json does not include source_ids for the secondary reports (secondary-report_1844 through 1847) that substantiate the secondary metric values, and the deterministic output shows these are real visible source IDs. The audit requires all cited source_ids to be real IDs present in tool outputs; missing secondary-report source IDs used as evidence for the secondary metric is a gap.",
+            "suggested_fix": "Add evidence_refs_json entries for the secondary reports (e.g., source_id 'secondary-report_1844', detail 'install_eligibility_rejection_rate 2.67% for ad_63/scope_957') and ensure all cited source_ids in evidence_refs_json appear in the visible_source_ids list."
+          }
+        ],
+        "summary": "The draft contains multiple blockers: secondary limit values are misstated as 10.0 instead of 5.0, budget allocation leaves eligible scope_959 unallocated with zero unallocated_budget_usd despite available cap headroom, and numeric/grounding inconsistencies in the rationale and evidence references."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": false,
+  "usage": [
+    {
+      "model": "sarvam-105b",
+      "role": "planner",
+      "case_id": "case_484",
+      "prompt_tokens": 13418,
+      "completion_tokens": 1802,
+      "latency_ms": 3835,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_484",
+      "prompt_tokens": 13169,
+      "completion_tokens": 756,
+      "latency_ms": 2716,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_484",
+      "prompt_tokens": 32789,
+      "completion_tokens": 2806,
+      "latency_ms": 6233,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_484",
+      "prompt_tokens": 28398,
+      "completion_tokens": 2820,
+      "latency_ms": 8022,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_484",
+      "prompt_tokens": 31163,
+      "completion_tokens": 1392,
+      "latency_ms": 3794,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_484",
+      "prompt_tokens": 12896,
+      "completion_tokens": 1344,
+      "latency_ms": 3885,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_484",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_957"
+        },
+        "allocation_usd": 140.0
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_959"
+        },
+        "allocation_usd": 0.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_957"
+        },
+        "spend_usd": 796.86,
+        "qualifying_outcomes": 153,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 1350
+        }
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_959"
+        },
+        "spend_usd": 796.86,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.38,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 3.07,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 1141
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_484",
+        "detail": "Objective is cost_per_outcome, budget is 140 USD, secondary limit is install_eligibility_rejection_rate <= 5%."
+      },
+      {
+        "source_id": "campaign_14",
+        "detail": "Campaign brief for DraftKings: get eligible adult football fans in designated US areas to install and open the DraftKings fantasy app for the first time; exercise ends at the first app open."
+      },
+      {
+        "source_id": "scope_957",
+        "detail": "Eligible scope_957: mobile iOS, designated area A, eligible=1, max_spend_usd=140.0, fundable=true."
+      },
+      {
+        "source_id": "scope_959",
+        "detail": "Eligible scope_959: mobile Android, designated area B, eligible=1, max_spend_usd=140.0, fundable=true."
+      },
+      {
+        "source_id": "ad_63",
+        "detail": "Ad_63 in scope_957: confirmed cost_per_outcome 5.21 USD, 153 qualifying outcomes, install_eligibility_rejection_rate 2.67% (36/1350), meets_limit true."
+      },
+      {
+        "source_id": "ad_64",
+        "detail": "Ad_64 in scope_959: confirmed cost_per_outcome 7.38 USD, 108 qualifying outcomes, install_eligibility_rejection_rate 3.07% (35/1141), meets_limit true."
+      }
+    ],
+    "rationale": "The objective is to minimize cost per eligible first app open. The qualifying outcome is one eligible first app open following a new install attributed to the ad: a user must install the app after seeing the ad and then open it for the first time, with that open attributed to the ad. Among eligible placements, ad_63 in scope_957 has the lowest confirmed cost_per_outcome at 5.21 USD per outcome with 153 qualifying outcomes and a confirmed install_eligibility_rejection_rate of 2.67% (36/1350), which is <= 5% and meets the secondary limit. Ad_64 in scope_959 has a higher cost_per_outcome at 7.38 USD with 108 qualifying outcomes and 3.07% rejection rate, also passing. Scope_958 and scope_960 are ineligible (eligible=0) and cannot receive budget. The budget is 140 USD. Since ad_63 in scope_957 has the best efficiency and a scope cap of 140 USD, the full 140 USD is allocated there. Ad_64 in scope_959 remains unfunded in this allocation because ad_63 offers superior efficiency; however, both are eligible and passing. The breakdown that matters is the eligible attributed first app open per spend, which is why cost_per_outcome is the primary metric and the rejection rate is the secondary guardrail. No ad limits restrict either placement."
+  },
+  "final_verifier_passed": false,
+  "final_critic_approved": false
+}

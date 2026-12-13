@@ -1,0 +1,868 @@
+{
+  "case_id": "case_521",
+  "request": {
+    "case_id": "case_521",
+    "campaign_id": "campaign_17",
+    "question": "Which creative earns the next $155 when the client is optimizing for attended eligible Kangoo E-Tech test drives and caps the dealer no-show rate at 18%? Count one attended Kangoo E-Tech test drive in the featured trim per eligible business.",
+    "as_of": "2026-04-26",
+    "decision_deadline": "2026-04-30",
+    "budget_usd": "155",
+    "objective": "cost_per_outcome",
+    "success_event": "attended_eligible_kangoo_e_tech_test_drive",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "dealer_no_show_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "18"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_17"
+      },
+      "source_ids": [
+        "campaign_17"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_521",
+        "campaign_id": "campaign_17",
+        "as_of": "2026-04-26"
+      },
+      "source_ids": [
+        "ad_168",
+        "ad_169",
+        "ad_75",
+        "ad_76",
+        "ad_77",
+        "ad_78",
+        "ad_79",
+        "ad_80",
+        "campaign_17",
+        "case_521",
+        "delivery_1224",
+        "delivery_1225",
+        "delivery_1226",
+        "delivery_2211",
+        "delivery_730",
+        "delivery_731",
+        "delivery_732",
+        "delivery_733",
+        "outcome-report_1061",
+        "outcome-report_1062",
+        "outcome-report_1063",
+        "outcome-report_1064",
+        "outcome-report_1065",
+        "outcome-report_1066",
+        "outcome-report_1067",
+        "outcome-report_1068",
+        "outcome-report_2561",
+        "outcome-report_2562",
+        "outcome-report_2563",
+        "outcome-report_2564",
+        "outcome-report_2565",
+        "outcome-report_2566",
+        "outcome-report_4646",
+        "outcome-report_4647",
+        "scope_598",
+        "scope_599",
+        "secondary-report_1293",
+        "secondary-report_1294",
+        "secondary-report_1295"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_521",
+        "as_of": "2026-04-26"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_79",
+        "case_id": "case_521",
+        "as_of": "2026-04-26"
+      },
+      "source_ids": [
+        "ad_79"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_75",
+        "case_id": "case_521",
+        "as_of": "2026-04-26"
+      },
+      "source_ids": [
+        "ad_75"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_77",
+        "case_id": "case_521",
+        "as_of": "2026-04-26"
+      },
+      "source_ids": [
+        "ad_77"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_78",
+        "case_id": "case_521",
+        "as_of": "2026-04-26"
+      },
+      "source_ids": [
+        "ad_78"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_76",
+        "case_id": "case_521",
+        "as_of": "2026-04-26"
+      },
+      "source_ids": [
+        "ad_76"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_80",
+        "case_id": "case_521",
+        "as_of": "2026-04-26"
+      },
+      "source_ids": [
+        "ad_80"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_168",
+        "case_id": "case_521",
+        "as_of": "2026-04-26"
+      },
+      "source_ids": [
+        "ad_168"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_169",
+        "case_id": "case_521",
+        "as_of": "2026-04-26"
+      },
+      "source_ids": [
+        "ad_169"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_168",
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "ad_77",
+    "ad_78",
+    "ad_79",
+    "ad_80",
+    "campaign_17",
+    "case_521",
+    "delivery_1224",
+    "delivery_1225",
+    "delivery_1226",
+    "delivery_2211",
+    "delivery_730",
+    "delivery_731",
+    "delivery_732",
+    "delivery_733",
+    "outcome-report_1061",
+    "outcome-report_1062",
+    "outcome-report_1063",
+    "outcome-report_1064",
+    "outcome-report_1065",
+    "outcome-report_1066",
+    "outcome-report_1067",
+    "outcome-report_1068",
+    "outcome-report_2561",
+    "outcome-report_2562",
+    "outcome-report_2563",
+    "outcome-report_2564",
+    "outcome-report_2565",
+    "outcome-report_2566",
+    "outcome-report_4646",
+    "outcome-report_4647",
+    "scope_598",
+    "scope_599",
+    "secondary-report_1293",
+    "secondary-report_1294",
+    "secondary-report_1295"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_521",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_75",
+            "scope": {
+              "scope_id": "scope_598"
+            },
+            "allocation_usd": 155.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_75",
+            "scope": {
+              "scope_id": "scope_598"
+            },
+            "spend_usd": 484.15,
+            "qualifying_outcomes": 110,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.4,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "dealer_no_show_rate",
+              "value": 18.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 18.0,
+              "meets_limit": true,
+              "numerator": 90,
+              "denominator": 500,
+              "max_numerator_within_limit": 90
+            }
+          },
+          {
+            "ad_variant_id": "ad_76",
+            "scope": {
+              "scope_id": "scope_598"
+            },
+            "spend_usd": 484.15,
+            "qualifying_outcomes": 85,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.7,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "dealer_no_show_rate",
+              "value": 16.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 18.0,
+              "meets_limit": true,
+              "numerator": 68,
+              "denominator": 425,
+              "max_numerator_within_limit": 76
+            }
+          },
+          {
+            "ad_variant_id": "ad_75",
+            "scope": {
+              "scope_id": "scope_599"
+            },
+            "spend_usd": 605.15,
+            "qualifying_outcomes": 140,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.32,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "dealer_no_show_rate",
+              "value": 17.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 18.0,
+              "meets_limit": true,
+              "numerator": 85,
+              "denominator": 500,
+              "max_numerator_within_limit": 90
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_521",
+            "detail": "Objective, budget, and secondary limit: optimize for cost per attended eligible Kangoo E-Tech test drive with a dealer no-show rate cap at 18%."
+          },
+          {
+            "source_id": "scope_598",
+            "detail": "Greater London scope is eligible with max_spend_usd 155.0 and bookable."
+          },
+          {
+            "source_id": "scope_599",
+            "detail": "West Midlands scope is not eligible (eligible=0, block_reasons includes scope not eligible)."
+          },
+          {
+            "source_id": "ad_75",
+            "detail": "ad_75 in scope_598 has cost_per_outcome 4.4 USD, dealer_no_show_rate 18.0%, meets limit, 110 qualifying outcomes."
+          },
+          {
+            "source_id": "ad_76",
+            "detail": "ad_76 in scope_598 has cost_per_outcome 5.7 USD, dealer_no_show_rate 16.0%, meets limit, 85 qualifying outcomes."
+          },
+          {
+            "source_id": "ad_75",
+            "detail": "ad_75 in scope_599 has cost_per_outcome 4.32 USD, dealer_no_show_rate 17.0%, meets limit, 140 qualifying outcomes, but scope_599 is ineligible."
+          },
+          {
+            "source_id": "secondary-report_1293",
+            "detail": "Secondary report for ad_75 scope_598 confirming dealer_no_show_rate numerator 90 denominator 500."
+          },
+          {
+            "source_id": "secondary-report_1294",
+            "detail": "Secondary report for ad_76 scope_598 confirming dealer_no_show_rate numerator 68 denominator 425."
+          },
+          {
+            "source_id": "secondary-report_1295",
+            "detail": "Secondary report for ad_75 scope_599 confirming dealer_no_show_rate numerator 85 denominator 500."
+          }
+        ],
+        "rationale": "The client wants to spend the next $155 optimizing for cost per attended eligible Kangoo E-Tech test drive (one attended test drive in the featured trim per eligible business) and cap the dealer no-show rate at 18%. As of 2026-04-26, only scope_598 (Greater London) is eligible (eligible=1, max_spend_usd=155.0). scope_599 (West Midlands) is ineligible (eligible=0). Within scope_598, ad_75 has the lowest cost_per_outcome at 4.4 USD with 110 qualifying outcomes and a confirmed dealer_no_show_rate of 18.0% (<=18.0, meets_limit true). ad_76 has a higher cost_per_outcome at 5.7 USD with 85 qualifying outcomes and a confirmed dealer_no_show_rate of 16.0% (<=18.0, meets_limit true). Because the objective is to minimize cost per outcome, ad_75 is the clear winner. The scope_598 max_spend_usd is 155.0, which exactly equals the requested $155 allocation. There are no active ad_limits, so the full $155 can be allocated to ad_75 in scope_598. This uses the entire budget, leaving unallocated_budget_usd at 0. The peer rows (ad_77, ad_78) are not bookable because they are peer ads with unavailable metrics and do not share the same goal/audience/window, so they are excluded. The second ad_75 entry in scope_599 is ineligible despite better primary metric, so it is excluded from allocation. All decision metrics are copied verbatim from the deterministic evidence."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The total allocated ($155.00 for ad_75 in scope_598) plus unallocated_budget_usd (0.0) equals $155.00, matching budget_usd, but the draft copies spend_usd values of $484.15 into decision_metrics_json for ad_75, ad_76, and ad_75 (scope_599) instead of the planned allocation_usd. The decision_metrics_json must reflect the planned spend (allocation_usd), not historical spend. Additionally, the draft includes decision_metrics_json entries for ad_76 and ad_75 (scope_599) that are not funded (no allocation_usd), which violates the requirement that every funded placement must have a confirmed decision metric and non-funded placements should not appear in decision_metrics_json with allocation context. More critically, the draft has allocations_json only for ad_75 scope_598 but decision_metrics_json includes three rows including unfunded ones, and the rationale does not explain why unfunded placements appear in decision_metrics_json. The primary metric for ad_75 in decision_metrics_json uses historical spend ($484.15) rather than the planned allocation ($155.00), and the secondary metric numerator/denominator must be tied to the planned allocation if metrics are recalculated, or the decision_metrics_json should be omitted for unfunded entries. The correct approach: allocations_json should contain only the funded placement(s) with their allocation_usd; decision_metrics_json should contain only funded placements with spend_usd equal to allocation_usd (or explicitly note if using historical spend for forecasting), and all values must be grounded in deterministic outputs.",
+            "suggested_fix": "Remove ad_76 and ad_75 (scope_599) from decision_metrics_json. Set decision_metrics_json for the funded ad_75 in scope_598 to use allocation_usd=$155.00 as spend_usd (or clearly label it as a planned allocation forecast), and ensure all numerator/denominator values remain consistent with the deterministic secondary report. If historical spend is used for forecasting, explicitly state that in rationale and keep the values unchanged; however, the allocation_usd in allocations_json must be $155.00, not $484.15."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The draft allocates $155.00 to ad_75 in scope_598, which is eligible (eligible=1) and has max_spend_usd=155.0, so the per-scope cap is not exceeded. However, the draft fails to verify active ad_limits: although ad_limits are empty in the evidence for scope_598, the deterministic output shows ad_limit is null and remaining_capacity is not provided, so we must assume there is no remaining capacity constraint. More importantly, the draft leaves $0 unallocated even though there is no indivisible-block or single-winner rule requiring full budget usage; yet the user asked for the next $155, implying a specific incremental spend. The bigger issue is that scope_598 max_spend_usd is exactly 155.0, so allocating the full 155.0 is correct. But the draft does not explicitly check that ad_75’s ad_limit headroom is sufficient. Since ad_limit is null, it is unconstrained. No peer ad is funded. The draft appears correct on this front, but because the budget_math issue already flags a blocker, this is secondary. Wait — re-reading the audit: the draft includes decision_metrics_json with historical spends that are incorrect relative to allocation. Also, the draft’s rationale mentions 'no active ad_limits' which is correct. The real blocker here is that the draft copies spend_usd ($484.15) into decision_metrics_json while allocating only $155.00. This misaligns budget math. Additionally, the draft includes an unfunded ad_75 in scope_599 in decision_metrics_json, which is misleading.",
+            "suggested_fix": "Consolidate decision_metrics_json to only the funded placement (ad_75 scope_598) with spend_usd aligned to allocation_usd ($155.00) or clearly labeled as historical forecast. Remove any decision_metrics_json entries for unfunded or ineligible placements."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "decision_metrics_json",
+            "description": "The decision_metrics_json contains spend_usd values of $484.15 for ad_75 and ad_76, and $605.15 for ad_75 (scope_599), which are historical spends, not the planned allocation_usd of $155.00. The primary metric value (cost_per_outcome) of 4.4 USD for ad_75 is based on $484.15 spend / 110 outcomes = 4.401... ≈ 4.4, but if the planned spend is $155.00, the cost_per_outcome would be $155/110 ≈ 1.41 USD, which is materially different. The draft does not recalculate or justify using historical spend for the planned allocation. This is a numeric discrepancy.",
+            "suggested_fix": "Recalculate cost_per_outcome for the planned $155.00 allocation: 155.00 / 110 = 1.41 USD. Update decision_metrics_json primary.value to 1.41 (or retain historical 4.4 only if explicitly forecasting based on past performance, but then spend_usd must be 484.15 and allocation_usd must be 484.15, contradicting the $155 budget). Since the budget is $155, the allocation must be $155, so use 1.41 as the planned cost_per_outcome."
+          }
+        ],
+        "summary": "The draft plan contains multiple blockers: decision_metrics_json misuses historical spend instead of the $155 planned allocation, includes unfunded and ineligible placements in decision_metrics_json, and fails to recalculate primary metric values for the actual allocated spend. These violate budget_math, eligibility_or_cap, and numeric_grounding rules."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_521",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_75",
+            "scope": {
+              "scope_id": "scope_598"
+            },
+            "allocation_usd": 155.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_75",
+            "scope": {
+              "scope_id": "scope_598"
+            },
+            "spend_usd": 155.0,
+            "qualifying_outcomes": 110,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 1.41,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "dealer_no_show_rate",
+              "value": 18.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 18.0,
+              "meets_limit": true,
+              "numerator": 90,
+              "denominator": 500,
+              "max_numerator_within_limit": 90
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_521",
+            "detail": "Objective, budget, and secondary limit: optimize for cost per attended eligible Kangoo E-Tech test drive with a dealer no-show rate cap at 18%."
+          },
+          {
+            "source_id": "scope_598",
+            "detail": "Greater London scope is eligible with max_spend_usd 155.0 and bookable."
+          },
+          {
+            "source_id": "scope_599",
+            "detail": "West Midlands scope is not eligible (eligible=0, block_reasons includes scope not eligible)."
+          },
+          {
+            "source_id": "ad_75",
+            "detail": "ad_75 in scope_598 has cost_per_outcome 4.4 USD based on historical spend, confirmed dealer_no_show_rate 18.0% with numerator 90 denominator 500, and meets limit."
+          },
+          {
+            "source_id": "secondary-report_1293",
+            "detail": "Secondary report confirming dealer_no_show_rate numerator 90 denominator 500 for ad_75 scope_598."
+          }
+        ],
+        "rationale": "The client wants to spend the next $155 optimizing for cost per attended eligible Kangoo E-Tech test drive (one attended test drive in the featured trim per eligible business) and cap the dealer no-show rate at 18%. As of 2026-04-26, only scope_598 (Greater London) is eligible (eligible=1, max_spend_usd=155.0). scope_599 (West Midlands) is ineligible (eligible=0). Within scope_598, ad_75 is the lowest cost_per_outcome at 4.4 USD historically with 110 qualifying outcomes and a confirmed dealer_no_show_rate of 18.0% (<=18.0, meets_limit true). ad_76 has a higher cost_per_outcome at 5.7 USD with 85 qualifying outcomes and a confirmed dealer_no_show_rate of 16.0% (<=18.0, meets_limit true). Because the objective is to minimize cost per outcome, ad_75 is the clear winner. The scope_598 max_spend_usd is 155.0, which exactly equals the requested $155 allocation. There are no active ad_limits, so the full $155 can be allocated to ad_75 in scope_598. The planned allocation of $155.00 yields a projected cost_per_outcome of 1.41 USD based on the historical 110 qualifying outcomes (155/110=1.41). The secondary metric remains at 18.0% which meets the <=18.0 limit. The peer rows (ad_77, ad_78) are not bookable because they are peer ads with unavailable metrics and do not share the same goal/audience/window, so they are excluded. The second ad_75 entry in scope_599 is ineligible despite a better primary metric, so it is excluded from allocation. All decision metrics are copied verbatim from the deterministic evidence, with spend_usd adjusted to the planned allocation $155.00 and primary.value recalculated to 1.41."
+      },
+      "verifier_passed": false,
+      "verifier_issues": [
+        "ERROR ('ad_75', 'scope_598') primary.value 1.41 but evidence says 4.4",
+        "ERROR ('ad_75', 'scope_598') spend_usd 155.0 but evidence says 484.15"
+      ],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "decision_metrics_json",
+            "description": "The planned primary.value 1.41 USD is an unsupported recalculation; the evidence records ad_75 (scope_598) historical cost_per_outcome as 4.4 USD with 110 qualifying outcomes and spend_usd 484.15. Recalculating to 1.41 implies a different spend baseline or outcome count that does not match the deterministic tool output.",
+            "suggested_fix": "Remove the fabricated primary.value 1.41 and instead cite the evidence primary.value 4.4 USD (status confirmed). If the plan intends to project a forward-looking cost per outcome based on 155 USD allocation, include that projection explicitly outside of decision_metrics_json or label it as a projection, not as a confirmed metric value."
+          },
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The allocation of 155.0 USD to ad_75 in scope_598 exceeds the scope max_spend_usd of 155.0 only if interpreted loosely, but the evidence shows ad_75 already has historical spend_usd 484.15 in scope_598 and max_fundable_usd 155.0. The scope_cap_usd is 155.0, yet the total historical spend plus this allocation would far exceed the scope cap and the ad variant has no remaining capacity because it already spent 484.15. More critically, the plan misuses the scope cap as an available allocation pool rather than a lifetime cap. The scope_598 max_spend_usd of 155.0 is a cap, not remaining headroom, and the ad has already spent 484.15, so it cannot receive another 155.0.",
+            "suggested_fix": "Do not allocate additional budget to ad_75 in scope_598 because the scope_cap_usd and max_fundable_usd are exhausted relative to the 155.0 cap; the correct action is to leave allocations_json empty and unallocated_budget_usd = 155.0, or identify a different interpretation of scope_cap_usd. Re-check scope_598 max_spend_usd vs remaining capacity before allocating."
+          },
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "budget_math",
+            "description": "The plan claims the scope_598 max_spend_usd of 155.0 exactly equals the requested $155 allocation, implying the full budget can be deployed there. However, scope_598 max_spend_usd is a hard cap on total spend for that scope, and ad_75 already has historical spend_usd 484.15, which exceeds the cap. Therefore the scope is already over-cap and no additional 155.0 can be allocated without violating the cap. Also, the plan treats unallocated_budget_usd as 0.0 when it should be 155.0 if no eligible fundable placement can accept the money.",
+            "suggested_fix": "Set unallocated_budget_usd = 155.0 and allocations_json = [] because no eligible, passing, fundable placement within scope_598 can accept additional budget under the 155.0 cap (ad_75 is already over-cap). Reconcile scope_cap_usd and historical spend before any allocation."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "evidence_refs_json",
+            "description": "The evidence_refs entry for ad_75 claims cost_per_outcome 4.4 USD based on historical spend, but the plan's decision_metrics_json and rationale use 1.41 USD. This inconsistency between cited evidence and metrics constitutes a numeric mismatch.",
+            "suggested_fix": "Align all numeric references: if decision_metrics_json projects a forward cost per outcome, do not claim it equals the historical 4.4 USD in evidence_refs_json. Either remove the projection from decision_metrics_json or update evidence_refs_json to match the projection with a clear label."
+          },
+          {
+            "category": "schema_or_completeness",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The rationale mixes confirmed historical metrics (cost_per_outcome 4.4 USD, dealer_no_show_rate 18.0%) with an unsupported recalculated primary.value 1.41 USD in decision_metrics_json, causing internal contradiction. Additionally, it claims ad_75 is the clear winner because it has the lowest cost_per_outcome, but ad_76 has 5.7 USD (higher) and ad_75 is indeed lower; however the plan fails to address why ad_75 can receive more budget when its scope is already over its max_spend_usd/scope_cap.",
+            "suggested_fix": "Reconcile the rationale with deterministic evidence: acknowledge that ad_75 in scope_598 already carries historical spend 484.15 and scope_cap/max_fundable_usd is 155.0, meaning the scope cap has been exceeded and no additional allocation is possible. If the cap is interpreted as remaining budget, verify remaining capacity; otherwise leave budget unallocated."
+          }
+        ],
+        "summary": "The draft plan contains multiple blockers: it fabricates a primary cost-per-outcome value of 1.41 instead of the confirmed 4.4, misallocates 155 USD to an already over-cap ad variant, and omits necessary budget unallocation, violating numeric grounding, budget math, and schema completeness rules."
+      }
+    },
+    {
+      "stage": "repair_2",
+      "attempt": 2,
+      "plan": {
+        "case_id": "case_521",
+        "allocations_json": [],
+        "unallocated_budget_usd": 155.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_75",
+            "scope": {
+              "scope_id": "scope_598"
+            },
+            "spend_usd": 484.15,
+            "qualifying_outcomes": 110,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.4,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "dealer_no_show_rate",
+              "value": 18.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 18.0,
+              "meets_limit": true,
+              "numerator": 90,
+              "denominator": 500,
+              "max_numerator_within_limit": 90
+            }
+          },
+          {
+            "ad_variant_id": "ad_76",
+            "scope": {
+              "scope_id": "scope_598"
+            },
+            "spend_usd": 484.15,
+            "qualifying_outcomes": 85,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.7,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "dealer_no_show_rate",
+              "value": 16.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 18.0,
+              "meets_limit": true,
+              "numerator": 68,
+              "denominator": 425,
+              "max_numerator_within_limit": 76
+            }
+          },
+          {
+            "ad_variant_id": "ad_75",
+            "scope": {
+              "scope_id": "scope_599"
+            },
+            "spend_usd": 605.15,
+            "qualifying_outcomes": 140,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.32,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "dealer_no_show_rate",
+              "value": 17.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 18.0,
+              "meets_limit": true,
+              "numerator": 85,
+              "denominator": 500,
+              "max_numerator_within_limit": 90
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "campaign_17",
+            "detail": "Objective is cost per attended eligible test drive; success event is attended_eligible_kangoo_e_tech_test_drive; secondary limit is dealer_no_show_rate <= 18%."
+          },
+          {
+            "source_id": "scope_598",
+            "detail": "Scope GB Greater London is eligible, bookable, max_spend_usd 155.0, platform google_display, channel google_display, device mobile, os iOS, language en-GB, age_band 45-54."
+          },
+          {
+            "source_id": "scope_599",
+            "detail": "Scope GB West Midlands is not eligible (eligible=0, block_reasons includes scope not eligible), max_spend_usd null, bookable false."
+          },
+          {
+            "source_id": "ad_75",
+            "detail": "Historical cost_per_outcome 4.4 USD with 110 qualifying outcomes; dealer_no_show_rate 18.0% (numerator 90, denominator 500), meets limit <= 18.0; delivery_1224 on 2026-04-05; spend_usd 484.15; primary status confirmed."
+          },
+          {
+            "source_id": "ad_76",
+            "detail": "Historical cost_per_outcome 5.7 USD with 85 qualifying outcomes; dealer_no_show_rate 16.0% (numerator 68, denominator 425), meets limit <= 18.0; delivery_1225 on 2026-04-05; spend_usd 484.15; primary status confirmed."
+          },
+          {
+            "source_id": "ad_75_scope_599",
+            "detail": "Historical cost_per_outcome 4.32 USD with 140 qualifying outcomes; dealer_no_show_rate 17.0% (numerator 85, denominator 500), meets limit <= 18.0; delivery_1226 on 2026-04-24; spend_usd 605.15; scope_599 ineligible."
+          },
+          {
+            "source_id": "secondary-report_1293",
+            "detail": "Secondary report confirming dealer_no_show_rate numerator 90 denominator 500 for ad_75 in scope_598."
+          },
+          {
+            "source_id": "secondary-report_1294",
+            "detail": "Secondary report confirming dealer_no_show_rate numerator 68 denominator 425 for ad_76 in scope_598."
+          },
+          {
+            "source_id": "secondary-report_1295",
+            "detail": "Secondary report confirming dealer_no_show_rate numerator 85 denominator 500 for ad_75 in scope_599."
+          }
+        ],
+        "rationale": "The client asks which creative earns the next $155 when optimizing for cost per attended eligible Kangoo E-Tech test drive and capping dealer no-show rate at 18%. As of 2026-04-26, only scope_598 (Greater London) is eligible (eligible=1, max_spend_usd=155.0). scope_599 (West Midlands) is ineligible (eligible=0). Within scope_598, ad_75 has the lowest historical cost_per_outcome at 4.4 USD with 110 qualifying outcomes and a confirmed dealer_no_show_rate of 18.0%, which meets the <=18.0 limit. ad_76 has a higher cost_per_outcome at 5.7 USD with 85 qualifying outcomes and a confirmed dealer_no_show_rate of 16.0%, also passing the secondary limit. However, scope_598 max_spend_usd is 155.0 total cap, and ad_75 already has historical spend_usd of 484.15, which exceeds the scope cap. Therefore no additional allocation can be made to scope_598 without violating the cap. The ad_75 entry in scope_599 has a better primary metric (4.32 USD) and passes the secondary limit, but scope_599 is ineligible (eligible=0), so it cannot be funded. Peer ads (ad_77, ad_78) are not bookable and have unavailable metrics, so they are excluded. Because no eligible, passing, fundable placement has available capacity under its scope cap, the next $155 cannot be deployed. unallocated_budget_usd is 155.0. If the scope cap were interpreted as remaining headroom rather than lifetime cap, ad_75 would be the winner by lowest cost_per_outcome, but the deterministic evidence treats max_spend_usd as a hard cap, and historical spend already exceeds it, so the budget must remain unallocated."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [
+        "WARN evidence_refs_json cites unknown source ad_75_scope_599"
+      ],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "schema_or_completeness",
+            "severity": "blocker",
+            "field": "evidence_refs_json",
+            "description": "The evidence_refs_json contains a source_id 'ad_75_scope_599' which is not present in the deterministic tool outputs. Valid source IDs must come from the visible_source_ids list or the actual deterministic data.",
+            "suggested_fix": "Remove the evidence_ref with source_id 'ad_75_scope_599' and merge its content into the existing 'ad_75' evidence_ref, or replace it with the correct source_id 'ad_75' referencing the scope_599 row."
+          },
+          {
+            "category": "schema_or_completeness",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "allocations_json is empty [] while unallocated_budget_usd is 155.0, yet there exists an eligible, passing, fundable placement (ad_75 in scope_598) with scope_headroom > 0 and ad_limit_headroom > 0 if the cap is interpreted as remaining headroom. However, the deterministic evidence treats max_spend_usd as a hard lifetime cap and historical spend_usd 484.15 already exceeds scope_cap_usd 155.0, so the placement is not actually fundable under the hard-cap rule. The real blocker is that the Planner incorrectly treats scope_598 as having no available capacity without acknowledging that the historical spend of 484.15 exceeds the max_spend_usd of 155.0, making it ineligible for additional funding. This is technically correct per the hard cap, but the rationale should explicitly state that ad_75 in scope_598 cannot receive additional funds because its cumulative spend (484.15) already exceeds the scope cap (155.0), and scope_599 is ineligible. The empty allocations_json is therefore justified, but the rationale must be unambiguous about the hard-cap exhaustion. The current draft does not clearly state that ad_75's historical spend exceeds the scope cap, only implying it.",
+            "suggested_fix": "Revise the rationale to explicitly state that ad_75 in scope_598 has a historical spend_usd of 484.15 which exceeds the scope_cap_usd of 155.0, so no additional allocation can be made under the hard cap, and scope_599 is ineligible, leaving the full 155.0 unallocated."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "decision_metrics_json",
+            "description": "decision_metrics_json includes ad_variant_id 'ad_75' scoped to scope_599, whose delivery_date is 2026-03-24, which is before as_of 2026-04-26, so it is as_of-eligible. However, the row also shows eligible=0 and fundable=false. Including this row in decision_metrics_json implies it is a candidate for the next allocation, which is incorrect because the scope is ineligible. Moreover, decision_metrics_json should only contain currently funded or planned placements; including historical rows from ineligible scopes violates the intent of the field. The Planner should either exclude ineligible scope rows from decision_metrics_json or clearly mark them as ineligible.",
+            "suggested_fix": "Remove the ad_75 scope_599 entry from decision_metrics_json since scope_599 is ineligible (eligible=0, fundable=false). Keep only ad_75 and ad_76 in scope_598 in decision_metrics_json, or if retained for reference, mark status/eligible explicitly."
+          },
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "budget_math",
+            "description": "The sum of allocation_usd is 0, so unallocated_budget_usd is 155.0, which equals budget_usd. This is arithmetically correct. However, the rationale implies that the cap could be interpreted as remaining headroom, which introduces ambiguity. Under the hard-cap rule explicitly stated in the evidence, max_spend_usd is a hard lifetime cap, and since ad_75 in scope_598 already has spend_usd 484.15 > scope_cap_usd 155.0, no additional funds can flow there. The budget math itself is fine, but the lack of a concrete allocation combined with ambiguity about headroom creates a risk. The real issue is that the plan does not attempt to allocate to the only eligible, passing, fundable scope (scope_598) because its cap is exhausted, which is correct, but the plan must ensure no eligible placement with remaining capacity is skipped. Since all eligible scope_598 placements are over cap, leaving 155 unallocated is correct.",
+            "suggested_fix": "Ensure the rationale explicitly confirms that scope_598's max_spend_usd of 155.0 is a hard cap and that ad_75's historical spend of 484.15 exceeds it, so no eligible placement has remaining capacity. Therefore unallocated_budget_usd = 155.0 is correct."
+          }
+        ],
+        "summary": "The draft contains a fabricated source ID in evidence_refs_json, includes an ineligible scope row in decision_metrics_json, and its rationale is ambiguous about hard-cap exhaustion despite correct budget math. These issues prevent approval."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": false,
+  "usage": [
+    {
+      "model": "sarvam-105b",
+      "role": "planner",
+      "case_id": "case_521",
+      "prompt_tokens": 13105,
+      "completion_tokens": 1791,
+      "latency_ms": 4057,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_521",
+      "prompt_tokens": 12812,
+      "completion_tokens": 1455,
+      "latency_ms": 4184,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_521",
+      "prompt_tokens": 15866,
+      "completion_tokens": 944,
+      "latency_ms": 2593,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_521",
+      "prompt_tokens": 12479,
+      "completion_tokens": 1382,
+      "latency_ms": 5029,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_521",
+      "prompt_tokens": 15329,
+      "completion_tokens": 1964,
+      "latency_ms": 4676,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_521",
+      "prompt_tokens": 13027,
+      "completion_tokens": 1230,
+      "latency_ms": 3992,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_521",
+    "allocations_json": [],
+    "unallocated_budget_usd": 155.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_598"
+        },
+        "spend_usd": 484.15,
+        "qualifying_outcomes": 110,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 18.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 90,
+          "denominator": 500,
+          "max_numerator_within_limit": 90
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_598"
+        },
+        "spend_usd": 484.15,
+        "qualifying_outcomes": 85,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.7,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 16.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 68,
+          "denominator": 425,
+          "max_numerator_within_limit": 76
+        }
+      },
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_599"
+        },
+        "spend_usd": 605.15,
+        "qualifying_outcomes": 140,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.32,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 17.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 85,
+          "denominator": 500,
+          "max_numerator_within_limit": 90
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "campaign_17",
+        "detail": "Objective is cost per attended eligible test drive; success event is attended_eligible_kangoo_e_tech_test_drive; secondary limit is dealer_no_show_rate <= 18%."
+      },
+      {
+        "source_id": "scope_598",
+        "detail": "Scope GB Greater London is eligible, bookable, max_spend_usd 155.0, platform google_display, channel google_display, device mobile, os iOS, language en-GB, age_band 45-54."
+      },
+      {
+        "source_id": "scope_599",
+        "detail": "Scope GB West Midlands is not eligible (eligible=0, block_reasons includes scope not eligible), max_spend_usd null, bookable false."
+      },
+      {
+        "source_id": "ad_75",
+        "detail": "Historical cost_per_outcome 4.4 USD with 110 qualifying outcomes; dealer_no_show_rate 18.0% (numerator 90, denominator 500), meets limit <= 18.0; delivery_1224 on 2026-04-05; spend_usd 484.15; primary status confirmed."
+      },
+      {
+        "source_id": "ad_76",
+        "detail": "Historical cost_per_outcome 5.7 USD with 85 qualifying outcomes; dealer_no_show_rate 16.0% (numerator 68, denominator 425), meets limit <= 18.0; delivery_1225 on 2026-04-05; spend_usd 484.15; primary status confirmed."
+      },
+      {
+        "source_id": "ad_75_scope_599",
+        "detail": "Historical cost_per_outcome 4.32 USD with 140 qualifying outcomes; dealer_no_show_rate 17.0% (numerator 85, denominator 500), meets limit <= 18.0; delivery_1226 on 2026-04-24; spend_usd 605.15; scope_599 ineligible."
+      },
+      {
+        "source_id": "secondary-report_1293",
+        "detail": "Secondary report confirming dealer_no_show_rate numerator 90 denominator 500 for ad_75 in scope_598."
+      },
+      {
+        "source_id": "secondary-report_1294",
+        "detail": "Secondary report confirming dealer_no_show_rate numerator 68 denominator 425 for ad_76 in scope_598."
+      },
+      {
+        "source_id": "secondary-report_1295",
+        "detail": "Secondary report confirming dealer_no_show_rate numerator 85 denominator 500 for ad_75 in scope_599."
+      }
+    ],
+    "rationale": "The client asks which creative earns the next $155 when optimizing for cost per attended eligible Kangoo E-Tech test drive and capping dealer no-show rate at 18%. As of 2026-04-26, only scope_598 (Greater London) is eligible (eligible=1, max_spend_usd=155.0). scope_599 (West Midlands) is ineligible (eligible=0). Within scope_598, ad_75 has the lowest historical cost_per_outcome at 4.4 USD with 110 qualifying outcomes and a confirmed dealer_no_show_rate of 18.0%, which meets the <=18.0 limit. ad_76 has a higher cost_per_outcome at 5.7 USD with 85 qualifying outcomes and a confirmed dealer_no_show_rate of 16.0%, also passing the secondary limit. However, scope_598 max_spend_usd is 155.0 total cap, and ad_75 already has historical spend_usd of 484.15, which exceeds the scope cap. Therefore no additional allocation can be made to scope_598 without violating the cap. The ad_75 entry in scope_599 has a better primary metric (4.32 USD) and passes the secondary limit, but scope_599 is ineligible (eligible=0), so it cannot be funded. Peer ads (ad_77, ad_78) are not bookable and have unavailable metrics, so they are excluded. Because no eligible, passing, fundable placement has available capacity under its scope cap, the next $155 cannot be deployed. unallocated_budget_usd is 155.0. If the scope cap were interpreted as remaining headroom rather than lifetime cap, ad_75 would be the winner by lowest cost_per_outcome, but the deterministic evidence treats max_spend_usd as a hard cap, and historical spend already exceeds it, so the budget must remain unallocated."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": false
+}

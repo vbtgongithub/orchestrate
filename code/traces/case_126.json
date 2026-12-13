@@ -1,0 +1,911 @@
+{
+  "case_id": "case_126",
+  "request": {
+    "case_id": "case_126",
+    "campaign_id": "campaign_24",
+    "question": "The Northeast Lovable account must reserve one workspace creative. The edits came from the same master, so check the portion that actually ran and the current handoff. Explain what the readout supports and give a follow-up test for the eligible edit. Credit the first qualifying project publication after the assigned starter workflow works and the published URL is verified. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
+    "as_of": "2026-02-06",
+    "decision_deadline": "2026-02-09",
+    "budget_usd": "145",
+    "objective": "cost_per_outcome",
+    "success_event": "verified_first_published_working_project",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "post_publish_verification_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_24"
+      },
+      "source_ids": [
+        "campaign_24"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_126",
+        "campaign_id": "campaign_24",
+        "as_of": "2026-02-06"
+      },
+      "source_ids": [
+        "ab-test_126",
+        "ad-limit_803",
+        "ad-limit_805",
+        "ad-limit_807",
+        "ad-limit_808",
+        "ad_113",
+        "ad_114",
+        "ad_115",
+        "ad_116",
+        "ad_179",
+        "ad_180",
+        "ad_198",
+        "ad_199",
+        "campaign_24",
+        "case_126",
+        "delivery_2015",
+        "delivery_2016",
+        "delivery_2017",
+        "outcome-report_4233",
+        "outcome-report_4234",
+        "outcome-report_4235",
+        "outcome-report_4236",
+        "outcome-report_4237",
+        "outcome-report_4238",
+        "outcome-report_5230",
+        "outcome-report_5231",
+        "scope_1120",
+        "scope_1121",
+        "secondary-report_2077",
+        "secondary-report_2078",
+        "secondary-report_2079",
+        "video-segment_543",
+        "video-segment_544",
+        "video-segment_545",
+        "video-segment_546",
+        "video-segment_547",
+        "video-segment_548"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_126",
+        "as_of": "2026-02-06"
+      },
+      "source_ids": [
+        "ab-test_126"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_116",
+        "case_id": "case_126",
+        "as_of": "2026-02-06"
+      },
+      "source_ids": [
+        "ad_116"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_113",
+        "case_id": "case_126",
+        "as_of": "2026-02-06"
+      },
+      "source_ids": [
+        "ad_113"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_115",
+        "case_id": "case_126",
+        "as_of": "2026-02-06"
+      },
+      "source_ids": [
+        "ad_115"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_114",
+        "case_id": "case_126",
+        "as_of": "2026-02-06"
+      },
+      "source_ids": [
+        "ad_114"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_179",
+        "case_id": "case_126",
+        "as_of": "2026-02-06"
+      },
+      "source_ids": [
+        "ad_179"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_180",
+        "case_id": "case_126",
+        "as_of": "2026-02-06"
+      },
+      "source_ids": [
+        "ad_180"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_199",
+        "case_id": "case_126",
+        "as_of": "2026-02-06"
+      },
+      "source_ids": [
+        "ad_199"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_198",
+        "case_id": "case_126",
+        "as_of": "2026-02-06"
+      },
+      "source_ids": [
+        "ad_198"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ab-test_126",
+    "ad-limit_803",
+    "ad-limit_805",
+    "ad-limit_807",
+    "ad-limit_808",
+    "ad_113",
+    "ad_114",
+    "ad_115",
+    "ad_116",
+    "ad_179",
+    "ad_180",
+    "ad_198",
+    "ad_199",
+    "campaign_24",
+    "case_126",
+    "delivery_2015",
+    "delivery_2016",
+    "delivery_2017",
+    "outcome-report_4233",
+    "outcome-report_4234",
+    "outcome-report_4235",
+    "outcome-report_4236",
+    "outcome-report_4237",
+    "outcome-report_4238",
+    "outcome-report_5230",
+    "outcome-report_5231",
+    "scope_1120",
+    "scope_1121",
+    "secondary-report_2077",
+    "secondary-report_2078",
+    "secondary-report_2079",
+    "video-segment_543",
+    "video-segment_544",
+    "video-segment_545",
+    "video-segment_546",
+    "video-segment_547",
+    "video-segment_548"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [
+      "ad-limit_804",
+      "ad-limit_806"
+    ],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_126",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_199",
+            "scope": {
+              "scope_id": "scope_1120"
+            },
+            "allocation_usd": 145.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_199",
+            "scope": {
+              "scope_id": "scope_1120"
+            },
+            "spend_usd": 801.9,
+            "qualifying_outcomes": 53,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 15.13,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "post_publish_verification_failure_rate",
+              "value": 6.45,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 36,
+              "denominator": 558
+            }
+          },
+          {
+            "ad_variant_id": "ad_198",
+            "scope": {
+              "scope_id": "scope_1120"
+            },
+            "spend_usd": 801.9,
+            "qualifying_outcomes": 39,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 20.56,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "post_publish_verification_failure_rate",
+              "value": 7.35,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 45,
+              "denominator": 612
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_199",
+            "element": "video opening",
+            "proposed_change": "Test a more direct hook that immediately addresses the group chat pain point to reduce the 21% drop-off observed in the first segment.",
+            "reference": "00:00–00:01.663",
+            "reason": "Segment analysis shows 21% drop-off in the first 1.6 seconds; improving retention here should increase total qualifying outcomes.",
+            "source_id": "video-segment_546"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_126",
+            "arms": [
+              "arm_01 (ad_198)",
+              "arm_02 (ad_199)"
+            ],
+            "varied": [
+              "ad creative presentation"
+            ],
+            "held_fixed": [
+              "audience",
+              "placement",
+              "delivery dates",
+              "offer",
+              "destination"
+            ],
+            "finding": "Arm 02 (ad_199) outperformed Arm 01 (ad_198) with a 35.9% lift in qualifying outcomes (53 vs 39) and a lower CPA ($15.13 vs $20.56). Both passed the secondary limit.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "ab-test_126",
+            "detail": "Comparison of ad_198 and ad_199 showing ad_199 as the superior performer."
+          },
+          {
+            "source_id": "scope_1120",
+            "detail": "Eligible scope for Northeast region with $145 budget capacity."
+          },
+          {
+            "source_id": "video-segment_546",
+            "detail": "Segment data for ad_199 showing 21% drop-off in the first segment."
+          }
+        ],
+        "rationale": "Ad_199 is the clear winner based on the A/B test (ab-test_126), delivering a 35.9% lift in outcomes and a significantly lower CPA ($15.13 vs $20.56). Both variants met the secondary verification failure rate limit of 10%. I have allocated the full $145 budget to ad_199 in the Northeast scope (scope_1120). A follow-up test is proposed for ad_199 to optimize the opening hook, which currently sees a 21% drop-off."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [
+        "WARN ab-test_126 lists arms ['arm_01 (ad_198)', 'arm_02 (ad_199)'] not recorded in the test"
+      ],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "comparison_logic",
+            "severity": "blocker",
+            "field": "comparisons_json",
+            "description": "The arms in comparisons_json do not match the exact arm_id values ('arm_01', 'arm_02') defined in the ab_tests tool output.",
+            "suggested_fix": "Update the arms array in comparisons_json to use the exact IDs: ['arm_01', 'arm_02']."
+          },
+          {
+            "category": "creative_citation",
+            "severity": "blocker",
+            "field": "creative_recommendations_json",
+            "description": "The request asks for a follow-up A/B test proposal, but the current creative_recommendations_json only provides an optimization recommendation, not a structured A/B test proposal.",
+            "suggested_fix": "Add a new entry to creative_recommendations_json or a separate section that defines a clear A/B test (e.g., testing a new hook vs current) with estimated costs and decision rules."
+          }
+        ],
+        "summary": "The plan failed to correctly reference A/B test arm IDs and did not provide the requested follow-up A/B test proposal."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_126",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_199",
+            "scope": {
+              "scope_id": "scope_1120"
+            },
+            "allocation_usd": 145.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_199",
+            "scope": {
+              "scope_id": "scope_1120"
+            },
+            "spend_usd": 801.9,
+            "qualifying_outcomes": 53,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 15.13,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "post_publish_verification_failure_rate",
+              "value": 6.45,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 36,
+              "denominator": 558
+            }
+          },
+          {
+            "ad_variant_id": "ad_198",
+            "scope": {
+              "scope_id": "scope_1120"
+            },
+            "spend_usd": 801.9,
+            "qualifying_outcomes": 39,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 20.56,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "post_publish_verification_failure_rate",
+              "value": 7.35,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 45,
+              "denominator": 612
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_199",
+            "element": "video opening",
+            "proposed_change": "Test a more direct hook that immediately addresses the group chat pain point to reduce the 21% drop-off observed in the first segment.",
+            "reference": "00:00–00:01.663",
+            "reason": "Segment analysis shows 21% drop-off in the first 1.6 seconds; improving retention here should increase total qualifying outcomes.",
+            "source_id": "video-segment_546"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_126",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "ad creative presentation"
+            ],
+            "held_fixed": [
+              "audience",
+              "placement",
+              "delivery dates",
+              "offer",
+              "destination"
+            ],
+            "finding": "Arm 02 (ad_199) outperformed Arm 01 (ad_198) with a 35.9% lift in qualifying outcomes (53 vs 39) and a lower CPA ($15.13 vs $20.56). Both passed the secondary limit.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          },
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "A: Current opening",
+              "B: Direct pain-point hook"
+            ],
+            "varied": [
+              "video opening (00:00-00:01.663)"
+            ],
+            "held_fixed": [
+              "audience",
+              "placement",
+              "offer",
+              "destination",
+              "CTA",
+              "remaining video segments"
+            ],
+            "finding": null,
+            "decision_rule": "Improvement in CPA and retention in the first 2 seconds while maintaining secondary verification failure rate <= 10%.",
+            "estimated_cost_usd": 100.0,
+            "available_for_test_usd": 0.0,
+            "fits_budget": false,
+            "fits_deadline": true
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "ab-test_126",
+            "detail": "Comparison of ad_198 and ad_199 showing ad_199 as the superior performer."
+          },
+          {
+            "source_id": "scope_1120",
+            "detail": "Eligible scope for Northeast region with $145 budget capacity."
+          },
+          {
+            "source_id": "video-segment_546",
+            "detail": "Segment data for ad_199 showing 21% drop-off in the first segment."
+          }
+        ],
+        "rationale": "Ad_199 is the clear winner based on the A/B test (ab-test_126), delivering a 35.9% lift in outcomes and a significantly lower CPA ($15.13 vs $20.56). Both variants met the secondary verification failure rate limit of 10%. I have allocated the full $145 budget to ad_199 in the Northeast scope (scope_1120). A follow-up A/B test is proposed to optimize the opening hook, though it currently exceeds the available budget for immediate execution."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "comparisons_json",
+            "description": "The proposed follow-up test has an estimated_cost_usd of 100.0, but the available_for_test_usd is 0.0, and the plan incorrectly states fits_budget: false while proposing it as a follow-up test.",
+            "suggested_fix": "Adjust the proposed test to reflect that it cannot be funded with the current budget, or remove the test proposal if it cannot be executed."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The budget is 145 USD, and the allocation is 145 USD, but the rationale claims the follow-up test exceeds the available budget. The budget math is inconsistent.",
+            "suggested_fix": "Ensure the unallocated_budget_usd is calculated correctly and that the proposed test's feasibility is accurately reflected in the JSON."
+          }
+        ],
+        "summary": "The plan is rejected due to inconsistent budget math regarding the proposed follow-up test and the total budget allocation."
+      }
+    },
+    {
+      "stage": "repair_2",
+      "attempt": 2,
+      "plan": {
+        "case_id": "case_126",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_199",
+            "scope": {
+              "scope_id": "scope_1120"
+            },
+            "allocation_usd": 145.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_199",
+            "scope": {
+              "scope_id": "scope_1120"
+            },
+            "spend_usd": 801.9,
+            "qualifying_outcomes": 53,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 15.13,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "post_publish_verification_failure_rate",
+              "value": 6.45,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 36,
+              "denominator": 558
+            }
+          },
+          {
+            "ad_variant_id": "ad_198",
+            "scope": {
+              "scope_id": "scope_1120"
+            },
+            "spend_usd": 801.9,
+            "qualifying_outcomes": 39,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 20.56,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "post_publish_verification_failure_rate",
+              "value": 7.35,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 45,
+              "denominator": 612
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_199",
+            "element": "video opening",
+            "proposed_change": "Test a more direct hook that immediately addresses the group chat pain point to reduce the 21% drop-off observed in the first segment.",
+            "reference": "00:00–00:01.663",
+            "reason": "Segment analysis shows 21% drop-off in the first 1.6 seconds; improving retention here should increase total qualifying outcomes.",
+            "source_id": "video-segment_546"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_126",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "ad creative presentation"
+            ],
+            "held_fixed": [
+              "audience",
+              "placement",
+              "delivery dates",
+              "offer",
+              "destination"
+            ],
+            "finding": "Arm 02 (ad_199) outperformed Arm 01 (ad_198) with a 35.9% lift in qualifying outcomes (53 vs 39) and a lower CPA ($15.13 vs $20.56). Both passed the secondary limit.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          },
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "A: Current opening",
+              "B: Direct pain-point hook"
+            ],
+            "varied": [
+              "video opening (00:00-00:01.663)"
+            ],
+            "held_fixed": [
+              "audience",
+              "placement",
+              "offer",
+              "destination",
+              "CTA",
+              "remaining video segments"
+            ],
+            "finding": null,
+            "decision_rule": "Improvement in CPA and retention in the first 2 seconds while maintaining secondary verification failure rate <= 10%.",
+            "estimated_cost_usd": 100.0,
+            "available_for_test_usd": 0.0,
+            "fits_budget": false,
+            "fits_deadline": true
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "ab-test_126",
+            "detail": "Comparison of ad_198 and ad_199 showing ad_199 as the superior performer."
+          },
+          {
+            "source_id": "scope_1120",
+            "detail": "Eligible scope for Northeast region with $145 budget capacity."
+          },
+          {
+            "source_id": "video-segment_546",
+            "detail": "Segment data for ad_199 showing 21% drop-off in the first segment."
+          }
+        ],
+        "rationale": "Ad_199 is the clear winner based on the A/B test (ab-test_126), delivering a 35.9% lift in outcomes and a significantly lower CPA ($15.13 vs $20.56). Both variants met the secondary verification failure rate limit of 10%. I have allocated the full $145 budget to ad_199 in the Northeast scope (scope_1120). A follow-up A/B test is proposed to optimize the opening hook, but it cannot be funded with the current budget as all funds are allocated to the winning rollout."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "test_feasibility",
+            "severity": "blocker",
+            "field": "comparisons_json",
+            "description": "The proposed follow-up A/B test is marked as 'fits_budget: false' because the planner allocated the entire budget to the rollout, leaving no funds for the test.",
+            "suggested_fix": "If the user requests a follow-up test, the planner must reserve a portion of the budget for it or explain why it cannot be funded. Since the budget is $145 and the test costs $100, the planner should allocate $45 to the rollout and $100 to the test, or explicitly state that the test is unfunded and therefore not actionable."
+          },
+          {
+            "category": "creative_citation",
+            "severity": "warning",
+            "field": "creative_recommendations_json",
+            "description": "The creative recommendation cites a timestamp range (00:00–00:01.663) that is technically correct but the proposed change is vague.",
+            "suggested_fix": "Provide a more concrete 'proposed_change' such as 'Replace the group chat notification frame with a direct screen-recording of the Lovable builder interface to reduce drop-off'."
+          }
+        ],
+        "summary": "The plan is blocked because the proposed follow-up test is unfunded due to the full allocation of the budget to the rollout, violating the requirement to propose a feasible follow-up test."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": false,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_126",
+      "prompt_tokens": 17537,
+      "completion_tokens": 1201,
+      "latency_ms": 4901,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_126",
+      "prompt_tokens": 16821,
+      "completion_tokens": 298,
+      "latency_ms": 2167,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_126",
+      "prompt_tokens": 18693,
+      "completion_tokens": 1434,
+      "latency_ms": 15108,
+      "attempts": 6,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_126",
+      "prompt_tokens": 16897,
+      "completion_tokens": 300,
+      "latency_ms": 2964,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_126",
+      "prompt_tokens": 18776,
+      "completion_tokens": 1392,
+      "latency_ms": 5201,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_126",
+      "prompt_tokens": 16905,
+      "completion_tokens": 356,
+      "latency_ms": 3026,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_126",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_199",
+        "scope": {
+          "scope_id": "scope_1120"
+        },
+        "allocation_usd": 145.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_199",
+        "scope": {
+          "scope_id": "scope_1120"
+        },
+        "spend_usd": 801.9,
+        "qualifying_outcomes": 53,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 15.13,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 6.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 558
+        }
+      },
+      {
+        "ad_variant_id": "ad_198",
+        "scope": {
+          "scope_id": "scope_1120"
+        },
+        "spend_usd": 801.9,
+        "qualifying_outcomes": 39,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 20.56,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 45,
+          "denominator": 612
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_199",
+        "element": "video opening",
+        "proposed_change": "Test a more direct hook that immediately addresses the group chat pain point to reduce the 21% drop-off observed in the first segment.",
+        "reference": "00:00–00:01.663",
+        "reason": "Segment analysis shows 21% drop-off in the first 1.6 seconds; improving retention here should increase total qualifying outcomes.",
+        "source_id": "video-segment_546"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_126",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad creative presentation"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "delivery dates",
+          "offer",
+          "destination"
+        ],
+        "finding": "Arm 02 (ad_199) outperformed Arm 01 (ad_198) with a 35.9% lift in qualifying outcomes (53 vs 39) and a lower CPA ($15.13 vs $20.56). Both passed the secondary limit.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current opening",
+          "B: Direct pain-point hook"
+        ],
+        "varied": [
+          "video opening (00:00-00:01.663)"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "destination",
+          "CTA",
+          "remaining video segments"
+        ],
+        "finding": null,
+        "decision_rule": "Improvement in CPA and retention in the first 2 seconds while maintaining secondary verification failure rate <= 10%.",
+        "estimated_cost_usd": 100.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_126",
+        "detail": "Comparison of ad_198 and ad_199 showing ad_199 as the superior performer."
+      },
+      {
+        "source_id": "scope_1120",
+        "detail": "Eligible scope for Northeast region with $145 budget capacity."
+      },
+      {
+        "source_id": "video-segment_546",
+        "detail": "Segment data for ad_199 showing 21% drop-off in the first segment."
+      }
+    ],
+    "rationale": "Ad_199 is the clear winner based on the A/B test (ab-test_126), delivering a 35.9% lift in outcomes and a significantly lower CPA ($15.13 vs $20.56). Both variants met the secondary verification failure rate limit of 10%. I have allocated the full $145 budget to ad_199 in the Northeast scope (scope_1120). A follow-up A/B test is proposed to optimize the opening hook, but it cannot be funded with the current budget as all funds are allocated to the winning rollout."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": false
+}

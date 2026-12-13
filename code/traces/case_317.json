@@ -1,0 +1,474 @@
+{
+  "case_id": "case_317",
+  "request": {
+    "case_id": "case_317",
+    "campaign_id": "campaign_06",
+    "question": "The account team credits a single creative edit for the improvement in households with four active lines and completed ports. What can we claim and where could we repeat it? Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.",
+    "as_of": "2026-03-14",
+    "decision_deadline": "2026-03-18",
+    "budget_usd": "145",
+    "objective": "cost_per_outcome",
+    "success_event": "four_distinct_lines_active_and_ports_complete",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "number_transfer_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_06"
+      },
+      "source_ids": [
+        "campaign_06"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_317",
+        "campaign_id": "campaign_06",
+        "as_of": "2026-03-14"
+      },
+      "source_ids": [
+        "ab-test_317",
+        "ad_151",
+        "ad_152",
+        "ad_196",
+        "ad_197",
+        "ad_28",
+        "ad_29",
+        "ad_30",
+        "ad_31",
+        "campaign_06",
+        "case_317",
+        "delivery_555",
+        "delivery_556",
+        "delivery_557",
+        "outcome-report_1165",
+        "outcome-report_1166",
+        "outcome-report_1167",
+        "outcome-report_1168",
+        "outcome-report_1169",
+        "outcome-report_1170",
+        "scope_148",
+        "scope_149",
+        "secondary-report_645",
+        "secondary-report_646",
+        "secondary-report_647"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_317",
+        "as_of": "2026-03-14"
+      },
+      "source_ids": [
+        "ab-test_317"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_28",
+        "case_id": "case_317",
+        "as_of": "2026-03-14"
+      },
+      "source_ids": [
+        "ad_28"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_30",
+        "case_id": "case_317",
+        "as_of": "2026-03-14"
+      },
+      "source_ids": [
+        "ad_30"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_29",
+        "case_id": "case_317",
+        "as_of": "2026-03-14"
+      },
+      "source_ids": [
+        "ad_29"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_31",
+        "case_id": "case_317",
+        "as_of": "2026-03-14"
+      },
+      "source_ids": [
+        "ad_31"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_151",
+        "case_id": "case_317",
+        "as_of": "2026-03-14"
+      },
+      "source_ids": [
+        "ad_151"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_152",
+        "case_id": "case_317",
+        "as_of": "2026-03-14"
+      },
+      "source_ids": [
+        "ad_152"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_196",
+        "case_id": "case_317",
+        "as_of": "2026-03-14"
+      },
+      "source_ids": [
+        "ad_196"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_197",
+        "case_id": "case_317",
+        "as_of": "2026-03-14"
+      },
+      "source_ids": [
+        "ad_197"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ab-test_317",
+    "ad_151",
+    "ad_152",
+    "ad_196",
+    "ad_197",
+    "ad_28",
+    "ad_29",
+    "ad_30",
+    "ad_31",
+    "campaign_06",
+    "case_317",
+    "delivery_555",
+    "delivery_556",
+    "delivery_557",
+    "outcome-report_1165",
+    "outcome-report_1166",
+    "outcome-report_1167",
+    "outcome-report_1168",
+    "outcome-report_1169",
+    "outcome-report_1170",
+    "scope_148",
+    "scope_149",
+    "secondary-report_645",
+    "secondary-report_646",
+    "secondary-report_647"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_317",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_151",
+            "scope": {
+              "scope_id": "scope_148"
+            },
+            "allocation_usd": 145.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_151",
+            "scope": {
+              "scope_id": "scope_148"
+            },
+            "spend_usd": 475.56,
+            "qualifying_outcomes": 108,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.4,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "number_transfer_failure_rate",
+              "value": 8.73,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 44,
+              "denominator": 504
+            }
+          },
+          {
+            "ad_variant_id": "ad_28",
+            "scope": {
+              "scope_id": "scope_148"
+            },
+            "spend_usd": 475.56,
+            "qualifying_outcomes": 52,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 9.15,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "number_transfer_failure_rate",
+              "value": 8.57,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 24,
+              "denominator": 280
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_151",
+            "element": "opening line of ad copy",
+            "proposed_change": "Maintain this opening line as it successfully drove a 107.69% lift in qualifying outcomes compared to the control (ad_28).",
+            "reference": "Check all four devices before you start switching your household.",
+            "reason": "The treatment (ad_151) significantly outperformed the control (ad_28) in cost per outcome ($4.40 vs $9.15) while maintaining a safe transfer failure rate (8.73% vs 8.57%).",
+            "source_id": "ab-test_317"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_317",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "opening line of ad copy"
+            ],
+            "held_fixed": [
+              "audience eligibility",
+              "platform and placement",
+              "delivery dates",
+              "media asset",
+              "offer",
+              "original body copy",
+              "CTA label",
+              "total arm spend"
+            ],
+            "finding": "The treatment (ad_151) with the opening line 'Check all four devices before you start switching your household.' achieved 108 outcomes compared to 52 for the control (ad_28), resulting in a 107.69% lift in qualifying outcomes. Both arms met the secondary transfer failure rate limit of 10%.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "ab-test_317",
+            "detail": "Evidence of creative edit performance and lift."
+          },
+          {
+            "source_id": "scope_148",
+            "detail": "Eligible scope for Dallas–Fort Worth with $145 budget capacity."
+          },
+          {
+            "source_id": "ad_151",
+            "detail": "Winning ad variant with confirmed primary and secondary metrics."
+          }
+        ],
+        "rationale": "The account team can claim that adding the specific opening line 'Check all four devices before you start switching your household.' to the ad copy is responsible for the 107.69% improvement in qualifying outcomes. This edit clarifies the requirement for four distinct lines and completed ports early in the user journey. We can repeat this creative strategy in other eligible markets. Ad_151 is the clear winner with a $4.40 CPA, well below the control's $9.15, and it meets the secondary transfer failure rate limit (8.73% <= 10%). The entire $145 budget is allocated to ad_151 in scope_148."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the winning creative edit from the A/B test, validates it against the secondary metric limit, and allocates the full budget to the eligible scope."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_317",
+      "prompt_tokens": 12869,
+      "completion_tokens": 1234,
+      "latency_ms": 4608,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_317",
+      "prompt_tokens": 12133,
+      "completion_tokens": 55,
+      "latency_ms": 1533,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_317",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_151",
+        "scope": {
+          "scope_id": "scope_148"
+        },
+        "allocation_usd": 145.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_151",
+        "scope": {
+          "scope_id": "scope_148"
+        },
+        "spend_usd": 475.56,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 8.73,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 44,
+          "denominator": 504
+        }
+      },
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_148"
+        },
+        "spend_usd": 475.56,
+        "qualifying_outcomes": 52,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 8.57,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 280
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_151",
+        "element": "opening line of ad copy",
+        "proposed_change": "Maintain this opening line as it successfully drove a 107.69% lift in qualifying outcomes compared to the control (ad_28).",
+        "reference": "Check all four devices before you start switching your household.",
+        "reason": "The treatment (ad_151) significantly outperformed the control (ad_28) in cost per outcome ($4.40 vs $9.15) while maintaining a safe transfer failure rate (8.73% vs 8.57%).",
+        "source_id": "ab-test_317"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_317",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "opening line of ad copy"
+        ],
+        "held_fixed": [
+          "audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "CTA label",
+          "total arm spend"
+        ],
+        "finding": "The treatment (ad_151) with the opening line 'Check all four devices before you start switching your household.' achieved 108 outcomes compared to 52 for the control (ad_28), resulting in a 107.69% lift in qualifying outcomes. Both arms met the secondary transfer failure rate limit of 10%.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_317",
+        "detail": "Evidence of creative edit performance and lift."
+      },
+      {
+        "source_id": "scope_148",
+        "detail": "Eligible scope for Dallas–Fort Worth with $145 budget capacity."
+      },
+      {
+        "source_id": "ad_151",
+        "detail": "Winning ad variant with confirmed primary and secondary metrics."
+      }
+    ],
+    "rationale": "The account team can claim that adding the specific opening line 'Check all four devices before you start switching your household.' to the ad copy is responsible for the 107.69% improvement in qualifying outcomes. This edit clarifies the requirement for four distinct lines and completed ports early in the user journey. We can repeat this creative strategy in other eligible markets. Ad_151 is the clear winner with a $4.40 CPA, well below the control's $9.15, and it meets the secondary transfer failure rate limit (8.73% <= 10%). The entire $145 budget is allocated to ad_151 in scope_148."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

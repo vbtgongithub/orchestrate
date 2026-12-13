@@ -1,0 +1,499 @@
+{
+  "case_id": "case_606",
+  "request": {
+    "case_id": "case_606",
+    "campaign_id": "campaign_11",
+    "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for net contribution from retained eligible playsets? Use delivery_2352 as the reference extract for this review. Count paid, fulfilled orders for eligible playsets that customers keep through the return window.",
+    "as_of": "2026-12-20",
+    "decision_deadline": "2026-12-23",
+    "budget_usd": "125",
+    "objective": "net_value",
+    "success_event": "retained_eligible_playset_order",
+    "outcome_value_usd": "26.0",
+    "incentive_cost_usd": "",
+    "secondary_metric": "late_gift_delivery_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_11"
+      },
+      "source_ids": [
+        "campaign_11"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_606",
+        "campaign_id": "campaign_11",
+        "as_of": "2026-12-20"
+      },
+      "source_ids": [
+        "ad_159",
+        "ad_50",
+        "ad_51",
+        "ad_52",
+        "ad_53",
+        "campaign_11",
+        "case_606",
+        "delivery_2349",
+        "delivery_2350",
+        "delivery_2351",
+        "delivery_2352",
+        "outcome-report_4932",
+        "outcome-report_4933",
+        "outcome-report_4934",
+        "outcome-report_4935",
+        "outcome-report_4936",
+        "outcome-report_4937",
+        "outcome-report_4938",
+        "outcome-report_4939",
+        "scope_1363",
+        "scope_1364",
+        "scope_1365",
+        "secondary-report_2362",
+        "secondary-report_2363",
+        "secondary-report_2364"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_606",
+        "as_of": "2026-12-20"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_52",
+        "case_id": "case_606",
+        "as_of": "2026-12-20"
+      },
+      "source_ids": [
+        "ad_52"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_53",
+        "case_id": "case_606",
+        "as_of": "2026-12-20"
+      },
+      "source_ids": [
+        "ad_53"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_50",
+        "case_id": "case_606",
+        "as_of": "2026-12-20"
+      },
+      "source_ids": [
+        "ad_50"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_51",
+        "case_id": "case_606",
+        "as_of": "2026-12-20"
+      },
+      "source_ids": [
+        "ad_51"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_159",
+        "case_id": "case_606",
+        "as_of": "2026-12-20"
+      },
+      "source_ids": [
+        "ad_159"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "ad_52",
+    "ad_53",
+    "campaign_11",
+    "case_606",
+    "delivery_2349",
+    "delivery_2350",
+    "delivery_2351",
+    "delivery_2352",
+    "outcome-report_4932",
+    "outcome-report_4933",
+    "outcome-report_4934",
+    "outcome-report_4935",
+    "outcome-report_4936",
+    "outcome-report_4937",
+    "outcome-report_4938",
+    "outcome-report_4939",
+    "scope_1363",
+    "scope_1364",
+    "scope_1365",
+    "secondary-report_2362",
+    "secondary-report_2363",
+    "secondary-report_2364"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_606",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_50",
+            "scope": {
+              "scope_id": "scope_1364"
+            },
+            "allocation_usd": 125.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_50",
+            "scope": {
+              "scope_id": "scope_1364"
+            },
+            "spend_usd": 1320.5,
+            "qualifying_outcomes": 180,
+            "primary": {
+              "name": "net_value",
+              "value": 3359.5,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_delivery_rate",
+              "value": 4.44,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 12,
+              "denominator": 270
+            }
+          },
+          {
+            "ad_variant_id": "ad_51",
+            "scope": {
+              "scope_id": "scope_1364"
+            },
+            "spend_usd": 1320.5,
+            "qualifying_outcomes": 140,
+            "primary": {
+              "name": "net_value",
+              "value": 2319.5,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_delivery_rate",
+              "value": 6.52,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 27,
+              "denominator": 414
+            }
+          },
+          {
+            "ad_variant_id": "ad_51",
+            "scope": {
+              "scope_id": "scope_1365"
+            },
+            "spend_usd": 1555.2,
+            "qualifying_outcomes": 280,
+            "primary": {
+              "name": "net_value",
+              "value": 5724.8,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_delivery_rate",
+              "value": 5.51,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 49,
+              "denominator": 889
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_606",
+            "detail": "Objective, budget, secondary limit, and decision deadline."
+          },
+          {
+            "source_id": "campaign_11",
+            "detail": "Brand, headline, qualifying outcome, total budget, and decision deadline."
+          },
+          {
+            "source_id": "scope_1364",
+            "detail": "Eligible US Northeast scope with max_spend_usd 125.0 and bookable true."
+          },
+          {
+            "source_id": "ad_50",
+            "detail": "Net value 3359.5 USD, 180 qualifying outcomes, late gift delivery rate 4.44 percent (12/270) on scope_1364."
+          },
+          {
+            "source_id": "ad_51",
+            "detail": "Net value 2319.5 USD, 140 qualifying outcomes, late gift delivery rate 6.52 percent (27/414) on scope_1364."
+          }
+        ],
+        "rationale": "The past campaign report using delivery_2352 (ad_50 in scope_1363) is not a usable benchmark because scope_1363 is ineligible (eligible=0) and primary/secondary metrics are unavailable. The only eligible, bookable scope is scope_1364 (US Northeast, max_spend_usd=125.0); scope_1365 is ineligible. Within scope_1364, ad_50 yields the highest net_value (3359.5 USD) with 180 confirmed qualifying outcomes and a late_gift_delivery_rate of 4.44 percent, which meets the <=8 percent secondary limit. Ad_51 on scope_1364 also passes the secondary limit but offers lower net_value (2319.5 USD) and fewer outcomes. Because the objective is net_value and scope_1364 has a hard cap of 125 USD, the entire budget is allocated to ad_50 on scope_1364. No unallocated budget remains. Ad_51 on scope_1365 is not eligible, so it is excluded from funding. The reference extract delivery_2352 is tied to the ineligible scope_1363 ad_50 and therefore cannot serve as a benchmark."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json and unallocated_budget_usd",
+            "description": "The sum of allocation_usd values in allocations_json is 125.0, but the draft plan also lists ad_51 in scope_1364 and ad_51 in scope_1365 inside decision_metrics_json with their historical spend values (1320.5 and 1555.2). The budget_usd is 125 USD. The draft incorrectly treats historical spend as current allocation and fails to account for the fact that scope_1364 has a max_spend_usd of 125.0, yet the decision_metrics_json includes placements with spends far exceeding the budget. More critically, the draft lists allocations_json containing only ad_50 at 125.0, but decision_metrics_json includes entries for ad_51 in scope_1364 and ad_51 in scope_1365 that are not in allocations_json, creating a mismatch. The unallocated_budget_usd is 0.0, yet the plan references historical spend values in decision_metrics_json that are not allocations. The total allocated budget must sum to budget_usd; however, the draft's decision_metrics_json includes non-allocation entries with spend_usd values that do not sum to anything meaningful against budget_usd=125.",
+            "suggested_fix": "Remove ad_51 scope_1364 and ad_51 scope_1365 from decision_metrics_json since they are not in allocations_json. Ensure allocations_json contains only funded placements that currently receive budget. Since budget_usd=125 and scope_1364 max_spend_usd=125, allocate 125.0 to ad_50 in scope_1364 and set unallocated_budget_usd=0.0. Do not include historical non-allocation rows in decision_metrics_json."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The rationale states that ad_51 on scope_1365 is not eligible and therefore excluded, but the deterministic data shows scope_1365 has eligible=0 and is blocked. However, the rationale also claims scope_1365 is ineligible, which is correct, but it incorrectly implies the decision is based on eligibility alone. More importantly, the rationale mentions 'ad_51 on scope_1365 is not eligible, so it is excluded from funding' — but ad_51 in scope_1365 has fundable=false and block_reasons=['scope not eligible']. The bigger issue: the rationale does not address the user's question about whether the past campaign report (delivery_2352) gives a usable benchmark. It mentions delivery_2352 but only to dismiss it because scope_1363 is ineligible. That part is okay. However, the rationale incorrectly states 'The only eligible, bookable scope is scope_1364' — true — but then says 'Because the objective is net_value and scope_1364 has a hard cap of 125 USD, the entire budget is allocated to ad_50 on scope_1364.' This is correct for budget math, but the decision_metrics_json includes ad_51 in scope_1364 and ad_51 in scope_1365 which are not allocated, causing confusion. Also, the rationale should explicitly answer the benchmark question: delivery_2352 (ad_50, scope_1363) is unavailable, so it is not a usable benchmark. The rationale does mention this, but the numeric grounding of the net_value values is incorrect because the draft does not compute net_value from unit_value_usd and spend properly. Actually, net_value = qualifying_outcomes * unit_value_usd - spend_usd? Let's check: for ad_50 scope_1364, spend_usd=1320.5, qualifying_outcomes=180, unit_value_usd=26.0. Net value = 180*26 - 1320.5 = 4680 - 1320.5 = 3359.5. Yes matches. For ad_51 scope_1364: 140*26 - 1320.5 = 3640 - 1320.5 = 2319.5. Matches. So numeric grounding is okay there. But the main issue is that decision_metrics_json includes entries not in allocations_json. The rationale should not reference those as if they are under consideration for funding.",
+            "suggested_fix": "Clean up decision_metrics_json to include only the allocated placement (ad_50, scope_1364) with its confirmed metrics. Remove any decision_metrics_json entries for ad_51 in scope_1364 and ad_51 in scope_1365. Ensure the rationale directly answers both parts of the user's question: (1) delivery_2352 is unavailable and tied to an ineligible scope, so it is not a usable benchmark; (2) spend the full 125 USD on ad_50 in scope_1364 because it has the highest net_value among eligible, passing placements within the scope cap."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The draft includes a decision_metrics_json entry for ad_51 in scope_1365 with spend_usd 1555.2 and fundable=false, but more importantly, the draft's allocations_json only funds ad_50 in scope_1364. However, the user's objective is net_value and the request does not state any indivisible-block or minimum-confirmed-outcome gate. scope_1364 has max_spend_usd=125.0 and remaining capacity for ad_50 is 125.0 (since it's the only allocated placement). But the draft's decision_metrics_json includes ad_51 in scope_1365 which is ineligible, and the rationale says it's excluded. The real blocker: the draft plan does not explicitly verify that the funded placement ad_50 in scope_1364 has ad_limit headroom. Looking at the deterministic data, ad_50 in scope_1364 has ad_limit: null, upcoming_ad_limits: [], max_fundable_usd: 125.0, fundable: true. There is no explicit remaining_capacity field shown for ad_limit, but max_fundable_usd=125.0 suggests the cap is the only constraint. Since allocations_json gives exactly 125.0 to ad_50 in scope_1364, and scope_1364 max_spend_usd=125.0, this is at cap. However, the draft includes ad_51 in scope_1364 in decision_metrics_json with spend_usd 1320.5, which exceeds the scope cap of 125.0. This indicates the planner is confusing historical spend with current allocation. The ad_limit for ad_51 in scope_1364 is null, but the scope cap is 125.0. The draft should not list a placement with historical spend > 125 as a candidate for current allocation.",
+            "suggested_fix": "Ensure allocations_json only contains currently funded placements within scope caps. Do not include historical spend rows in decision_metrics_json that exceed the current budget or scope cap. The current allocation of 125.0 to ad_50 in scope_1364 is valid, but remove ad_51 scope_1364 and ad_51 scope_1365 from decision_metrics_json entirely."
+          }
+        ],
+        "summary": "The draft plan contains a budget-math blocker because decision_metrics_json includes non-allocated historical placements and the rationale is muddled; it also needs numeric cleanup to align allocations_json with decision_metrics_json and properly answer the benchmark question."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_606",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_50",
+            "scope": {
+              "scope_id": "scope_1364"
+            },
+            "allocation_usd": 125.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_50",
+            "scope": {
+              "scope_id": "scope_1364"
+            },
+            "spend_usd": 1320.5,
+            "qualifying_outcomes": 180,
+            "primary": {
+              "name": "net_value",
+              "value": 3359.5,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_delivery_rate",
+              "value": 4.44,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 12,
+              "denominator": 270
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_606",
+            "detail": "Objective is net_value, budget_usd is 125, secondary metric is late_gift_delivery_rate with operator <= and limit 8 percent, decision_deadline is 2026-12-23."
+          },
+          {
+            "source_id": "campaign_11",
+            "detail": "Brand Barnes & Noble; headline Sell Calico Critters playsets through Barnes & Noble; qualifying outcome is one paid, fulfilled Barnes & Noble order containing an eligible playset after the exercise return window; unit_value_usd is 26.0; total_budget_usd is 440.0 with testing_allowance_usd 220.0."
+          },
+          {
+            "source_id": "scope_1364",
+            "detail": "Eligible US Northeast scope with max_spend_usd 125.0, bookable true, audience Playset shoppers checking delivery before the holiday, platform Facebook, channel facebook_feed, device mobile, os iOS, language en-US, age_band 18+."
+          },
+          {
+            "source_id": "ad_50",
+            "detail": "Historical net_value 3359.5 USD, 180 qualifying_outcomes, late_gift_delivery_rate 4.44 percent with numerator 12 and denominator 270 on scope_1364; delivery_2349 on 2026-12-09."
+          },
+          {
+            "source_id": "delivery_2352",
+            "detail": "Reference extract tied to ad_50 in scope_1363 (ineligible scope, primary and secondary metrics unavailable), so it does not provide a usable benchmark."
+          }
+        ],
+        "rationale": "The user asks two things: whether a past campaign report looks stronger and gives a usable benchmark, and where to spend for net contribution from retained eligible playsets. The past report tied to delivery_2352 reflects ad_50 in scope_1363, which is ineligible (eligible=0) and has primary and secondary metrics unavailable, so it is not a usable benchmark. The only eligible, bookable scope within budget is scope_1364 (US Northeast, max_spend_usd=125.0). Within scope_1364, ad_50 has the highest net_value (3359.5 USD) with 180 confirmed qualifying outcomes and a late_gift_delivery_rate of 4.44 percent, which meets the <=8 percent secondary limit. ad_51 in scope_1364 also passes the secondary limit but offers lower net_value (2319.5 USD) and fewer outcomes. Because the objective is net_value, the highest-net-value eligible placement is prioritized. The scope cap is 125.0 USD, budget is 125.0 USD, and ad_50 has no active ad limit constraining it below the cap, so the full budget is allocated to ad_50 on scope_1364. No other eligible, passing placements exist, so unallocated_budget_usd is 0.0."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly excludes the ineligible delivery_2352 benchmark, funds the only eligible passing placement ad_50 in scope_1364 within its 125 USD cap, and satisfies the secondary limit and budget math."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "sarvam-105b",
+      "role": "planner",
+      "case_id": "case_606",
+      "prompt_tokens": 22533,
+      "completion_tokens": 3010,
+      "latency_ms": 5838,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_606",
+      "prompt_tokens": 9511,
+      "completion_tokens": 1924,
+      "latency_ms": 5541,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "repair",
+      "case_id": "case_606",
+      "prompt_tokens": 12970,
+      "completion_tokens": 1102,
+      "latency_ms": 2438,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "sarvam-105b",
+      "role": "critic",
+      "case_id": "case_606",
+      "prompt_tokens": 9433,
+      "completion_tokens": 61,
+      "latency_ms": 557,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_606",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1364"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1364"
+        },
+        "spend_usd": 1320.5,
+        "qualifying_outcomes": 180,
+        "primary": {
+          "name": "net_value",
+          "value": 3359.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 4.44,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 270
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_606",
+        "detail": "Objective is net_value, budget_usd is 125, secondary metric is late_gift_delivery_rate with operator <= and limit 8 percent, decision_deadline is 2026-12-23."
+      },
+      {
+        "source_id": "campaign_11",
+        "detail": "Brand Barnes & Noble; headline Sell Calico Critters playsets through Barnes & Noble; qualifying outcome is one paid, fulfilled Barnes & Noble order containing an eligible playset after the exercise return window; unit_value_usd is 26.0; total_budget_usd is 440.0 with testing_allowance_usd 220.0."
+      },
+      {
+        "source_id": "scope_1364",
+        "detail": "Eligible US Northeast scope with max_spend_usd 125.0, bookable true, audience Playset shoppers checking delivery before the holiday, platform Facebook, channel facebook_feed, device mobile, os iOS, language en-US, age_band 18+."
+      },
+      {
+        "source_id": "ad_50",
+        "detail": "Historical net_value 3359.5 USD, 180 qualifying_outcomes, late_gift_delivery_rate 4.44 percent with numerator 12 and denominator 270 on scope_1364; delivery_2349 on 2026-12-09."
+      },
+      {
+        "source_id": "delivery_2352",
+        "detail": "Reference extract tied to ad_50 in scope_1363 (ineligible scope, primary and secondary metrics unavailable), so it does not provide a usable benchmark."
+      }
+    ],
+    "rationale": "The user asks two things: whether a past campaign report looks stronger and gives a usable benchmark, and where to spend for net contribution from retained eligible playsets. The past report tied to delivery_2352 reflects ad_50 in scope_1363, which is ineligible (eligible=0) and has primary and secondary metrics unavailable, so it is not a usable benchmark. The only eligible, bookable scope within budget is scope_1364 (US Northeast, max_spend_usd=125.0). Within scope_1364, ad_50 has the highest net_value (3359.5 USD) with 180 confirmed qualifying outcomes and a late_gift_delivery_rate of 4.44 percent, which meets the <=8 percent secondary limit. ad_51 in scope_1364 also passes the secondary limit but offers lower net_value (2319.5 USD) and fewer outcomes. Because the objective is net_value, the highest-net-value eligible placement is prioritized. The scope cap is 125.0 USD, budget is 125.0 USD, and ad_50 has no active ad limit constraining it below the cap, so the full budget is allocated to ad_50 on scope_1364. No other eligible, passing placements exist, so unallocated_budget_usd is 0.0."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

@@ -1,0 +1,448 @@
+{
+  "case_id": "case_638",
+  "request": {
+    "case_id": "case_638",
+    "campaign_id": "campaign_16",
+    "question": "The Panchvati, Nashik Amul parlour needs a rollout decision. Both arms use the same storefront image. Check the address visible in the asset and the account’s production rule before authorizing spend. A rollout ad can use confirmed Panchvati copy with a creative that shows the correct location or displays no other store address. The creative team can ship a signed placement crop before the deadline: display only the top 76% of the image, and keep the copy and CTA unchanged. No other asset changes are approved. What can go live, and what did the historical test isolate? Count one eligible paid parlour purchase per campaign code, verified by the store receipt.",
+    "as_of": "2026-05-22",
+    "decision_deadline": "2026-05-24",
+    "budget_usd": "150",
+    "objective": "cost_per_outcome",
+    "success_event": "verified_eligible_in_store_purchase",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "invalid_campaign_code_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_16"
+      },
+      "source_ids": [
+        "campaign_16"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_638",
+        "campaign_id": "campaign_16",
+        "as_of": "2026-05-22"
+      },
+      "source_ids": [
+        "ab-test_638",
+        "ad_167",
+        "ad_188",
+        "ad_71",
+        "ad_72",
+        "ad_73",
+        "ad_74",
+        "campaign_16",
+        "case_638",
+        "delivery_2468",
+        "delivery_2469",
+        "delivery_2470",
+        "delivery_2471",
+        "outcome-report_5171",
+        "outcome-report_5172",
+        "outcome-report_5173",
+        "outcome-report_5174",
+        "outcome-report_5175",
+        "outcome-report_5176",
+        "outcome-report_5177",
+        "outcome-report_5178",
+        "scope_1453",
+        "scope_1454",
+        "secondary-report_2479",
+        "secondary-report_2480",
+        "secondary-report_2481",
+        "secondary-report_2482"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_638",
+        "as_of": "2026-05-22"
+      },
+      "source_ids": [
+        "ab-test_638"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_73",
+        "case_id": "case_638",
+        "as_of": "2026-05-22"
+      },
+      "source_ids": [
+        "ad_73"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_74",
+        "case_id": "case_638",
+        "as_of": "2026-05-22"
+      },
+      "source_ids": [
+        "ad_74"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_72",
+        "case_id": "case_638",
+        "as_of": "2026-05-22"
+      },
+      "source_ids": [
+        "ad_72"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_71",
+        "case_id": "case_638",
+        "as_of": "2026-05-22"
+      },
+      "source_ids": [
+        "ad_71"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_167",
+        "case_id": "case_638",
+        "as_of": "2026-05-22"
+      },
+      "source_ids": [
+        "ad_167"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_188",
+        "case_id": "case_638",
+        "as_of": "2026-05-22"
+      },
+      "source_ids": [
+        "ad_188"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ab-test_638",
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74",
+    "campaign_16",
+    "case_638",
+    "delivery_2468",
+    "delivery_2469",
+    "delivery_2470",
+    "delivery_2471",
+    "outcome-report_5171",
+    "outcome-report_5172",
+    "outcome-report_5173",
+    "outcome-report_5174",
+    "outcome-report_5175",
+    "outcome-report_5176",
+    "outcome-report_5177",
+    "outcome-report_5178",
+    "scope_1453",
+    "scope_1454",
+    "secondary-report_2479",
+    "secondary-report_2480",
+    "secondary-report_2481",
+    "secondary-report_2482"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_638",
+        "allocations_json": [],
+        "unallocated_budget_usd": 150.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_71",
+            "scope": {
+              "scope_id": "scope_1453"
+            },
+            "spend_usd": 115.62,
+            "qualifying_outcomes": 16,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.23,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "invalid_campaign_code_rate",
+              "value": 9.17,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 10,
+              "denominator": 109
+            }
+          },
+          {
+            "ad_variant_id": "ad_188",
+            "scope": {
+              "scope_id": "scope_1453"
+            },
+            "spend_usd": 115.62,
+            "qualifying_outcomes": 27,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.28,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "invalid_campaign_code_rate",
+              "value": 8.41,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 9,
+              "denominator": 107
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_188",
+            "element": "image crop",
+            "proposed_change": "Display only the top 76% of the image to exclude the incorrect address text while keeping the Marathi copy and CTA unchanged.",
+            "reference": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+            "reason": "The current asset displays an incorrect address for the Panchvati, Nashik location. The creative team's approved crop allows for compliance with production rules while maintaining the high-performing Marathi copy.",
+            "source_id": "ad_188"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_638",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "Primary ad copy language (English vs. Marathi)"
+            ],
+            "held_fixed": [
+              "Audience eligibility",
+              "Platform and placement",
+              "Delivery dates",
+              "Media asset",
+              "Offer",
+              "Destination",
+              "CTA label",
+              "Total arm spend"
+            ],
+            "finding": "Arm B (Marathi copy) significantly outperformed Arm A (English copy), yielding 27 outcomes vs 16 and a lower CPA ($4.28 vs $7.23). Both arms met the secondary invalid campaign code rate limit.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_638",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "ad_188",
+            "detail": "High-performing Marathi ad variant."
+          },
+          {
+            "source_id": "ab-test_638",
+            "detail": "Historical test isolating language impact."
+          },
+          {
+            "source_id": "ad_74",
+            "detail": "Media description confirming incorrect address in the asset."
+          }
+        ],
+        "rationale": "No rollout is authorized today because the current media asset for the Nashik parlour (ad_188) contains an incorrect address. While the Marathi copy in ad_188 is a proven winner (outperforming English copy in ab-test_638), the production rule requires the address to be correct or absent. The creative team has approved a 76% vertical crop to remove the address; once this updated asset is applied to the Marathi copy, it will be eligible for rollout. The historical test isolated language as the primary driver of the 68.75% lift in outcomes. No spend is allocated until the asset is updated."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies that the current media asset violates the production rule due to an incorrect address (Sambhajinagar instead of Panchvati, Nashik) and appropriately withholds budget allocation while recommending the approved creative crop to enable the rollout of the winning Marathi variant."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_638",
+      "prompt_tokens": 11778,
+      "completion_tokens": 1155,
+      "latency_ms": 4937,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemma-4-31b-it",
+      "role": "critic",
+      "case_id": "case_638",
+      "prompt_tokens": 10981,
+      "completion_tokens": 75,
+      "latency_ms": 129311,
+      "attempts": 2,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_638",
+    "allocations_json": [],
+    "unallocated_budget_usd": 150.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1453"
+        },
+        "spend_usd": 115.62,
+        "qualifying_outcomes": 16,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.23,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 9.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 10,
+          "denominator": 109
+        }
+      },
+      {
+        "ad_variant_id": "ad_188",
+        "scope": {
+          "scope_id": "scope_1453"
+        },
+        "spend_usd": 115.62,
+        "qualifying_outcomes": 27,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 107
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_188",
+        "element": "image crop",
+        "proposed_change": "Display only the top 76% of the image to exclude the incorrect address text while keeping the Marathi copy and CTA unchanged.",
+        "reference": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+        "reason": "The current asset displays an incorrect address for the Panchvati, Nashik location. The creative team's approved crop allows for compliance with production rules while maintaining the high-performing Marathi copy.",
+        "source_id": "ad_188"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_638",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Primary ad copy language (English vs. Marathi)"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "Platform and placement",
+          "Delivery dates",
+          "Media asset",
+          "Offer",
+          "Destination",
+          "CTA label",
+          "Total arm spend"
+        ],
+        "finding": "Arm B (Marathi copy) significantly outperformed Arm A (English copy), yielding 27 outcomes vs 16 and a lower CPA ($4.28 vs $7.23). Both arms met the secondary invalid campaign code rate limit.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_638",
+        "detail": "Objective, budget, and secondary limit."
+      },
+      {
+        "source_id": "ad_188",
+        "detail": "High-performing Marathi ad variant."
+      },
+      {
+        "source_id": "ab-test_638",
+        "detail": "Historical test isolating language impact."
+      },
+      {
+        "source_id": "ad_74",
+        "detail": "Media description confirming incorrect address in the asset."
+      }
+    ],
+    "rationale": "No rollout is authorized today because the current media asset for the Nashik parlour (ad_188) contains an incorrect address. While the Marathi copy in ad_188 is a proven winner (outperforming English copy in ab-test_638), the production rule requires the address to be correct or absent. The creative team has approved a 76% vertical crop to remove the address; once this updated asset is applied to the Marathi copy, it will be eligible for rollout. The historical test isolated language as the primary driver of the 68.75% lift in outcomes. No spend is allocated until the asset is updated."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

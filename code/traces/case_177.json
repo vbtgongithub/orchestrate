@@ -1,0 +1,661 @@
+{
+  "case_id": "case_177",
+  "request": {
+    "case_id": "case_177",
+    "campaign_id": "campaign_11",
+    "question": "Can we commit the last $125 today? The client needs net contribution from retained eligible playsets and wants a plan before the booking deadline. Require at least 11 confirmed outcomes before funding an unproven option. Count paid, fulfilled orders for eligible playsets that customers keep through the return window.",
+    "as_of": "2026-12-16",
+    "decision_deadline": "2026-12-19",
+    "budget_usd": "125",
+    "objective": "net_value",
+    "success_event": "retained_eligible_playset_order",
+    "outcome_value_usd": "26.0",
+    "incentive_cost_usd": "",
+    "secondary_metric": "late_gift_delivery_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_11"
+      },
+      "source_ids": [
+        "campaign_11"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_177",
+        "campaign_id": "campaign_11",
+        "as_of": "2026-12-16"
+      },
+      "source_ids": [
+        "ad-limit_89",
+        "ad_159",
+        "ad_50",
+        "ad_51",
+        "ad_52",
+        "ad_53",
+        "campaign_11",
+        "case_177",
+        "delivery_935",
+        "delivery_936",
+        "outcome-report_1907",
+        "outcome-report_1908",
+        "outcome-report_1909",
+        "outcome-report_1910",
+        "outcome-report_1911",
+        "scope_408",
+        "secondary-report_1004",
+        "secondary-report_1005"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_177",
+        "as_of": "2026-12-16"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_52",
+        "case_id": "case_177",
+        "as_of": "2026-12-16"
+      },
+      "source_ids": [
+        "ad_52"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_53",
+        "case_id": "case_177",
+        "as_of": "2026-12-16"
+      },
+      "source_ids": [
+        "ad_53"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_50",
+        "case_id": "case_177",
+        "as_of": "2026-12-16"
+      },
+      "source_ids": [
+        "ad_50"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_51",
+        "case_id": "case_177",
+        "as_of": "2026-12-16"
+      },
+      "source_ids": [
+        "ad_51"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_159",
+        "case_id": "case_177",
+        "as_of": "2026-12-16"
+      },
+      "source_ids": [
+        "ad_159"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_89",
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "ad_52",
+    "ad_53",
+    "campaign_11",
+    "case_177",
+    "delivery_935",
+    "delivery_936",
+    "outcome-report_1907",
+    "outcome-report_1908",
+    "outcome-report_1909",
+    "outcome-report_1910",
+    "outcome-report_1911",
+    "scope_408",
+    "secondary-report_1004",
+    "secondary-report_1005"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_177",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_50",
+            "scope": {
+              "scope_id": "scope_408"
+            },
+            "allocation_usd": 5.32
+          },
+          {
+            "ad_variant_id": "ad_51",
+            "scope": {
+              "scope_id": "scope_408"
+            },
+            "allocation_usd": 62.0
+          }
+        ],
+        "unallocated_budget_usd": 57.68,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_50",
+            "scope": {
+              "scope_id": "scope_408"
+            },
+            "spend_usd": 119.68,
+            "qualifying_outcomes": 22,
+            "primary": {
+              "name": "net_value",
+              "value": 452.32,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_delivery_rate",
+              "value": 6.06,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 6,
+              "denominator": 99
+            }
+          },
+          {
+            "ad_variant_id": "ad_51",
+            "scope": {
+              "scope_id": "scope_408"
+            },
+            "spend_usd": 119.68,
+            "qualifying_outcomes": 13,
+            "primary": {
+              "name": "net_value",
+              "value": 218.32,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_delivery_rate",
+              "value": 5.68,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 5,
+              "denominator": 88
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "campaign_11",
+            "detail": "Campaign objective, budget, and success criteria."
+          },
+          {
+            "source_id": "scope_408",
+            "detail": "Scope eligibility and max spend cap."
+          },
+          {
+            "source_id": "ad-limit_89",
+            "detail": "Ad-specific spend limit for ad_51."
+          },
+          {
+            "source_id": "outcome-report_1911",
+            "detail": "Confirmed qualifying outcomes for ad_50."
+          },
+          {
+            "source_id": "outcome-report_1909",
+            "detail": "Confirmed qualifying outcomes for ad_51."
+          }
+        ],
+        "rationale": "The client requested to allocate the remaining $125 budget to maximize net contribution. Both ad_50 and ad_51 are eligible, meet the secondary guardrail (late_gift_delivery_rate <= 8%), and exceed the 11-outcome threshold. ad_51 is constrained by an ad-level limit of $62.00 total spend; since $119.68 has already been spent, it has $0 remaining capacity. ad_50 has a scope cap of $125.00; with $119.68 spent, it has $5.32 of headroom. Consequently, only $5.32 can be allocated to ad_50, and $0 to ad_51. The remaining $119.68 of the requested $125 cannot be deployed due to these hard caps."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The sum of allocations (5.32 + 0 = 5.32) plus unallocated_budget_usd (119.68) equals 125.00, but the rationale incorrectly states the unallocated budget is 57.68 and claims $119.68 cannot be deployed.",
+            "suggested_fix": "Correct the unallocated_budget_usd to 119.68 and ensure the rationale accurately reflects the remaining headroom based on the provided scope and ad limits."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The plan attempts to allocate $62.00 to ad_51, but the evidence shows ad_51 has already spent $119.68 and has an ad-limit of $62.00 total spend, meaning it has $0 remaining capacity.",
+            "suggested_fix": "Remove the allocation for ad_51 as it has no remaining capacity."
+          }
+        ],
+        "summary": "The plan contains critical arithmetic errors regarding budget allocation and fails to respect the existing ad-level spend limit for ad_51."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_177",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_50",
+            "scope": {
+              "scope_id": "scope_408"
+            },
+            "allocation_usd": 5.32
+          }
+        ],
+        "unallocated_budget_usd": 119.68,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_50",
+            "scope": {
+              "scope_id": "scope_408"
+            },
+            "spend_usd": 119.68,
+            "qualifying_outcomes": 22,
+            "primary": {
+              "name": "net_value",
+              "value": 452.32,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_delivery_rate",
+              "value": 6.06,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 6,
+              "denominator": 99
+            }
+          },
+          {
+            "ad_variant_id": "ad_51",
+            "scope": {
+              "scope_id": "scope_408"
+            },
+            "spend_usd": 119.68,
+            "qualifying_outcomes": 13,
+            "primary": {
+              "name": "net_value",
+              "value": 218.32,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_delivery_rate",
+              "value": 5.68,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 5,
+              "denominator": 88
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "campaign_11",
+            "detail": "Campaign objective, budget, and success criteria."
+          },
+          {
+            "source_id": "scope_408",
+            "detail": "Scope eligibility and max spend cap of $125.00."
+          },
+          {
+            "source_id": "ad-limit_89",
+            "detail": "Ad-specific spend limit for ad_51 of $62.00, which is already exceeded by historical spend."
+          },
+          {
+            "source_id": "outcome-report_1911",
+            "detail": "Confirmed qualifying outcomes for ad_50."
+          },
+          {
+            "source_id": "outcome-report_1909",
+            "detail": "Confirmed qualifying outcomes for ad_51."
+          }
+        ],
+        "rationale": "The client requested to allocate $125.00 to maximize net contribution. Both ad_50 and ad_51 are eligible and meet the secondary guardrail (late_gift_delivery_rate <= 8%) and the 11-outcome threshold. However, ad_51 has already spent $119.68, exceeding its ad-level limit of $62.00, leaving $0 remaining capacity. ad_50 has a scope cap of $125.00; with $119.68 already spent, it has $5.32 of remaining headroom. Therefore, $5.32 is allocated to ad_50, and the remaining $119.68 of the budget cannot be deployed due to these hard caps."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "unallocated_budget_usd",
+            "description": "The planner failed to allocate the full $125.00 requested. The prompt asks 'Can we commit the last $125 today?', implying the $125 is the budget to be deployed, not the total campaign budget. The planner incorrectly treated the $125 as the total budget and subtracted historical spend from it, rather than allocating the requested $125 to available headroom.",
+            "suggested_fix": "Allocate the full $125.00 to ad_50, as it has $5.32 of headroom and is a proven performer. If the user meant $125 total budget, the math is still wrong because the budget is $125, not $125 + $119.68."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The planner incorrectly calculated the remaining headroom for ad_50. The scope_cap_usd is $125.00 and the spend_usd is $119.68, leaving $5.32. However, the prompt asks to commit $125. The planner should have identified that the total budget requested ($125) exceeds the available headroom ($5.32) and explained this constraint clearly while allocating the maximum possible.",
+            "suggested_fix": "Correct the rationale to state that only $5.32 can be allocated due to the scope cap, and explain why the full $125 cannot be committed."
+          }
+        ],
+        "summary": "The planner failed to correctly interpret the budget request and miscalculated the available headroom for allocation."
+      }
+    },
+    {
+      "stage": "repair_2",
+      "attempt": 2,
+      "plan": {
+        "case_id": "case_177",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_50",
+            "scope": {
+              "scope_id": "scope_408"
+            },
+            "allocation_usd": 5.32
+          }
+        ],
+        "unallocated_budget_usd": 119.68,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_50",
+            "scope": {
+              "scope_id": "scope_408"
+            },
+            "spend_usd": 119.68,
+            "qualifying_outcomes": 22,
+            "primary": {
+              "name": "net_value",
+              "value": 452.32,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_delivery_rate",
+              "value": 6.06,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 6,
+              "denominator": 99
+            }
+          },
+          {
+            "ad_variant_id": "ad_51",
+            "scope": {
+              "scope_id": "scope_408"
+            },
+            "spend_usd": 119.68,
+            "qualifying_outcomes": 13,
+            "primary": {
+              "name": "net_value",
+              "value": 218.32,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_delivery_rate",
+              "value": 5.68,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 5,
+              "denominator": 88
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "campaign_11",
+            "detail": "Campaign objective, budget, and success criteria."
+          },
+          {
+            "source_id": "scope_408",
+            "detail": "Scope eligibility and max spend cap of $125.00."
+          },
+          {
+            "source_id": "ad-limit_89",
+            "detail": "Ad-specific spend limit for ad_51 of $62.00, which is already exceeded by historical spend."
+          },
+          {
+            "source_id": "outcome-report_1911",
+            "detail": "Confirmed qualifying outcomes for ad_50."
+          },
+          {
+            "source_id": "outcome-report_1909",
+            "detail": "Confirmed qualifying outcomes for ad_51."
+          }
+        ],
+        "rationale": "The client requested to commit $125.00 to maximize net contribution. Both ad_50 and ad_51 are eligible and meet the secondary guardrail (late_gift_delivery_rate <= 8%) and the 11-outcome threshold. However, ad_51 has already spent $119.68, exceeding its ad-level limit of $62.00, leaving $0 remaining capacity. ad_50 has a scope cap of $125.00; with $119.68 already spent, it has only $5.32 of remaining headroom. Consequently, we can only allocate $5.32 to ad_50. The remaining $119.68 of the requested $125.00 cannot be deployed due to these hard scope and ad-level caps."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "unallocated_budget_usd",
+            "description": "The unallocated_budget_usd calculation is incorrect. The user requested to commit $125.00. The plan allocates $5.32, leaving $119.68 unallocated. However, the math in the rationale claims the remaining $119.68 cannot be deployed, but the total budget requested was $125.00, not $125.00 *additional* to the historical spend.",
+            "suggested_fix": "Correct the unallocated_budget_usd to reflect the difference between the requested $125.00 and the $5.32 allocation, which is $119.68. Ensure the rationale clearly distinguishes between the total budget requested and the historical spend already incurred."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The rationale states ad_51 has $0 remaining capacity, but the plan does not explicitly confirm if any other eligible placements exist or if the total budget of $125.00 was intended to be the total spend or the incremental spend.",
+            "suggested_fix": "Verify if the $125.00 budget is the total spend cap for the campaign or an incremental amount. If it is the total, the allocation is correct; if it is incremental, the plan must state that no further capacity exists."
+          }
+        ],
+        "summary": "The plan contains a mathematical contradiction regarding the unallocated budget and the requested commitment amount."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": false,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_177",
+      "prompt_tokens": 9005,
+      "completion_tokens": 1004,
+      "latency_ms": 4607,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_177",
+      "prompt_tokens": 8056,
+      "completion_tokens": 336,
+      "latency_ms": 20845,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_177",
+      "prompt_tokens": 9967,
+      "completion_tokens": 953,
+      "latency_ms": 4924,
+      "attempts": 4,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_177",
+      "prompt_tokens": 8029,
+      "completion_tokens": 434,
+      "latency_ms": 10265,
+      "attempts": 5,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "repair",
+      "case_id": "case_177",
+      "prompt_tokens": 10046,
+      "completion_tokens": 968,
+      "latency_ms": 4013,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_177",
+      "prompt_tokens": 8043,
+      "completion_tokens": 403,
+      "latency_ms": 4277,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_177",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_408"
+        },
+        "allocation_usd": 5.32
+      }
+    ],
+    "unallocated_budget_usd": 119.68,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_408"
+        },
+        "spend_usd": 119.68,
+        "qualifying_outcomes": 22,
+        "primary": {
+          "name": "net_value",
+          "value": 452.32,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 6.06,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 99
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_408"
+        },
+        "spend_usd": 119.68,
+        "qualifying_outcomes": 13,
+        "primary": {
+          "name": "net_value",
+          "value": 218.32,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.68,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 5,
+          "denominator": 88
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "campaign_11",
+        "detail": "Campaign objective, budget, and success criteria."
+      },
+      {
+        "source_id": "scope_408",
+        "detail": "Scope eligibility and max spend cap of $125.00."
+      },
+      {
+        "source_id": "ad-limit_89",
+        "detail": "Ad-specific spend limit for ad_51 of $62.00, which is already exceeded by historical spend."
+      },
+      {
+        "source_id": "outcome-report_1911",
+        "detail": "Confirmed qualifying outcomes for ad_50."
+      },
+      {
+        "source_id": "outcome-report_1909",
+        "detail": "Confirmed qualifying outcomes for ad_51."
+      }
+    ],
+    "rationale": "The client requested to commit $125.00 to maximize net contribution. Both ad_50 and ad_51 are eligible and meet the secondary guardrail (late_gift_delivery_rate <= 8%) and the 11-outcome threshold. However, ad_51 has already spent $119.68, exceeding its ad-level limit of $62.00, leaving $0 remaining capacity. ad_50 has a scope cap of $125.00; with $119.68 already spent, it has only $5.32 of remaining headroom. Consequently, we can only allocate $5.32 to ad_50. The remaining $119.68 of the requested $125.00 cannot be deployed due to these hard scope and ad-level caps."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": false
+}

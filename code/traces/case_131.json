@@ -1,0 +1,427 @@
+{
+  "case_id": "case_131",
+  "request": {
+    "case_id": "case_131",
+    "campaign_id": "campaign_02",
+    "question": "Can we use Best Buy to set an engagement target for the next creative test? Which client spend still makes sense for net fulfilled featured Apple units? Use delivery_2024 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+    "as_of": "2026-12-20",
+    "decision_deadline": "2026-12-23",
+    "budget_usd": "125",
+    "objective": "max_confirmed_outcomes",
+    "success_event": "net_fulfilled_featured_apple_unit",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "late_gift_fulfillment_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "6"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_02"
+      },
+      "source_ids": [
+        "campaign_02"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_131",
+        "campaign_id": "campaign_02",
+        "as_of": "2026-12-20"
+      },
+      "source_ids": [
+        "ad_06",
+        "ad_07",
+        "ad_08",
+        "ad_09",
+        "ad_10",
+        "ad_11",
+        "ad_145",
+        "campaign_02",
+        "case_131",
+        "delivery_2021",
+        "delivery_2022",
+        "delivery_2023",
+        "delivery_2024",
+        "delivery_2290",
+        "delivery_722",
+        "delivery_723",
+        "outcome-report_1045",
+        "outcome-report_1046",
+        "outcome-report_1047",
+        "outcome-report_1048",
+        "outcome-report_4245",
+        "outcome-report_4246",
+        "outcome-report_4247",
+        "outcome-report_4248",
+        "outcome-report_4249",
+        "outcome-report_4250",
+        "outcome-report_4251",
+        "outcome-report_4252",
+        "outcome-report_4253",
+        "outcome-report_4809",
+        "outcome-report_4810",
+        "scope_1125",
+        "scope_1126",
+        "secondary-report_2083",
+        "secondary-report_2084",
+        "secondary-report_2085"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_131",
+        "as_of": "2026-12-20"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_08",
+        "case_id": "case_131",
+        "as_of": "2026-12-20"
+      },
+      "source_ids": [
+        "ad_08"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_09",
+        "case_id": "case_131",
+        "as_of": "2026-12-20"
+      },
+      "source_ids": [
+        "ad_09"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_06",
+        "case_id": "case_131",
+        "as_of": "2026-12-20"
+      },
+      "source_ids": [
+        "ad_06"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_11",
+        "case_id": "case_131",
+        "as_of": "2026-12-20"
+      },
+      "source_ids": [
+        "ad_11"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_07",
+        "case_id": "case_131",
+        "as_of": "2026-12-20"
+      },
+      "source_ids": [
+        "ad_07"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_10",
+        "case_id": "case_131",
+        "as_of": "2026-12-20"
+      },
+      "source_ids": [
+        "ad_10"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_145",
+        "case_id": "case_131",
+        "as_of": "2026-12-20"
+      },
+      "source_ids": [
+        "ad_145"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_06",
+    "ad_07",
+    "ad_08",
+    "ad_09",
+    "ad_10",
+    "ad_11",
+    "ad_145",
+    "campaign_02",
+    "case_131",
+    "delivery_2021",
+    "delivery_2022",
+    "delivery_2023",
+    "delivery_2024",
+    "delivery_2290",
+    "delivery_722",
+    "delivery_723",
+    "outcome-report_1045",
+    "outcome-report_1046",
+    "outcome-report_1047",
+    "outcome-report_1048",
+    "outcome-report_4245",
+    "outcome-report_4246",
+    "outcome-report_4247",
+    "outcome-report_4248",
+    "outcome-report_4249",
+    "outcome-report_4250",
+    "outcome-report_4251",
+    "outcome-report_4252",
+    "outcome-report_4253",
+    "outcome-report_4809",
+    "outcome-report_4810",
+    "scope_1125",
+    "scope_1126",
+    "secondary-report_2083",
+    "secondary-report_2084",
+    "secondary-report_2085"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_131",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_09",
+            "scope": {
+              "scope_id": "scope_1125"
+            },
+            "allocation_usd": 125.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_09",
+            "scope": {
+              "scope_id": "scope_1125"
+            },
+            "spend_usd": 815.2,
+            "qualifying_outcomes": 200,
+            "primary": {
+              "name": "max_confirmed_outcomes",
+              "value": 200.0,
+              "unit": "count",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_fulfillment_rate",
+              "value": 2.7,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": true,
+              "numerator": 10,
+              "denominator": 370
+            }
+          },
+          {
+            "ad_variant_id": "ad_11",
+            "scope": {
+              "scope_id": "scope_1125"
+            },
+            "spend_usd": 815.2,
+            "qualifying_outcomes": 160,
+            "primary": {
+              "name": "max_confirmed_outcomes",
+              "value": 160.0,
+              "unit": "count",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "late_gift_fulfillment_rate",
+              "value": 4.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": true,
+              "numerator": 20,
+              "denominator": 500
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_10",
+            "element": "new creative concept",
+            "proposed_change": "Incorporate a clear, high-contrast 'Save $X' value proposition badge directly into the Apple product creative, similar to the Best Buy Garmin ad.",
+            "reference": "Save $250",
+            "reason": "The Best Buy peer creative (ad_10) uses a prominent yellow price tag shape to highlight savings, which may drive higher engagement than the current Target ads that bury offer details in fine print.",
+            "source_id": "ad_10"
+          }
+        ],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "delivery_2024",
+            "detail": "Reference extract for peer engagement benchmark."
+          },
+          {
+            "source_id": "scope_1125",
+            "detail": "Only eligible scope for current budget allocation."
+          },
+          {
+            "source_id": "ad_09",
+            "detail": "Highest performing variant in Twin Cities based on net fulfilled units."
+          }
+        ],
+        "rationale": "Best Buy's delivery_2024 shows a 4.5% CTR, which can serve as an engagement target for future creative tests. For the current campaign, only scope_1125 (Twin Cities) is eligible. Between the two available variants, ad_09 (200 outcomes) outperforms ad_11 (160 outcomes) in net fulfilled units while maintaining a lower late fulfillment rate (2.7% vs 4.0%). Therefore, the full $125 budget is allocated to ad_09 in scope_1125. The peer creative (ad_10) provides a strong benchmark for using high-contrast value propositions (e.g., 'Save $250') to drive engagement."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the top-performing variant (ad_09), adheres to budget and eligibility constraints, and provides a valid peer-inspired creative recommendation based on the requested delivery_2024 reference."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "planner",
+      "case_id": "case_131",
+      "prompt_tokens": 12737,
+      "completion_tokens": 988,
+      "latency_ms": 6531,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "role": "critic",
+      "case_id": "case_131",
+      "prompt_tokens": 11799,
+      "completion_tokens": 65,
+      "latency_ms": 4072,
+      "attempts": 1,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_131",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_1125"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_1125"
+        },
+        "spend_usd": 815.2,
+        "qualifying_outcomes": 200,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 200.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 2.7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 10,
+          "denominator": 370
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_1125"
+        },
+        "spend_usd": 815.2,
+        "qualifying_outcomes": 160,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 160.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 4.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 500
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_10",
+        "element": "new creative concept",
+        "proposed_change": "Incorporate a clear, high-contrast 'Save $X' value proposition badge directly into the Apple product creative, similar to the Best Buy Garmin ad.",
+        "reference": "Save $250",
+        "reason": "The Best Buy peer creative (ad_10) uses a prominent yellow price tag shape to highlight savings, which may drive higher engagement than the current Target ads that bury offer details in fine print.",
+        "source_id": "ad_10"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "delivery_2024",
+        "detail": "Reference extract for peer engagement benchmark."
+      },
+      {
+        "source_id": "scope_1125",
+        "detail": "Only eligible scope for current budget allocation."
+      },
+      {
+        "source_id": "ad_09",
+        "detail": "Highest performing variant in Twin Cities based on net fulfilled units."
+      }
+    ],
+    "rationale": "Best Buy's delivery_2024 shows a 4.5% CTR, which can serve as an engagement target for future creative tests. For the current campaign, only scope_1125 (Twin Cities) is eligible. Between the two available variants, ad_09 (200 outcomes) outperforms ad_11 (160 outcomes) in net fulfilled units while maintaining a lower late fulfillment rate (2.7% vs 4.0%). Therefore, the full $125 budget is allocated to ad_09 in scope_1125. The peer creative (ad_10) provides a strong benchmark for using high-contrast value propositions (e.g., 'Save $250') to drive engagement."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}
