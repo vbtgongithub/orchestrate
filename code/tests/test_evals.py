@@ -127,3 +127,107 @@ def test_mocked_judge_verdict_round_trip(tmp_path: Path, monkeypatch) -> None:
     assert results[0].passed is True
     assert results[0].reasoning_ok is True
     assert "`fake-judge`" in usage_md.read_text(encoding="utf-8")
+
+
+class _APIError(Exception):
+    def __init__(self, status_code: int, message: str) -> None:
+        super().__init__(message)
+        self.status_code = status_code
+
+
+class _ScriptedCompletions:
+    """Returns scripted steps per model: an exception is raised, anything else is returned."""
+
+    def __init__(self, script: dict[str, list]) -> None:
+        self.script = {k: list(v) for k, v in script.items()}
+        self.calls: list[dict] = []
+
+    async def create(self, **kwargs):
+        self.calls.append(kwargs)
+        step = self.script[kwargs["model"]].pop(0)
+        if isinstance(step, Exception):
+            raise step
+        return step
+
+
+def _judge_ok_response() -> SimpleNamespace:
+    payload = {
+        "case_id": "case_01",
+        "evidence_grounded": True,
+        "creative_citations_accurate": True,
+        "comparisons_valid": True,
+        "question_fully_answered": True,
+        "overall_pass": True,
+        "issues": [],
+        "verdict_summary": "Grounded and complete.",
+    }
+    return SimpleNamespace(
+        choices=[SimpleNamespace(message=SimpleNamespace(content=json.dumps(payload)))],
+        usage=SimpleNamespace(prompt_tokens=500, completion_tokens=100),
+    )
+
+
+def _run_judge(client, model: str):
+    async def _go():
+        sem = asyncio.Semaphore(1)
+        plan = SimpleNamespace(model_dump=lambda: {})
+        return await run_evals._judge_one(
+            client, model, "judge prompt", {"case_id": "case_01"}, plan, {}, [], sem
+        )
+
+    return asyncio.run(_go())
+
+
+def test_judge_chain_rotates_past_404_model() -> None:
+    comp = _ScriptedCompletions(
+        {"gone-model": [_APIError(404, "model not found")], "live-model": [_judge_ok_response()]}
+    )
+    client = SimpleNamespace(chat=SimpleNamespace(completions=comp))
+
+    verdict, usage = _run_judge(client, "gone-model, live-model")
+
+    assert verdict.overall_pass is True
+    assert usage["model"] == "live-model"
+    assert [c["model"] for c in comp.calls] == ["gone-model", "live-model"]
+
+
+def test_judge_drops_response_format_when_upstream_rejects_it() -> None:
+    comp = _ScriptedCompletions(
+        {
+            "m1": [
+                _APIError(400, "Unsupported parameter: response_format"),
+                _judge_ok_response(),
+            ]
+        }
+    )
+    client = SimpleNamespace(chat=SimpleNamespace(completions=comp))
+
+    verdict, usage = _run_judge(client, "m1")
+
+    assert verdict.overall_pass is True
+    assert "response_format" in comp.calls[0]
+    assert "response_format" not in comp.calls[1]
+    assert usage["model"] == "m1"
+
+
+def test_judge_waits_out_soonest_reset_cooldown(monkeypatch) -> None:
+    sleeps: list[float] = []
+
+    async def _fake_sleep(seconds, *a, **kw):
+        sleeps.append(seconds)
+
+    monkeypatch.setattr(asyncio, "sleep", _fake_sleep)
+    comp = _ScriptedCompletions(
+        {
+            "only-model": [
+                _APIError(429, "Rate limited. Soonest reset ~7s"),
+                _judge_ok_response(),
+            ]
+        }
+    )
+    client = SimpleNamespace(chat=SimpleNamespace(completions=comp))
+
+    verdict, _ = _run_judge(client, "only-model")
+
+    assert verdict.overall_pass is True
+    assert sleeps == [9.0]  # 7s reset + 2s margin, as in llm_client.py

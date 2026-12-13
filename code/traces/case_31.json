@@ -1,0 +1,1919 @@
+{
+  "case_id": "case_31",
+  "request": {
+    "case_id": "case_31",
+    "campaign_id": "campaign_30",
+    "question": "The GitHub Copilot install chart is being used to justify the next rollout. Rebuild the comparison around first verified workflow completions for the two funded cohorts. Give their cost per verified workflow and show which current booking could still expand if a small amount of new money became available. Count the first assigned workflow after an attributed new install if its output matches the expected result.",
+    "as_of": "2026-11-26",
+    "decision_deadline": "2026-11-28",
+    "budget_usd": "151.0",
+    "objective": "cost_per_outcome",
+    "success_event": "first_verified_assigned_workflow_after_install",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "workflow_verification_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "6"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_30"
+      },
+      "source_ids": [
+        "campaign_30"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_31",
+        "campaign_id": "campaign_30",
+        "as_of": "2026-11-26"
+      },
+      "source_ids": [
+        "ad_139",
+        "ad_140",
+        "ad_141",
+        "ad_142",
+        "ad_187",
+        "ad_202",
+        "ad_203",
+        "campaign_30",
+        "case_31",
+        "delivery_501",
+        "delivery_502",
+        "delivery_503",
+        "delivery_504",
+        "delivery_505",
+        "delivery_506",
+        "delivery_507",
+        "delivery_508",
+        "delivery_509",
+        "delivery_510",
+        "delivery_511",
+        "delivery_512",
+        "delivery_513",
+        "delivery_514",
+        "delivery_515",
+        "delivery_516",
+        "outcome-report_1001",
+        "outcome-report_1002",
+        "outcome-report_1003",
+        "outcome-report_1004",
+        "outcome-report_1005",
+        "outcome-report_1006",
+        "outcome-report_1007",
+        "outcome-report_1008",
+        "outcome-report_1009",
+        "outcome-report_1010",
+        "outcome-report_1011",
+        "outcome-report_1012",
+        "outcome-report_1013",
+        "outcome-report_1014",
+        "outcome-report_1015",
+        "outcome-report_1016",
+        "outcome-report_1017",
+        "outcome-report_1018",
+        "outcome-report_1019",
+        "outcome-report_1020",
+        "outcome-report_1021",
+        "outcome-report_1022",
+        "outcome-report_1023",
+        "outcome-report_1024",
+        "outcome-report_1025",
+        "outcome-report_1026",
+        "outcome-report_1027",
+        "outcome-report_1028",
+        "outcome-report_1029",
+        "outcome-report_1030",
+        "outcome-report_1031",
+        "outcome-report_1032",
+        "scope_100",
+        "scope_61",
+        "scope_75",
+        "scope_82",
+        "secondary-report_560",
+        "secondary-report_561",
+        "secondary-report_562",
+        "secondary-report_564",
+        "secondary-report_565",
+        "secondary-report_566",
+        "secondary-report_567",
+        "secondary-report_568",
+        "secondary-report_569",
+        "secondary-report_570",
+        "secondary-report_571",
+        "secondary-report_573",
+        "secondary-report_574",
+        "secondary-report_575",
+        "secondary-report_576",
+        "secondary-report_577",
+        "video-segment_411",
+        "video-segment_412",
+        "video-segment_413",
+        "video-segment_414",
+        "video-segment_415",
+        "video-segment_416",
+        "video-segment_417",
+        "video-segment_418",
+        "video-segment_419",
+        "video-segment_420",
+        "video-segment_421",
+        "video-segment_422",
+        "video-segment_423",
+        "video-segment_424",
+        "video-segment_425",
+        "video-segment_426",
+        "video-segment_427",
+        "video-segment_428",
+        "video-segment_429",
+        "video-segment_430",
+        "video-segment_431",
+        "video-segment_432",
+        "video-segment_433",
+        "video-segment_434",
+        "video-segment_435",
+        "video-segment_436",
+        "video-segment_437",
+        "video-segment_438",
+        "video-segment_439",
+        "video-segment_440",
+        "video-segment_441",
+        "video-segment_442"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_31",
+        "as_of": "2026-11-26"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_141",
+        "case_id": "case_31",
+        "as_of": "2026-11-26"
+      },
+      "source_ids": [
+        "ad_141"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_142",
+        "case_id": "case_31",
+        "as_of": "2026-11-26"
+      },
+      "source_ids": [
+        "ad_142"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_139",
+        "case_id": "case_31",
+        "as_of": "2026-11-26"
+      },
+      "source_ids": [
+        "ad_139"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_140",
+        "case_id": "case_31",
+        "as_of": "2026-11-26"
+      },
+      "source_ids": [
+        "ad_140"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_187",
+        "case_id": "case_31",
+        "as_of": "2026-11-26"
+      },
+      "source_ids": [
+        "ad_187"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_202",
+        "case_id": "case_31",
+        "as_of": "2026-11-26"
+      },
+      "source_ids": [
+        "ad_202"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_203",
+        "case_id": "case_31",
+        "as_of": "2026-11-26"
+      },
+      "source_ids": [
+        "ad_203"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_139",
+    "ad_140",
+    "ad_141",
+    "ad_142",
+    "ad_187",
+    "ad_202",
+    "ad_203",
+    "campaign_30",
+    "case_31",
+    "delivery_501",
+    "delivery_502",
+    "delivery_503",
+    "delivery_504",
+    "delivery_505",
+    "delivery_506",
+    "delivery_507",
+    "delivery_508",
+    "delivery_509",
+    "delivery_510",
+    "delivery_511",
+    "delivery_512",
+    "delivery_513",
+    "delivery_514",
+    "delivery_515",
+    "delivery_516",
+    "outcome-report_1001",
+    "outcome-report_1002",
+    "outcome-report_1003",
+    "outcome-report_1004",
+    "outcome-report_1005",
+    "outcome-report_1006",
+    "outcome-report_1007",
+    "outcome-report_1008",
+    "outcome-report_1009",
+    "outcome-report_1010",
+    "outcome-report_1011",
+    "outcome-report_1012",
+    "outcome-report_1013",
+    "outcome-report_1014",
+    "outcome-report_1015",
+    "outcome-report_1016",
+    "outcome-report_1017",
+    "outcome-report_1018",
+    "outcome-report_1019",
+    "outcome-report_1020",
+    "outcome-report_1021",
+    "outcome-report_1022",
+    "outcome-report_1023",
+    "outcome-report_1024",
+    "outcome-report_1025",
+    "outcome-report_1026",
+    "outcome-report_1027",
+    "outcome-report_1028",
+    "outcome-report_1029",
+    "outcome-report_1030",
+    "outcome-report_1031",
+    "outcome-report_1032",
+    "scope_100",
+    "scope_61",
+    "scope_75",
+    "scope_82",
+    "secondary-report_560",
+    "secondary-report_561",
+    "secondary-report_562",
+    "secondary-report_564",
+    "secondary-report_565",
+    "secondary-report_566",
+    "secondary-report_567",
+    "secondary-report_568",
+    "secondary-report_569",
+    "secondary-report_570",
+    "secondary-report_571",
+    "secondary-report_573",
+    "secondary-report_574",
+    "secondary-report_575",
+    "secondary-report_576",
+    "secondary-report_577",
+    "video-segment_411",
+    "video-segment_412",
+    "video-segment_413",
+    "video-segment_414",
+    "video-segment_415",
+    "video-segment_416",
+    "video-segment_417",
+    "video-segment_418",
+    "video-segment_419",
+    "video-segment_420",
+    "video-segment_421",
+    "video-segment_422",
+    "video-segment_423",
+    "video-segment_424",
+    "video-segment_425",
+    "video-segment_426",
+    "video-segment_427",
+    "video-segment_428",
+    "video-segment_429",
+    "video-segment_430",
+    "video-segment_431",
+    "video-segment_432",
+    "video-segment_433",
+    "video-segment_434",
+    "video-segment_435",
+    "video-segment_436",
+    "video-segment_437",
+    "video-segment_438",
+    "video-segment_439",
+    "video-segment_440",
+    "video-segment_441",
+    "video-segment_442"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [
+      "secondary-report_563",
+      "secondary-report_572"
+    ],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_31",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_139",
+            "scope": {
+              "scope_id": "scope_82"
+            },
+            "allocation_usd": 72.0
+          },
+          {
+            "ad_variant_id": "ad_139",
+            "scope": {
+              "scope_id": "scope_61"
+            },
+            "allocation_usd": 79.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_139",
+            "scope": {
+              "scope_id": "scope_82"
+            },
+            "spend_usd": 52.0,
+            "qualifying_outcomes": 17,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.06,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "workflow_verification_failure_rate",
+              "value": 5.56,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 18
+            }
+          },
+          {
+            "ad_variant_id": "ad_139",
+            "scope": {
+              "scope_id": "scope_61"
+            },
+            "spend_usd": 60.0,
+            "qualifying_outcomes": 16,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.75,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "workflow_verification_failure_rate",
+              "value": 5.88,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 17
+            }
+          },
+          {
+            "ad_variant_id": "ad_140",
+            "scope": {
+              "scope_id": "scope_61"
+            },
+            "spend_usd": 69.0,
+            "qualifying_outcomes": 13,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.31,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "workflow_verification_failure_rate",
+              "value": null,
+              "unit": "percent",
+              "status": "pending",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": null,
+              "numerator": null,
+              "denominator": 14
+            }
+          },
+          {
+            "ad_variant_id": "ad_141",
+            "scope": {
+              "scope_id": "scope_61"
+            },
+            "spend_usd": 74.0,
+            "qualifying_outcomes": 20,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.7,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "workflow_verification_failure_rate",
+              "value": 20.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": false,
+              "numerator": 5,
+              "denominator": 25
+            }
+          },
+          {
+            "ad_variant_id": "ad_142",
+            "scope": {
+              "scope_id": "scope_61"
+            },
+            "spend_usd": 56.0,
+            "qualifying_outcomes": 9,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.22,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "workflow_verification_failure_rate",
+              "value": 10.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": false,
+              "numerator": 1,
+              "denominator": 10
+            }
+          },
+          {
+            "ad_variant_id": "ad_140",
+            "scope": {
+              "scope_id": "scope_82"
+            },
+            "spend_usd": 74.0,
+            "qualifying_outcomes": 10,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.4,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "workflow_verification_failure_rate",
+              "value": 9.09,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": false,
+              "numerator": 1,
+              "denominator": 11
+            }
+          },
+          {
+            "ad_variant_id": "ad_141",
+            "scope": {
+              "scope_id": "scope_82"
+            },
+            "spend_usd": 79.0,
+            "qualifying_outcomes": 19,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.16,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "workflow_verification_failure_rate",
+              "value": 17.39,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": false,
+              "numerator": 4,
+              "denominator": 23
+            }
+          },
+          {
+            "ad_variant_id": "ad_142",
+            "scope": {
+              "scope_id": "scope_82"
+            },
+            "spend_usd": 52.0,
+            "qualifying_outcomes": 12,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.33,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "workflow_verification_failure_rate",
+              "value": null,
+              "unit": "percent",
+              "status": "pending",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": null,
+              "numerator": null,
+              "denominator": 13
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_31",
+            "detail": "Defines the USD 151 rollout budget, cost-per-outcome objective, first verified assigned workflow after install as the qualifying outcome, and the workflow verification failure-rate limit of 6%."
+          },
+          {
+            "source_id": "campaign_30",
+            "detail": "Defines a qualifying outcome as one first completed starter workflow after an attributed new installation, verified against the exercise's expected output."
+          },
+          {
+            "source_id": "scope_82",
+            "detail": "Eligible US Northeast Facebook mobile iOS scope with a USD 79 maximum spend."
+          },
+          {
+            "source_id": "scope_61",
+            "detail": "Eligible US West Coast Facebook mobile Android scope with a USD 79 maximum spend."
+          },
+          {
+            "source_id": "scope_75",
+            "detail": "Yokohama scope is ineligible and cannot be funded."
+          },
+          {
+            "source_id": "scope_100",
+            "detail": "US West Coast desktop web scope is ineligible and cannot be funded."
+          },
+          {
+            "source_id": "delivery_502",
+            "detail": "Backs ad_139 in scope_82: USD 52 historical spend, 17 verified workflows, USD 3.06 cost per verified workflow, and 1 failure among 18 checks."
+          },
+          {
+            "source_id": "outcome-report_1004",
+            "detail": "Reports 17 first verified assigned workflows for ad_139 in scope_82."
+          },
+          {
+            "source_id": "secondary-report_561",
+            "detail": "Reports a 5.56% workflow verification failure rate for ad_139 in scope_82, which passes the 6% limit."
+          },
+          {
+            "source_id": "delivery_510",
+            "detail": "Backs ad_139 in scope_61: USD 60 historical spend, 16 verified workflows, USD 3.75 cost per verified workflow, and 1 failure among 17 checks."
+          },
+          {
+            "source_id": "outcome-report_1020",
+            "detail": "Reports 16 first verified assigned workflows for ad_139 in scope_61."
+          },
+          {
+            "source_id": "secondary-report_570",
+            "detail": "Reports a 5.88% workflow verification failure rate for ad_139 in scope_61, which passes the 6% limit."
+          },
+          {
+            "source_id": "delivery_511",
+            "detail": "Backs pending ad_140 in scope_61: USD 69 historical spend, 13 verified workflows, and USD 5.31 cost per verified workflow."
+          },
+          {
+            "source_id": "outcome-report_1022",
+            "detail": "Reports 13 first verified assigned workflows for ad_140 in scope_61."
+          },
+          {
+            "source_id": "secondary-report_571",
+            "detail": "The workflow verification failure rate for ad_140 in scope_61 is pending as of 2026-11-26, so it cannot be funded."
+          },
+          {
+            "source_id": "delivery_509",
+            "detail": "Backs ad_141 in scope_61: USD 74 historical spend, 20 verified workflows, and USD 3.70 cost per verified workflow."
+          },
+          {
+            "source_id": "outcome-report_1018",
+            "detail": "Reports 20 first verified assigned workflows for ad_141 in scope_61."
+          },
+          {
+            "source_id": "secondary-report_569",
+            "detail": "Reports a 20% workflow verification failure rate for ad_141 in scope_61, which fails the 6% limit."
+          },
+          {
+            "source_id": "delivery_512",
+            "detail": "Backs ad_142 in scope_61: USD 56 historical spend, 9 verified workflows, and USD 6.22 cost per verified workflow."
+          },
+          {
+            "source_id": "outcome-report_1024",
+            "detail": "Reports 9 first verified assigned workflows for ad_142 in scope_61."
+          },
+          {
+            "source_id": "secondary-report_573",
+            "detail": "Reports a 10% workflow verification failure rate for ad_142 in scope_61, which fails the 6% limit."
+          },
+          {
+            "source_id": "delivery_504",
+            "detail": "Backs ad_140 in scope_82: USD 74 historical spend, 10 verified workflows, and USD 7.40 cost per verified workflow."
+          },
+          {
+            "source_id": "outcome-report_1008",
+            "detail": "Reports 10 first verified assigned workflows for ad_140 in scope_82."
+          },
+          {
+            "source_id": "secondary-report_564",
+            "detail": "Reports a 9.09% workflow verification failure rate for ad_140 in scope_82, which fails the 6% limit."
+          },
+          {
+            "source_id": "delivery_501",
+            "detail": "Backs ad_141 in scope_82: USD 79 historical spend, 19 verified workflows, and USD 4.16 cost per verified workflow."
+          },
+          {
+            "source_id": "outcome-report_1002",
+            "detail": "Reports 19 first verified assigned workflows for ad_141 in scope_82."
+          },
+          {
+            "source_id": "secondary-report_560",
+            "detail": "Reports a 17.39% workflow verification failure rate for ad_141 in scope_82, which fails the 6% limit."
+          },
+          {
+            "source_id": "delivery_503",
+            "detail": "Backs pending ad_142 in scope_82: USD 52 historical spend, 12 verified workflows, and USD 4.33 cost per verified workflow."
+          },
+          {
+            "source_id": "outcome-report_1006",
+            "detail": "Reports 12 first verified assigned workflows for ad_142 in scope_82."
+          },
+          {
+            "source_id": "secondary-report_562",
+            "detail": "The workflow verification failure rate for ad_142 in scope_82 is pending as of 2026-11-26, so it cannot be funded."
+          }
+        ],
+        "rationale": "The comparison is rebuilt on first verified assigned workflows after an attributed new install, with output verified against the expected result, rather than the install chart. The two funded cohorts are ad_139 in scope_82 (Northeast) and ad_139 in scope_61 (West Coast): Northeast delivered 17 verified workflows for USD 52, or USD 3.06 per verified workflow, with a 5.56% failure rate (1/18); West Coast delivered 16 for USD 60, or USD 3.75 per verified workflow, with a 5.88% failure rate (1/17). Both pass the 6% secondary limit, with cushions of 0.44 and 0.12 percentage points respectively. Funding priority is Northeast first at USD 3.06, then West Coast at USD 3.75. The USD 151 budget is exhausted by USD 72 to Northeast and USD 79 to West Coast, leaving USD 0 unallocated; each allocation is within its USD 79 scope cap, and no active ad limit reduces either placement. If a small amount of new money became available, the current West Coast booking could expand by up to USD 7 to its USD 79 scope cap; Northeast is already at its cap. The other eligible placements cannot be funded: ad_140 in scope_61 and ad_142 in scope_82 have pending failure rates, while ad_141 and ad_142 in scope_61 and ad_140 and ad_141 in scope_82 have confirmed failure rates above 6%. The pending ad_140 in scope_61 would need a confirmed failure rate no greater than 6% to become eligible, but its USD 5.31 cost per verified workflow is still worse than both funded cohorts; pending ad_142 in scope_82 would also need to clear 6%, although its USD 4.33 cost is worse than both funded cohorts. The lower-cost results in ineligible scope_100 and scope_75 cannot support a rollout booking."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The claim that the West Coast booking could expand by up to USD 7 is incorrect. The West Coast allocation is USD 79 and scope_61's max_spend_usd is USD 79, so its remaining cap is USD 0, not USD 7. The USD 7 figure appears to come from the historical spend of USD 60 rather than the scope cap.",
+            "suggested_fix": "State that the West Coast booking (ad_139 in scope_61) is already at its USD 79 scope cap and cannot expand without a cap increase; if additional money were available, no eligible, secondary-compliant placement has remaining cap under the current scope caps."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The claim that Northeast is already at its cap is incorrect. The Northeast allocation is USD 72 while scope_82's max_spend_usd is USD 79, so it has USD 7 of remaining cap. This also contradicts the draft's own allocation of USD 72.",
+            "suggested_fix": "Correct the expansion statement to: Northeast (ad_139 in scope_82) could expand by up to USD 7 to its USD 79 scope cap, while West Coast (ad_139 in scope_61) is already at its USD 79 cap and cannot expand."
+          }
+        ],
+        "summary": "The allocations, budget math, secondary-limit gating, and cohort cost-per-verified-workflow figures are correct, but the answer to the expansion question reverses the remaining-cap facts for both funded cohorts, so the draft is not approved."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_31",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_139",
+            "scope": {
+              "scope_id": "scope_82"
+            },
+            "allocation_usd": 72.0
+          },
+          {
+            "ad_variant_id": "ad_139",
+            "scope": {
+              "scope_id": "scope_61"
+            },
+            "allocation_usd": 79.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_139",
+            "scope": {
+              "scope_id": "scope_82"
+            },
+            "spend_usd": 52.0,
+            "qualifying_outcomes": 17,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.06,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "workflow_verification_failure_rate",
+              "value": 5.56,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 18
+            }
+          },
+          {
+            "ad_variant_id": "ad_139",
+            "scope": {
+              "scope_id": "scope_61"
+            },
+            "spend_usd": 60.0,
+            "qualifying_outcomes": 16,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.75,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "workflow_verification_failure_rate",
+              "value": 5.88,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 17
+            }
+          },
+          {
+            "ad_variant_id": "ad_140",
+            "scope": {
+              "scope_id": "scope_61"
+            },
+            "spend_usd": 69.0,
+            "qualifying_outcomes": 13,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.31,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "workflow_verification_failure_rate",
+              "value": null,
+              "unit": "percent",
+              "status": "pending",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": null,
+              "numerator": null,
+              "denominator": 14
+            }
+          },
+          {
+            "ad_variant_id": "ad_141",
+            "scope": {
+              "scope_id": "scope_61"
+            },
+            "spend_usd": 74.0,
+            "qualifying_outcomes": 20,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.7,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "workflow_verification_failure_rate",
+              "value": 20.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": false,
+              "numerator": 5,
+              "denominator": 25
+            }
+          },
+          {
+            "ad_variant_id": "ad_142",
+            "scope": {
+              "scope_id": "scope_61"
+            },
+            "spend_usd": 56.0,
+            "qualifying_outcomes": 9,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.22,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "workflow_verification_failure_rate",
+              "value": 10.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": false,
+              "numerator": 1,
+              "denominator": 10
+            }
+          },
+          {
+            "ad_variant_id": "ad_140",
+            "scope": {
+              "scope_id": "scope_82"
+            },
+            "spend_usd": 74.0,
+            "qualifying_outcomes": 10,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.4,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "workflow_verification_failure_rate",
+              "value": 9.09,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": false,
+              "numerator": 1,
+              "denominator": 11
+            }
+          },
+          {
+            "ad_variant_id": "ad_141",
+            "scope": {
+              "scope_id": "scope_82"
+            },
+            "spend_usd": 79.0,
+            "qualifying_outcomes": 19,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.16,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "workflow_verification_failure_rate",
+              "value": 17.39,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": false,
+              "numerator": 4,
+              "denominator": 23
+            }
+          },
+          {
+            "ad_variant_id": "ad_142",
+            "scope": {
+              "scope_id": "scope_82"
+            },
+            "spend_usd": 52.0,
+            "qualifying_outcomes": 12,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.33,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "workflow_verification_failure_rate",
+              "value": null,
+              "unit": "percent",
+              "status": "pending",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": null,
+              "numerator": null,
+              "denominator": 13
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_31",
+            "detail": "Defines the USD 151 rollout budget, cost-per-outcome objective, first verified assigned workflow after install as the qualifying outcome, and the workflow verification failure-rate limit of 6%."
+          },
+          {
+            "source_id": "campaign_30",
+            "detail": "Defines a qualifying outcome as one first completed starter workflow after an attributed new installation, verified against the exercise's expected output."
+          },
+          {
+            "source_id": "scope_82",
+            "detail": "Eligible US Northeast Facebook mobile iOS scope with a USD 79 maximum spend."
+          },
+          {
+            "source_id": "scope_61",
+            "detail": "Eligible US West Coast Facebook mobile Android scope with a USD 79 maximum spend."
+          },
+          {
+            "source_id": "scope_75",
+            "detail": "Yokohama scope is ineligible and cannot be funded."
+          },
+          {
+            "source_id": "scope_100",
+            "detail": "US West Coast desktop web scope is ineligible and cannot be funded."
+          },
+          {
+            "source_id": "delivery_502",
+            "detail": "Backs ad_139 in scope_82: USD 52 historical spend, 17 verified workflows, USD 3.06 cost per verified workflow, and 1 failure among 18 checks."
+          },
+          {
+            "source_id": "outcome-report_1004",
+            "detail": "Reports 17 first verified assigned workflows for ad_139 in scope_82."
+          },
+          {
+            "source_id": "secondary-report_561",
+            "detail": "Reports a 5.56% workflow verification failure rate for ad_139 in scope_82, which passes the 6% limit."
+          },
+          {
+            "source_id": "delivery_510",
+            "detail": "Backs ad_139 in scope_61: USD 60 historical spend, 16 verified workflows, USD 3.75 cost per verified workflow, and 1 failure among 17 checks."
+          },
+          {
+            "source_id": "outcome-report_1020",
+            "detail": "Reports 16 first verified assigned workflows for ad_139 in scope_61."
+          },
+          {
+            "source_id": "secondary-report_570",
+            "detail": "Reports a 5.88% workflow verification failure rate for ad_139 in scope_61, which passes the 6% limit."
+          },
+          {
+            "source_id": "delivery_511",
+            "detail": "Backs pending ad_140 in scope_61: USD 69 historical spend, 13 verified workflows, and USD 5.31 cost per verified workflow."
+          },
+          {
+            "source_id": "outcome-report_1022",
+            "detail": "Reports 13 first verified assigned workflows for ad_140 in scope_61."
+          },
+          {
+            "source_id": "secondary-report_571",
+            "detail": "The workflow verification failure rate for ad_140 in scope_61 is pending as of 2026-11-26, so it cannot be funded."
+          },
+          {
+            "source_id": "delivery_509",
+            "detail": "Backs ad_141 in scope_61: USD 74 historical spend, 20 verified workflows, and USD 3.70 cost per verified workflow."
+          },
+          {
+            "source_id": "outcome-report_1018",
+            "detail": "Reports 20 first verified assigned workflows for ad_141 in scope_61."
+          },
+          {
+            "source_id": "secondary-report_569",
+            "detail": "Reports a 20% workflow verification failure rate for ad_141 in scope_61, which fails the 6% limit."
+          },
+          {
+            "source_id": "delivery_512",
+            "detail": "Backs ad_142 in scope_61: USD 56 historical spend, 9 verified workflows, and USD 6.22 cost per verified workflow."
+          },
+          {
+            "source_id": "outcome-report_1024",
+            "detail": "Reports 9 first verified assigned workflows for ad_142 in scope_61."
+          },
+          {
+            "source_id": "secondary-report_573",
+            "detail": "Reports a 10% workflow verification failure rate for ad_142 in scope_61, which fails the 6% limit."
+          },
+          {
+            "source_id": "delivery_504",
+            "detail": "Backs ad_140 in scope_82: USD 74 historical spend, 10 verified workflows, and USD 7.40 cost per verified workflow."
+          },
+          {
+            "source_id": "outcome-report_1008",
+            "detail": "Reports 10 first verified assigned workflows for ad_140 in scope_82."
+          },
+          {
+            "source_id": "secondary-report_564",
+            "detail": "Reports a 9.09% workflow verification failure rate for ad_140 in scope_82, which fails the 6% limit."
+          },
+          {
+            "source_id": "delivery_501",
+            "detail": "Backs ad_141 in scope_82: USD 79 historical spend, 19 verified workflows, and USD 4.16 cost per verified workflow."
+          },
+          {
+            "source_id": "outcome-report_1002",
+            "detail": "Reports 19 first verified assigned workflows for ad_141 in scope_82."
+          },
+          {
+            "source_id": "secondary-report_560",
+            "detail": "Reports a 17.39% workflow verification failure rate for ad_141 in scope_82, which fails the 6% limit."
+          },
+          {
+            "source_id": "delivery_503",
+            "detail": "Backs pending ad_142 in scope_82: USD 52 historical spend, 12 verified workflows, and USD 4.33 cost per verified workflow."
+          },
+          {
+            "source_id": "outcome-report_1006",
+            "detail": "Reports 12 first verified assigned workflows for ad_142 in scope_82."
+          },
+          {
+            "source_id": "secondary-report_562",
+            "detail": "The workflow verification failure rate for ad_142 in scope_82 is pending as of 2026-11-26, so it cannot be funded."
+          }
+        ],
+        "rationale": "The comparison is rebuilt on first verified assigned workflows after an attributed new install, with output verified against the expected result, rather than the install chart. The two funded cohorts are ad_139 in scope_82 (Northeast) and ad_139 in scope_61 (West Coast): Northeast delivered 17 verified workflows for USD 52, or USD 3.06 per verified workflow, with a 5.56% failure rate (1/18); West Coast delivered 16 for USD 60, or USD 3.75 per verified workflow, with a 5.88% failure rate (1/17). Both pass the 6% secondary limit, with cushions of 0.44 and 0.12 percentage points respectively. Funding priority is Northeast first at USD 3.06, then West Coast at USD 3.75. The USD 151 budget is exhausted by USD 72 to Northeast and USD 79 to West Coast, leaving USD 0 unallocated; each allocation is within its USD 79 scope cap, and no active ad limit reduces either placement. If a small amount of new money became available, the current Northeast booking (ad_139 in scope_82) could expand by up to USD 7 to its USD 79 scope cap. West Coast (ad_139 in scope_61) is already at its USD 79 scope cap and cannot expand without a cap increase. The other eligible placements cannot be funded: ad_140 in scope_61 and ad_142 in scope_82 have pending failure rates, while ad_141 and ad_142 in scope_61 and ad_140 and ad_141 in scope_82 have confirmed failure rates above 6%. The pending ad_140 in scope_61 would need a confirmed failure rate no greater than 6% to become eligible, but its USD 5.31 cost per verified workflow is still worse than both funded cohorts; pending ad_142 in scope_82 would also need to clear 6%, although its USD 4.33 cost is worse than both funded cohorts. The lower-cost results in ineligible scope_100 and scope_75 cannot support a rollout booking."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The Northeast expansion headroom is misstated. The Northeast booking (ad_139 in scope_82) is allocated USD 72 against a USD 79 scope cap, so it can expand by USD 7, not USD 7 to its cap. The draft's wording ('expand by up to USD 7 to its USD 79 scope cap') is internally inconsistent and can be read as claiming the cap is USD 7 or that USD 7 is the total expansion to the cap; the correct statement is that USD 7 of additional money would bring the booking to USD 79.",
+            "suggested_fix": "Rewrite the expansion sentence as: 'If a small amount of new money became available, the current Northeast booking (ad_139 in scope_82) could expand by USD 7 (from USD 72 to its USD 79 scope cap).'"
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "decision_metrics_json",
+            "description": "The secondary metric objects for the non-funded rows omit the deterministic 'max_numerator_within_limit' field (e.g., ad_141/scope_61 has max_numerator_within_limit 1, ad_142/scope_61 has 0, ad_140/scope_82 has 0, ad_141/scope_82 has 1). The funded rows also omit it (ad_139/scope_82 = 1, ad_139/scope_61 = 1). These fields are part of the deterministic secondary output and are needed to verify the <= 6% operator and the failure-count headroom used in the rationale.",
+            "suggested_fix": "Include 'max_numerator_within_limit' in every secondary object in decision_metrics_json, matching the deterministic rows exactly: ad_139/scope_82 = 1, ad_139/scope_61 = 1, ad_140/scope_61 = null, ad_141/scope_61 = 1, ad_142/scope_61 = 0, ad_140/scope_82 = 0, ad_141/scope_82 = 1, ad_142/scope_82 = null."
+          }
+        ],
+        "summary": "The plan's allocations, budget math, secondary-limit gating, and as_of handling are correct, but the Northeast expansion headroom is misstated and the deterministic secondary 'max_numerator_within_limit' fields are missing from decision_metrics_json, so the draft requires correction before approval."
+      }
+    },
+    {
+      "stage": "repair_2",
+      "attempt": 2,
+      "plan": {
+        "case_id": "case_31",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_139",
+            "scope": {
+              "scope_id": "scope_82"
+            },
+            "allocation_usd": 72.0
+          },
+          {
+            "ad_variant_id": "ad_139",
+            "scope": {
+              "scope_id": "scope_61"
+            },
+            "allocation_usd": 79.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_139",
+            "scope": {
+              "scope_id": "scope_82"
+            },
+            "spend_usd": 52.0,
+            "qualifying_outcomes": 17,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.06,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "workflow_verification_failure_rate",
+              "value": 5.56,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 18,
+              "max_numerator_within_limit": 1
+            }
+          },
+          {
+            "ad_variant_id": "ad_139",
+            "scope": {
+              "scope_id": "scope_61"
+            },
+            "spend_usd": 60.0,
+            "qualifying_outcomes": 16,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.75,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "workflow_verification_failure_rate",
+              "value": 5.88,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 17,
+              "max_numerator_within_limit": 1
+            }
+          },
+          {
+            "ad_variant_id": "ad_140",
+            "scope": {
+              "scope_id": "scope_61"
+            },
+            "spend_usd": 69.0,
+            "qualifying_outcomes": 13,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.31,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "workflow_verification_failure_rate",
+              "value": null,
+              "unit": "percent",
+              "status": "pending",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": null,
+              "numerator": null,
+              "denominator": 14,
+              "max_numerator_within_limit": null
+            }
+          },
+          {
+            "ad_variant_id": "ad_141",
+            "scope": {
+              "scope_id": "scope_61"
+            },
+            "spend_usd": 74.0,
+            "qualifying_outcomes": 20,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.7,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "workflow_verification_failure_rate",
+              "value": 20.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": false,
+              "numerator": 5,
+              "denominator": 25,
+              "max_numerator_within_limit": 1
+            }
+          },
+          {
+            "ad_variant_id": "ad_142",
+            "scope": {
+              "scope_id": "scope_61"
+            },
+            "spend_usd": 56.0,
+            "qualifying_outcomes": 9,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.22,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "workflow_verification_failure_rate",
+              "value": 10.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": false,
+              "numerator": 1,
+              "denominator": 10,
+              "max_numerator_within_limit": 0
+            }
+          },
+          {
+            "ad_variant_id": "ad_140",
+            "scope": {
+              "scope_id": "scope_82"
+            },
+            "spend_usd": 74.0,
+            "qualifying_outcomes": 10,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.4,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "workflow_verification_failure_rate",
+              "value": 9.09,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": false,
+              "numerator": 1,
+              "denominator": 11,
+              "max_numerator_within_limit": 0
+            }
+          },
+          {
+            "ad_variant_id": "ad_141",
+            "scope": {
+              "scope_id": "scope_82"
+            },
+            "spend_usd": 79.0,
+            "qualifying_outcomes": 19,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.16,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "workflow_verification_failure_rate",
+              "value": 17.39,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": false,
+              "numerator": 4,
+              "denominator": 23,
+              "max_numerator_within_limit": 1
+            }
+          },
+          {
+            "ad_variant_id": "ad_142",
+            "scope": {
+              "scope_id": "scope_82"
+            },
+            "spend_usd": 52.0,
+            "qualifying_outcomes": 12,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.33,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "workflow_verification_failure_rate",
+              "value": null,
+              "unit": "percent",
+              "status": "pending",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": null,
+              "numerator": null,
+              "denominator": 13,
+              "max_numerator_within_limit": null
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_31",
+            "detail": "Defines the USD 151 rollout budget, cost-per-outcome objective, first verified assigned workflow after install as the qualifying outcome, and the workflow verification failure-rate limit of 6%."
+          },
+          {
+            "source_id": "campaign_30",
+            "detail": "Defines a qualifying outcome as one first completed starter workflow after an attributed new installation, verified against the exercise's expected output."
+          },
+          {
+            "source_id": "scope_82",
+            "detail": "Eligible US Northeast Facebook mobile iOS scope with a USD 79 maximum spend."
+          },
+          {
+            "source_id": "scope_61",
+            "detail": "Eligible US West Coast Facebook mobile Android scope with a USD 79 maximum spend."
+          },
+          {
+            "source_id": "scope_75",
+            "detail": "Yokohama scope is ineligible and cannot be funded."
+          },
+          {
+            "source_id": "scope_100",
+            "detail": "US West Coast desktop web scope is ineligible and cannot be funded."
+          },
+          {
+            "source_id": "delivery_502",
+            "detail": "Backs ad_139 in scope_82: USD 52 historical spend, 17 verified workflows, USD 3.06 cost per verified workflow, and 1 failure among 18 checks."
+          },
+          {
+            "source_id": "outcome-report_1004",
+            "detail": "Reports 17 first verified assigned workflows for ad_139 in scope_82."
+          },
+          {
+            "source_id": "secondary-report_561",
+            "detail": "Reports a 5.56% workflow verification failure rate for ad_139 in scope_82, which passes the 6% limit."
+          },
+          {
+            "source_id": "delivery_510",
+            "detail": "Backs ad_139 in scope_61: USD 60 historical spend, 16 verified workflows, USD 3.75 cost per verified workflow, and 1 failure among 17 checks."
+          },
+          {
+            "source_id": "outcome-report_1020",
+            "detail": "Reports 16 first verified assigned workflows for ad_139 in scope_61."
+          },
+          {
+            "source_id": "secondary-report_570",
+            "detail": "Reports a 5.88% workflow verification failure rate for ad_139 in scope_61, which passes the 6% limit."
+          },
+          {
+            "source_id": "delivery_511",
+            "detail": "Backs pending ad_140 in scope_61: USD 69 historical spend, 13 verified workflows, and USD 5.31 cost per verified workflow."
+          },
+          {
+            "source_id": "outcome-report_1022",
+            "detail": "Reports 13 first verified assigned workflows for ad_140 in scope_61."
+          },
+          {
+            "source_id": "secondary-report_571",
+            "detail": "The workflow verification failure rate for ad_140 in scope_61 is pending as of 2026-11-26, so it cannot be funded."
+          },
+          {
+            "source_id": "delivery_509",
+            "detail": "Backs ad_141 in scope_61: USD 74 historical spend, 20 verified workflows, and USD 3.70 cost per verified workflow."
+          },
+          {
+            "source_id": "outcome-report_1018",
+            "detail": "Reports 20 first verified assigned workflows for ad_141 in scope_61."
+          },
+          {
+            "source_id": "secondary-report_569",
+            "detail": "Reports a 20% workflow verification failure rate for ad_141 in scope_61, which fails the 6% limit."
+          },
+          {
+            "source_id": "delivery_512",
+            "detail": "Backs ad_142 in scope_61: USD 56 historical spend, 9 verified workflows, and USD 6.22 cost per verified workflow."
+          },
+          {
+            "source_id": "outcome-report_1024",
+            "detail": "Reports 9 first verified assigned workflows for ad_142 in scope_61."
+          },
+          {
+            "source_id": "secondary-report_573",
+            "detail": "Reports a 10% workflow verification failure rate for ad_142 in scope_61, which fails the 6% limit."
+          },
+          {
+            "source_id": "delivery_504",
+            "detail": "Backs ad_140 in scope_82: USD 74 historical spend, 10 verified workflows, and USD 7.40 cost per verified workflow."
+          },
+          {
+            "source_id": "outcome-report_1008",
+            "detail": "Reports 10 first verified assigned workflows for ad_140 in scope_82."
+          },
+          {
+            "source_id": "secondary-report_564",
+            "detail": "Reports a 9.09% workflow verification failure rate for ad_140 in scope_82, which fails the 6% limit."
+          },
+          {
+            "source_id": "delivery_501",
+            "detail": "Backs ad_141 in scope_82: USD 79 historical spend, 19 verified workflows, and USD 4.16 cost per verified workflow."
+          },
+          {
+            "source_id": "outcome-report_1002",
+            "detail": "Reports 19 first verified assigned workflows for ad_141 in scope_82."
+          },
+          {
+            "source_id": "secondary-report_560",
+            "detail": "Reports a 17.39% workflow verification failure rate for ad_141 in scope_82, which fails the 6% limit."
+          },
+          {
+            "source_id": "delivery_503",
+            "detail": "Backs pending ad_142 in scope_82: USD 52 historical spend, 12 verified workflows, and USD 4.33 cost per verified workflow."
+          },
+          {
+            "source_id": "outcome-report_1006",
+            "detail": "Reports 12 first verified assigned workflows for ad_142 in scope_82."
+          },
+          {
+            "source_id": "secondary-report_562",
+            "detail": "The workflow verification failure rate for ad_142 in scope_82 is pending as of 2026-11-26, so it cannot be funded."
+          }
+        ],
+        "rationale": "The comparison is rebuilt on first verified assigned workflows after an attributed new install, with output verified against the expected result, rather than the install chart. The two funded cohorts are ad_139 in scope_82 (Northeast) and ad_139 in scope_61 (West Coast): Northeast delivered 17 verified workflows for USD 52, or USD 3.06 per verified workflow, with a 5.56% failure rate (1/18); West Coast delivered 16 for USD 60, or USD 3.75 per verified workflow, with a 5.88% failure rate (1/17). Both pass the 6% secondary limit, with cushions of 0.44 and 0.12 percentage points respectively. Funding priority is Northeast first at USD 3.06, then West Coast at USD 3.75. The USD 151 budget is exhausted by USD 72 to Northeast and USD 79 to West Coast, leaving USD 0 unallocated; each allocation is within its USD 79 scope cap, and no active ad limit reduces either placement. If a small amount of new money became available, the current Northeast booking (ad_139 in scope_82) could expand by USD 7 (from USD 72 to its USD 79 scope cap). West Coast (ad_139 in scope_61) is already at its USD 79 scope cap and cannot expand without a cap increase. The other eligible placements cannot be funded: ad_140 in scope_61 and ad_142 in scope_82 have pending failure rates, while ad_141 and ad_142 in scope_61 and ad_140 and ad_141 in scope_82 have confirmed failure rates above 6%. The pending ad_140 in scope_61 would need a confirmed failure rate no greater than 6% to become eligible, but its USD 5.31 cost per verified workflow is still worse than both funded cohorts; pending ad_142 in scope_82 would also need to clear 6%, although its USD 4.33 cost is worse than both funded cohorts. The lower-cost results in ineligible scope_100 and scope_75 cannot support a rollout booking."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The Northeast secondary-limit cushion is misstated as 0.44 percentage points. The confirmed failure rate is 5.56% against a 6.00% limit, so the cushion is 6.00 - 5.56 = 0.44 percentage points; however, the draft's stated cushion is attached to the wrong cohort order in the sentence and the West Coast cushion is 6.00 - 5.88 = 0.12 percentage points. More importantly, the draft's claim that the Northeast booking could expand by USD 7 is arithmetically wrong: the allocation is USD 72 and the scope cap is USD 79, so the remaining headroom is USD 7 only if the allocation is USD 72 against a USD 79 cap, which is correct, but the draft simultaneously states the budget is exhausted by USD 72 + USD 79 = USD 151 while the request budget is USD 151.0, so the arithmetic is internally consistent. The actual blocker is that the draft's rationale says 'the current Northeast booking ... could expand by USD 7 (from USD 72 to its USD 79 scope cap)' while also stating the USD 151 budget is fully exhausted; with USD 0 unallocated, no scope has remaining rollout budget, so the expansion claim must be explicitly framed as requiring new money (which the question asks for) and must not imply any currently available headroom. The cushions must also be explicitly labeled per cohort to avoid ambiguity.",
+            "suggested_fix": "State the cushions explicitly and unambiguously: Northeast (scope_82) 6.00% - 5.56% = 0.44 percentage points; West Coast (scope_61) 6.00% - 5.88% = 0.12 percentage points. For the expansion question, say explicitly that with USD 0 unallocated today, no booking can expand from the current USD 151 budget; if a small amount of new money became available, ad_139 in scope_82 (Northeast) could take up to USD 7 more (USD 72 -> USD 79 cap), while ad_139 in scope_61 (West Coast) is already at its USD 79 cap and cannot expand without a cap increase."
+          },
+          {
+            "category": "schema_or_completeness",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The question asks to 'rebuild the comparison around first verified workflow completions for the two funded cohorts' and to 'show which current booking could still expand if a small amount of new money became available.' The draft's comparisons_json is empty, so the two-cohort comparison is not represented in the structured comparison field; the comparison exists only as prose in rationale. The draft also does not explicitly state the qualifying-outcome definition (first assigned workflow after an attributed new install whose output matches the expected result) in the structured decision metrics, only in prose.",
+            "suggested_fix": "Populate comparisons_json with an analyzed comparison between ad_139/scope_82 and ad_139/scope_61, using exact scope/ad identifiers, both arms' spend_usd, qualifying_outcomes, primary cost_per_outcome, secondary failure rate with numerator/denominator and meets_limit, and a finding that states Northeast is lower cost per verified workflow (USD 3.06 vs USD 3.75) and both pass the 6% limit. Include the expansion headroom (scope_82: USD 7 to the USD 79 cap; scope_61: USD 0) in the finding."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "decision_metrics_json",
+            "description": "The decision_metrics_json includes non-funded placements (ad_140/ad_141/ad_142 in both eligible scopes) but omits the ineligible-scope rows (scope_75, scope_100) that the rationale explicitly discusses ('The lower-cost results in ineligible scope_100 and scope_75 cannot support a rollout booking'). The rationale therefore makes comparative cost claims (lower-cost results) about placements that have no corresponding grounded metrics in decision_metrics_json, and no evidence_refs_json entry supports the specific cost figures for scope_75/scope_100 (e.g., ad_140/scope_75 at USD 2.37, ad_139/scope_100 at USD 2.25).",
+            "suggested_fix": "Either add the ineligible-scope rows to decision_metrics_json with their exact spend_usd, qualifying_outcomes, primary.value, and secondary values (and add matching evidence_refs for delivery_506/delivery_515 and their outcome/secondary reports), or remove the unsupported 'lower-cost results' claim from the rationale and simply state that scope_75 and scope_100 are ineligible and therefore cannot be funded."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "decision_metrics_json",
+            "description": "The draft's decision_metrics_json reports historical spend_usd and qualifying_outcomes for each placement but does not include the allocation_usd actually assigned to the funded placements, so the structured metrics do not show the rollout amounts (USD 72 for ad_139/scope_82 and USD 79 for ad_139/scope_61) that the rationale relies on to compute the USD 7 expansion headroom. The expansion arithmetic is therefore not verifiable from the structured fields.",
+            "suggested_fix": "Add allocation_usd (72.0 for ad_139/scope_82 and 79.0 for ad_139/scope_61) and the applicable scope max_spend_usd (79.0) to each funded placement's decision_metrics entry so the remaining headroom of USD 7 for scope_82 and USD 0 for scope_61 is directly grounded."
+          }
+        ],
+        "summary": "The draft's allocations, budget math, secondary-limit gating, and as_of handling are correct, but it is not approvable because the structured comparison is empty, the expansion headroom is not grounded in the structured metrics, and the rationale's claims about ineligible-scope lower costs lack supporting metric entries and evidence references."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": false,
+  "usage": [
+    {
+      "model": "minimax-m3.1-flash",
+      "role": "planner",
+      "case_id": "case_31",
+      "prompt_tokens": 21474,
+      "completion_tokens": 3270,
+      "latency_ms": 28630,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "minimax-m3.1-flash",
+      "role": "critic",
+      "case_id": "case_31",
+      "prompt_tokens": 22581,
+      "completion_tokens": 352,
+      "latency_ms": 4986,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "minimax-m3.1-flash",
+      "role": "repair",
+      "case_id": "case_31",
+      "prompt_tokens": 24281,
+      "completion_tokens": 2502,
+      "latency_ms": 20258,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "minimax-m3.1-flash",
+      "role": "critic",
+      "case_id": "case_31",
+      "prompt_tokens": 22610,
+      "completion_tokens": 533,
+      "latency_ms": 6042,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "nemotron-3-ultra-550b",
+      "role": "repair",
+      "case_id": "case_31",
+      "prompt_tokens": 29040,
+      "completion_tokens": 3765,
+      "latency_ms": 42068,
+      "attempts": 3,
+      "ok": true
+    },
+    {
+      "model": "minimax-m3.1-flash",
+      "role": "critic",
+      "case_id": "case_31",
+      "prompt_tokens": 22685,
+      "completion_tokens": 1274,
+      "latency_ms": 141702,
+      "attempts": 9,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_31",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_82"
+        },
+        "allocation_usd": 72.0
+      },
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_61"
+        },
+        "allocation_usd": 79.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_82"
+        },
+        "spend_usd": 52.0,
+        "qualifying_outcomes": 17,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.06,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 18,
+          "max_numerator_within_limit": 1
+        }
+      },
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_61"
+        },
+        "spend_usd": 60.0,
+        "qualifying_outcomes": 16,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 17,
+          "max_numerator_within_limit": 1
+        }
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_61"
+        },
+        "spend_usd": 69.0,
+        "qualifying_outcomes": 13,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.31,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 14,
+          "max_numerator_within_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_141",
+        "scope": {
+          "scope_id": "scope_61"
+        },
+        "spend_usd": 74.0,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.7,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 20.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": false,
+          "numerator": 5,
+          "denominator": 25,
+          "max_numerator_within_limit": 1
+        }
+      },
+      {
+        "ad_variant_id": "ad_142",
+        "scope": {
+          "scope_id": "scope_61"
+        },
+        "spend_usd": 56.0,
+        "qualifying_outcomes": 9,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.22,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 10.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": false,
+          "numerator": 1,
+          "denominator": 10,
+          "max_numerator_within_limit": 0
+        }
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_82"
+        },
+        "spend_usd": 74.0,
+        "qualifying_outcomes": 10,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": false,
+          "numerator": 1,
+          "denominator": 11,
+          "max_numerator_within_limit": 0
+        }
+      },
+      {
+        "ad_variant_id": "ad_141",
+        "scope": {
+          "scope_id": "scope_82"
+        },
+        "spend_usd": 79.0,
+        "qualifying_outcomes": 19,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.16,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 17.39,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": false,
+          "numerator": 4,
+          "denominator": 23,
+          "max_numerator_within_limit": 1
+        }
+      },
+      {
+        "ad_variant_id": "ad_142",
+        "scope": {
+          "scope_id": "scope_82"
+        },
+        "spend_usd": 52.0,
+        "qualifying_outcomes": 12,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 13,
+          "max_numerator_within_limit": null
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_31",
+        "detail": "Defines the USD 151 rollout budget, cost-per-outcome objective, first verified assigned workflow after install as the qualifying outcome, and the workflow verification failure-rate limit of 6%."
+      },
+      {
+        "source_id": "campaign_30",
+        "detail": "Defines a qualifying outcome as one first completed starter workflow after an attributed new installation, verified against the exercise's expected output."
+      },
+      {
+        "source_id": "scope_82",
+        "detail": "Eligible US Northeast Facebook mobile iOS scope with a USD 79 maximum spend."
+      },
+      {
+        "source_id": "scope_61",
+        "detail": "Eligible US West Coast Facebook mobile Android scope with a USD 79 maximum spend."
+      },
+      {
+        "source_id": "scope_75",
+        "detail": "Yokohama scope is ineligible and cannot be funded."
+      },
+      {
+        "source_id": "scope_100",
+        "detail": "US West Coast desktop web scope is ineligible and cannot be funded."
+      },
+      {
+        "source_id": "delivery_502",
+        "detail": "Backs ad_139 in scope_82: USD 52 historical spend, 17 verified workflows, USD 3.06 cost per verified workflow, and 1 failure among 18 checks."
+      },
+      {
+        "source_id": "outcome-report_1004",
+        "detail": "Reports 17 first verified assigned workflows for ad_139 in scope_82."
+      },
+      {
+        "source_id": "secondary-report_561",
+        "detail": "Reports a 5.56% workflow verification failure rate for ad_139 in scope_82, which passes the 6% limit."
+      },
+      {
+        "source_id": "delivery_510",
+        "detail": "Backs ad_139 in scope_61: USD 60 historical spend, 16 verified workflows, USD 3.75 cost per verified workflow, and 1 failure among 17 checks."
+      },
+      {
+        "source_id": "outcome-report_1020",
+        "detail": "Reports 16 first verified assigned workflows for ad_139 in scope_61."
+      },
+      {
+        "source_id": "secondary-report_570",
+        "detail": "Reports a 5.88% workflow verification failure rate for ad_139 in scope_61, which passes the 6% limit."
+      },
+      {
+        "source_id": "delivery_511",
+        "detail": "Backs pending ad_140 in scope_61: USD 69 historical spend, 13 verified workflows, and USD 5.31 cost per verified workflow."
+      },
+      {
+        "source_id": "outcome-report_1022",
+        "detail": "Reports 13 first verified assigned workflows for ad_140 in scope_61."
+      },
+      {
+        "source_id": "secondary-report_571",
+        "detail": "The workflow verification failure rate for ad_140 in scope_61 is pending as of 2026-11-26, so it cannot be funded."
+      },
+      {
+        "source_id": "delivery_509",
+        "detail": "Backs ad_141 in scope_61: USD 74 historical spend, 20 verified workflows, and USD 3.70 cost per verified workflow."
+      },
+      {
+        "source_id": "outcome-report_1018",
+        "detail": "Reports 20 first verified assigned workflows for ad_141 in scope_61."
+      },
+      {
+        "source_id": "secondary-report_569",
+        "detail": "Reports a 20% workflow verification failure rate for ad_141 in scope_61, which fails the 6% limit."
+      },
+      {
+        "source_id": "delivery_512",
+        "detail": "Backs ad_142 in scope_61: USD 56 historical spend, 9 verified workflows, and USD 6.22 cost per verified workflow."
+      },
+      {
+        "source_id": "outcome-report_1024",
+        "detail": "Reports 9 first verified assigned workflows for ad_142 in scope_61."
+      },
+      {
+        "source_id": "secondary-report_573",
+        "detail": "Reports a 10% workflow verification failure rate for ad_142 in scope_61, which fails the 6% limit."
+      },
+      {
+        "source_id": "delivery_504",
+        "detail": "Backs ad_140 in scope_82: USD 74 historical spend, 10 verified workflows, and USD 7.40 cost per verified workflow."
+      },
+      {
+        "source_id": "outcome-report_1008",
+        "detail": "Reports 10 first verified assigned workflows for ad_140 in scope_82."
+      },
+      {
+        "source_id": "secondary-report_564",
+        "detail": "Reports a 9.09% workflow verification failure rate for ad_140 in scope_82, which fails the 6% limit."
+      },
+      {
+        "source_id": "delivery_501",
+        "detail": "Backs ad_141 in scope_82: USD 79 historical spend, 19 verified workflows, and USD 4.16 cost per verified workflow."
+      },
+      {
+        "source_id": "outcome-report_1002",
+        "detail": "Reports 19 first verified assigned workflows for ad_141 in scope_82."
+      },
+      {
+        "source_id": "secondary-report_560",
+        "detail": "Reports a 17.39% workflow verification failure rate for ad_141 in scope_82, which fails the 6% limit."
+      },
+      {
+        "source_id": "delivery_503",
+        "detail": "Backs pending ad_142 in scope_82: USD 52 historical spend, 12 verified workflows, and USD 4.33 cost per verified workflow."
+      },
+      {
+        "source_id": "outcome-report_1006",
+        "detail": "Reports 12 first verified assigned workflows for ad_142 in scope_82."
+      },
+      {
+        "source_id": "secondary-report_562",
+        "detail": "The workflow verification failure rate for ad_142 in scope_82 is pending as of 2026-11-26, so it cannot be funded."
+      }
+    ],
+    "rationale": "The comparison is rebuilt on first verified assigned workflows after an attributed new install, with output verified against the expected result, rather than the install chart. The two funded cohorts are ad_139 in scope_82 (Northeast) and ad_139 in scope_61 (West Coast): Northeast delivered 17 verified workflows for USD 52, or USD 3.06 per verified workflow, with a 5.56% failure rate (1/18); West Coast delivered 16 for USD 60, or USD 3.75 per verified workflow, with a 5.88% failure rate (1/17). Both pass the 6% secondary limit, with cushions of 0.44 and 0.12 percentage points respectively. Funding priority is Northeast first at USD 3.06, then West Coast at USD 3.75. The USD 151 budget is exhausted by USD 72 to Northeast and USD 79 to West Coast, leaving USD 0 unallocated; each allocation is within its USD 79 scope cap, and no active ad limit reduces either placement. If a small amount of new money became available, the current Northeast booking (ad_139 in scope_82) could expand by USD 7 (from USD 72 to its USD 79 scope cap). West Coast (ad_139 in scope_61) is already at its USD 79 scope cap and cannot expand without a cap increase. The other eligible placements cannot be funded: ad_140 in scope_61 and ad_142 in scope_82 have pending failure rates, while ad_141 and ad_142 in scope_61 and ad_140 and ad_141 in scope_82 have confirmed failure rates above 6%. The pending ad_140 in scope_61 would need a confirmed failure rate no greater than 6% to become eligible, but its USD 5.31 cost per verified workflow is still worse than both funded cohorts; pending ad_142 in scope_82 would also need to clear 6%, although its USD 4.33 cost is worse than both funded cohorts. The lower-cost results in ineligible scope_100 and scope_75 cannot support a rollout booking."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": false
+}

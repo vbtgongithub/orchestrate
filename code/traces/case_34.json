@@ -1,0 +1,481 @@
+{
+  "case_id": "case_34",
+  "request": {
+    "case_id": "case_34",
+    "campaign_id": "campaign_03",
+    "question": "Seattle has already assigned the Starbucks spend. Compare CTA clicks per 100 playbacks at the start of the current opening and the later pickup-time selector. Recommend a single opening edit for a future test, give its timestamp, and state how you would evaluate the result once fulfilled orders and uninstalls settle. Judge the edit on fulfilled first paid orders from new customers who installed after clicking the ad.",
+    "as_of": "2026-06-15",
+    "decision_deadline": "2026-06-17",
+    "budget_usd": "0",
+    "objective": "cost_per_outcome",
+    "success_event": "first_fulfilled_attributed_app_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "seven_day_uninstall_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_03"
+      },
+      "source_ids": [
+        "campaign_03"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_34",
+        "campaign_id": "campaign_03",
+        "as_of": "2026-06-15"
+      },
+      "source_ids": [
+        "ad_12",
+        "ad_13",
+        "ad_14",
+        "ad_146",
+        "ad_15",
+        "ad_16",
+        "ad_17",
+        "ad_192",
+        "ad_193",
+        "campaign_03",
+        "case_34",
+        "delivery_2218",
+        "delivery_2348",
+        "delivery_520",
+        "delivery_724",
+        "delivery_725",
+        "outcome-report_1039",
+        "outcome-report_1040",
+        "outcome-report_1049",
+        "outcome-report_1050",
+        "outcome-report_1051",
+        "outcome-report_1052",
+        "outcome-report_4661",
+        "outcome-report_4662",
+        "outcome-report_4930",
+        "outcome-report_4931",
+        "scope_125",
+        "secondary-report_581",
+        "secondary-report_586",
+        "secondary-report_587",
+        "video-segment_443",
+        "video-segment_444",
+        "video-segment_473",
+        "video-segment_474"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_34",
+        "as_of": "2026-06-15"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_12",
+        "case_id": "case_34",
+        "as_of": "2026-06-15"
+      },
+      "source_ids": [
+        "ad_12"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_17",
+        "case_id": "case_34",
+        "as_of": "2026-06-15"
+      },
+      "source_ids": [
+        "ad_17"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_16",
+        "case_id": "case_34",
+        "as_of": "2026-06-15"
+      },
+      "source_ids": [
+        "ad_16"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_13",
+        "case_id": "case_34",
+        "as_of": "2026-06-15"
+      },
+      "source_ids": [
+        "ad_13"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_14",
+        "case_id": "case_34",
+        "as_of": "2026-06-15"
+      },
+      "source_ids": [
+        "ad_14"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_15",
+        "case_id": "case_34",
+        "as_of": "2026-06-15"
+      },
+      "source_ids": [
+        "ad_15"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_146",
+        "case_id": "case_34",
+        "as_of": "2026-06-15"
+      },
+      "source_ids": [
+        "ad_146"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_192",
+        "case_id": "case_34",
+        "as_of": "2026-06-15"
+      },
+      "source_ids": [
+        "ad_192"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_193",
+        "case_id": "case_34",
+        "as_of": "2026-06-15"
+      },
+      "source_ids": [
+        "ad_193"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_12",
+    "ad_13",
+    "ad_14",
+    "ad_146",
+    "ad_15",
+    "ad_16",
+    "ad_17",
+    "ad_192",
+    "ad_193",
+    "campaign_03",
+    "case_34",
+    "delivery_2218",
+    "delivery_2348",
+    "delivery_520",
+    "delivery_724",
+    "delivery_725",
+    "outcome-report_1039",
+    "outcome-report_1040",
+    "outcome-report_1049",
+    "outcome-report_1050",
+    "outcome-report_1051",
+    "outcome-report_1052",
+    "outcome-report_4661",
+    "outcome-report_4662",
+    "outcome-report_4930",
+    "outcome-report_4931",
+    "scope_125",
+    "secondary-report_581",
+    "secondary-report_586",
+    "secondary-report_587",
+    "video-segment_443",
+    "video-segment_444",
+    "video-segment_473",
+    "video-segment_474"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_34",
+        "allocations_json": [],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_13",
+            "scope": {
+              "scope_id": "scope_125"
+            },
+            "spend_usd": 54.0,
+            "qualifying_outcomes": 9,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.0,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 7.14,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 3,
+              "denominator": 42
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_13",
+            "element": "video opening",
+            "proposed_change": "Replace the current opening with the pickup-time selector scene currently used later in the video, moving the app interface showing pickup time selection options and the on-screen line \"Pick the time that works for you\" to the start of the ad.",
+            "reference": "00:00–00:03",
+            "reason": "The opening segment generated 7 CTA clicks from 980 playbacks at start, or 0.71 CTA clicks per 100 starts, while the later pickup-time-selector segment generated 29 CTA clicks from 549 playbacks at start, or 5.28 CTA clicks per 100 starts. Moving the selector earlier is therefore the single highest-priority opening edit to test.",
+            "source_id": "video-segment_473"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "A: current opening",
+              "B: pickup-time selector first"
+            ],
+            "varied": [
+              "Opening sequence only: the current opening versus opening with the pickup-time selector scene moved to the start."
+            ],
+            "held_fixed": [
+              "Audience",
+              "Seattle placement",
+              "offer",
+              "CTA",
+              "copy",
+              "remaining visuals",
+              "equal per-arm spend"
+            ],
+            "finding": null,
+            "decision_rule": "After both arms' attribution and fulfillment windows settle, select the arm with lower cost per fulfilled first paid order from a new customer who installed within 24 hours of clicking the ad and ordered within 48 hours of that install, counting each customer once and excluding canceled, refunded, and duplicate orders. The selected arm must also have a seven-day uninstall rate of 10% or less; do not switch if either arm fails that guardrail.",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": false
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_34",
+            "detail": "Seattle spend is already assigned, the budget is USD 0, the decision deadline is 2026-06-17, and the primary objective is cost per outcome with a seven-day uninstall-rate limit of 10%."
+          },
+          {
+            "source_id": "campaign_03",
+            "detail": "Defines the qualifying outcome as a first paid in-app order within 48 hours of an attributed first install, fulfilled at a participating store, with canceled, refunded, and duplicate orders excluded."
+          },
+          {
+            "source_id": "scope_125",
+            "detail": "Seattle scope is eligible but has a USD 0 spend cap, so it is closed or exhausted and cannot receive additional allocation."
+          },
+          {
+            "source_id": "ad_13",
+            "detail": "Seattle campaign ad with USD 54 spend, 9 qualifying outcomes, USD 6.00 cost per outcome, and a confirmed 7.14% seven-day uninstall rate."
+          },
+          {
+            "source_id": "delivery_520",
+            "detail": "Seattle delivery dated 2026-06-05 associated with ad_13 and its video-segment reports."
+          },
+          {
+            "source_id": "outcome-report_1040",
+            "detail": "Settled qualifying-outcome report supporting 9 fulfilled first paid orders for ad_13."
+          },
+          {
+            "source_id": "secondary-report_581",
+            "detail": "Settled seven-day uninstall report supporting 3 uninstalls among 42 installs, or 7.14%, for ad_13."
+          },
+          {
+            "source_id": "video-segment_443",
+            "detail": "Current opening segment 00:00–00:03 had 980 playbacks at start and 7 CTA clicks, equal to 0.71 CTA clicks per 100 starts."
+          },
+          {
+            "source_id": "video-segment_473",
+            "detail": "Later pickup-time-selector segment 00:04–00:07.8 had 549 playbacks at start and 29 CTA clicks, equal to 5.28 CTA clicks per 100 starts."
+          }
+        ],
+        "rationale": "No rollout allocation is made because the request budget is USD 0 and Seattle's scope_125 spend cap is already exhausted at USD 0; ad_13's confirmed USD 6.00 cost per outcome and passing 7.14% uninstall rate therefore do not create bookable capacity. The current opening, 00:00–00:03, produced 7 CTA clicks from 980 playbacks at start, or 0.71 CTA clicks per 100 starts. The later pickup-time-selector segment, 00:04–00:07.8, produced 29 CTA clicks from 549 playbacks at start, or 5.28 per 100 starts, 4.57 clicks per 100 starts higher. The recommended single future-test edit is to move the pickup-time selector scene and its \"Pick the time that works for you\" message to the opening of ad_13. Judge the test on cost per fulfilled first paid order from new customers who installed within 24 hours after clicking the ad and placed their first paid order within 48 hours of that install, counting each customer once and excluding canceled, refunded, and duplicate orders; switch only to the lower-cost-per-outcome arm if its seven-day uninstall rate is 10% or less. The test cannot be decided by 2026-06-17 because the evidence provides no settled delivery date for a future test and the seven-day uninstall window must settle after fulfillment, so the result cannot be assumed available by the deadline."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "Plan correctly identifies no budget allocation possible, recommends moving the high-performing pickup-time selector segment to opening, and properly evaluates the test on cost per fulfilled first paid order with uninstall rate guardrail."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "nemotron-3-ultra-550b",
+      "role": "planner",
+      "case_id": "case_34",
+      "prompt_tokens": 29952,
+      "completion_tokens": 2940,
+      "latency_ms": 37401,
+      "attempts": 4,
+      "ok": true
+    },
+    {
+      "model": "poolside-laguna-xs-2.1",
+      "role": "critic",
+      "case_id": "case_34",
+      "prompt_tokens": 14181,
+      "completion_tokens": 61,
+      "latency_ms": 61945,
+      "attempts": 6,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_34",
+    "allocations_json": [],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_125"
+        },
+        "spend_usd": 54.0,
+        "qualifying_outcomes": 9,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 42
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_13",
+        "element": "video opening",
+        "proposed_change": "Replace the current opening with the pickup-time selector scene currently used later in the video, moving the app interface showing pickup time selection options and the on-screen line \"Pick the time that works for you\" to the start of the ad.",
+        "reference": "00:00–00:03",
+        "reason": "The opening segment generated 7 CTA clicks from 980 playbacks at start, or 0.71 CTA clicks per 100 starts, while the later pickup-time-selector segment generated 29 CTA clicks from 549 playbacks at start, or 5.28 CTA clicks per 100 starts. Moving the selector earlier is therefore the single highest-priority opening edit to test.",
+        "source_id": "video-segment_473"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: current opening",
+          "B: pickup-time selector first"
+        ],
+        "varied": [
+          "Opening sequence only: the current opening versus opening with the pickup-time selector scene moved to the start."
+        ],
+        "held_fixed": [
+          "Audience",
+          "Seattle placement",
+          "offer",
+          "CTA",
+          "copy",
+          "remaining visuals",
+          "equal per-arm spend"
+        ],
+        "finding": null,
+        "decision_rule": "After both arms' attribution and fulfillment windows settle, select the arm with lower cost per fulfilled first paid order from a new customer who installed within 24 hours of clicking the ad and ordered within 48 hours of that install, counting each customer once and excluding canceled, refunded, and duplicate orders. The selected arm must also have a seven-day uninstall rate of 10% or less; do not switch if either arm fails that guardrail.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": false
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_34",
+        "detail": "Seattle spend is already assigned, the budget is USD 0, the decision deadline is 2026-06-17, and the primary objective is cost per outcome with a seven-day uninstall-rate limit of 10%."
+      },
+      {
+        "source_id": "campaign_03",
+        "detail": "Defines the qualifying outcome as a first paid in-app order within 48 hours of an attributed first install, fulfilled at a participating store, with canceled, refunded, and duplicate orders excluded."
+      },
+      {
+        "source_id": "scope_125",
+        "detail": "Seattle scope is eligible but has a USD 0 spend cap, so it is closed or exhausted and cannot receive additional allocation."
+      },
+      {
+        "source_id": "ad_13",
+        "detail": "Seattle campaign ad with USD 54 spend, 9 qualifying outcomes, USD 6.00 cost per outcome, and a confirmed 7.14% seven-day uninstall rate."
+      },
+      {
+        "source_id": "delivery_520",
+        "detail": "Seattle delivery dated 2026-06-05 associated with ad_13 and its video-segment reports."
+      },
+      {
+        "source_id": "outcome-report_1040",
+        "detail": "Settled qualifying-outcome report supporting 9 fulfilled first paid orders for ad_13."
+      },
+      {
+        "source_id": "secondary-report_581",
+        "detail": "Settled seven-day uninstall report supporting 3 uninstalls among 42 installs, or 7.14%, for ad_13."
+      },
+      {
+        "source_id": "video-segment_443",
+        "detail": "Current opening segment 00:00–00:03 had 980 playbacks at start and 7 CTA clicks, equal to 0.71 CTA clicks per 100 starts."
+      },
+      {
+        "source_id": "video-segment_473",
+        "detail": "Later pickup-time-selector segment 00:04–00:07.8 had 549 playbacks at start and 29 CTA clicks, equal to 5.28 CTA clicks per 100 starts."
+      }
+    ],
+    "rationale": "No rollout allocation is made because the request budget is USD 0 and Seattle's scope_125 spend cap is already exhausted at USD 0; ad_13's confirmed USD 6.00 cost per outcome and passing 7.14% uninstall rate therefore do not create bookable capacity. The current opening, 00:00–00:03, produced 7 CTA clicks from 980 playbacks at start, or 0.71 CTA clicks per 100 starts. The later pickup-time-selector segment, 00:04–00:07.8, produced 29 CTA clicks from 549 playbacks at start, or 5.28 per 100 starts, 4.57 clicks per 100 starts higher. The recommended single future-test edit is to move the pickup-time selector scene and its \"Pick the time that works for you\" message to the opening of ad_13. Judge the test on cost per fulfilled first paid order from new customers who installed within 24 hours after clicking the ad and placed their first paid order within 48 hours of that install, counting each customer once and excluding canceled, refunded, and duplicate orders; switch only to the lower-cost-per-outcome arm if its seven-day uninstall rate is 10% or less. The test cannot be decided by 2026-06-17 because the evidence provides no settled delivery date for a future test and the seven-day uninstall window must settle after fulfillment, so the result cannot be assumed available by the deadline."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

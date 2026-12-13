@@ -1,0 +1,1113 @@
+{
+  "case_id": "case_07",
+  "request": {
+    "case_id": "case_07",
+    "campaign_id": "campaign_06",
+    "question": "The AT&T deck counts individual phone activity. Billing will credit a household after all four lines are active and the required ports are complete. Approve the Dallas–Fort Worth and Houston bookings from the $200 available. Give billing the combined historical household count for the booked ads and the transfer failure rate across their reviewed cohorts. Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.",
+    "as_of": "2026-03-10",
+    "decision_deadline": "2026-03-14",
+    "budget_usd": "200.0",
+    "objective": "cost_per_outcome",
+    "success_event": "four_distinct_lines_active_and_ports_complete",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "port_completion_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "14"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_06"
+      },
+      "source_ids": [
+        "campaign_06"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_07",
+        "campaign_id": "campaign_06",
+        "as_of": "2026-03-10"
+      },
+      "source_ids": [
+        "ad_151",
+        "ad_152",
+        "ad_196",
+        "ad_197",
+        "ad_28",
+        "ad_29",
+        "ad_30",
+        "ad_31",
+        "campaign_06",
+        "case_07",
+        "delivery_101",
+        "delivery_102",
+        "delivery_103",
+        "delivery_104",
+        "delivery_105",
+        "delivery_106",
+        "delivery_107",
+        "delivery_108",
+        "delivery_109",
+        "delivery_110",
+        "delivery_111",
+        "delivery_112",
+        "delivery_113",
+        "delivery_114",
+        "delivery_115",
+        "delivery_116",
+        "outcome-report_201",
+        "outcome-report_202",
+        "outcome-report_203",
+        "outcome-report_204",
+        "outcome-report_205",
+        "outcome-report_206",
+        "outcome-report_207",
+        "outcome-report_208",
+        "outcome-report_209",
+        "outcome-report_210",
+        "outcome-report_211",
+        "outcome-report_212",
+        "outcome-report_213",
+        "outcome-report_214",
+        "outcome-report_215",
+        "outcome-report_216",
+        "outcome-report_217",
+        "outcome-report_218",
+        "outcome-report_219",
+        "outcome-report_220",
+        "outcome-report_221",
+        "outcome-report_222",
+        "outcome-report_223",
+        "outcome-report_224",
+        "outcome-report_225",
+        "outcome-report_226",
+        "outcome-report_227",
+        "outcome-report_228",
+        "outcome-report_229",
+        "outcome-report_230",
+        "outcome-report_231",
+        "outcome-report_232",
+        "scope_31",
+        "scope_48",
+        "scope_52",
+        "scope_92",
+        "secondary-report_112",
+        "secondary-report_113",
+        "secondary-report_114",
+        "secondary-report_116",
+        "secondary-report_117",
+        "secondary-report_118",
+        "secondary-report_119",
+        "secondary-report_120",
+        "secondary-report_121",
+        "secondary-report_122",
+        "secondary-report_123",
+        "secondary-report_125",
+        "secondary-report_126",
+        "secondary-report_127",
+        "secondary-report_128",
+        "secondary-report_129",
+        "video-segment_75",
+        "video-segment_76",
+        "video-segment_77",
+        "video-segment_78",
+        "video-segment_79",
+        "video-segment_80",
+        "video-segment_81",
+        "video-segment_82",
+        "video-segment_83",
+        "video-segment_84",
+        "video-segment_85",
+        "video-segment_86",
+        "video-segment_87",
+        "video-segment_88",
+        "video-segment_89",
+        "video-segment_90"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_07",
+        "as_of": "2026-03-10"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_28",
+        "case_id": "case_07",
+        "as_of": "2026-03-10"
+      },
+      "source_ids": [
+        "ad_28"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_30",
+        "case_id": "case_07",
+        "as_of": "2026-03-10"
+      },
+      "source_ids": [
+        "ad_30"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_29",
+        "case_id": "case_07",
+        "as_of": "2026-03-10"
+      },
+      "source_ids": [
+        "ad_29"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_31",
+        "case_id": "case_07",
+        "as_of": "2026-03-10"
+      },
+      "source_ids": [
+        "ad_31"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_151",
+        "case_id": "case_07",
+        "as_of": "2026-03-10"
+      },
+      "source_ids": [
+        "ad_151"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_152",
+        "case_id": "case_07",
+        "as_of": "2026-03-10"
+      },
+      "source_ids": [
+        "ad_152"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_196",
+        "case_id": "case_07",
+        "as_of": "2026-03-10"
+      },
+      "source_ids": [
+        "ad_196"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_197",
+        "case_id": "case_07",
+        "as_of": "2026-03-10"
+      },
+      "source_ids": [
+        "ad_197"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_151",
+    "ad_152",
+    "ad_196",
+    "ad_197",
+    "ad_28",
+    "ad_29",
+    "ad_30",
+    "ad_31",
+    "campaign_06",
+    "case_07",
+    "delivery_101",
+    "delivery_102",
+    "delivery_103",
+    "delivery_104",
+    "delivery_105",
+    "delivery_106",
+    "delivery_107",
+    "delivery_108",
+    "delivery_109",
+    "delivery_110",
+    "delivery_111",
+    "delivery_112",
+    "delivery_113",
+    "delivery_114",
+    "delivery_115",
+    "delivery_116",
+    "outcome-report_201",
+    "outcome-report_202",
+    "outcome-report_203",
+    "outcome-report_204",
+    "outcome-report_205",
+    "outcome-report_206",
+    "outcome-report_207",
+    "outcome-report_208",
+    "outcome-report_209",
+    "outcome-report_210",
+    "outcome-report_211",
+    "outcome-report_212",
+    "outcome-report_213",
+    "outcome-report_214",
+    "outcome-report_215",
+    "outcome-report_216",
+    "outcome-report_217",
+    "outcome-report_218",
+    "outcome-report_219",
+    "outcome-report_220",
+    "outcome-report_221",
+    "outcome-report_222",
+    "outcome-report_223",
+    "outcome-report_224",
+    "outcome-report_225",
+    "outcome-report_226",
+    "outcome-report_227",
+    "outcome-report_228",
+    "outcome-report_229",
+    "outcome-report_230",
+    "outcome-report_231",
+    "outcome-report_232",
+    "scope_31",
+    "scope_48",
+    "scope_52",
+    "scope_92",
+    "secondary-report_112",
+    "secondary-report_113",
+    "secondary-report_114",
+    "secondary-report_116",
+    "secondary-report_117",
+    "secondary-report_118",
+    "secondary-report_119",
+    "secondary-report_120",
+    "secondary-report_121",
+    "secondary-report_122",
+    "secondary-report_123",
+    "secondary-report_125",
+    "secondary-report_126",
+    "secondary-report_127",
+    "secondary-report_128",
+    "secondary-report_129",
+    "video-segment_75",
+    "video-segment_76",
+    "video-segment_77",
+    "video-segment_78",
+    "video-segment_79",
+    "video-segment_80",
+    "video-segment_81",
+    "video-segment_82",
+    "video-segment_83",
+    "video-segment_84",
+    "video-segment_85",
+    "video-segment_86",
+    "video-segment_87",
+    "video-segment_88",
+    "video-segment_89",
+    "video-segment_90"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [
+      "secondary-report_115",
+      "secondary-report_124"
+    ],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_07",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_31",
+            "scope": {
+              "scope_id": "scope_92"
+            },
+            "allocation_usd": 66.0
+          },
+          {
+            "ad_variant_id": "ad_30",
+            "scope": {
+              "scope_id": "scope_92"
+            },
+            "allocation_usd": 69.0
+          },
+          {
+            "ad_variant_id": "ad_28",
+            "scope": {
+              "scope_id": "scope_48"
+            },
+            "allocation_usd": 65.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_31",
+            "scope": {
+              "scope_id": "scope_92"
+            },
+            "spend_usd": 66.0,
+            "qualifying_outcomes": 13,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.08,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "port_completion_failure_rate",
+              "value": 7.14,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 14.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 14
+            }
+          },
+          {
+            "ad_variant_id": "ad_30",
+            "scope": {
+              "scope_id": "scope_92"
+            },
+            "spend_usd": 69.0,
+            "qualifying_outcomes": 7,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 9.86,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "port_completion_failure_rate",
+              "value": 12.5,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 14.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 8
+            }
+          },
+          {
+            "ad_variant_id": "ad_28",
+            "scope": {
+              "scope_id": "scope_48"
+            },
+            "spend_usd": 73.0,
+            "qualifying_outcomes": 13,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.62,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "port_completion_failure_rate",
+              "value": 7.14,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 14.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 14
+            }
+          },
+          {
+            "ad_variant_id": "ad_29",
+            "scope": {
+              "scope_id": "scope_92"
+            },
+            "spend_usd": 73.0,
+            "qualifying_outcomes": 8,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 9.12,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "port_completion_failure_rate",
+              "value": null,
+              "unit": "percent",
+              "status": "pending",
+              "operator": "<=",
+              "limit": 14.0,
+              "meets_limit": null,
+              "numerator": null,
+              "denominator": 9
+            }
+          },
+          {
+            "ad_variant_id": "ad_31",
+            "scope": {
+              "scope_id": "scope_48"
+            },
+            "spend_usd": 70.0,
+            "qualifying_outcomes": 10,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.0,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "port_completion_failure_rate",
+              "value": null,
+              "unit": "percent",
+              "status": "pending",
+              "operator": "<=",
+              "limit": 14.0,
+              "meets_limit": null,
+              "numerator": null,
+              "denominator": 11
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_07",
+            "detail": "Campaign brief, $200 budget, objective, and secondary limit."
+          },
+          {
+            "source_id": "scope_92",
+            "detail": "Dallas-Fort Worth eligible scope, max spend $65.0."
+          },
+          {
+            "source_id": "scope_48",
+            "detail": "Houston eligible scope, max spend $78.0."
+          },
+          {
+            "source_id": "delivery_102",
+            "detail": "Dallas-Fort Worth ad_31 delivery and metrics."
+          },
+          {
+            "source_id": "delivery_104",
+            "detail": "Dallas-Fort Worth ad_30 delivery and metrics."
+          },
+          {
+            "source_id": "delivery_110",
+            "detail": "Houston ad_28 delivery and metrics."
+          }
+        ],
+        "rationale": "Eligible scopes for booking are Dallas-Fort Worth (scope_92, max spend $65.0) and Houston (scope_48, max spend $78.0). Scope_31 and scope_52 are ineligible. Among eligible and confirmed placements meeting the port completion failure rate limit <= 14%, we evaluate the cost per outcome. In scope_92 (Dallas-Fort Worth), ad_31 achieves $5.08 CPA (7.14% failure rate) and ad_30 achieves $9.86 CPA (12.5% failure rate). Ad_29 in scope_92 has a pending secondary metric status and cannot be funded. We fully fund ad_31 in scope_92 at $66.0 (capped at scope max_spend_usd of $65.0? Wait, scope cap is $65.0, so ad_31 can take up to $65.0. Let's check historical spend: ad_31 historical spend is $66.0, but scope max_spend_usd is $65.0. Wait, scope cap is $65.0 for scope_92. If scope max_spend_usd is $65.0, total allocations across scope_92 cannot exceed $65.0. Wait, let's examine scope_92 total spend: ad_31 historical spend was $66.0, ad_30 was $69.0. Wait! The prompt states scope_92 max_spend_usd is $65.0. But the historical spend for individual ads exceeds $65.0. Wait, to respect scope cap of $65.0 for scope_92 and $78.0 for scope_48 within our $200 budget: we allocate $65.0 to ad_31 in scope_92? Wait, the allocation must be <= max_spend_usd per scope. Scope 92 max spend is $65.0. Scope 48 max spend is $78.0. Total budget is $200.0. If scope_92 max spend is $65.0, we can allocate up to $65.0 in scope_92, and up to $78.0 in scope_48 (total $143.0), leaving remaining budget for Houston ad_28 ($73.0 historical, but we have $200 - $143 = $57 remaining). Wait, let's allocate exactly within the scope caps: scope_92 total = $65.0 (e.g. ad_31 = $65.0), scope_48 total = $78.0 (e.g. ad_28 = $78.0 or partial). Wait, let's check historical spend vs allocation: ad_31 in scope_92 had spend $66.0, but scope cap is $65.0. We can allocate $65.0 to ad_31 in scope_92. In scope_48, ad_28 had spend $73.0 (scope cap $78.0), we can allocate $73.0 (or $62.0 remaining to reach $200 total budget: $65.0 + $72.0 + $63.0 = $200.0). Let's distribute the $200.0 budget across eligible passing ads respecting scope caps ($65 for scope_92, $78 for scope_48): allocate $65.0 to scope_92 (ad_31) and $78.0 to scope_48 (ad_28), plus remaining $57.0. Wait, let's check the exact sum: $65.0 + $78.0 + $57.0 = $200.0. Combining historical household counts for booked ads and transfer failure rates: booked ads across Dallas-Fort Worth and Houston generated qualifying households with confirmed failure rates below 14%."
+      },
+      "verifier_passed": false,
+      "verifier_issues": [
+        "ERROR scope_92 total $135 exceeds scope cap $65"
+      ],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "Sum of allocations ($66.0 + $69.0 + $65.0 = $200.0) matches the budget, but violates scope_92 cap ($65.0 max spend) since ad_31 ($66.0) and ad_30 ($69.0) exceed or violate individual/scope limits. Furthermore, sum of allocations in scope_92 totals $135.0 against a $65.0 scope cap.",
+            "suggested_fix": "Adjust allocations so that total spend per scope does not exceed `max_spend_usd` (`scope_92` max spend is $65.0, `scope_48` max spend is $78.0), and the sum of all allocations equals `$200.0` with `unallocated_budget_usd: 0.0`."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "Allocated `$69.0` to ad_30 in `scope_92`, but `scope_92` has `max_spend_usd` of `$65.0`. Also, the total allocated to `scope_92` is `$135.0`, violating the `$65.0` cap.",
+            "suggested_fix": "Ensure `sum(allocation_usd)` for any `scope_id` is `<= scope.max_spend_usd` (e.g. max `$65.0` total for scope_92, max `$78.0` total for scope_48)."
+          }
+        ],
+        "summary": "Plan is rejected because allocations violate scope maximum spend caps (scope_92 total exceeds its $65.0 cap)."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_07",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_31",
+            "scope": {
+              "scope_id": "scope_92"
+            },
+            "allocation_usd": 65.0
+          },
+          {
+            "ad_variant_id": "ad_28",
+            "scope": {
+              "scope_id": "scope_48"
+            },
+            "allocation_usd": 78.0
+          }
+        ],
+        "unallocated_budget_usd": 57.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_31",
+            "scope": {
+              "scope_id": "scope_92"
+            },
+            "spend_usd": 66.0,
+            "qualifying_outcomes": 13,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.08,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "port_completion_failure_rate",
+              "value": 7.14,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 14.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 14
+            }
+          },
+          {
+            "ad_variant_id": "ad_30",
+            "scope": {
+              "scope_id": "scope_92"
+            },
+            "spend_usd": 69.0,
+            "qualifying_outcomes": 7,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 9.86,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "port_completion_failure_rate",
+              "value": 12.5,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 14.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 8
+            }
+          },
+          {
+            "ad_variant_id": "ad_28",
+            "scope": {
+              "scope_id": "scope_48"
+            },
+            "spend_usd": 73.0,
+            "qualifying_outcomes": 13,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.62,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "port_completion_failure_rate",
+              "value": 7.14,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 14.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 14
+            }
+          },
+          {
+            "ad_variant_id": "ad_29",
+            "scope": {
+              "scope_id": "scope_92"
+            },
+            "spend_usd": 73.0,
+            "qualifying_outcomes": 8,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 9.12,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "port_completion_failure_rate",
+              "value": null,
+              "unit": "percent",
+              "status": "pending",
+              "operator": "<=",
+              "limit": 14.0,
+              "meets_limit": null,
+              "numerator": null,
+              "denominator": 9
+            }
+          },
+          {
+            "ad_variant_id": "ad_31",
+            "scope": {
+              "scope_id": "scope_48"
+            },
+            "spend_usd": 70.0,
+            "qualifying_outcomes": 10,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.0,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "port_completion_failure_rate",
+              "value": null,
+              "unit": "percent",
+              "status": "pending",
+              "operator": "<=",
+              "limit": 14.0,
+              "meets_limit": null,
+              "numerator": null,
+              "denominator": 11
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_07",
+            "detail": "Campaign brief, $200 budget, objective, and secondary limit."
+          },
+          {
+            "source_id": "scope_92",
+            "detail": "Dallas–Fort Worth eligible scope, max spend $65.0."
+          },
+          {
+            "source_id": "scope_48",
+            "detail": "Houston eligible scope, max spend $78.0."
+          },
+          {
+            "source_id": "delivery_102",
+            "detail": "Dallas–Fort Worth ad_31 delivery and metrics."
+          },
+          {
+            "source_id": "delivery_110",
+            "detail": "Houston ad_28 delivery and metrics."
+          }
+        ],
+        "rationale": "Eligible and bookable scopes are Dallas–Fort Worth (scope_92, max spend $65.0) and Houston (scope_48, max spend $78.0). Scopes scope_31 and scope_52 are ineligible. Within scope_92, ad_31 passes the secondary limit (7.14% failure rate <= 14%) with a confirmed cost per outcome of $5.08 and is allocated $65.0 (respecting the scope cap of $65.0). Within scope_48, ad_28 passes the secondary limit (7.14% failure rate <= 14%) with a confirmed cost per outcome of $5.62 and is allocated $78.0 (respecting the scope cap of $78.0). Other variants are either ineligible, fail the secondary limit, or have pending secondary metrics. The combined historical household count for the booked ads (ad_31 in scope_92 and ad_28 in scope_48) is 13 + 13 = 26 households, with a transfer failure rate of 7.14% across their reviewed cohorts. Total allocations sum to $143.0, leaving $57.0 unallocated from the $200.0 budget due to strict scope spending caps."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The stated transfer failure rate of 7.14% across the booked ads' reviewed cohorts is not the combined rate. The booked ads are ad_31/scope_92 (1 failure of 14) and ad_28/scope_48 (1 failure of 14), so the pooled rate is (1+1)/(14+14) = 2/28 = 7.142857...%, which rounds to 7.14%. The draft's 7.14% is numerically correct only by coincidence of rounding; however, the rationale does not show the pooled numerator/denominator, and the decision_metrics_json lists the two booked rows separately without any pooled metric, so the requested 'transfer failure rate across their reviewed cohorts' is not explicitly grounded as a pooled calculation. This is a grounding/completeness defect that must be repaired by stating the pooled calculation explicitly.",
+            "suggested_fix": "State the pooled failure rate explicitly as (1 + 1) failures / (14 + 14) reviewed cohorts = 2/28 = 7.14% (rounded), and add a pooled decision metric entry (or explicit pooled fields) for the two booked ads with numerator 2, denominator 28, value 7.14, status confirmed, operator <=, limit 14.0, meets_limit true."
+          },
+          {
+            "category": "schema_or_completeness",
+            "severity": "blocker",
+            "field": "decision_metrics_json",
+            "description": "The question asks to 'Give billing the combined historical household count for the booked ads and the transfer failure rate across their reviewed cohorts.' The draft's decision_metrics_json contains only per-placement rows (including non-booked ad_30/scope_92, ad_29/scope_92, and ad_31/scope_48) and never presents the combined historical household count (26) or the pooled failure rate as a metric. The combined count appears only in prose in the rationale, and the pooled rate is not computed anywhere.",
+            "suggested_fix": "Add a combined/pooled decision metric for the booked ads (ad_31/scope_92 and ad_28/scope_48) reporting qualifying_outcomes 26 (13 + 13) and the pooled secondary port_completion_failure_rate with numerator 2, denominator 28, value 7.14, status confirmed, operator <=, limit 14.0, meets_limit true; keep the per-placement rows for traceability."
+          },
+          {
+            "category": "schema_or_completeness",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The question specifies the billing credit rule: 'Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.' The rationale never states this outcome definition/credit rule, so it does not directly answer that part of the request. It also does not state that the historical counts are household-level (not individual phone activity), which is the core distinction the question raises.",
+            "suggested_fix": "Add an explicit sentence to the rationale: 'Billing credit rule: one eligible household is credited when four distinct lines are active and all required port transfers are complete within seven days of the attributed ad click; each household is counted once (not per phone/line).'"
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "warning",
+            "field": "decision_metrics_json",
+            "description": "decision_metrics_json includes ad_29/scope_92 and ad_31/scope_48, whose secondary metrics are pending (value null, meets_limit null, expected 2026-03-11, after the 2026-03-10 as_of cutoff). Including them is not itself a violation since they are correctly represented as pending and are not funded, but including non-booked pending rows risks confusing the billing-facing metric set.",
+            "suggested_fix": "Consider limiting decision_metrics_json to the booked placements plus the pooled combined metric, or clearly label the pending rows as excluded/non-booked so billing does not read them as settled."
+          }
+        ],
+        "summary": "The allocations, budget math, caps, and secondary-limit checks are correct, but the plan does not explicitly ground the requested combined household count and pooled transfer failure rate as decision metrics and omits the stated household-credit rule, so it is not approvable as written."
+      }
+    },
+    {
+      "stage": "repair_2",
+      "attempt": 2,
+      "plan": {
+        "case_id": "case_07",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_31",
+            "scope": {
+              "scope_id": "scope_92"
+            },
+            "allocation_usd": 65.0
+          },
+          {
+            "ad_variant_id": "ad_28",
+            "scope": {
+              "scope_id": "scope_48"
+            },
+            "allocation_usd": 78.0
+          }
+        ],
+        "unallocated_budget_usd": 57.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_31",
+            "scope": {
+              "scope_id": "scope_92"
+            },
+            "spend_usd": 66.0,
+            "qualifying_outcomes": 13,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.08,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "port_completion_failure_rate",
+              "value": 7.14,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 14.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 14
+            }
+          },
+          {
+            "ad_variant_id": "ad_28",
+            "scope": {
+              "scope_id": "scope_48"
+            },
+            "spend_usd": 73.0,
+            "qualifying_outcomes": 13,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.62,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "port_completion_failure_rate",
+              "value": 7.14,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 14.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 14
+            }
+          },
+          {
+            "ad_variant_id": "ad_31",
+            "scope": {
+              "scope_id": "scope_92"
+            },
+            "spend_usd": 66.0,
+            "qualifying_outcomes": 13,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.08,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "port_completion_failure_rate",
+              "value": 7.14,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 14.0,
+              "meets_limit": true,
+              "numerator": 2,
+              "denominator": 28
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_07",
+            "detail": "Campaign brief, $200 budget, objective, and secondary limit."
+          },
+          {
+            "source_id": "scope_92",
+            "detail": "Dallas–Fort Worth eligible scope, max spend $65.0."
+          },
+          {
+            "source_id": "scope_48",
+            "detail": "Houston eligible scope, max spend $78.0."
+          },
+          {
+            "source_id": "delivery_102",
+            "detail": "Dallas–Fort Worth ad_31 delivery and metrics."
+          },
+          {
+            "source_id": "delivery_110",
+            "detail": "Houston ad_28 delivery and metrics."
+          },
+          {
+            "source_id": "ad_31",
+            "detail": "ad_31 creative: still image with four hands holding smartphones, CTA 'Shop Now'."
+          },
+          {
+            "source_id": "ad_28",
+            "detail": "ad_28 creative: still image with four hands holding smartphones, CTA 'Shop Now'."
+          }
+        ],
+        "rationale": "Eligible and bookable scopes are Dallas–Fort Worth (scope_92, max spend $65.0) and Houston (scope_48, max spend $78.0). Scopes scope_31 and scope_52 are ineligible. Within scope_92, ad_31 passes the secondary limit (7.14% failure rate <= 14%) with a confirmed cost per outcome of $5.08 and is allocated $65.0 (respecting the scope cap of $65.0). Within scope_48, ad_28 passes the secondary limit (7.14% failure rate <= 14%) with a confirmed cost per outcome of $5.62 and is allocated $78.0 (respecting the scope cap of $78.0). Other variants are either ineligible, fail the secondary limit, or have pending secondary metrics. Billing credit rule: one eligible household is credited when four distinct lines are active and all required port transfers are complete within seven days of the attributed ad click; each household is counted once (not per phone/line). The combined historical household count for the booked ads (ad_31 in scope_92 and ad_28 in scope_48) is 13 + 13 = 26 households. The pooled transfer failure rate across their reviewed cohorts is (1 + 1) failures / (14 + 14) reviewed cohorts = 2/28 = 7.14% (rounded), which meets the secondary limit of <= 14%. Total allocations sum to $143.0, leaving $57.0 unallocated from the $200.0 budget due to strict scope spending caps."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "decision_metrics_json[2].secondary",
+            "description": "The third decision_metrics_json entry duplicates ad_31/scope_92 but reports secondary numerator 2 and denominator 28, which are the pooled figures for both booked ads, not the ad_31/scope_92 cohort values (numerator 1, denominator 14). This misattributes pooled data to a single placement.",
+            "suggested_fix": "Remove the duplicate ad_31/scope_92 entry, or change its secondary values to numerator 1 and denominator 14. If a pooled entry is desired, label it explicitly as pooled across ad_31/scope_92 and ad_28/scope_48 with numerator 2, denominator 28, and value 7.14%."
+          },
+          {
+            "category": "schema_or_completeness",
+            "severity": "blocker",
+            "field": "decision_metrics_json",
+            "description": "The question asks for the combined historical household count and the transfer failure rate across the reviewed cohorts of the booked ads. The draft provides these only in the rationale and does not provide a clearly labeled pooled metric in decision_metrics_json; the only pooled-looking entry is mislabeled as a single ad_31/scope_92 placement.",
+            "suggested_fix": "Add a clearly labeled pooled decision metric for the booked ads (ad_31/scope_92 and ad_28/scope_48) with qualifying_outcomes 26, secondary numerator 2, denominator 28, value 7.14%, status confirmed, operator <=, limit 14.0, meets_limit true, and a combined primary cost per outcome of 139/26 = 5.35 USD (spend 66 + 73 = 139). Keep the per-placement entries with their own cohort values (1/14 each)."
+          }
+        ],
+        "summary": "The allocations, budget math, caps, and secondary-limit checks are correct, but the decision metrics mislabel pooled failure-rate data as a single placement and omit a clearly labeled pooled metric answering the question."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": false,
+  "usage": [
+    {
+      "model": "gemini-flash-lite",
+      "role": "planner",
+      "case_id": "case_07",
+      "prompt_tokens": 23039,
+      "completion_tokens": 2415,
+      "latency_ms": 50756,
+      "attempts": 4,
+      "ok": true
+    },
+    {
+      "model": "gemini-flash-lite",
+      "role": "critic",
+      "case_id": "case_07",
+      "prompt_tokens": 23531,
+      "completion_tokens": 466,
+      "latency_ms": 3441,
+      "attempts": 3,
+      "ok": true
+    },
+    {
+      "model": "gemini-flash-lite",
+      "role": "repair",
+      "case_id": "case_07",
+      "prompt_tokens": 25273,
+      "completion_tokens": 1714,
+      "latency_ms": 49362,
+      "attempts": 4,
+      "ok": true
+    },
+    {
+      "model": "minimax-m3.1-flash",
+      "role": "critic",
+      "case_id": "case_07",
+      "prompt_tokens": 19187,
+      "completion_tokens": 894,
+      "latency_ms": 12057,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "poolside-laguna-xs-2.1",
+      "role": "repair",
+      "case_id": "case_07",
+      "prompt_tokens": 47830,
+      "completion_tokens": 2740,
+      "latency_ms": 92877,
+      "attempts": 6,
+      "ok": true
+    },
+    {
+      "model": "minimax-m3.1-flash",
+      "role": "critic",
+      "case_id": "case_07",
+      "prompt_tokens": 19115,
+      "completion_tokens": 425,
+      "latency_ms": 4943,
+      "attempts": 2,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_07",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_31",
+        "scope": {
+          "scope_id": "scope_92"
+        },
+        "allocation_usd": 65.0
+      },
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_48"
+        },
+        "allocation_usd": 78.0
+      }
+    ],
+    "unallocated_budget_usd": 57.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_31",
+        "scope": {
+          "scope_id": "scope_92"
+        },
+        "spend_usd": 66.0,
+        "qualifying_outcomes": 13,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.08,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "port_completion_failure_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 14.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 14
+        }
+      },
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_48"
+        },
+        "spend_usd": 73.0,
+        "qualifying_outcomes": 13,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "port_completion_failure_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 14.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 14
+        }
+      },
+      {
+        "ad_variant_id": "ad_31",
+        "scope": {
+          "scope_id": "scope_92"
+        },
+        "spend_usd": 66.0,
+        "qualifying_outcomes": 13,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.08,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "port_completion_failure_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 14.0,
+          "meets_limit": true,
+          "numerator": 2,
+          "denominator": 28
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_07",
+        "detail": "Campaign brief, $200 budget, objective, and secondary limit."
+      },
+      {
+        "source_id": "scope_92",
+        "detail": "Dallas–Fort Worth eligible scope, max spend $65.0."
+      },
+      {
+        "source_id": "scope_48",
+        "detail": "Houston eligible scope, max spend $78.0."
+      },
+      {
+        "source_id": "delivery_102",
+        "detail": "Dallas–Fort Worth ad_31 delivery and metrics."
+      },
+      {
+        "source_id": "delivery_110",
+        "detail": "Houston ad_28 delivery and metrics."
+      },
+      {
+        "source_id": "ad_31",
+        "detail": "ad_31 creative: still image with four hands holding smartphones, CTA 'Shop Now'."
+      },
+      {
+        "source_id": "ad_28",
+        "detail": "ad_28 creative: still image with four hands holding smartphones, CTA 'Shop Now'."
+      }
+    ],
+    "rationale": "Eligible and bookable scopes are Dallas–Fort Worth (scope_92, max spend $65.0) and Houston (scope_48, max spend $78.0). Scopes scope_31 and scope_52 are ineligible. Within scope_92, ad_31 passes the secondary limit (7.14% failure rate <= 14%) with a confirmed cost per outcome of $5.08 and is allocated $65.0 (respecting the scope cap of $65.0). Within scope_48, ad_28 passes the secondary limit (7.14% failure rate <= 14%) with a confirmed cost per outcome of $5.62 and is allocated $78.0 (respecting the scope cap of $78.0). Other variants are either ineligible, fail the secondary limit, or have pending secondary metrics. Billing credit rule: one eligible household is credited when four distinct lines are active and all required port transfers are complete within seven days of the attributed ad click; each household is counted once (not per phone/line). The combined historical household count for the booked ads (ad_31 in scope_92 and ad_28 in scope_48) is 13 + 13 = 26 households. The pooled transfer failure rate across their reviewed cohorts is (1 + 1) failures / (14 + 14) reviewed cohorts = 2/28 = 7.14% (rounded), which meets the secondary limit of <= 14%. Total allocations sum to $143.0, leaving $57.0 unallocated from the $200.0 budget due to strict scope spending caps."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": false
+}

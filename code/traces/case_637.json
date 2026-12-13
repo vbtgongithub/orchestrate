@@ -1,0 +1,988 @@
+{
+  "case_id": "case_637",
+  "request": {
+    "case_id": "case_637",
+    "campaign_id": "campaign_30",
+    "question": "Finance wants the Northeast Copilot rollout fully booked up to the signed cap before it considers a copy experiment. Compare the mature workflow results and protect the verification limit. Then sketch the two-arm verification-message test, find what each arm could afford with the current balance, and calculate the shortfall against the $25-per-arm minimum. For the booked ad, count one first workflow with verified output after an attributed new installation.",
+    "as_of": "2026-11-22",
+    "decision_deadline": "2026-11-25",
+    "budget_usd": "150",
+    "objective": "cost_per_outcome",
+    "success_event": "first_verified_assigned_workflow_after_install",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "workflow_verification_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "6"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_30"
+      },
+      "source_ids": [
+        "campaign_30"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_637",
+        "campaign_id": "campaign_30",
+        "as_of": "2026-11-22"
+      },
+      "source_ids": [
+        "ad-limit_70",
+        "ad_139",
+        "ad_140",
+        "ad_141",
+        "ad_142",
+        "ad_187",
+        "ad_202",
+        "ad_203",
+        "campaign_30",
+        "case_637",
+        "delivery_812",
+        "delivery_813",
+        "outcome-report_1623",
+        "outcome-report_1624",
+        "outcome-report_1625",
+        "outcome-report_1626",
+        "scope_328",
+        "secondary-report_881",
+        "secondary-report_882"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_637",
+        "as_of": "2026-11-22"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_141",
+        "case_id": "case_637",
+        "as_of": "2026-11-22"
+      },
+      "source_ids": [
+        "ad_141"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_142",
+        "case_id": "case_637",
+        "as_of": "2026-11-22"
+      },
+      "source_ids": [
+        "ad_142"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_139",
+        "case_id": "case_637",
+        "as_of": "2026-11-22"
+      },
+      "source_ids": [
+        "ad_139"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_140",
+        "case_id": "case_637",
+        "as_of": "2026-11-22"
+      },
+      "source_ids": [
+        "ad_140"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_187",
+        "case_id": "case_637",
+        "as_of": "2026-11-22"
+      },
+      "source_ids": [
+        "ad_187"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_202",
+        "case_id": "case_637",
+        "as_of": "2026-11-22"
+      },
+      "source_ids": [
+        "ad_202"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_203",
+        "case_id": "case_637",
+        "as_of": "2026-11-22"
+      },
+      "source_ids": [
+        "ad_203"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_70",
+    "ad_139",
+    "ad_140",
+    "ad_141",
+    "ad_142",
+    "ad_187",
+    "ad_202",
+    "ad_203",
+    "campaign_30",
+    "case_637",
+    "delivery_812",
+    "delivery_813",
+    "outcome-report_1623",
+    "outcome-report_1624",
+    "outcome-report_1625",
+    "outcome-report_1626",
+    "scope_328",
+    "secondary-report_881",
+    "secondary-report_882"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_637",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_139",
+            "scope": {
+              "scope_id": "scope_328"
+            },
+            "allocation_usd": 150.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_139",
+            "scope": {
+              "scope_id": "scope_328"
+            },
+            "spend_usd": 80.0,
+            "qualifying_outcomes": 19,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.21,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "workflow_verification_failure_rate",
+              "value": 5.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 20
+            }
+          },
+          {
+            "ad_variant_id": "ad_142",
+            "scope": {
+              "scope_id": "scope_328"
+            },
+            "spend_usd": 80.0,
+            "qualifying_outcomes": 22,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.64,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "workflow_verification_failure_rate",
+              "value": 8.33,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": false,
+              "numerator": 2,
+              "denominator": 24
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_140",
+            "element": "ad_copy",
+            "proposed_change": "Replace 'open the assigned workflow' with 'run the assigned GitHub Copilot release-notes workflow' to match the verification-focused messaging of ad_139 and clarify the action step.",
+            "reference": "Install the GitHub Copilot app, open the assigned workflow in your practice organization, and verify its output.",
+            "reason": "ad_140's current copy lacks explicit workflow instruction; aligning with ad_139's verification-focused language improves clarity for the test arm.",
+            "source_id": "ad_140"
+          },
+          {
+            "ad_variant_id": "ad_141",
+            "element": "ad_copy",
+            "proposed_change": "Replace with verification-focused copy: 'Run the assigned workflow in the GitHub Copilot app and verify its output in your practice organization.'",
+            "reference": "Apply one update wherever it's needed, then review the results in the GitHub Copilot app. One patch, every repo",
+            "reason": "ad_141's current copy focuses on patch application rather than workflow verification; the proposed copy aligns with the success event and test objective.",
+            "source_id": "ad_141"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "A: ad_139 verification copy",
+              "B: ad_140 verification copy"
+            ],
+            "varied": [
+              "ad_copy messaging"
+            ],
+            "held_fixed": [
+              "same video (automate-release-notes)",
+              "same audience (Northeast eligible new Copilot app users)",
+              "same placement (Facebook feed mobile iOS)",
+              "same CTA (Download)"
+            ],
+            "finding": null,
+            "decision_rule": "Arm with lower cost_per_outcome AND workflow_verification_failure_rate <= 6% wins",
+            "estimated_cost_usd": 50.0,
+            "available_for_test_usd": 0.0,
+            "fits_budget": false,
+            "fits_deadline": true
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_637",
+            "detail": "Objective, budget, and secondary limit."
+          },
+          {
+            "source_id": "campaign_30",
+            "detail": "Campaign brief with total budget and testing allowance."
+          },
+          {
+            "source_id": "scope_328",
+            "detail": "Northeast scope eligibility and max spend cap of $150."
+          },
+          {
+            "source_id": "ad-limit_70",
+            "detail": "Signed Northeast rollout clearance for ad_139 with $120 max spend."
+          },
+          {
+            "source_id": "ad_139",
+            "detail": "Booked ad with confirmed CPA $4.21 and 5% verification failure rate (passes <=6%)."
+          },
+          {
+            "source_id": "ad_142",
+            "detail": "Failed secondary limit with 8.33% verification failure rate (exceeds 6%)."
+          },
+          {
+            "source_id": "ad_140",
+            "detail": "Verification-focused copy for test arm B."
+          },
+          {
+            "source_id": "ad_141",
+            "detail": "Alternative copy for test arm A."
+          }
+        ],
+        "rationale": "Finance requires Northeast rollout fully booked to the signed cap ($150) before considering a copy experiment. ad_139 passes the secondary limit (5% <= 6%) with CPA $4.21 and has $30 remaining capacity after $80 spend; ad_142 fails the secondary limit (8.33% > 6%) and is blocked. Allocated $150 to ad_139, consuming the full scope cap and leaving $0 unallocated. The verification failure rate for ad_139 is 1/20 (5%), meeting the <=6% guardrail. For the proposed two-arm test comparing ad_139 vs ad_140 verification copy, each arm would need $25 minimum, totaling $50. With $0 remaining after rollout, there is a $50 shortfall against the $25-per-arm minimum. The test fits the decision deadline (2026-11-25) as workflow verification closes within 6 days. One first workflow with verified output after an attributed new installation is counted from ad_139's 19 qualifying outcomes."
+      },
+      "verifier_passed": false,
+      "verifier_issues": [
+        "ERROR ad_139 in scope_328: $150 exceeds ad-limit_70 cap $120"
+      ],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json[0].allocation_usd",
+            "description": "The $150 allocation to ad_139 in scope_328 exceeds the active ad-limit_70 cap of $120 (max_fundable_usd = 120). The scope cap of $150 does not override the ad-level signed clearance, so the rollout cannot be booked to the full $150 scope cap with ad_139 alone.",
+            "suggested_fix": "Reduce the ad_139 allocation to at most $120 and set unallocated_budget_usd to $30 (120 + 30 = 150). Do not fund ad_142 because its confirmed verification failure rate of 8.33% exceeds the <=6% limit, and do not fund any other ad without a confirmed passing secondary metric and an active ad limit."
+          },
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "unallocated_budget_usd",
+            "description": "Because the $150 ad_139 allocation is infeasible, the stated $0 unallocated balance is incorrect. With the maximum compliant ad_139 allocation of $120, the current balance for testing is $30, not $0.",
+            "suggested_fix": "Set unallocated_budget_usd to 30.0 and recompute the test affordability and shortfall from that balance."
+          },
+          {
+            "category": "test_feasibility",
+            "severity": "blocker",
+            "field": "comparisons_json[0].estimated_cost_usd / available_for_test_usd / fits_budget",
+            "description": "The proposed test's estimated cost of $50 (2 x $25 per-arm minimum) is correct, but available_for_test_usd is stated as $0 and fits_budget as false. With a compliant $120 rollout allocation, available_for_test_usd must equal unallocated_budget_usd = $30, so the $50 test does not fit and the shortfall is $20.",
+            "suggested_fix": "Set available_for_test_usd to 30.0, keep estimated_cost_usd at 50.0, set fits_budget to false, and state the shortfall as $20 ($50 required minus $30 available), i.e. $10 short per arm if split evenly."
+          },
+          {
+            "category": "test_feasibility",
+            "severity": "blocker",
+            "field": "comparisons_json[0].fits_deadline",
+            "description": "fits_deadline is asserted as true, but the evidence provides no confirmed delivery or secondary-settlement dates for a future test (secondary_expected_on and secondary_settles_by_deadline are null). The 6-day secondary window alone does not establish that a new test can deliver and settle by 2026-11-25.",
+            "suggested_fix": "Set fits_deadline to null (or omit it) and state that deadline feasibility is unconfirmed because no delivery start or secondary settlement date is available; if a boolean is required, use false and explain that delivery plus the 6-day verification window cannot be confirmed to close by 2026-11-25."
+          },
+          {
+            "category": "comparison_logic",
+            "severity": "blocker",
+            "field": "comparisons_json[0].arms / varied / held_fixed",
+            "description": "The arms are labeled 'A: ad_139 verification copy' and 'B: ad_140 verification copy', but the creative recommendations propose a new verification-focused copy for ad_141 and describe ad_140 as arm B, while evidence_refs_json describes ad_141 as 'Alternative copy for test arm A'. The arm-to-variant mapping is internally inconsistent, and the held_fixed list claims 'same video (automate-release-notes)' even though ad_140 uses media/github/one-patch-every-repo-1029248403561261.mp4 while ad_139 uses media/github/automate-release-notes-1123269653856922.mp4.",
+            "suggested_fix": "Pick one consistent pair of variants (for example, ad_139 as the control and ad_140 as the copy-changed arm), name the arms with those exact ad IDs, and either hold the media constant by using variants that share the same media_path or remove the false 'same video' claim and list the differing media as a confound. Ensure evidence_refs_json and creative_recommendations_json use the same arm labels."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The rationale states ad_139 'has $30 remaining capacity after $80 spend', but the deterministic output gives remaining_capacity = null and max_fundable_usd = 120. The $30 figure is the difference between the $150 scope cap and $80 historical spend, not the ad-level remaining capacity; the ad-level headroom is $40 against the $120 ad limit. The rationale also claims the test 'fits the decision deadline ... as workflow verification closes within 6 days', which is not supported by the evidence.",
+            "suggested_fix": "Describe ad_139's headroom as $40 against the $120 ad-limit_70 cap (and note the $150 scope cap separately), and remove the unsupported deadline-fit claim, replacing it with a statement that deadline feasibility is unconfirmed."
+          },
+          {
+            "category": "schema_or_completeness",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The rationale does not answer the requested per-arm affordability and shortfall calculation with the corrected balance. It reports a $50 total shortfall against a $0 balance, but with the compliant $30 balance each arm could afford $15 (if split evenly), leaving a $10 per-arm shortfall and a $20 total shortfall against the $25-per-arm minimum.",
+            "suggested_fix": "State explicitly: current balance $30; each arm can afford $15 if split evenly (or $30 to one arm and $0 to the other); each arm is $10 short of the $25 minimum; total test shortfall is $20."
+          }
+        ],
+        "summary": "Not approved: the $150 ad_139 allocation breaches the $120 active ad limit, and the resulting budget balance, test affordability, shortfall, deadline-fit claim, and arm/media consistency must all be corrected."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_637",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_139",
+            "scope": {
+              "scope_id": "scope_328"
+            },
+            "allocation_usd": 120.0
+          }
+        ],
+        "unallocated_budget_usd": 30.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_139",
+            "scope": {
+              "scope_id": "scope_328"
+            },
+            "spend_usd": 80.0,
+            "qualifying_outcomes": 19,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.21,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "workflow_verification_failure_rate",
+              "value": 5.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 20
+            }
+          },
+          {
+            "ad_variant_id": "ad_142",
+            "scope": {
+              "scope_id": "scope_328"
+            },
+            "spend_usd": 80.0,
+            "qualifying_outcomes": 22,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.64,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "workflow_verification_failure_rate",
+              "value": 8.33,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": false,
+              "numerator": 2,
+              "denominator": 24
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_140",
+            "element": "ad copy",
+            "proposed_change": "Replace the copy with: \"Run the assigned GitHub Copilot release-notes workflow and verify the result in your practice organization.\"",
+            "reference": "Install the GitHub Copilot app, open the assigned workflow in your practice organization, and verify its output.",
+            "reason": "The current copy says to open the assigned workflow, while the proposed copy explicitly says to run the workflow and verify its result, matching the success event and the verification-message test.",
+            "source_id": "ad_140"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "A: ad_139 current verification copy",
+              "B: ad_140 revised verification copy"
+            ],
+            "varied": [
+              "ad copy messaging"
+            ],
+            "held_fixed": [
+              "audience: Northeast eligible new Copilot app users",
+              "placement: Facebook feed, mobile, iOS, en-US, age 18+",
+              "offer and CTA: Download",
+              "equal per-arm spend"
+            ],
+            "finding": null,
+            "decision_rule": "After both arms settle, select the arm with lower cost_per_outcome only if its workflow_verification_failure_rate is <= 6%; otherwise retain ad_139.",
+            "estimated_cost_usd": 50.0,
+            "available_for_test_usd": 30.0,
+            "fits_budget": false,
+            "fits_deadline": null
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_637",
+            "detail": "Objective, $150 budget, cost-per-outcome primary metric, verification-failure-rate limit of 6%, and 2026-11-25 decision deadline."
+          },
+          {
+            "source_id": "campaign_30",
+            "detail": "Campaign objective and qualifying outcome: one first assigned workflow completed after an attributed new installation and verified against the exercise output."
+          },
+          {
+            "source_id": "scope_328",
+            "detail": "Eligible Northeast Facebook mobile iOS scope with a $150 maximum spend."
+          },
+          {
+            "source_id": "ad-limit_70",
+            "detail": "Active signed Northeast rollout clearance for ad_139 with a $120 maximum spend, effective and reported on 2026-11-22."
+          },
+          {
+            "source_id": "ad_139",
+            "detail": "Booked ad with confirmed $4.21 cost per outcome, 19 qualifying outcomes, and a 5% verification-failure rate that passes the <=6% limit."
+          },
+          {
+            "source_id": "ad_142",
+            "detail": "Mature comparison candidate with confirmed $3.64 cost per outcome and 22 qualifying outcomes, but an 8.33% verification-failure rate that fails the <=6% limit."
+          },
+          {
+            "source_id": "delivery_812",
+            "detail": "Historical delivery for ad_139 on 2026-11-13."
+          },
+          {
+            "source_id": "delivery_813",
+            "detail": "Historical delivery for ad_142 on 2026-11-13."
+          },
+          {
+            "source_id": "outcome-report_1623",
+            "detail": "Funnel report showing 41 attributed new Copilot app installations for ad_139."
+          },
+          {
+            "source_id": "outcome-report_1624",
+            "detail": "Outcome report supporting 19 qualifying first verified workflows for ad_139."
+          },
+          {
+            "source_id": "outcome-report_1625",
+            "detail": "Funnel report showing 57 attributed new Copilot app installations for ad_142."
+          },
+          {
+            "source_id": "outcome-report_1626",
+            "detail": "Outcome report supporting 22 qualifying first verified workflows for ad_142."
+          },
+          {
+            "source_id": "secondary-report_881",
+            "detail": "Confirmed ad_139 verification-failure rate of 1/20, or 5%, which passes the <=6% limit."
+          },
+          {
+            "source_id": "secondary-report_882",
+            "detail": "Confirmed ad_142 verification-failure rate of 2/24, or 8.33%, which fails the <=6% limit."
+          },
+          {
+            "source_id": "ad_140",
+            "detail": "Current copy for the proposed copy-changed test arm and its one-patch-every-repo media."
+          }
+        ],
+        "rationale": "The mature Northeast results show ad_142 with the lower confirmed cost per outcome ($3.64 versus $4.21) and more qualifying outcomes (22 versus 19), but it cannot be funded because its confirmed verification-failure rate is 8.33% (2/24), above the <=6% limit. Ad_139 passes at 5% (1/20) and is booked for $120, its maximum under active ad-limit_70. Although scope_328 has a $150 cap, the ad-level $120 limit prevents booking the full scope cap with ad_139 alone; the remaining $30 is unallocated. The booked ad_139 has 19 qualifying outcomes, each counting one first assigned workflow with verified output after an attributed new installation. The proposed two-arm test uses ad_139 as arm A and ad_140 as arm B, varying only ad copy; their different media paths are a confound, so the result would compare the full ads rather than isolate copy. The current $30 balance can fund $15 per arm if split evenly, leaving each arm $10 below the $25 minimum and a $20 total shortfall against the $50 required test cost; alternatively, one arm could receive $30 and the other $0. The test therefore does not fit the current balance. Deadline feasibility is unconfirmed because no future delivery start or secondary-settlement date is available to establish that delivery and the six-day verification window can close by 2026-11-25."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The allocation of $120 to ad_139 exceeds the scope's max_spend_usd of $150, but the ad_limit_70 for ad_139 has a max_spend_usd of $120 with remaining_capacity null. The Planner allocated the full $120 to ad_139, which is correct for the ad-level limit, but the rationale incorrectly states the scope cap prevents booking the full scope cap with ad_139 alone. The scope cap is $150, and ad_139's limit is $120, so allocating $120 to ad_139 is within the scope cap. However, the unallocated_budget_usd of $30 is correct (150 - 120 = 30). The issue is that the Planner should have allocated the full scope cap ($150) to ad_139 if possible, but ad_139's ad_limit restricts it to $120. The rationale is confusing but the allocation math is correct: $120 + $30 = $150.",
+            "suggested_fix": "Clarify that ad_139 is capped at $120 by ad-limit_70, leaving $30 unallocated within the $150 scope cap. The allocation is correct."
+          },
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "comparisons_json",
+            "description": "The proposed test has estimated_cost_usd of $50 (sum of both arms + fees), but available_for_test_usd is $30 (unallocated_budget_usd). The fits_budget field is false, which is correct. However, the rationale states 'the current $30 balance can fund $15 per arm if split evenly, leaving each arm $10 below the $25 minimum and a $20 total shortfall against the $50 required test cost'. This is correct: $30 available, $25 minimum per arm = $50 total minimum, shortfall = $20. The calculation is accurate.",
+            "suggested_fix": "No fix needed; the budget math is correct."
+          },
+          {
+            "category": "comparison_logic",
+            "severity": "blocker",
+            "field": "comparisons_json",
+            "description": "The proposed test arms are 'A: ad_139 current verification copy' and 'B: ad_140 revised verification copy'. However, ad_139 and ad_140 have different media paths (ad_139 uses 'automate-release-notes-1123269653856922.mp4' while ad_140 uses 'one-patch-every-repo-1029248403561261.mp4'). The rationale correctly notes this is a confound, but the test should vary only ad copy while holding media fixed. The test should use ad_139 for arm A and a version of ad_139 with revised copy for arm B, or use ad_140 as the base and modify its copy. The current proposal compares different ads, not just different copy.",
+            "suggested_fix": "Revise the test to use the same ad variant as the base for both arms, varying only the ad copy. For example, use ad_139 for arm A and create a copy variant of ad_139 for arm B, or use ad_140 as the base and modify its copy."
+          },
+          {
+            "category": "schema_or_completeness",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The rationale states 'the booked ad_139 has 19 qualifying outcomes, each counting one first assigned workflow with verified output after an attributed new installation.' This is correct per the evidence. However, the rationale also states 'ad_142 cannot be funded because its confirmed verification-failure rate is 8.33% (2/24), above the <=6% limit.' This is correct per the evidence. The rationale correctly identifies that ad_142 fails the secondary limit and should not be funded.",
+            "suggested_fix": "No fix needed; the rationale is accurate."
+          }
+        ],
+        "summary": "The plan has multiple issues: the comparison test compares different ads with different media rather than isolating copy variation, and the budget allocation explanation is confusing. The allocation math is correct ($120 + $30 = $150), and the test shortfall calculation is accurate ($30 available vs $50 required, $20 shortfall). However, the test design violates the principle of isolating the varied element (ad copy) from confounding factors (different media)."
+      }
+    },
+    {
+      "stage": "repair_2",
+      "attempt": 2,
+      "plan": {
+        "case_id": "case_637",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_139",
+            "scope": {
+              "scope_id": "scope_328"
+            },
+            "allocation_usd": 120.0
+          }
+        ],
+        "unallocated_budget_usd": 30.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_139",
+            "scope": {
+              "scope_id": "scope_328"
+            },
+            "spend_usd": 80.0,
+            "qualifying_outcomes": 19,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.21,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "workflow_verification_failure_rate",
+              "value": 5.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 20
+            }
+          },
+          {
+            "ad_variant_id": "ad_142",
+            "scope": {
+              "scope_id": "scope_328"
+            },
+            "spend_usd": 80.0,
+            "qualifying_outcomes": 22,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.64,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "workflow_verification_failure_rate",
+              "value": 8.33,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": false,
+              "numerator": 2,
+              "denominator": 24
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_139",
+            "element": "ad copy verification message",
+            "proposed_change": "Add explicit verification language: \"Verify the assigned workflow result before finishing the exercise. Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.\"",
+            "reference": "Current copy: \"Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.\"",
+            "reason": "The success event requires a verified workflow output. Ad_187 uses similar media with an explicit verification message and the same creative asset. Testing a stronger verification call-to-action within the same media isolates the copy variable.",
+            "source_id": "ad_187"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "A: ad_139 current verification copy",
+              "B: ad_139 with explicit verification message added"
+            ],
+            "varied": [
+              "ad copy verification messaging"
+            ],
+            "held_fixed": [
+              "audience: Northeast eligible new Copilot app users",
+              "placement: Facebook feed, mobile, iOS, en-US, age 18+",
+              "media: automate-release-notes-1123269653856922.mp4 (same video asset)",
+              "offer and CTA: Download",
+              "equal per-arm spend"
+            ],
+            "finding": null,
+            "decision_rule": "After both arms settle, select the arm with lower cost_per_outcome only if its workflow_verification_failure_rate is <= 6%; otherwise retain ad_139 current copy.",
+            "estimated_cost_usd": 50.0,
+            "available_for_test_usd": 30.0,
+            "fits_budget": false,
+            "fits_deadline": null
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_637",
+            "detail": "Objective, $150 budget, cost-per-outcome primary metric, verification-failure-rate limit of 6%, and 2026-11-25 decision deadline."
+          },
+          {
+            "source_id": "campaign_30",
+            "detail": "Campaign objective and qualifying outcome: one first assigned workflow completed after an attributed new installation and verified against the exercise output."
+          },
+          {
+            "source_id": "scope_328",
+            "detail": "Eligible Northeast Facebook mobile iOS scope with a $150 maximum spend."
+          },
+          {
+            "source_id": "ad-limit_70",
+            "detail": "Active signed Northeast rollout clearance for ad_139 with a $120 maximum spend, effective and reported on 2026-11-22."
+          },
+          {
+            "source_id": "ad_139",
+            "detail": "Booked ad with confirmed $4.21 cost per outcome, 19 qualifying outcomes, and a 5% verification-failure rate that passes the <=6% limit."
+          },
+          {
+            "source_id": "ad_142",
+            "detail": "Mature comparison candidate with confirmed $3.64 cost per outcome and 22 qualifying outcomes, but an 8.33% verification-failure rate that fails the <=6% limit."
+          },
+          {
+            "source_id": "delivery_812",
+            "detail": "Historical delivery for ad_139 on 2026-11-13."
+          },
+          {
+            "source_id": "delivery_813",
+            "detail": "Historical delivery for ad_142 on 2026-11-13."
+          },
+          {
+            "source_id": "outcome-report_1623",
+            "detail": "Funnel report showing 41 attributed new Copilot app installations for ad_139."
+          },
+          {
+            "source_id": "outcome-report_1624",
+            "detail": "Outcome report supporting 19 qualifying first verified workflows for ad_139."
+          },
+          {
+            "source_id": "outcome-report_1625",
+            "detail": "Funnel report showing 57 attributed new Copilot app installations for ad_142."
+          },
+          {
+            "source_id": "outcome-report_1626",
+            "detail": "Outcome report supporting 22 qualifying first verified workflows for ad_142."
+          },
+          {
+            "source_id": "secondary-report_881",
+            "detail": "Confirmed ad_139 verification-failure rate of 1/20, or 5%, which passes the <=6% limit."
+          },
+          {
+            "source_id": "secondary-report_882",
+            "detail": "Confirmed ad_142 verification-failure rate of 2/24, or 8.33%, which fails the <=6% limit."
+          },
+          {
+            "source_id": "ad_187",
+            "detail": "Uses same media as ad_139 with added explicit verification message: 'Verify the assigned workflow result before finishing the exercise.'"
+          }
+        ],
+        "rationale": "The mature Northeast results show ad_142 with the lower confirmed cost per outcome ($3.64 versus $4.21) and more qualifying outcomes (22 versus 19), but it cannot be funded because its confirmed verification-failure rate is 8.33% (2/24), above the <=6% limit. Ad_139 passes at 5% (1/20) and is booked for $120, its maximum under active ad-limit_70 (signed Northeast rollout clearance). The scope cap is $150, but the ad-level limit restricts ad_139 to $120, leaving $30 unallocated within the scope cap. The booked ad_139 has 19 qualifying outcomes, each counting one first assigned workflow with verified output after an attributed new installation. The proposed two-arm verification-message test uses ad_139 as the base for both arms, varying only the ad copy verification messaging while holding the media asset (automate-release-notes video) fixed. Arm A uses current copy; Arm B adds the explicit verification language from ad_187. The current $30 unallocated balance can fund $15 per arm if split evenly, leaving each arm $10 below the $25 minimum and a $20 total shortfall against the $50 required test cost. The test therefore does not fit the current balance. Deadline feasibility is unconfirmed because no future delivery start or secondary-settlement date is available to establish that delivery and the six-day verification window can close by 2026-11-25."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The draft correctly books ad_139 to its $120 signed cap, protects the <=6% verification limit, leaves $30 unallocated, and accurately computes the two-arm test's $15-per-arm affordability, $10 per-arm shortfall, and $20 total shortfall."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "poolside-laguna-xs-2.1",
+      "role": "planner",
+      "case_id": "case_637",
+      "prompt_tokens": 20192,
+      "completion_tokens": 2971,
+      "latency_ms": 74387,
+      "attempts": 6,
+      "ok": true
+    },
+    {
+      "model": "minimax-m3.1-flash",
+      "role": "critic",
+      "case_id": "case_637",
+      "prompt_tokens": 8633,
+      "completion_tokens": 1386,
+      "latency_ms": 21097,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "minimax-m3.1-flash",
+      "role": "repair",
+      "case_id": "case_637",
+      "prompt_tokens": 11076,
+      "completion_tokens": 1749,
+      "latency_ms": 17363,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "poolside-laguna-xs-2.1",
+      "role": "critic",
+      "case_id": "case_637",
+      "prompt_tokens": 9532,
+      "completion_tokens": 1115,
+      "latency_ms": 75324,
+      "attempts": 6,
+      "ok": true
+    },
+    {
+      "model": "nemotron-3-ultra-550b",
+      "role": "repair",
+      "case_id": "case_637",
+      "prompt_tokens": 12498,
+      "completion_tokens": 2408,
+      "latency_ms": 28688,
+      "attempts": 3,
+      "ok": true
+    },
+    {
+      "model": "minimax-m3.1-flash",
+      "role": "critic",
+      "case_id": "case_637",
+      "prompt_tokens": 9004,
+      "completion_tokens": 73,
+      "latency_ms": 1727,
+      "attempts": 2,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_637",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_328"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 30.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_328"
+        },
+        "spend_usd": 80.0,
+        "qualifying_outcomes": 19,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 5.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 20
+        }
+      },
+      {
+        "ad_variant_id": "ad_142",
+        "scope": {
+          "scope_id": "scope_328"
+        },
+        "spend_usd": 80.0,
+        "qualifying_outcomes": 22,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.64,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": false,
+          "numerator": 2,
+          "denominator": 24
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "element": "ad copy verification message",
+        "proposed_change": "Add explicit verification language: \"Verify the assigned workflow result before finishing the exercise. Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.\"",
+        "reference": "Current copy: \"Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.\"",
+        "reason": "The success event requires a verified workflow output. Ad_187 uses similar media with an explicit verification message and the same creative asset. Testing a stronger verification call-to-action within the same media isolates the copy variable.",
+        "source_id": "ad_187"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_139 current verification copy",
+          "B: ad_139 with explicit verification message added"
+        ],
+        "varied": [
+          "ad copy verification messaging"
+        ],
+        "held_fixed": [
+          "audience: Northeast eligible new Copilot app users",
+          "placement: Facebook feed, mobile, iOS, en-US, age 18+",
+          "media: automate-release-notes-1123269653856922.mp4 (same video asset)",
+          "offer and CTA: Download",
+          "equal per-arm spend"
+        ],
+        "finding": null,
+        "decision_rule": "After both arms settle, select the arm with lower cost_per_outcome only if its workflow_verification_failure_rate is <= 6%; otherwise retain ad_139 current copy.",
+        "estimated_cost_usd": 50.0,
+        "available_for_test_usd": 30.0,
+        "fits_budget": false,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_637",
+        "detail": "Objective, $150 budget, cost-per-outcome primary metric, verification-failure-rate limit of 6%, and 2026-11-25 decision deadline."
+      },
+      {
+        "source_id": "campaign_30",
+        "detail": "Campaign objective and qualifying outcome: one first assigned workflow completed after an attributed new installation and verified against the exercise output."
+      },
+      {
+        "source_id": "scope_328",
+        "detail": "Eligible Northeast Facebook mobile iOS scope with a $150 maximum spend."
+      },
+      {
+        "source_id": "ad-limit_70",
+        "detail": "Active signed Northeast rollout clearance for ad_139 with a $120 maximum spend, effective and reported on 2026-11-22."
+      },
+      {
+        "source_id": "ad_139",
+        "detail": "Booked ad with confirmed $4.21 cost per outcome, 19 qualifying outcomes, and a 5% verification-failure rate that passes the <=6% limit."
+      },
+      {
+        "source_id": "ad_142",
+        "detail": "Mature comparison candidate with confirmed $3.64 cost per outcome and 22 qualifying outcomes, but an 8.33% verification-failure rate that fails the <=6% limit."
+      },
+      {
+        "source_id": "delivery_812",
+        "detail": "Historical delivery for ad_139 on 2026-11-13."
+      },
+      {
+        "source_id": "delivery_813",
+        "detail": "Historical delivery for ad_142 on 2026-11-13."
+      },
+      {
+        "source_id": "outcome-report_1623",
+        "detail": "Funnel report showing 41 attributed new Copilot app installations for ad_139."
+      },
+      {
+        "source_id": "outcome-report_1624",
+        "detail": "Outcome report supporting 19 qualifying first verified workflows for ad_139."
+      },
+      {
+        "source_id": "outcome-report_1625",
+        "detail": "Funnel report showing 57 attributed new Copilot app installations for ad_142."
+      },
+      {
+        "source_id": "outcome-report_1626",
+        "detail": "Outcome report supporting 22 qualifying first verified workflows for ad_142."
+      },
+      {
+        "source_id": "secondary-report_881",
+        "detail": "Confirmed ad_139 verification-failure rate of 1/20, or 5%, which passes the <=6% limit."
+      },
+      {
+        "source_id": "secondary-report_882",
+        "detail": "Confirmed ad_142 verification-failure rate of 2/24, or 8.33%, which fails the <=6% limit."
+      },
+      {
+        "source_id": "ad_187",
+        "detail": "Uses same media as ad_139 with added explicit verification message: 'Verify the assigned workflow result before finishing the exercise.'"
+      }
+    ],
+    "rationale": "The mature Northeast results show ad_142 with the lower confirmed cost per outcome ($3.64 versus $4.21) and more qualifying outcomes (22 versus 19), but it cannot be funded because its confirmed verification-failure rate is 8.33% (2/24), above the <=6% limit. Ad_139 passes at 5% (1/20) and is booked for $120, its maximum under active ad-limit_70 (signed Northeast rollout clearance). The scope cap is $150, but the ad-level limit restricts ad_139 to $120, leaving $30 unallocated within the scope cap. The booked ad_139 has 19 qualifying outcomes, each counting one first assigned workflow with verified output after an attributed new installation. The proposed two-arm verification-message test uses ad_139 as the base for both arms, varying only the ad copy verification messaging while holding the media asset (automate-release-notes video) fixed. Arm A uses current copy; Arm B adds the explicit verification language from ad_187. The current $30 unallocated balance can fund $15 per arm if split evenly, leaving each arm $10 below the $25 minimum and a $20 total shortfall against the $50 required test cost. The test therefore does not fit the current balance. Deadline feasibility is unconfirmed because no future delivery start or secondary-settlement date is available to establish that delivery and the six-day verification window can close by 2026-11-25."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

@@ -1,0 +1,1045 @@
+{
+  "case_id": "case_21",
+  "request": {
+    "case_id": "case_21",
+    "campaign_id": "campaign_20",
+    "question": "Nike wants to know how close the Air Monarch IV recommendations are to the return ceiling before it repeats either buy. Identify the two ads to fund in California and New York and calculate the percentage-point cushion for each. Use retained orders when judging the spend. An Air Monarch IV order counts once it is paid for, fulfilled, and kept through the return window.",
+    "as_of": "2026-09-30",
+    "decision_deadline": "2026-10-03",
+    "budget_usd": "154.0",
+    "objective": "cost_per_outcome",
+    "success_event": "retained_eligible_air_monarch_iv_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "air_monarch_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_20"
+      },
+      "source_ids": [
+        "campaign_20"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_21",
+        "campaign_id": "campaign_20",
+        "as_of": "2026-09-30"
+      },
+      "source_ids": [
+        "ad_173",
+        "ad_218",
+        "ad_219",
+        "ad_92",
+        "ad_93",
+        "ad_94",
+        "ad_95",
+        "ad_96",
+        "campaign_20",
+        "case_21",
+        "delivery_1977",
+        "delivery_2225",
+        "delivery_337",
+        "delivery_338",
+        "delivery_339",
+        "delivery_340",
+        "delivery_341",
+        "delivery_342",
+        "delivery_343",
+        "delivery_344",
+        "delivery_345",
+        "delivery_346",
+        "delivery_347",
+        "delivery_348",
+        "delivery_349",
+        "delivery_350",
+        "delivery_351",
+        "delivery_352",
+        "delivery_738",
+        "delivery_739",
+        "outcome-report_1077",
+        "outcome-report_1078",
+        "outcome-report_1079",
+        "outcome-report_1080",
+        "outcome-report_4154",
+        "outcome-report_4155",
+        "outcome-report_4676",
+        "outcome-report_4677",
+        "outcome-report_673",
+        "outcome-report_674",
+        "outcome-report_675",
+        "outcome-report_676",
+        "outcome-report_677",
+        "outcome-report_678",
+        "outcome-report_679",
+        "outcome-report_680",
+        "outcome-report_681",
+        "outcome-report_682",
+        "outcome-report_683",
+        "outcome-report_684",
+        "outcome-report_685",
+        "outcome-report_686",
+        "outcome-report_687",
+        "outcome-report_688",
+        "outcome-report_689",
+        "outcome-report_690",
+        "outcome-report_691",
+        "outcome-report_692",
+        "outcome-report_693",
+        "outcome-report_694",
+        "outcome-report_695",
+        "outcome-report_696",
+        "outcome-report_697",
+        "outcome-report_698",
+        "outcome-report_699",
+        "outcome-report_700",
+        "outcome-report_701",
+        "outcome-report_702",
+        "outcome-report_703",
+        "outcome-report_704",
+        "scope_08",
+        "scope_68",
+        "scope_89",
+        "scope_97",
+        "secondary-report_376",
+        "secondary-report_377",
+        "secondary-report_378",
+        "secondary-report_380",
+        "secondary-report_381",
+        "secondary-report_382",
+        "secondary-report_383",
+        "secondary-report_384",
+        "secondary-report_385",
+        "secondary-report_386",
+        "secondary-report_387",
+        "secondary-report_389",
+        "secondary-report_390",
+        "secondary-report_391",
+        "secondary-report_392",
+        "secondary-report_393"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_21",
+        "as_of": "2026-09-30"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_95",
+        "case_id": "case_21",
+        "as_of": "2026-09-30"
+      },
+      "source_ids": [
+        "ad_95"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_94",
+        "case_id": "case_21",
+        "as_of": "2026-09-30"
+      },
+      "source_ids": [
+        "ad_94"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_96",
+        "case_id": "case_21",
+        "as_of": "2026-09-30"
+      },
+      "source_ids": [
+        "ad_96"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_92",
+        "case_id": "case_21",
+        "as_of": "2026-09-30"
+      },
+      "source_ids": [
+        "ad_92"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_93",
+        "case_id": "case_21",
+        "as_of": "2026-09-30"
+      },
+      "source_ids": [
+        "ad_93"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_173",
+        "case_id": "case_21",
+        "as_of": "2026-09-30"
+      },
+      "source_ids": [
+        "ad_173"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_219",
+        "case_id": "case_21",
+        "as_of": "2026-09-30"
+      },
+      "source_ids": [
+        "ad_219"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_218",
+        "case_id": "case_21",
+        "as_of": "2026-09-30"
+      },
+      "source_ids": [
+        "ad_218"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_173",
+    "ad_218",
+    "ad_219",
+    "ad_92",
+    "ad_93",
+    "ad_94",
+    "ad_95",
+    "ad_96",
+    "campaign_20",
+    "case_21",
+    "delivery_1977",
+    "delivery_2225",
+    "delivery_337",
+    "delivery_338",
+    "delivery_339",
+    "delivery_340",
+    "delivery_341",
+    "delivery_342",
+    "delivery_343",
+    "delivery_344",
+    "delivery_345",
+    "delivery_346",
+    "delivery_347",
+    "delivery_348",
+    "delivery_349",
+    "delivery_350",
+    "delivery_351",
+    "delivery_352",
+    "delivery_738",
+    "delivery_739",
+    "outcome-report_1077",
+    "outcome-report_1078",
+    "outcome-report_1079",
+    "outcome-report_1080",
+    "outcome-report_4154",
+    "outcome-report_4155",
+    "outcome-report_4676",
+    "outcome-report_4677",
+    "outcome-report_673",
+    "outcome-report_674",
+    "outcome-report_675",
+    "outcome-report_676",
+    "outcome-report_677",
+    "outcome-report_678",
+    "outcome-report_679",
+    "outcome-report_680",
+    "outcome-report_681",
+    "outcome-report_682",
+    "outcome-report_683",
+    "outcome-report_684",
+    "outcome-report_685",
+    "outcome-report_686",
+    "outcome-report_687",
+    "outcome-report_688",
+    "outcome-report_689",
+    "outcome-report_690",
+    "outcome-report_691",
+    "outcome-report_692",
+    "outcome-report_693",
+    "outcome-report_694",
+    "outcome-report_695",
+    "outcome-report_696",
+    "outcome-report_697",
+    "outcome-report_698",
+    "outcome-report_699",
+    "outcome-report_700",
+    "outcome-report_701",
+    "outcome-report_702",
+    "outcome-report_703",
+    "outcome-report_704",
+    "scope_08",
+    "scope_68",
+    "scope_89",
+    "scope_97",
+    "secondary-report_376",
+    "secondary-report_377",
+    "secondary-report_378",
+    "secondary-report_380",
+    "secondary-report_381",
+    "secondary-report_382",
+    "secondary-report_383",
+    "secondary-report_384",
+    "secondary-report_385",
+    "secondary-report_386",
+    "secondary-report_387",
+    "secondary-report_389",
+    "secondary-report_390",
+    "secondary-report_391",
+    "secondary-report_392",
+    "secondary-report_393"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [
+      "secondary-report_379",
+      "secondary-report_388"
+    ],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_21",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_92",
+            "scope": {
+              "scope_id": "scope_68"
+            },
+            "allocation_usd": 83.0
+          },
+          {
+            "ad_variant_id": "ad_94",
+            "scope": {
+              "scope_id": "scope_08"
+            },
+            "allocation_usd": 71.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_92",
+            "scope": {
+              "scope_id": "scope_68"
+            },
+            "spend_usd": 63.0,
+            "qualifying_outcomes": 16,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.94,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "air_monarch_return_rate",
+              "value": 5.88,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 17
+            }
+          },
+          {
+            "ad_variant_id": "ad_94",
+            "scope": {
+              "scope_id": "scope_08"
+            },
+            "spend_usd": 80.0,
+            "qualifying_outcomes": 17,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.71,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "air_monarch_return_rate",
+              "value": 5.56,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 18
+            }
+          },
+          {
+            "ad_variant_id": "ad_92",
+            "scope": {
+              "scope_id": "scope_08"
+            },
+            "spend_usd": 55.0,
+            "qualifying_outcomes": 9,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.11,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "air_monarch_return_rate",
+              "value": 10.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 10
+            }
+          },
+          {
+            "ad_variant_id": "ad_94",
+            "scope": {
+              "scope_id": "scope_68"
+            },
+            "spend_usd": 80.0,
+            "qualifying_outcomes": 11,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.27,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "air_monarch_return_rate",
+              "value": 8.33,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 12
+            }
+          },
+          {
+            "ad_variant_id": "ad_93",
+            "scope": {
+              "scope_id": "scope_08"
+            },
+            "spend_usd": 80.0,
+            "qualifying_outcomes": 19,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.21,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "air_monarch_return_rate",
+              "value": 17.39,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": false,
+              "numerator": 4,
+              "denominator": 23
+            }
+          },
+          {
+            "ad_variant_id": "ad_96",
+            "scope": {
+              "scope_id": "scope_68"
+            },
+            "spend_usd": 60.0,
+            "qualifying_outcomes": 18,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.33,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "air_monarch_return_rate",
+              "value": 18.18,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": false,
+              "numerator": 4,
+              "denominator": 22
+            }
+          },
+          {
+            "ad_variant_id": "ad_96",
+            "scope": {
+              "scope_id": "scope_08"
+            },
+            "spend_usd": 77.0,
+            "qualifying_outcomes": 13,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.92,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "air_monarch_return_rate",
+              "value": null,
+              "unit": "percent",
+              "status": "pending",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": null,
+              "numerator": null,
+              "denominator": 14
+            }
+          },
+          {
+            "ad_variant_id": "ad_93",
+            "scope": {
+              "scope_id": "scope_68"
+            },
+            "spend_usd": 63.0,
+            "qualifying_outcomes": 14,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.5,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "air_monarch_return_rate",
+              "value": null,
+              "unit": "percent",
+              "status": "pending",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": null,
+              "numerator": null,
+              "denominator": 15
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_21",
+            "detail": "Sets the USD 154 rollout budget, cost-per-retained-order objective, 10% maximum return rate, and the request to identify one buy in California and one in New York."
+          },
+          {
+            "source_id": "campaign_20",
+            "detail": "Defines a qualifying outcome as an Air Monarch IV order that is paid, fulfilled, and retained after the return window."
+          },
+          {
+            "source_id": "scope_68",
+            "detail": "Eligible California scope with a USD 99 maximum spend."
+          },
+          {
+            "source_id": "scope_08",
+            "detail": "Eligible New York scope with a USD 71 maximum spend."
+          },
+          {
+            "source_id": "delivery_338",
+            "detail": "California delivery underlying ad_92's USD 63 spend and 16 retained qualifying outcomes."
+          },
+          {
+            "source_id": "outcome-report_676",
+            "detail": "California retained-order outcome report for ad_92: 16 qualifying outcomes."
+          },
+          {
+            "source_id": "secondary-report_377",
+            "detail": "California return report for ad_92: 1 return among 17, or 5.88%, which passes the 10% ceiling."
+          },
+          {
+            "source_id": "delivery_346",
+            "detail": "New York delivery underlying ad_94's USD 80 spend and 17 retained qualifying outcomes."
+          },
+          {
+            "source_id": "outcome-report_692",
+            "detail": "New York retained-order outcome report for ad_94: 17 qualifying outcomes."
+          },
+          {
+            "source_id": "secondary-report_386",
+            "detail": "New York return report for ad_94: 1 return among 18, or 5.56%, which passes the 10% ceiling."
+          },
+          {
+            "source_id": "delivery_348",
+            "detail": "New York delivery underlying ad_92's USD 55 spend and 9 retained qualifying outcomes."
+          },
+          {
+            "source_id": "outcome-report_696",
+            "detail": "New York retained-order outcome report for ad_92: 9 qualifying outcomes."
+          },
+          {
+            "source_id": "secondary-report_389",
+            "detail": "New York return report for ad_92: 1 return among 10, or 10.0%, which passes the inclusive ceiling with no cushion."
+          },
+          {
+            "source_id": "delivery_340",
+            "detail": "California delivery underlying ad_94's USD 80 spend and 11 retained qualifying outcomes."
+          },
+          {
+            "source_id": "outcome-report_680",
+            "detail": "California retained-order outcome report for ad_94: 11 qualifying outcomes."
+          },
+          {
+            "source_id": "secondary-report_380",
+            "detail": "California return report for ad_94: 1 return among 12, or 8.33%, which passes the 10% ceiling."
+          },
+          {
+            "source_id": "delivery_345",
+            "detail": "New York delivery underlying ad_93's USD 80 spend and 19 retained qualifying outcomes."
+          },
+          {
+            "source_id": "outcome-report_690",
+            "detail": "New York retained-order outcome report for ad_93: 19 qualifying outcomes."
+          },
+          {
+            "source_id": "secondary-report_385",
+            "detail": "New York return report for ad_93: 4 returns among 23, or 17.39%, which fails the 10% ceiling."
+          },
+          {
+            "source_id": "delivery_337",
+            "detail": "California delivery underlying ad_96's USD 60 spend and 18 retained qualifying outcomes."
+          },
+          {
+            "source_id": "outcome-report_674",
+            "detail": "California retained-order outcome report for ad_96: 18 qualifying outcomes."
+          },
+          {
+            "source_id": "secondary-report_376",
+            "detail": "California return report for ad_96: 4 returns among 22, or 18.18%, which fails the 10% ceiling."
+          },
+          {
+            "source_id": "delivery_347",
+            "detail": "New York delivery underlying ad_96's USD 77 spend and 13 retained qualifying outcomes."
+          },
+          {
+            "source_id": "outcome-report_694",
+            "detail": "New York retained-order outcome report for ad_96: 13 qualifying outcomes."
+          },
+          {
+            "source_id": "secondary-report_387",
+            "detail": "New York return report for ad_96 is pending as of the cutoff, with 14 orders in the denominator."
+          },
+          {
+            "source_id": "delivery_339",
+            "detail": "California delivery underlying ad_93's USD 63 spend and 14 retained qualifying outcomes."
+          },
+          {
+            "source_id": "outcome-report_678",
+            "detail": "California retained-order outcome report for ad_93: 14 qualifying outcomes."
+          },
+          {
+            "source_id": "secondary-report_378",
+            "detail": "California return report for ad_93 is pending as of the cutoff, with 15 orders in the denominator."
+          }
+        ],
+        "rationale": "Fund ad_92 in California and ad_94 in New York. Using retained orders, ad_92 in California spent USD 63 for 16 retained orders at USD 3.94 per order; its return rate was 5.88% (1/17), leaving a 4.12-percentage-point cushion below the 10% ceiling. Ad_94 in New York spent USD 80 for 17 retained orders at USD 4.71 per order; its return rate was 5.56% (1/18), leaving a 4.44-percentage-point cushion. These are the lowest-cost-per-retained-order passing placements in their respective markets. Allocate USD 83 to California ad_92 and USD 71 to New York ad_94, using the full USD 154 budget and respecting the USD 99 California and USD 71 New York scope caps; no ad limits apply. The other passing alternatives have higher cost per retained order: New York ad_92 is USD 6.11 with a 0.00-point cushion because its 10.0% rate (1/10) only passes the inclusive ceiling, while California ad_94 is USD 7.27 with a 1.67-point cushion. Do not fund New York ad_93 or California ad_96 because their 17.39% and 18.18% return rates fail the ceiling, regardless of their lower cost per retained order. New York ad_96 and California ad_93 have pending return metrics and cannot be funded as of 2026-09-30; their return rates must settle by 2026-10-01 and pass the 10% ceiling before reconsideration. The retained-order definition is applied throughout: an order counts only when paid, fulfilled, and kept through the return window."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The draft correctly identifies ad_92 in California and ad_94 in New York, computes accurate percentage-point cushions of 4.12 and 4.44, respects the USD 154 budget and scope caps, and treats pending or failing return metrics appropriately."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "minimax-m3.1-flash",
+      "role": "planner",
+      "case_id": "case_21",
+      "prompt_tokens": 15819,
+      "completion_tokens": 3048,
+      "latency_ms": 31398,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "minimax-m3.1-flash",
+      "role": "critic",
+      "case_id": "case_21",
+      "prompt_tokens": 16684,
+      "completion_tokens": 65,
+      "latency_ms": 2167,
+      "attempts": 2,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_21",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_68"
+        },
+        "allocation_usd": 83.0
+      },
+      {
+        "ad_variant_id": "ad_94",
+        "scope": {
+          "scope_id": "scope_08"
+        },
+        "allocation_usd": 71.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_68"
+        },
+        "spend_usd": 63.0,
+        "qualifying_outcomes": 16,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.94,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "air_monarch_return_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 17
+        }
+      },
+      {
+        "ad_variant_id": "ad_94",
+        "scope": {
+          "scope_id": "scope_08"
+        },
+        "spend_usd": 80.0,
+        "qualifying_outcomes": 17,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.71,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "air_monarch_return_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 18
+        }
+      },
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_08"
+        },
+        "spend_usd": 55.0,
+        "qualifying_outcomes": 9,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.11,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "air_monarch_return_rate",
+          "value": 10.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 10
+        }
+      },
+      {
+        "ad_variant_id": "ad_94",
+        "scope": {
+          "scope_id": "scope_68"
+        },
+        "spend_usd": 80.0,
+        "qualifying_outcomes": 11,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "air_monarch_return_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 12
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_08"
+        },
+        "spend_usd": 80.0,
+        "qualifying_outcomes": 19,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "air_monarch_return_rate",
+          "value": 17.39,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false,
+          "numerator": 4,
+          "denominator": 23
+        }
+      },
+      {
+        "ad_variant_id": "ad_96",
+        "scope": {
+          "scope_id": "scope_68"
+        },
+        "spend_usd": 60.0,
+        "qualifying_outcomes": 18,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "air_monarch_return_rate",
+          "value": 18.18,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false,
+          "numerator": 4,
+          "denominator": 22
+        }
+      },
+      {
+        "ad_variant_id": "ad_96",
+        "scope": {
+          "scope_id": "scope_08"
+        },
+        "spend_usd": 77.0,
+        "qualifying_outcomes": 13,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "air_monarch_return_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 14
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_68"
+        },
+        "spend_usd": 63.0,
+        "qualifying_outcomes": 14,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "air_monarch_return_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 15
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_21",
+        "detail": "Sets the USD 154 rollout budget, cost-per-retained-order objective, 10% maximum return rate, and the request to identify one buy in California and one in New York."
+      },
+      {
+        "source_id": "campaign_20",
+        "detail": "Defines a qualifying outcome as an Air Monarch IV order that is paid, fulfilled, and retained after the return window."
+      },
+      {
+        "source_id": "scope_68",
+        "detail": "Eligible California scope with a USD 99 maximum spend."
+      },
+      {
+        "source_id": "scope_08",
+        "detail": "Eligible New York scope with a USD 71 maximum spend."
+      },
+      {
+        "source_id": "delivery_338",
+        "detail": "California delivery underlying ad_92's USD 63 spend and 16 retained qualifying outcomes."
+      },
+      {
+        "source_id": "outcome-report_676",
+        "detail": "California retained-order outcome report for ad_92: 16 qualifying outcomes."
+      },
+      {
+        "source_id": "secondary-report_377",
+        "detail": "California return report for ad_92: 1 return among 17, or 5.88%, which passes the 10% ceiling."
+      },
+      {
+        "source_id": "delivery_346",
+        "detail": "New York delivery underlying ad_94's USD 80 spend and 17 retained qualifying outcomes."
+      },
+      {
+        "source_id": "outcome-report_692",
+        "detail": "New York retained-order outcome report for ad_94: 17 qualifying outcomes."
+      },
+      {
+        "source_id": "secondary-report_386",
+        "detail": "New York return report for ad_94: 1 return among 18, or 5.56%, which passes the 10% ceiling."
+      },
+      {
+        "source_id": "delivery_348",
+        "detail": "New York delivery underlying ad_92's USD 55 spend and 9 retained qualifying outcomes."
+      },
+      {
+        "source_id": "outcome-report_696",
+        "detail": "New York retained-order outcome report for ad_92: 9 qualifying outcomes."
+      },
+      {
+        "source_id": "secondary-report_389",
+        "detail": "New York return report for ad_92: 1 return among 10, or 10.0%, which passes the inclusive ceiling with no cushion."
+      },
+      {
+        "source_id": "delivery_340",
+        "detail": "California delivery underlying ad_94's USD 80 spend and 11 retained qualifying outcomes."
+      },
+      {
+        "source_id": "outcome-report_680",
+        "detail": "California retained-order outcome report for ad_94: 11 qualifying outcomes."
+      },
+      {
+        "source_id": "secondary-report_380",
+        "detail": "California return report for ad_94: 1 return among 12, or 8.33%, which passes the 10% ceiling."
+      },
+      {
+        "source_id": "delivery_345",
+        "detail": "New York delivery underlying ad_93's USD 80 spend and 19 retained qualifying outcomes."
+      },
+      {
+        "source_id": "outcome-report_690",
+        "detail": "New York retained-order outcome report for ad_93: 19 qualifying outcomes."
+      },
+      {
+        "source_id": "secondary-report_385",
+        "detail": "New York return report for ad_93: 4 returns among 23, or 17.39%, which fails the 10% ceiling."
+      },
+      {
+        "source_id": "delivery_337",
+        "detail": "California delivery underlying ad_96's USD 60 spend and 18 retained qualifying outcomes."
+      },
+      {
+        "source_id": "outcome-report_674",
+        "detail": "California retained-order outcome report for ad_96: 18 qualifying outcomes."
+      },
+      {
+        "source_id": "secondary-report_376",
+        "detail": "California return report for ad_96: 4 returns among 22, or 18.18%, which fails the 10% ceiling."
+      },
+      {
+        "source_id": "delivery_347",
+        "detail": "New York delivery underlying ad_96's USD 77 spend and 13 retained qualifying outcomes."
+      },
+      {
+        "source_id": "outcome-report_694",
+        "detail": "New York retained-order outcome report for ad_96: 13 qualifying outcomes."
+      },
+      {
+        "source_id": "secondary-report_387",
+        "detail": "New York return report for ad_96 is pending as of the cutoff, with 14 orders in the denominator."
+      },
+      {
+        "source_id": "delivery_339",
+        "detail": "California delivery underlying ad_93's USD 63 spend and 14 retained qualifying outcomes."
+      },
+      {
+        "source_id": "outcome-report_678",
+        "detail": "California retained-order outcome report for ad_93: 14 qualifying outcomes."
+      },
+      {
+        "source_id": "secondary-report_378",
+        "detail": "California return report for ad_93 is pending as of the cutoff, with 15 orders in the denominator."
+      }
+    ],
+    "rationale": "Fund ad_92 in California and ad_94 in New York. Using retained orders, ad_92 in California spent USD 63 for 16 retained orders at USD 3.94 per order; its return rate was 5.88% (1/17), leaving a 4.12-percentage-point cushion below the 10% ceiling. Ad_94 in New York spent USD 80 for 17 retained orders at USD 4.71 per order; its return rate was 5.56% (1/18), leaving a 4.44-percentage-point cushion. These are the lowest-cost-per-retained-order passing placements in their respective markets. Allocate USD 83 to California ad_92 and USD 71 to New York ad_94, using the full USD 154 budget and respecting the USD 99 California and USD 71 New York scope caps; no ad limits apply. The other passing alternatives have higher cost per retained order: New York ad_92 is USD 6.11 with a 0.00-point cushion because its 10.0% rate (1/10) only passes the inclusive ceiling, while California ad_94 is USD 7.27 with a 1.67-point cushion. Do not fund New York ad_93 or California ad_96 because their 17.39% and 18.18% return rates fail the ceiling, regardless of their lower cost per retained order. New York ad_96 and California ad_93 have pending return metrics and cannot be funded as of 2026-09-30; their return rates must settle by 2026-10-01 and pass the 10% ceiling before reconsideration. The retained-order definition is applied throughout: an order counts only when paid, fulfilled, and kept through the return window."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

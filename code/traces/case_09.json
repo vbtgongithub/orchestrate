@@ -1,0 +1,814 @@
+{
+  "case_id": "case_09",
+  "request": {
+    "case_id": "case_09",
+    "campaign_id": "campaign_08",
+    "question": "The Apple team wants to reuse one trade-in message across California and New York. Price the bookings independently, then pull the actual copy and cost per eligible estimate for the variant you would run in each market. The client wants to see what the two selected messages emphasize. Count the first completed trade-in estimate for a supported device and condition.",
+    "as_of": "2026-11-07",
+    "decision_deadline": "2026-11-11",
+    "budget_usd": "200.0",
+    "objective": "cost_per_outcome",
+    "success_event": "first_completed_eligible_trade_in_estimate",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "trade_in_estimate_disqualification_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "12"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_08"
+      },
+      "source_ids": [
+        "campaign_08"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_09",
+        "campaign_id": "campaign_08",
+        "as_of": "2026-11-07"
+      },
+      "source_ids": [
+        "ad_154",
+        "ad_155",
+        "ad_214",
+        "ad_215",
+        "ad_37",
+        "ad_38",
+        "ad_39",
+        "ad_40",
+        "campaign_08",
+        "case_09",
+        "delivery_137",
+        "delivery_138",
+        "delivery_139",
+        "delivery_140",
+        "delivery_141",
+        "delivery_142",
+        "delivery_143",
+        "delivery_144",
+        "delivery_145",
+        "delivery_146",
+        "delivery_147",
+        "delivery_148",
+        "delivery_149",
+        "delivery_150",
+        "delivery_151",
+        "delivery_152",
+        "outcome-report_273",
+        "outcome-report_274",
+        "outcome-report_275",
+        "outcome-report_276",
+        "outcome-report_277",
+        "outcome-report_278",
+        "outcome-report_279",
+        "outcome-report_280",
+        "outcome-report_281",
+        "outcome-report_282",
+        "outcome-report_283",
+        "outcome-report_284",
+        "outcome-report_285",
+        "outcome-report_286",
+        "outcome-report_287",
+        "outcome-report_288",
+        "outcome-report_289",
+        "outcome-report_290",
+        "outcome-report_291",
+        "outcome-report_292",
+        "outcome-report_293",
+        "outcome-report_294",
+        "outcome-report_295",
+        "outcome-report_296",
+        "outcome-report_297",
+        "outcome-report_298",
+        "outcome-report_299",
+        "outcome-report_300",
+        "outcome-report_301",
+        "outcome-report_302",
+        "outcome-report_303",
+        "outcome-report_304",
+        "scope_11",
+        "scope_118",
+        "scope_65",
+        "scope_90",
+        "secondary-report_152",
+        "secondary-report_153",
+        "secondary-report_154",
+        "secondary-report_156",
+        "secondary-report_157",
+        "secondary-report_158",
+        "secondary-report_159",
+        "secondary-report_160",
+        "secondary-report_161",
+        "secondary-report_162",
+        "secondary-report_163",
+        "secondary-report_165",
+        "secondary-report_166",
+        "secondary-report_167",
+        "secondary-report_168",
+        "secondary-report_169"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_09",
+        "as_of": "2026-11-07"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_37",
+        "case_id": "case_09",
+        "as_of": "2026-11-07"
+      },
+      "source_ids": [
+        "ad_37"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_40",
+        "case_id": "case_09",
+        "as_of": "2026-11-07"
+      },
+      "source_ids": [
+        "ad_40"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_38",
+        "case_id": "case_09",
+        "as_of": "2026-11-07"
+      },
+      "source_ids": [
+        "ad_38"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_39",
+        "case_id": "case_09",
+        "as_of": "2026-11-07"
+      },
+      "source_ids": [
+        "ad_39"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_154",
+        "case_id": "case_09",
+        "as_of": "2026-11-07"
+      },
+      "source_ids": [
+        "ad_154"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_155",
+        "case_id": "case_09",
+        "as_of": "2026-11-07"
+      },
+      "source_ids": [
+        "ad_155"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_214",
+        "case_id": "case_09",
+        "as_of": "2026-11-07"
+      },
+      "source_ids": [
+        "ad_214"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_215",
+        "case_id": "case_09",
+        "as_of": "2026-11-07"
+      },
+      "source_ids": [
+        "ad_215"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_154",
+    "ad_155",
+    "ad_214",
+    "ad_215",
+    "ad_37",
+    "ad_38",
+    "ad_39",
+    "ad_40",
+    "campaign_08",
+    "case_09",
+    "delivery_137",
+    "delivery_138",
+    "delivery_139",
+    "delivery_140",
+    "delivery_141",
+    "delivery_142",
+    "delivery_143",
+    "delivery_144",
+    "delivery_145",
+    "delivery_146",
+    "delivery_147",
+    "delivery_148",
+    "delivery_149",
+    "delivery_150",
+    "delivery_151",
+    "delivery_152",
+    "outcome-report_273",
+    "outcome-report_274",
+    "outcome-report_275",
+    "outcome-report_276",
+    "outcome-report_277",
+    "outcome-report_278",
+    "outcome-report_279",
+    "outcome-report_280",
+    "outcome-report_281",
+    "outcome-report_282",
+    "outcome-report_283",
+    "outcome-report_284",
+    "outcome-report_285",
+    "outcome-report_286",
+    "outcome-report_287",
+    "outcome-report_288",
+    "outcome-report_289",
+    "outcome-report_290",
+    "outcome-report_291",
+    "outcome-report_292",
+    "outcome-report_293",
+    "outcome-report_294",
+    "outcome-report_295",
+    "outcome-report_296",
+    "outcome-report_297",
+    "outcome-report_298",
+    "outcome-report_299",
+    "outcome-report_300",
+    "outcome-report_301",
+    "outcome-report_302",
+    "outcome-report_303",
+    "outcome-report_304",
+    "scope_11",
+    "scope_118",
+    "scope_65",
+    "scope_90",
+    "secondary-report_152",
+    "secondary-report_153",
+    "secondary-report_154",
+    "secondary-report_156",
+    "secondary-report_157",
+    "secondary-report_158",
+    "secondary-report_159",
+    "secondary-report_160",
+    "secondary-report_161",
+    "secondary-report_162",
+    "secondary-report_163",
+    "secondary-report_165",
+    "secondary-report_166",
+    "secondary-report_167",
+    "secondary-report_168",
+    "secondary-report_169"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [
+      "secondary-report_155",
+      "secondary-report_164"
+    ],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_09",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_38",
+            "scope": {
+              "scope_id": "scope_118"
+            },
+            "allocation_usd": 98.0
+          },
+          {
+            "ad_variant_id": "ad_38",
+            "scope": {
+              "scope_id": "scope_90"
+            },
+            "allocation_usd": 66.0
+          }
+        ],
+        "unallocated_budget_usd": 36.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_38",
+            "scope": {
+              "scope_id": "scope_118"
+            },
+            "spend_usd": 59.0,
+            "qualifying_outcomes": 18,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.28,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "trade_in_estimate_disqualification_rate",
+              "value": 5.26,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 19
+            }
+          },
+          {
+            "ad_variant_id": "ad_38",
+            "scope": {
+              "scope_id": "scope_90"
+            },
+            "spend_usd": 58.0,
+            "qualifying_outcomes": 13,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.46,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "trade_in_estimate_disqualification_rate",
+              "value": 7.14,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 14
+            }
+          },
+          {
+            "ad_variant_id": "ad_40",
+            "scope": {
+              "scope_id": "scope_118"
+            },
+            "spend_usd": 50.0,
+            "qualifying_outcomes": 13,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.85,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "trade_in_estimate_disqualification_rate",
+              "value": 7.14,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 14
+            }
+          },
+          {
+            "ad_variant_id": "ad_40",
+            "scope": {
+              "scope_id": "scope_90"
+            },
+            "spend_usd": 73.0,
+            "qualifying_outcomes": 17,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.29,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "trade_in_estimate_disqualification_rate",
+              "value": 5.56,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 18
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "campaign_08",
+            "detail": "Campaign brief outlining objectives, budget, and scope for California and New York."
+          },
+          {
+            "source_id": "scope_118",
+            "detail": "Eligible California scope for eligible trade-in device owners with a max spend cap of USD 98.0."
+          },
+          {
+            "source_id": "scope_90",
+            "detail": "Eligible New York scope for eligible trade-in device owners with a max spend cap of USD 66.0."
+          },
+          {
+            "source_id": "scope_11",
+            "detail": "Ineligible scope in California."
+          },
+          {
+            "source_id": "scope_65",
+            "detail": "Ineligible scope in New York."
+          },
+          {
+            "source_id": "ad_38",
+            "detail": "Ad variant emphasizing upgrading and checking the trade-in estimate for current iPhone."
+          },
+          {
+            "source_id": "delivery_138",
+            "detail": "Historical delivery for ad_38 in scope_118 (California)."
+          },
+          {
+            "source_id": "delivery_148",
+            "detail": "Historical delivery for ad_38 in scope_90 (New York)."
+          }
+        ],
+        "rationale": "Eligible scopes for this campaign are restricted to scope_118 (California, max spend cap USD 98.0) and scope_90 (New York, max spend cap USD 66.0); scopes scope_11 and scope_65 are marked ineligible. Across the eligible target audiences, the client wants to reuse one trade-in message. Evaluating variant performance among options meeting the secondary disqualqualification rate limit (<= 12%), variant ad_38 successfully passes the disqualification rate limit in both California (5.26%) and New York (7.14%). In California (scope_118), ad_38 achieved a confirmed cost per outcome of USD 3.28 and is booked up to its max cap of USD 98.0. In New York (scope_90), ad_38 achieved a confirmed cost per outcome of USD 4.46 and is booked up to its max cap of USD 66.0. Total allocated budget equals USD 164.0 ($98.0 + $66.0), leaving $36.0 unallocated out of the $200.0 budget due to scope expenditure caps. Variant ad_38 emphasizes checking the trade-in estimate for your current iPhone based on its model and condition ('Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.')."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "schema_or_completeness",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The question asks for the actual copy and what the two selected messages emphasize for each market, but the rationale only quotes and describes ad_38's copy. It never provides the New York selected message's copy or emphasis, even though the plan books ad_38 in both scope_118 (California) and scope_90 (New York).",
+            "suggested_fix": "State the selected message for each market explicitly. For California (scope_118) and New York (scope_90), both selections are ad_38, so quote ad_38's copy verbatim in each market: \"Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.\" and note that both messages emphasize upgrading and checking the trade-in estimate for the current iPhone based on model and condition (CTA: \"Shop Now\")."
+          },
+          {
+            "category": "creative_citation",
+            "severity": "blocker",
+            "field": "creative_recommendations_json",
+            "description": "The question explicitly requests the actual copy for the variant selected in each market, but creative_recommendations_json is empty. The deterministic creatives output contains the exact ad_copy and CTA for ad_38, so the requested creative content is available and must be surfaced.",
+            "suggested_fix": "Populate creative_recommendations_json with one entry per selected market (ad_38 in scope_118 and ad_38 in scope_90), each with element \"ad_copy\", proposed_change quoting the existing copy verbatim (\"Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.\"), reference \"ad_38\", reason describing the emphasis (upgrade prompt plus model/condition-based trade-in estimate), and source_id \"ad_38\". Set ad_variant_id to \"ad_38\" (not null) since these are existing variants."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "decision_metrics_json",
+            "description": "The question asks for the cost per eligible estimate for the variant selected in each market, but decision_metrics_json lists four rows (ad_38 and ad_40 in both scopes) without identifying which rows are the selected/booked variants. This makes the per-market selected cost-per-outcome ambiguous and includes non-selected rows (ad_40) that are not funded.",
+            "suggested_fix": "Restrict decision_metrics_json to the two funded selections: ad_38/scope_118 (spend_usd 59.0, qualifying_outcomes 18, primary 3.28 USD, secondary 5.26% confirmed meets_limit true) and ad_38/scope_90 (spend_usd 58.0, qualifying_outcomes 13, primary 4.46 USD, secondary 7.14% confirmed meets_limit true). If ad_40 rows are retained as alternatives, label them clearly as unfunded alternatives and state the selected cost per eligible estimate for each market in the rationale."
+          },
+          {
+            "category": "schema_or_completeness",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The rationale does not explicitly address the qualifying-outcome definition requested in the question: \"Count the first completed trade-in estimate for a supported device and condition.\" It cites qualifying_outcomes only implicitly through cost-per-outcome figures and never confirms that the counted outcomes are first completed eligible trade-in estimates for supported devices and conditions.",
+            "suggested_fix": "Add an explicit statement that the qualifying_outcomes counts (18 for ad_38/scope_118 and 13 for ad_38/scope_90) represent the first completed trade-in estimate for a supported device and condition, per the campaign brief's qualifying-outcome definition, and that cost per eligible estimate is spend_usd divided by those counts (59.0/18 = 3.28 and 58.0/13 = 4.46)."
+          }
+        ],
+        "summary": "Budget math, caps, secondary-limit compliance, and as_of handling are correct, but the plan fails to deliver the requested per-market copy/emphasis and selected cost-per-eligible-estimate detail, leaving creative_recommendations_json empty and decision_metrics_json ambiguous."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_09",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_38",
+            "scope": {
+              "scope_id": "scope_118"
+            },
+            "allocation_usd": 98.0
+          },
+          {
+            "ad_variant_id": "ad_38",
+            "scope": {
+              "scope_id": "scope_90"
+            },
+            "allocation_usd": 66.0
+          }
+        ],
+        "unallocated_budget_usd": 36.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_38",
+            "scope": {
+              "scope_id": "scope_118"
+            },
+            "spend_usd": 59.0,
+            "qualifying_outcomes": 18,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.28,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "trade_in_estimate_disqualification_rate",
+              "value": 5.26,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 19
+            }
+          },
+          {
+            "ad_variant_id": "ad_38",
+            "scope": {
+              "scope_id": "scope_90"
+            },
+            "spend_usd": 58.0,
+            "qualifying_outcomes": 13,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.46,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "trade_in_estimate_disqualification_rate",
+              "value": 7.14,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 12.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 14
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_38",
+            "element": "ad_copy",
+            "proposed_change": "Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.",
+            "reference": "ad_38",
+            "reason": "Selected message for California (scope_118) emphasizes upgrading and checking the trade-in estimate for the current iPhone based on model and condition, with CTA 'Shop Now'.",
+            "source_id": "ad_38"
+          },
+          {
+            "ad_variant_id": "ad_38",
+            "element": "ad_copy",
+            "proposed_change": "Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.",
+            "reference": "ad_38",
+            "reason": "Selected message for New York (scope_90) emphasizes upgrading and checking the trade-in estimate for the current iPhone based on model and condition, with CTA 'Shop Now'.",
+            "source_id": "ad_38"
+          }
+        ],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "campaign_08",
+            "detail": "Campaign brief outlining objectives, budget, and scope for California and New York."
+          },
+          {
+            "source_id": "scope_118",
+            "detail": "Eligible California scope for eligible trade-in device owners with a max spend cap of USD 98.0."
+          },
+          {
+            "source_id": "scope_90",
+            "detail": "Eligible New York scope for eligible trade-in device owners with a max spend cap of USD 66.0."
+          },
+          {
+            "source_id": "scope_11",
+            "detail": "Ineligible scope in California."
+          },
+          {
+            "source_id": "scope_65",
+            "detail": "Ineligible scope in New York."
+          },
+          {
+            "source_id": "ad_38",
+            "detail": "Ad variant emphasizing upgrading and checking the trade-in estimate for current iPhone."
+          },
+          {
+            "source_id": "delivery_138",
+            "detail": "Historical delivery for ad_38 in scope_118 (California)."
+          },
+          {
+            "source_id": "delivery_148",
+            "detail": "Historical delivery for ad_38 in scope_90 (New York)."
+          }
+        ],
+        "rationale": "Eligible scopes for this campaign are restricted to scope_118 (California, max spend cap USD 98.0) and scope_90 (New York, max spend cap USD 66.0); scopes scope_11 and scope_65 are marked ineligible. Across the eligible target audiences, the client wants to reuse one trade-in message. Evaluating variant performance among options meeting the secondary disqualification rate limit (<= 12%), variant ad_38 successfully passes the disqualification rate limit in both California (5.26%, 1/19) and New York (7.14%, 1/14). In California (scope_118), ad_38 achieved a confirmed cost per outcome of USD 3.28 (spend 59.0 / 18 qualifying outcomes) and is booked up to its max cap of USD 98.0. In New York (scope_90), ad_38 achieved a confirmed cost per outcome of USD 4.46 (spend 58.0 / 13 qualifying outcomes) and is booked up to its max cap of USD 66.0. Total allocated budget equals USD 164.0 ($98.0 + $66.0), leaving $36.0 unallocated out of the $200.0 budget due to scope expenditure caps. The qualifying outcomes counted (18 for ad_38/scope_118 and 13 for ad_38/scope_90) represent the first completed trade-in estimate for a supported device and condition, per the campaign brief's qualifying-outcome definition. The selected message in both markets is ad_38 with copy: \"Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.\" (CTA: \"Shop Now\"). This message emphasizes prompting an upgrade consideration and directing users to check a trade-in estimate specific to their current iPhone's model and condition."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The campaign plan correctly follows all guidelines, satisfies budget and eligibility constraints, meets secondary limit requirements, and accurately cites creative copy and metrics."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-flash-lite",
+      "role": "planner",
+      "case_id": "case_09",
+      "prompt_tokens": 16420,
+      "completion_tokens": 1692,
+      "latency_ms": 49180,
+      "attempts": 4,
+      "ok": true
+    },
+    {
+      "model": "minimax-m3.1-flash",
+      "role": "critic",
+      "case_id": "case_09",
+      "prompt_tokens": 13955,
+      "completion_tokens": 868,
+      "latency_ms": 11180,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "nemotron-3-ultra-550b",
+      "role": "repair",
+      "case_id": "case_09",
+      "prompt_tokens": 18493,
+      "completion_tokens": 1704,
+      "latency_ms": 23834,
+      "attempts": 3,
+      "ok": true
+    },
+    {
+      "model": "gemini-flash-lite",
+      "role": "critic",
+      "case_id": "case_09",
+      "prompt_tokens": 16317,
+      "completion_tokens": 49,
+      "latency_ms": 1161,
+      "attempts": 3,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_09",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_118"
+        },
+        "allocation_usd": 98.0
+      },
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_90"
+        },
+        "allocation_usd": 66.0
+      }
+    ],
+    "unallocated_budget_usd": 36.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_118"
+        },
+        "spend_usd": 59.0,
+        "qualifying_outcomes": 18,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "trade_in_estimate_disqualification_rate",
+          "value": 5.26,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 19
+        }
+      },
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_90"
+        },
+        "spend_usd": 58.0,
+        "qualifying_outcomes": 13,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.46,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "trade_in_estimate_disqualification_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 14
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_38",
+        "element": "ad_copy",
+        "proposed_change": "Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.",
+        "reference": "ad_38",
+        "reason": "Selected message for California (scope_118) emphasizes upgrading and checking the trade-in estimate for the current iPhone based on model and condition, with CTA 'Shop Now'.",
+        "source_id": "ad_38"
+      },
+      {
+        "ad_variant_id": "ad_38",
+        "element": "ad_copy",
+        "proposed_change": "Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.",
+        "reference": "ad_38",
+        "reason": "Selected message for New York (scope_90) emphasizes upgrading and checking the trade-in estimate for the current iPhone based on model and condition, with CTA 'Shop Now'.",
+        "source_id": "ad_38"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "campaign_08",
+        "detail": "Campaign brief outlining objectives, budget, and scope for California and New York."
+      },
+      {
+        "source_id": "scope_118",
+        "detail": "Eligible California scope for eligible trade-in device owners with a max spend cap of USD 98.0."
+      },
+      {
+        "source_id": "scope_90",
+        "detail": "Eligible New York scope for eligible trade-in device owners with a max spend cap of USD 66.0."
+      },
+      {
+        "source_id": "scope_11",
+        "detail": "Ineligible scope in California."
+      },
+      {
+        "source_id": "scope_65",
+        "detail": "Ineligible scope in New York."
+      },
+      {
+        "source_id": "ad_38",
+        "detail": "Ad variant emphasizing upgrading and checking the trade-in estimate for current iPhone."
+      },
+      {
+        "source_id": "delivery_138",
+        "detail": "Historical delivery for ad_38 in scope_118 (California)."
+      },
+      {
+        "source_id": "delivery_148",
+        "detail": "Historical delivery for ad_38 in scope_90 (New York)."
+      }
+    ],
+    "rationale": "Eligible scopes for this campaign are restricted to scope_118 (California, max spend cap USD 98.0) and scope_90 (New York, max spend cap USD 66.0); scopes scope_11 and scope_65 are marked ineligible. Across the eligible target audiences, the client wants to reuse one trade-in message. Evaluating variant performance among options meeting the secondary disqualification rate limit (<= 12%), variant ad_38 successfully passes the disqualification rate limit in both California (5.26%, 1/19) and New York (7.14%, 1/14). In California (scope_118), ad_38 achieved a confirmed cost per outcome of USD 3.28 (spend 59.0 / 18 qualifying outcomes) and is booked up to its max cap of USD 98.0. In New York (scope_90), ad_38 achieved a confirmed cost per outcome of USD 4.46 (spend 58.0 / 13 qualifying outcomes) and is booked up to its max cap of USD 66.0. Total allocated budget equals USD 164.0 ($98.0 + $66.0), leaving $36.0 unallocated out of the $200.0 budget due to scope expenditure caps. The qualifying outcomes counted (18 for ad_38/scope_118 and 13 for ad_38/scope_90) represent the first completed trade-in estimate for a supported device and condition, per the campaign brief's qualifying-outcome definition. The selected message in both markets is ad_38 with copy: \"Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.\" (CTA: \"Shop Now\"). This message emphasizes prompting an upgrade consideration and directing users to check a trade-in estimate specific to their current iPhone's model and condition."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

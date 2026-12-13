@@ -1,0 +1,906 @@
+{
+  "case_id": "case_32",
+  "request": {
+    "case_id": "case_32",
+    "campaign_id": "campaign_22",
+    "question": "CHAGEE's designer says the single-cup framing caused the Los Angeles lift. Recover the observed difference in fulfilled pickups at equal spend from the finished test. Decide which still to use for the existing $40 and specify a follow-up that can isolate the framing claim. Use fulfilled orders for the advertised tiramisu drinks, with each paid pickup counted once.",
+    "as_of": "2026-07-12",
+    "decision_deadline": "2026-07-14",
+    "budget_usd": "40",
+    "objective": "cost_per_outcome",
+    "success_event": "fulfilled_paid_featured_tiramisu_drink_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "paid_pickup_cancellation_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_22"
+      },
+      "source_ids": [
+        "campaign_22"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_32",
+        "campaign_id": "campaign_22",
+        "as_of": "2026-07-12"
+      },
+      "source_ids": [
+        "ab-test_32",
+        "ad_101",
+        "ad_102",
+        "ad_103",
+        "ad_104",
+        "ad_105",
+        "ad_106",
+        "ad_175",
+        "ad_176",
+        "campaign_22",
+        "case_32",
+        "delivery_517",
+        "delivery_518",
+        "outcome-report_1033",
+        "outcome-report_1034",
+        "outcome-report_1035",
+        "outcome-report_1036",
+        "scope_123",
+        "secondary-report_578",
+        "secondary-report_579"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_32",
+        "as_of": "2026-07-12"
+      },
+      "source_ids": [
+        "ab-test_32"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_104",
+        "case_id": "case_32",
+        "as_of": "2026-07-12"
+      },
+      "source_ids": [
+        "ad_104"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_106",
+        "case_id": "case_32",
+        "as_of": "2026-07-12"
+      },
+      "source_ids": [
+        "ad_106"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_105",
+        "case_id": "case_32",
+        "as_of": "2026-07-12"
+      },
+      "source_ids": [
+        "ad_105"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_101",
+        "case_id": "case_32",
+        "as_of": "2026-07-12"
+      },
+      "source_ids": [
+        "ad_101"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_102",
+        "case_id": "case_32",
+        "as_of": "2026-07-12"
+      },
+      "source_ids": [
+        "ad_102"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_103",
+        "case_id": "case_32",
+        "as_of": "2026-07-12"
+      },
+      "source_ids": [
+        "ad_103"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_175",
+        "case_id": "case_32",
+        "as_of": "2026-07-12"
+      },
+      "source_ids": [
+        "ad_175"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_176",
+        "case_id": "case_32",
+        "as_of": "2026-07-12"
+      },
+      "source_ids": [
+        "ad_176"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ab-test_32",
+    "ad_101",
+    "ad_102",
+    "ad_103",
+    "ad_104",
+    "ad_105",
+    "ad_106",
+    "ad_175",
+    "ad_176",
+    "campaign_22",
+    "case_32",
+    "delivery_517",
+    "delivery_518",
+    "outcome-report_1033",
+    "outcome-report_1034",
+    "outcome-report_1035",
+    "outcome-report_1036",
+    "scope_123",
+    "secondary-report_578",
+    "secondary-report_579"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_32",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_102",
+            "scope": {
+              "scope_id": "scope_123"
+            },
+            "allocation_usd": 40.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_102",
+            "scope": {
+              "scope_id": "scope_123"
+            },
+            "spend_usd": 36.0,
+            "qualifying_outcomes": 18,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.0,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "paid_pickup_cancellation_rate",
+              "value": 2.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 2,
+              "denominator": 100
+            }
+          },
+          {
+            "ad_variant_id": "ad_101",
+            "scope": {
+              "scope_id": "scope_123"
+            },
+            "spend_usd": 36.0,
+            "qualifying_outcomes": 12,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.0,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "paid_pickup_cancellation_rate",
+              "value": 3.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 3,
+              "denominator": 100
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_102",
+            "element": "product image",
+            "proposed_change": "Use single-cup framing showing Da Hong Pao oolong with layered drink and cocoa dusting, avoiding cluttered carousel layout",
+            "reference": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+            "reason": "The single-cup image (ad_102) achieved 18 outcomes at $2 CPA vs 12 outcomes at $3 CPA for the two-cup image (ad_101), supporting the designer's claim that single-cup framing drives higher conversion",
+            "source_id": "ad_102"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_32",
+            "arms": [
+              "Arm A (Control): single-cup Da Hong Pao image",
+              "Arm B (Treatment): two-cup image with both flavors"
+            ],
+            "varied": [
+              "product image composition - single cup vs two cups showing different tiramisu drinks"
+            ],
+            "held_fixed": [
+              "audience (adults in participating shops' pickup areas)",
+              "placement (Facebook feed)",
+              "caption",
+              "total arm spend ($36)"
+            ],
+            "finding": "Arm A (single-cup) achieved 18 fulfilled orders at $2 CPA with 2% cancellation rate; Arm B (two-cup) achieved 12 fulfilled orders at $3 CPA with 3% cancellation rate. The single-cup framing outperformed the two-cup framing by 50% in outcomes and 33% in CPA efficiency, both passing the 8% cancellation rate limit.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_32",
+            "detail": "Objective, budget ($40), and secondary limit (8% cancellation rate)."
+          },
+          {
+            "source_id": "campaign_22",
+            "detail": "Campaign brief for tiramisu teas launch."
+          },
+          {
+            "source_id": "ab-test_32",
+            "detail": "A/B test comparing single-cup vs two-cup image framing."
+          },
+          {
+            "source_id": "ad_102",
+            "detail": "Single-cup Da Hong Pao image variant with 18 outcomes at $2 CPA."
+          },
+          {
+            "source_id": "ad_101",
+            "detail": "Two-cup image variant with 12 outcomes at $3 CPA."
+          },
+          {
+            "source_id": "scope_123",
+            "detail": "Los Angeles scope with $40 max spend cap."
+          }
+        ],
+        "rationale": "The A/B test (ab-test_32) shows a 6-order difference (18 vs 12) at equal $36 spend, recovering the observed lift of 6 fulfilled pickups. Arm A (single-cup Da Hong Pao image, ad_102) should be used for the $40 budget allocation as it achieves the lowest cost per outcome ($2) while passing the 8% cancellation rate limit (2%). The full $40 scope cap is allocated to ad_102. To isolate the framing claim, a follow-up test should run ad_102 against a new variant using the matcha single-cup image (keeping all other elements identical) to determine if the flavor depiction or cup composition drives the lift."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [
+        "WARN ab-test_32 lists arms ['Arm A (Control): single-cup Da Hong Pao image', 'Arm B (Treatment): two-cup image with both flavors'] not recorded in the test"
+      ],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "comparison_logic",
+            "severity": "blocker",
+            "field": "comparisons_json",
+            "description": "The comparison 'ab-test_32' lists arms that are not recorded in the test. The arms should be represented with the exact 'comparison_id' and 'arms'.",
+            "suggested_fix": "Update the 'arms' field in 'comparisons_json' to match the exact 'arms' in the 'ab-test_32' test."
+          }
+        ],
+        "summary": "The draft plan has a critical issue with the comparison logic, specifically the representation of arms in the 'ab-test_32' test."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_32",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_102",
+            "scope": {
+              "scope_id": "scope_123"
+            },
+            "allocation_usd": 40.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_102",
+            "scope": {
+              "scope_id": "scope_123"
+            },
+            "spend_usd": 36.0,
+            "qualifying_outcomes": 18,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.0,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "paid_pickup_cancellation_rate",
+              "value": 2.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 2,
+              "denominator": 100
+            }
+          },
+          {
+            "ad_variant_id": "ad_101",
+            "scope": {
+              "scope_id": "scope_123"
+            },
+            "spend_usd": 36.0,
+            "qualifying_outcomes": 12,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.0,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "paid_pickup_cancellation_rate",
+              "value": 3.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 3,
+              "denominator": 100
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_102",
+            "element": "product image",
+            "proposed_change": "Use single-cup framing showing Da Hong Pao oolong with layered drink and cocoa dusting, avoiding cluttered carousel layout",
+            "reference": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+            "reason": "The single-cup image (ad_102) achieved 18 outcomes at $2 CPA vs 12 outcomes at $3 CPA for the two-cup image (ad_101), supporting the designer's claim that single-cup framing drives higher conversion",
+            "source_id": "ad_102"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_32",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "product image composition - single cup (Da Hong Pao) vs two cups showing both flavors"
+            ],
+            "held_fixed": [
+              "audience (adults in participating shops' pickup areas)",
+              "placement (Facebook feed)",
+              "caption",
+              "total arm spend ($36)"
+            ],
+            "finding": "Arm A (arm_01, single-cup Da Hong Pao image, ad_102) achieved 18 fulfilled orders at $2 CPA with 2% cancellation rate; Arm B (arm_02, two-cup image, ad_101) achieved 12 fulfilled orders at $3 CPA with 3% cancellation rate. The single-cup framing outperformed the two-cup framing by 6 orders (50% more) and 33% lower CPA, both passing the 8% cancellation rate limit.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_32",
+            "detail": "Objective, budget ($40), and secondary limit (8% cancellation rate)."
+          },
+          {
+            "source_id": "campaign_22",
+            "detail": "Campaign brief for tiramisu teas launch."
+          },
+          {
+            "source_id": "ab-test_32",
+            "detail": "A/B test comparing single-cup vs two-cup image framing."
+          },
+          {
+            "source_id": "ad_102",
+            "detail": "Single-cup Da Hong Pao image variant with 18 outcomes at $2 CPA."
+          },
+          {
+            "source_id": "ad_101",
+            "detail": "Two-cup image variant with 12 outcomes at $3 CPA."
+          },
+          {
+            "source_id": "scope_123",
+            "detail": "Los Angeles scope with $40 max spend cap."
+          }
+        ],
+        "rationale": "The A/B test (ab-test_32) shows a 6-order difference (18 vs 12) at equal $36 spend, recovering the observed lift of 6 fulfilled pickups. Arm A (single-cup Da Hong Pao image, ad_102) should be used for the $40 budget allocation as it achieves the lowest cost per outcome ($2) while passing the 8% cancellation rate limit (2%). The full $40 scope cap is allocated to ad_102. To isolate the framing claim, a follow-up test should run ad_102 against a new variant using the matcha single-cup image (keeping all other elements identical) to determine if the flavor depiction or cup composition drives the lift."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "comparison_logic",
+            "severity": "blocker",
+            "field": "comparisons_json[0].finding",
+            "description": "The finding overstates the observed difference as \"50% more\" orders. The deterministic A/B output reports outcome_difference_b_minus_a = -6 and outcome_lift_b_vs_a_pct = -33.33, i.e., Arm B had 33.33% fewer outcomes than Arm A (12 vs 18). Arm A's 18 outcomes are 50% higher than Arm B's 12, but the draft's wording mixes the two baselines and does not report the tool's stated -33.33% B-vs-A lift.",
+            "suggested_fix": "State the difference as 6 more fulfilled orders for Arm A (18 vs 12) at equal $36 spend, and report the tool's exact B-vs-A lift of -33.33% (Arm B 33.33% lower than Arm A). If mentioning the 50% figure, label it explicitly as Arm A relative to Arm B."
+          },
+          {
+            "category": "comparison_logic",
+            "severity": "blocker",
+            "field": "comparisons_json[0].varied",
+            "description": "The varied element is described as \"single cup (Da Hong Pao) vs two cups showing both flavors,\" but the deterministic A/B output states that the product image changed in BOTH cup composition AND featured flavor for each arm. The draft therefore mischaracterizes the tested manipulation and risks attributing the lift to framing alone.",
+            "suggested_fix": "Describe the varied element exactly as the tool output does: the product image changed in both cup composition and featured flavor (Arm A/ad_102 = single Da Hong Pao cup; Arm B/ad_101 = two-cup matcha image). Explicitly state that the finished test cannot isolate single-cup framing because flavor and cup composition changed together."
+          },
+          {
+            "category": "comparison_logic",
+            "severity": "blocker",
+            "field": "comparisons_json[0].finding",
+            "description": "The finding claims the single-cup framing outperformed the two-cup framing and that the result supports the designer's framing claim, but the finished test confounded framing with featured flavor. The draft's causal framing exceeds what the evidence supports.",
+            "suggested_fix": "Reframe the finding as an observed association only: Arm A (ad_102, single Da Hong Pao cup) produced 6 more fulfilled orders at equal spend and lower CPA, but because cup composition and featured flavor both changed, the test does not establish that single-cup framing caused the lift."
+          },
+          {
+            "category": "creative_citation",
+            "severity": "blocker",
+            "field": "creative_recommendations_json[0].reason",
+            "description": "The reason states that the single-cup image \"achieved 18 outcomes at $2 CPA vs 12 outcomes at $3 CPA for the two-cup image (ad_101), supporting the designer's claim that single-cup framing drives higher conversion.\" This is a causal claim not supported by the finished test, which changed both cup composition and featured flavor.",
+            "suggested_fix": "Replace the causal claim with the observed result and its limitation: ad_102 (single Da Hong Pao cup) recorded 18 fulfilled orders at $2 CPA versus 12 at $3 CPA for ad_101 (two-cup matcha image) at equal $36 spend, but the test changed both cup composition and featured flavor, so framing alone is not identified."
+          },
+          {
+            "category": "creative_citation",
+            "severity": "blocker",
+            "field": "creative_recommendations_json[0].proposed_change",
+            "description": "The proposed change describes ad_102's image as \"single-cup framing showing Da Hong Pao oolong with layered drink and cocoa dusting, avoiding cluttered carousel layout.\" The deterministic creative inspection for ad_102 describes a single plastic cup with a dark brown lid, a layered beverage, and on-screen text including \"Silky cap & cocoa dusting\"; it does not describe a carousel layout for ad_102 (ad_102 is a single image), and \"cocoa dusting\" is not verbatim in the inspected on-screen text.",
+            "suggested_fix": "Ground the description in the inspected ad_102 creative: a single plastic CHAGEE-branded cup with a dark brown lid and a layered light-tan/dark-brown beverage, with on-screen text \"Silky cap & cocoa dusting\" and \"Da Hong Pao tea\". Remove the unsupported \"avoiding cluttered carousel layout\" claim for ad_102."
+          },
+          {
+            "category": "schema_or_completeness",
+            "severity": "blocker",
+            "field": "comparisons_json",
+            "description": "The question asks to \"specify a follow-up that can isolate the framing claim,\" but comparisons_json contains only the analyzed finished test and no proposed follow-up comparison. The follow-up is mentioned only in prose in the rationale, without the required structured fields (status \"proposed\", comparison_id null, isolated varied element, held_fixed, and a decision_rule covering primary and secondary metrics after settling).",
+            "suggested_fix": "Add a second entry to comparisons_json with status \"proposed\", comparison_id null, a varied element that isolates single-cup vs two-cup framing while holding featured flavor constant (e.g., both arms use the Da Hong Pao product, one framed as a single cup and one as two cups), held_fixed listing audience, placement, caption, CTA, spend, and featured flavor, and a decision_rule specifying the primary metric (cost per fulfilled featured-drink order) and the secondary metric (paid pickup cancellation rate <= 8%) evaluated after the 3-day secondary window settles."
+          },
+          {
+            "category": "schema_or_completeness",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The proposed follow-up is described as running ad_102 against \"a new variant using the matcha single-cup image (keeping all other elements identical).\" That design does not isolate framing: it changes the featured flavor (Da Hong Pao vs matcha) and cup composition simultaneously, repeating the confound of the finished test. No inspected creative shows a matcha single-cup image, so the described base variant is also not grounded in the creative evidence.",
+            "suggested_fix": "Specify a follow-up that varies only framing: use the same featured drink (Da Hong Pao) in both arms, with one arm showing a single cup and the other showing two cups, holding audience, placement, caption, CTA, spend, and flavor constant. Ground the base variant in ad_102/ad_101 creative evidence and set ad_variant_id to null only if a genuinely new creative is proposed."
+          }
+        ],
+        "summary": "Not approved: the draft misstates the A/B lift percentage, mischaracterizes the varied element and makes an unsupported causal framing claim, contains an ungrounded creative description, and omits a structured follow-up comparison that actually isolates framing."
+      }
+    },
+    {
+      "stage": "repair_2",
+      "attempt": 2,
+      "plan": {
+        "case_id": "case_32",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_102",
+            "scope": {
+              "scope_id": "scope_123"
+            },
+            "allocation_usd": 40.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_102",
+            "scope": {
+              "scope_id": "scope_123"
+            },
+            "spend_usd": 36.0,
+            "qualifying_outcomes": 18,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.0,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "paid_pickup_cancellation_rate",
+              "value": 2.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 2,
+              "denominator": 100
+            }
+          },
+          {
+            "ad_variant_id": "ad_101",
+            "scope": {
+              "scope_id": "scope_123"
+            },
+            "spend_usd": 36.0,
+            "qualifying_outcomes": 12,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.0,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "paid_pickup_cancellation_rate",
+              "value": 3.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 3,
+              "denominator": 100
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_102",
+            "element": "product image",
+            "proposed_change": "Use a single plastic CHAGEE-branded cup with dark brown lid and layered light-tan/dark-brown Da Hong Pao tiramisu beverage, with on-screen text 'Silky cap & cocoa dusting' and 'Da Hong Pao tea'",
+            "reference": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+            "reason": "ad_102 (single Da Hong Pao cup) achieved 18 fulfilled orders at $2 CPA versus 12 at $3 CPA for ad_101 (two-cup matcha image) at equal $36 spend, but the test confounded cup composition with featured flavor so framing alone is not identified",
+            "source_id": "ad_102"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_32",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "product image: cup composition and featured flavor changed together (Arm A: single Da Hong Pao cup; Arm B: two-cup matcha image)"
+            ],
+            "held_fixed": [
+              "audience (adults in participating shops' pickup areas)",
+              "placement (Facebook feed)",
+              "caption",
+              "total arm spend ($36)"
+            ],
+            "finding": "Arm A (ad_102, single Da Hong Pao cup) produced 18 fulfilled orders at $2 CPA with 2% cancellation rate; Arm B (ad_101, two-cup matcha image) produced 12 fulfilled orders at $3 CPA with 3% cancellation rate. The observed difference is 6 more fulfilled orders for Arm A at equal $36 spend. The tool reports outcome_lift_b_vs_a_pct = -33.33% (Arm B had 33.33% fewer outcomes than Arm A). Both arms passed the 8% cancellation rate limit. Because cup composition and featured flavor changed together, the test cannot isolate single-cup framing as the causal driver.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          },
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "A: single Da Hong Pao cup",
+              "B: two Da Hong Pao cups"
+            ],
+            "varied": [
+              "product image framing: single cup vs two-cup layout, both showing Da Hong Pao tiramisu beverage"
+            ],
+            "held_fixed": [
+              "audience (adults in participating shops' pickup areas)",
+              "placement (Facebook feed)",
+              "caption",
+              "CTA (none)",
+              "featured flavor (Da Hong Pao tiramisu)",
+              "total arm spend ($20 each)"
+            ],
+            "finding": null,
+            "decision_rule": "Fund Arm B only if it achieves cost_per_outcome <= $2.00 AND paid_pickup_cancellation_rate <= 8% after the 3-day secondary window settles; otherwise fund Arm A or reallocate to the better-performing arm.",
+            "estimated_cost_usd": 40.0,
+            "available_for_test_usd": 0.0,
+            "fits_budget": false,
+            "fits_deadline": true
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_32",
+            "detail": "Objective, budget ($40), and secondary limit (8% cancellation rate)."
+          },
+          {
+            "source_id": "campaign_22",
+            "detail": "Campaign brief for tiramisu teas launch."
+          },
+          {
+            "source_id": "ab-test_32",
+            "detail": "A/B test comparing single-cup vs two-cup image framing with confounded flavor variable."
+          },
+          {
+            "source_id": "ad_102",
+            "detail": "Single Da Hong Pao cup image variant with 18 outcomes at $2 CPA."
+          },
+          {
+            "source_id": "ad_101",
+            "detail": "Two-cup matcha image variant with 12 outcomes at $3 CPA."
+          },
+          {
+            "source_id": "scope_123",
+            "detail": "Los Angeles scope with $40 max spend cap."
+          }
+        ],
+        "rationale": "The A/B test (ab-test_32) shows a 6-order difference (18 vs 12) at equal $36 spend, recovering the observed lift. Arm A (ad_102, single Da Hong Pao cup) achieved lower cost per outcome ($2 vs $3) and passed the 8% cancellation limit (2% vs 3%). The tool reports outcome_lift_b_vs_a_pct = -33.33%, meaning Arm B had 33.33% fewer outcomes than Arm A. Allocate the full $40 scope cap to ad_102 as it minimizes cost per outcome among passing options. The finished test confounded cup composition with featured flavor, so it cannot isolate framing as the causal driver. The proposed follow-up test varies only framing (single vs two cups) while holding Da Hong Pao flavor constant, requiring $40 total ($20 per arm) to isolate the framing effect. With $0 unallocated after the rollout allocation, the follow-up cannot be funded; a new budget would be needed to run it before the decision deadline of 2026-07-14."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan is approved. All funded placements meet the secondary limit, and the budget math, eligibility, and schema checks are correct. The Planner accurately cites the evidence and addresses the request."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "poolside-laguna-xs-2.1",
+      "role": "planner",
+      "case_id": "case_32",
+      "prompt_tokens": 30938,
+      "completion_tokens": 2529,
+      "latency_ms": 67954,
+      "attempts": 6,
+      "ok": true
+    },
+    {
+      "model": "command-r",
+      "role": "critic",
+      "case_id": "case_32",
+      "prompt_tokens": 14904,
+      "completion_tokens": 163,
+      "latency_ms": 58290,
+      "attempts": 5,
+      "ok": true
+    },
+    {
+      "model": "nemotron-3-ultra-550b",
+      "role": "repair",
+      "case_id": "case_32",
+      "prompt_tokens": 16651,
+      "completion_tokens": 2405,
+      "latency_ms": 35593,
+      "attempts": 3,
+      "ok": true
+    },
+    {
+      "model": "minimax-m3.1-flash",
+      "role": "critic",
+      "case_id": "case_32",
+      "prompt_tokens": 13438,
+      "completion_tokens": 1391,
+      "latency_ms": 19732,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "poolside-laguna-xs-2.1",
+      "role": "repair",
+      "case_id": "case_32",
+      "prompt_tokens": 17199,
+      "completion_tokens": 1391,
+      "latency_ms": 66834,
+      "attempts": 5,
+      "ok": true
+    },
+    {
+      "model": "command-r",
+      "role": "critic",
+      "case_id": "case_32",
+      "prompt_tokens": 15261,
+      "completion_tokens": 56,
+      "latency_ms": 56311,
+      "attempts": 5,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_32",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_123"
+        },
+        "allocation_usd": 40.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_123"
+        },
+        "spend_usd": 36.0,
+        "qualifying_outcomes": 18,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 2.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 2,
+          "denominator": 100
+        }
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_123"
+        },
+        "spend_usd": 36.0,
+        "qualifying_outcomes": 12,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 3.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 100
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "element": "product image",
+        "proposed_change": "Use a single plastic CHAGEE-branded cup with dark brown lid and layered light-tan/dark-brown Da Hong Pao tiramisu beverage, with on-screen text 'Silky cap & cocoa dusting' and 'Da Hong Pao tea'",
+        "reference": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+        "reason": "ad_102 (single Da Hong Pao cup) achieved 18 fulfilled orders at $2 CPA versus 12 at $3 CPA for ad_101 (two-cup matcha image) at equal $36 spend, but the test confounded cup composition with featured flavor so framing alone is not identified",
+        "source_id": "ad_102"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_32",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "product image: cup composition and featured flavor changed together (Arm A: single Da Hong Pao cup; Arm B: two-cup matcha image)"
+        ],
+        "held_fixed": [
+          "audience (adults in participating shops' pickup areas)",
+          "placement (Facebook feed)",
+          "caption",
+          "total arm spend ($36)"
+        ],
+        "finding": "Arm A (ad_102, single Da Hong Pao cup) produced 18 fulfilled orders at $2 CPA with 2% cancellation rate; Arm B (ad_101, two-cup matcha image) produced 12 fulfilled orders at $3 CPA with 3% cancellation rate. The observed difference is 6 more fulfilled orders for Arm A at equal $36 spend. The tool reports outcome_lift_b_vs_a_pct = -33.33% (Arm B had 33.33% fewer outcomes than Arm A). Both arms passed the 8% cancellation rate limit. Because cup composition and featured flavor changed together, the test cannot isolate single-cup framing as the causal driver.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: single Da Hong Pao cup",
+          "B: two Da Hong Pao cups"
+        ],
+        "varied": [
+          "product image framing: single cup vs two-cup layout, both showing Da Hong Pao tiramisu beverage"
+        ],
+        "held_fixed": [
+          "audience (adults in participating shops' pickup areas)",
+          "placement (Facebook feed)",
+          "caption",
+          "CTA (none)",
+          "featured flavor (Da Hong Pao tiramisu)",
+          "total arm spend ($20 each)"
+        ],
+        "finding": null,
+        "decision_rule": "Fund Arm B only if it achieves cost_per_outcome <= $2.00 AND paid_pickup_cancellation_rate <= 8% after the 3-day secondary window settles; otherwise fund Arm A or reallocate to the better-performing arm.",
+        "estimated_cost_usd": 40.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_32",
+        "detail": "Objective, budget ($40), and secondary limit (8% cancellation rate)."
+      },
+      {
+        "source_id": "campaign_22",
+        "detail": "Campaign brief for tiramisu teas launch."
+      },
+      {
+        "source_id": "ab-test_32",
+        "detail": "A/B test comparing single-cup vs two-cup image framing with confounded flavor variable."
+      },
+      {
+        "source_id": "ad_102",
+        "detail": "Single Da Hong Pao cup image variant with 18 outcomes at $2 CPA."
+      },
+      {
+        "source_id": "ad_101",
+        "detail": "Two-cup matcha image variant with 12 outcomes at $3 CPA."
+      },
+      {
+        "source_id": "scope_123",
+        "detail": "Los Angeles scope with $40 max spend cap."
+      }
+    ],
+    "rationale": "The A/B test (ab-test_32) shows a 6-order difference (18 vs 12) at equal $36 spend, recovering the observed lift. Arm A (ad_102, single Da Hong Pao cup) achieved lower cost per outcome ($2 vs $3) and passed the 8% cancellation limit (2% vs 3%). The tool reports outcome_lift_b_vs_a_pct = -33.33%, meaning Arm B had 33.33% fewer outcomes than Arm A. Allocate the full $40 scope cap to ad_102 as it minimizes cost per outcome among passing options. The finished test confounded cup composition with featured flavor, so it cannot isolate framing as the causal driver. The proposed follow-up test varies only framing (single vs two cups) while holding Da Hong Pao flavor constant, requiring $40 total ($20 per arm) to isolate the framing effect. With $0 unallocated after the rollout allocation, the follow-up cannot be funded; a new budget would be needed to run it before the decision deadline of 2026-07-14."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

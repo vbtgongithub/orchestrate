@@ -1,0 +1,1437 @@
+{
+  "case_id": "case_24",
+  "request": {
+    "case_id": "case_24",
+    "campaign_id": "campaign_23",
+    "question": "The Stripe handoff shows zero misroutes for one cohort and a blank for another. Decide where to buy the next US Eastern and US Pacific traffic for completed test-mode checkouts. Identify a concrete example of each reporting state and explain how the two states affect today's approval. Credit the merchant’s first completed checkout on the assigned Payment Link in test mode.",
+    "as_of": "2026-10-08",
+    "decision_deadline": "2026-10-11",
+    "budget_usd": "177.0",
+    "objective": "cost_per_outcome",
+    "success_event": "first_completed_assigned_test_mode_checkout",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "test_checkout_misrouting_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "4"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_23"
+      },
+      "source_ids": [
+        "campaign_23"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_24",
+        "campaign_id": "campaign_23",
+        "as_of": "2026-10-08"
+      },
+      "source_ids": [
+        "ad_107",
+        "ad_108",
+        "ad_109",
+        "ad_110",
+        "ad_111",
+        "ad_112",
+        "ad_177",
+        "ad_178",
+        "ad_191",
+        "ad_204",
+        "ad_205",
+        "campaign_23",
+        "case_24",
+        "delivery_389",
+        "delivery_390",
+        "delivery_391",
+        "delivery_392",
+        "delivery_393",
+        "delivery_394",
+        "delivery_395",
+        "delivery_396",
+        "delivery_397",
+        "delivery_398",
+        "delivery_399",
+        "delivery_400",
+        "delivery_401",
+        "delivery_402",
+        "delivery_403",
+        "delivery_404",
+        "outcome-report_777",
+        "outcome-report_778",
+        "outcome-report_779",
+        "outcome-report_780",
+        "outcome-report_781",
+        "outcome-report_782",
+        "outcome-report_783",
+        "outcome-report_784",
+        "outcome-report_785",
+        "outcome-report_786",
+        "outcome-report_787",
+        "outcome-report_788",
+        "outcome-report_789",
+        "outcome-report_790",
+        "outcome-report_791",
+        "outcome-report_792",
+        "outcome-report_793",
+        "outcome-report_794",
+        "outcome-report_795",
+        "outcome-report_796",
+        "outcome-report_797",
+        "outcome-report_798",
+        "outcome-report_799",
+        "outcome-report_800",
+        "outcome-report_801",
+        "outcome-report_802",
+        "outcome-report_803",
+        "outcome-report_804",
+        "outcome-report_805",
+        "outcome-report_806",
+        "outcome-report_807",
+        "outcome-report_808",
+        "scope_19",
+        "scope_38",
+        "scope_66",
+        "scope_83",
+        "secondary-report_434",
+        "secondary-report_435",
+        "secondary-report_436",
+        "secondary-report_438",
+        "secondary-report_439",
+        "secondary-report_440",
+        "secondary-report_441",
+        "secondary-report_442",
+        "secondary-report_443",
+        "secondary-report_444",
+        "secondary-report_445",
+        "secondary-report_447",
+        "secondary-report_448",
+        "secondary-report_449",
+        "secondary-report_450",
+        "secondary-report_451",
+        "video-segment_235",
+        "video-segment_236",
+        "video-segment_237",
+        "video-segment_238",
+        "video-segment_239",
+        "video-segment_240",
+        "video-segment_241",
+        "video-segment_242",
+        "video-segment_243",
+        "video-segment_244",
+        "video-segment_245",
+        "video-segment_246",
+        "video-segment_247",
+        "video-segment_248",
+        "video-segment_249",
+        "video-segment_250",
+        "video-segment_251",
+        "video-segment_252",
+        "video-segment_253",
+        "video-segment_254",
+        "video-segment_255",
+        "video-segment_256",
+        "video-segment_257",
+        "video-segment_258",
+        "video-segment_259",
+        "video-segment_260",
+        "video-segment_261",
+        "video-segment_262",
+        "video-segment_263",
+        "video-segment_264",
+        "video-segment_265",
+        "video-segment_266"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_24",
+        "as_of": "2026-10-08"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_107",
+        "case_id": "case_24",
+        "as_of": "2026-10-08"
+      },
+      "source_ids": [
+        "ad_107"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_108",
+        "case_id": "case_24",
+        "as_of": "2026-10-08"
+      },
+      "source_ids": [
+        "ad_108"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_111",
+        "case_id": "case_24",
+        "as_of": "2026-10-08"
+      },
+      "source_ids": [
+        "ad_111"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_110",
+        "case_id": "case_24",
+        "as_of": "2026-10-08"
+      },
+      "source_ids": [
+        "ad_110"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_112",
+        "case_id": "case_24",
+        "as_of": "2026-10-08"
+      },
+      "source_ids": [
+        "ad_112"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_109",
+        "case_id": "case_24",
+        "as_of": "2026-10-08"
+      },
+      "source_ids": [
+        "ad_109"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_177",
+        "case_id": "case_24",
+        "as_of": "2026-10-08"
+      },
+      "source_ids": [
+        "ad_177"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_178",
+        "case_id": "case_24",
+        "as_of": "2026-10-08"
+      },
+      "source_ids": [
+        "ad_178"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_191",
+        "case_id": "case_24",
+        "as_of": "2026-10-08"
+      },
+      "source_ids": [
+        "ad_191"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_205",
+        "case_id": "case_24",
+        "as_of": "2026-10-08"
+      },
+      "source_ids": [
+        "ad_205"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_204",
+        "case_id": "case_24",
+        "as_of": "2026-10-08"
+      },
+      "source_ids": [
+        "ad_204"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_107",
+    "ad_108",
+    "ad_109",
+    "ad_110",
+    "ad_111",
+    "ad_112",
+    "ad_177",
+    "ad_178",
+    "ad_191",
+    "ad_204",
+    "ad_205",
+    "campaign_23",
+    "case_24",
+    "delivery_389",
+    "delivery_390",
+    "delivery_391",
+    "delivery_392",
+    "delivery_393",
+    "delivery_394",
+    "delivery_395",
+    "delivery_396",
+    "delivery_397",
+    "delivery_398",
+    "delivery_399",
+    "delivery_400",
+    "delivery_401",
+    "delivery_402",
+    "delivery_403",
+    "delivery_404",
+    "outcome-report_777",
+    "outcome-report_778",
+    "outcome-report_779",
+    "outcome-report_780",
+    "outcome-report_781",
+    "outcome-report_782",
+    "outcome-report_783",
+    "outcome-report_784",
+    "outcome-report_785",
+    "outcome-report_786",
+    "outcome-report_787",
+    "outcome-report_788",
+    "outcome-report_789",
+    "outcome-report_790",
+    "outcome-report_791",
+    "outcome-report_792",
+    "outcome-report_793",
+    "outcome-report_794",
+    "outcome-report_795",
+    "outcome-report_796",
+    "outcome-report_797",
+    "outcome-report_798",
+    "outcome-report_799",
+    "outcome-report_800",
+    "outcome-report_801",
+    "outcome-report_802",
+    "outcome-report_803",
+    "outcome-report_804",
+    "outcome-report_805",
+    "outcome-report_806",
+    "outcome-report_807",
+    "outcome-report_808",
+    "scope_19",
+    "scope_38",
+    "scope_66",
+    "scope_83",
+    "secondary-report_434",
+    "secondary-report_435",
+    "secondary-report_436",
+    "secondary-report_438",
+    "secondary-report_439",
+    "secondary-report_440",
+    "secondary-report_441",
+    "secondary-report_442",
+    "secondary-report_443",
+    "secondary-report_444",
+    "secondary-report_445",
+    "secondary-report_447",
+    "secondary-report_448",
+    "secondary-report_449",
+    "secondary-report_450",
+    "secondary-report_451",
+    "video-segment_235",
+    "video-segment_236",
+    "video-segment_237",
+    "video-segment_238",
+    "video-segment_239",
+    "video-segment_240",
+    "video-segment_241",
+    "video-segment_242",
+    "video-segment_243",
+    "video-segment_244",
+    "video-segment_245",
+    "video-segment_246",
+    "video-segment_247",
+    "video-segment_248",
+    "video-segment_249",
+    "video-segment_250",
+    "video-segment_251",
+    "video-segment_252",
+    "video-segment_253",
+    "video-segment_254",
+    "video-segment_255",
+    "video-segment_256",
+    "video-segment_257",
+    "video-segment_258",
+    "video-segment_259",
+    "video-segment_260",
+    "video-segment_261",
+    "video-segment_262",
+    "video-segment_263",
+    "video-segment_264",
+    "video-segment_265",
+    "video-segment_266"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [
+      "secondary-report_437",
+      "secondary-report_446"
+    ],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_24",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_107",
+            "scope": {
+              "scope_id": "scope_38"
+            },
+            "allocation_usd": 84.0
+          },
+          {
+            "ad_variant_id": "ad_108",
+            "scope": {
+              "scope_id": "scope_66"
+            },
+            "allocation_usd": 93.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_107",
+            "scope": {
+              "scope_id": "scope_38"
+            },
+            "spend_usd": 51.0,
+            "qualifying_outcomes": 17,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.0,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "test_checkout_misrouting_rate",
+              "value": 0.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 4.0,
+              "meets_limit": true,
+              "numerator": 0,
+              "denominator": 30
+            }
+          },
+          {
+            "ad_variant_id": "ad_108",
+            "scope": {
+              "scope_id": "scope_66"
+            },
+            "spend_usd": 82.0,
+            "qualifying_outcomes": 17,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.82,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "test_checkout_misrouting_rate",
+              "value": 3.57,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 4.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 28
+            }
+          },
+          {
+            "ad_variant_id": "ad_107",
+            "scope": {
+              "scope_id": "scope_66"
+            },
+            "spend_usd": 71.0,
+            "qualifying_outcomes": 14,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.07,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "test_checkout_misrouting_rate",
+              "value": null,
+              "unit": "percent",
+              "status": "pending",
+              "operator": "<=",
+              "limit": 4.0,
+              "meets_limit": null,
+              "numerator": null,
+              "denominator": 15
+            }
+          },
+          {
+            "ad_variant_id": "ad_112",
+            "scope": {
+              "scope_id": "scope_38"
+            },
+            "spend_usd": 82.0,
+            "qualifying_outcomes": 13,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.31,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "test_checkout_misrouting_rate",
+              "value": null,
+              "unit": "percent",
+              "status": "pending",
+              "operator": "<=",
+              "limit": 4.0,
+              "meets_limit": null,
+              "numerator": null,
+              "denominator": 14
+            }
+          },
+          {
+            "ad_variant_id": "ad_108",
+            "scope": {
+              "scope_id": "scope_38"
+            },
+            "spend_usd": 80.0,
+            "qualifying_outcomes": 19,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.21,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "test_checkout_misrouting_rate",
+              "value": 17.39,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 4.0,
+              "meets_limit": false,
+              "numerator": 4,
+              "denominator": 23
+            }
+          },
+          {
+            "ad_variant_id": "ad_111",
+            "scope": {
+              "scope_id": "scope_38"
+            },
+            "spend_usd": 73.0,
+            "qualifying_outcomes": 11,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.64,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "test_checkout_misrouting_rate",
+              "value": 8.33,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 4.0,
+              "meets_limit": false,
+              "numerator": 1,
+              "denominator": 12
+            }
+          },
+          {
+            "ad_variant_id": "ad_111",
+            "scope": {
+              "scope_id": "scope_66"
+            },
+            "spend_usd": 52.0,
+            "qualifying_outcomes": 20,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.6,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "test_checkout_misrouting_rate",
+              "value": 20.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 4.0,
+              "meets_limit": false,
+              "numerator": 5,
+              "denominator": 25
+            }
+          },
+          {
+            "ad_variant_id": "ad_112",
+            "scope": {
+              "scope_id": "scope_66"
+            },
+            "spend_usd": 74.0,
+            "qualifying_outcomes": 11,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.73,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "test_checkout_misrouting_rate",
+              "value": 8.33,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 4.0,
+              "meets_limit": false,
+              "numerator": 1,
+              "denominator": 12
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_24",
+            "detail": "Decision budget USD 177.0, objective cost per completed assigned test-mode checkout, secondary limit test_checkout_misrouting_rate <= 4%, and as_of 2026-10-08."
+          },
+          {
+            "source_id": "campaign_23",
+            "detail": "Qualifying outcome is the merchant's first completed Stripe test checkout on the Payment Link for the assigned exercise; decision deadline is within three days of the reporting cutoff using settled test-mode events."
+          },
+          {
+            "source_id": "scope_38",
+            "detail": "US Eastern scope is eligible with a USD 84.0 maximum spend and no active ad limits."
+          },
+          {
+            "source_id": "scope_66",
+            "detail": "US Pacific scope is eligible with a USD 98.0 maximum spend and no active ad limits."
+          },
+          {
+            "source_id": "delivery_390",
+            "detail": "ad_107 in US Eastern: USD 51.0 spend, 17 qualifying outcomes, confirmed USD 3.00 cost per outcome, and confirmed 0/30 misroutes (0.0%)."
+          },
+          {
+            "source_id": "outcome-report_780",
+            "detail": "Confirms 17 qualifying first completed assigned test-mode checkouts for ad_107 in US Eastern."
+          },
+          {
+            "source_id": "secondary-report_435",
+            "detail": "Confirms ad_107 in US Eastern had 0 misroutes out of 30 checks, a measured 0.0% rate that passes the 4% limit."
+          },
+          {
+            "source_id": "delivery_398",
+            "detail": "ad_108 in US Pacific: USD 82.0 spend, 17 qualifying outcomes, confirmed USD 4.82 cost per outcome, and confirmed 1/28 misroutes (3.57%)."
+          },
+          {
+            "source_id": "outcome-report_796",
+            "detail": "Confirms 17 qualifying first completed assigned test-mode checkouts for ad_108 in US Pacific."
+          },
+          {
+            "source_id": "secondary-report_444",
+            "detail": "Confirms ad_108 in US Pacific had 1 misroute out of 28 checks, a 3.57% rate that passes the 4% limit."
+          },
+          {
+            "source_id": "delivery_399",
+            "detail": "ad_107 in US Pacific: USD 71.0 spend, 14 qualifying outcomes, confirmed USD 5.07 cost per outcome, and a pending misrouting metric."
+          },
+          {
+            "source_id": "secondary-report_445",
+            "detail": "ad_107 in US Pacific misrouting is pending with 15 checks in the denominator; the post-cutoff report secondary-report_446 was excluded."
+          },
+          {
+            "source_id": "delivery_391",
+            "detail": "ad_112 in US Eastern: USD 82.0 spend, 13 qualifying outcomes, confirmed USD 6.31 cost per outcome, and a pending misrouting metric."
+          },
+          {
+            "source_id": "secondary-report_436",
+            "detail": "ad_112 in US Eastern misrouting is pending with 14 checks in the denominator; the post-cutoff report secondary-report_437 was excluded."
+          },
+          {
+            "source_id": "delivery_389",
+            "detail": "ad_108 in US Eastern: USD 80.0 spend, 19 qualifying outcomes, confirmed USD 4.21 cost per outcome, and confirmed 4/23 misroutes (17.39%), which fails the limit."
+          },
+          {
+            "source_id": "secondary-report_434",
+            "detail": "Confirms ad_108 in US Eastern failed the 4% misrouting limit at 17.39%."
+          },
+          {
+            "source_id": "delivery_392",
+            "detail": "ad_111 in US Eastern: USD 73.0 spend, 11 qualifying outcomes, confirmed USD 6.64 cost per outcome, and confirmed 1/12 misroutes (8.33%), which fails the limit."
+          },
+          {
+            "source_id": "secondary-report_438",
+            "detail": "Confirms ad_111 in US Eastern failed the 4% misrouting limit at 8.33%."
+          },
+          {
+            "source_id": "delivery_397",
+            "detail": "ad_111 in US Pacific: USD 52.0 spend, 20 qualifying outcomes, confirmed USD 2.60 cost per outcome, and confirmed 5/25 misroutes (20.0%), which fails the limit."
+          },
+          {
+            "source_id": "secondary-report_443",
+            "detail": "Confirms ad_111 in US Pacific failed the 4% misrouting limit at 20.0%."
+          },
+          {
+            "source_id": "delivery_400",
+            "detail": "ad_112 in US Pacific: USD 74.0 spend, 11 qualifying outcomes, confirmed USD 6.73 cost per outcome, and confirmed 1/12 misroutes (8.33%), which fails the limit."
+          },
+          {
+            "source_id": "secondary-report_447",
+            "detail": "Confirms ad_112 in US Pacific failed the 4% misrouting limit at 8.33%."
+          }
+        ],
+        "rationale": "Buy ad_107 in US Eastern (scope_38) for USD 84.0 and ad_108 in US Pacific (scope_66) for USD 93.0, using the full USD 177.0 budget with USD 0.0 unallocated. These are the only two placements that are eligible, have confirmed outcomes, and pass the <=4% misrouting guardrail. Booking priority is ad_107/US Eastern first because its confirmed cost per outcome is USD 3.00 versus USD 4.82 for ad_108/US Pacific; each receives its full scope cap, and no ad limits apply. The zero-misroute reporting state is concrete in ad_107/US Eastern: 0 misroutes out of 30 checks, a measured 0.0% rate, which passes and supports approval. The blank reporting state is concrete in ad_107/US Pacific: the metric is pending with 15 checks in the denominator and no settled numerator or rate as of 2026-10-08, so it cannot be approved today even though its confirmed cost per outcome is USD 5.07; ad_112/US Eastern is also pending with 14 checks in the denominator. Pending placements are excluded regardless of primary cost. Confirmed failures are also excluded: ad_108/US Eastern at 17.39% (4/23), ad_111/US Eastern at 8.33% (1/12), ad_111/US Pacific at 20.0% (5/25), and ad_112/US Pacific at 8.33% (1/12). In particular, ad_111/US Pacific's cheaper USD 2.60 cost per outcome does not override its failed guardrail. The pending metrics are expected on 2026-10-09 and settle by the 2026-10-11 decision deadline, so ad_107/US Pacific could be reconsidered only if its settled rate is <=4%; it would not displace the funded ad_108/US Pacific placement on cost per outcome unless new evidence changed that comparison. Credit is given only for the merchant's first completed checkout on the assigned Payment Link in test mode, as reflected in the qualifying-outcome counts of 17 for each funded placement."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "Budget mismatch: allocated USD 177.0 (84.0 + 93.0) equals budget, but ad_108 in US Pacific (scope_66) has max_spend_usd of 98.0 and only 82.0 was spent in the row data. The allocation of 93.0 exceeds the actual spend of 82.0 shown in the evidence for ad_108/scope_66. Additionally, the rationale incorrectly states 'each receives its full scope cap' - ad_108/scope_66 received 82.0, not 98.0.",
+            "suggested_fix": "Correct allocation_usd for ad_108/scope_66 to 82.0 (actual spend) or verify the correct spend amount. If allocating 93.0, ensure this matches actual spend data."
+          },
+          {
+            "category": "secondary_limit",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "Allocation includes ad_108/scope_66 with allocation_usd 93.0, but the evidence shows ad_108/scope_66 had spend_usd 82.0 with qualifying_outcomes 17 and secondary value 3.57% (meets_limit: true). However, the allocation of 93.0 does not match the actual spend of 82.0, creating a discrepancy between allocated and actual spend for a placement that must have confirmed secondary metrics.",
+            "suggested_fix": "Ensure allocation_usd matches actual spend_usd for funded placements, or clarify that allocation represents planned spend that will be verified against actual spend."
+          }
+        ],
+        "summary": "Plan rejected: budget allocation for ad_108 in US Pacific (93.0) does not match actual spend (82.0), and the rationale incorrectly claims full scope cap utilization when the evidence shows different spend amounts."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_24",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_107",
+            "scope": {
+              "scope_id": "scope_38"
+            },
+            "allocation_usd": 84.0
+          },
+          {
+            "ad_variant_id": "ad_108",
+            "scope": {
+              "scope_id": "scope_66"
+            },
+            "allocation_usd": 93.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_107",
+            "scope": {
+              "scope_id": "scope_38"
+            },
+            "spend_usd": 51.0,
+            "qualifying_outcomes": 17,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.0,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "test_checkout_misrouting_rate",
+              "value": 0.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 4.0,
+              "meets_limit": true,
+              "numerator": 0,
+              "denominator": 30
+            }
+          },
+          {
+            "ad_variant_id": "ad_108",
+            "scope": {
+              "scope_id": "scope_66"
+            },
+            "spend_usd": 82.0,
+            "qualifying_outcomes": 17,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.82,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "test_checkout_misrouting_rate",
+              "value": 3.57,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 4.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 28
+            }
+          },
+          {
+            "ad_variant_id": "ad_107",
+            "scope": {
+              "scope_id": "scope_66"
+            },
+            "spend_usd": 71.0,
+            "qualifying_outcomes": 14,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.07,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "test_checkout_misrouting_rate",
+              "value": null,
+              "unit": "percent",
+              "status": "pending",
+              "operator": "<=",
+              "limit": 4.0,
+              "meets_limit": null,
+              "numerator": null,
+              "denominator": 15
+            }
+          },
+          {
+            "ad_variant_id": "ad_112",
+            "scope": {
+              "scope_id": "scope_38"
+            },
+            "spend_usd": 82.0,
+            "qualifying_outcomes": 13,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.31,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "test_checkout_misrouting_rate",
+              "value": null,
+              "unit": "percent",
+              "status": "pending",
+              "operator": "<=",
+              "limit": 4.0,
+              "meets_limit": null,
+              "numerator": null,
+              "denominator": 14
+            }
+          },
+          {
+            "ad_variant_id": "ad_108",
+            "scope": {
+              "scope_id": "scope_38"
+            },
+            "spend_usd": 80.0,
+            "qualifying_outcomes": 19,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.21,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "test_checkout_misrouting_rate",
+              "value": 17.39,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 4.0,
+              "meets_limit": false,
+              "numerator": 4,
+              "denominator": 23
+            }
+          },
+          {
+            "ad_variant_id": "ad_111",
+            "scope": {
+              "scope_id": "scope_38"
+            },
+            "spend_usd": 73.0,
+            "qualifying_outcomes": 11,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.64,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "test_checkout_misrouting_rate",
+              "value": 8.33,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 4.0,
+              "meets_limit": false,
+              "numerator": 1,
+              "denominator": 12
+            }
+          },
+          {
+            "ad_variant_id": "ad_111",
+            "scope": {
+              "scope_id": "scope_66"
+            },
+            "spend_usd": 52.0,
+            "qualifying_outcomes": 20,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.6,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "test_checkout_misrouting_rate",
+              "value": 20.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 4.0,
+              "meets_limit": false,
+              "numerator": 5,
+              "denominator": 25
+            }
+          },
+          {
+            "ad_variant_id": "ad_112",
+            "scope": {
+              "scope_id": "scope_66"
+            },
+            "spend_usd": 74.0,
+            "qualifying_outcomes": 11,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.73,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "test_checkout_misrouting_rate",
+              "value": 8.33,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 4.0,
+              "meets_limit": false,
+              "numerator": 1,
+              "denominator": 12
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_24",
+            "detail": "Decision budget USD 177.0, objective cost per completed assigned test-mode checkout, secondary limit test_checkout_misrouting_rate <= 4%, and as_of 2026-10-08."
+          },
+          {
+            "source_id": "campaign_23",
+            "detail": "Qualifying outcome is the merchant's first completed Stripe test checkout on the Payment Link for the assigned exercise; decision deadline is within three days of the reporting cutoff using settled test-mode events."
+          },
+          {
+            "source_id": "scope_38",
+            "detail": "US Eastern scope is eligible with a USD 84.0 maximum spend and no active ad limits."
+          },
+          {
+            "source_id": "scope_66",
+            "detail": "US Pacific scope is eligible with a USD 98.0 maximum spend and no active ad limits."
+          },
+          {
+            "source_id": "delivery_390",
+            "detail": "ad_107 in US Eastern: USD 51.0 spend, 17 qualifying outcomes, confirmed USD 3.00 cost per outcome, and confirmed 0/30 misroutes (0.0%)."
+          },
+          {
+            "source_id": "outcome-report_780",
+            "detail": "Confirms 17 qualifying first completed assigned test-mode checkouts for ad_107 in US Eastern."
+          },
+          {
+            "source_id": "secondary-report_435",
+            "detail": "Confirms ad_107 in US Eastern had 0 misroutes out of 30 checks, a measured 0.0% rate that passes the 4% limit."
+          },
+          {
+            "source_id": "delivery_398",
+            "detail": "ad_108 in US Pacific: USD 82.0 spend, 17 qualifying outcomes, confirmed USD 4.82 cost per outcome, and confirmed 1/28 misroutes (3.57%)."
+          },
+          {
+            "source_id": "outcome-report_796",
+            "detail": "Confirms 17 qualifying first completed assigned test-mode checkouts for ad_108 in US Pacific."
+          },
+          {
+            "source_id": "secondary-report_444",
+            "detail": "Confirms ad_108 in US Pacific had 1 misroute out of 28 checks, a 3.57% rate that passes the 4% limit."
+          },
+          {
+            "source_id": "delivery_399",
+            "detail": "ad_107 in US Pacific: USD 71.0 spend, 14 qualifying outcomes, confirmed USD 5.07 cost per outcome, and a pending misrouting metric."
+          },
+          {
+            "source_id": "secondary-report_445",
+            "detail": "ad_107 in US Pacific misrouting is pending with 15 checks in the denominator; the post-cutoff report secondary-report_446 was excluded."
+          },
+          {
+            "source_id": "delivery_391",
+            "detail": "ad_112 in US Eastern: USD 82.0 spend, 13 qualifying outcomes, confirmed USD 6.31 cost per outcome, and a pending misrouting metric."
+          },
+          {
+            "source_id": "secondary-report_436",
+            "detail": "ad_112 in US Eastern misrouting is pending with 14 checks in the denominator; the post-cutoff report secondary-report_437 was excluded."
+          },
+          {
+            "source_id": "delivery_389",
+            "detail": "ad_108 in US Eastern: USD 80.0 spend, 19 qualifying outcomes, confirmed USD 4.21 cost per outcome, and confirmed 4/23 misroutes (17.39%), which fails the limit."
+          },
+          {
+            "source_id": "secondary-report_434",
+            "detail": "Confirms ad_108 in US Eastern failed the 4% misrouting limit at 17.39%."
+          },
+          {
+            "source_id": "delivery_392",
+            "detail": "ad_111 in US Eastern: USD 73.0 spend, 11 qualifying outcomes, confirmed USD 6.64 cost per outcome, and confirmed 1/12 misroutes (8.33%), which fails the limit."
+          },
+          {
+            "source_id": "secondary-report_438",
+            "detail": "Confirms ad_111 in US Eastern failed the 4% misrouting limit at 8.33%."
+          },
+          {
+            "source_id": "delivery_397",
+            "detail": "ad_111 in US Pacific: USD 52.0 spend, 20 qualifying outcomes, confirmed USD 2.60 cost per outcome, and confirmed 5/25 misroutes (20.0%), which fails the limit."
+          },
+          {
+            "source_id": "secondary-report_443",
+            "detail": "Confirms ad_111 in US Pacific failed the 4% misrouting limit at 20.0%."
+          },
+          {
+            "source_id": "delivery_400",
+            "detail": "ad_112 in US Pacific: USD 74.0 spend, 11 qualifying outcomes, confirmed USD 6.73 cost per outcome, and confirmed 1/12 misroutes (8.33%), which fails the limit."
+          },
+          {
+            "source_id": "secondary-report_447",
+            "detail": "Confirms ad_112 in US Pacific failed the 4% misrouting limit at 8.33%."
+          }
+        ],
+        "rationale": "Buy ad_107 in US Eastern (scope_38) for USD 84.0 and ad_108 in US Pacific (scope_66) for USD 93.0, using the full USD 177.0 budget with USD 0.0 unallocated. These are the only two placements that are eligible, have confirmed outcomes, and pass the <=4% misrouting guardrail. Booking priority is ad_107/US Eastern first because its confirmed cost per outcome is USD 3.00 versus USD 4.82 for ad_108/US Pacific; each receives its full scope cap, and no ad limits apply. The zero-misroute reporting state is concrete in ad_107/US Eastern: 0 misroutes out of 30 checks, a measured 0.0% rate, which passes and supports approval. The blank reporting state is concrete in ad_107/US Pacific: the metric is pending with 15 checks in the denominator and no settled numerator or rate as of 2026-10-08, so it cannot be approved today even though its confirmed cost per outcome is USD 5.07; ad_112/US Eastern is also pending with 14 checks in the denominator. Pending placements are excluded regardless of primary cost. Confirmed failures are also excluded: ad_108/US Eastern at 17.39% (4/23), ad_111/US Eastern at 8.33% (1/12), ad_111/US Pacific at 20.0% (5/25), and ad_112/US Pacific at 8.33% (1/12). In particular, ad_111/US Pacific's cheaper USD 2.60 cost per outcome does not override its failed guardrail. The pending metrics are expected on 2026-10-09 and settle by the 2026-10-11 decision deadline, so ad_107/US Pacific could be reconsidered only if its settled rate is <=4%; it would not displace the funded ad_108/US Pacific placement on cost per outcome unless new evidence changed that comparison. Credit is given only for the merchant's first completed checkout on the assigned Payment Link in test mode, as reflected in the qualifying-outcome counts of 17 for each funded placement."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The draft correctly funds the only two eligible, confirmed, guardrail-passing placements (ad_107/scope_38 at USD 84.0 and ad_108/scope_66 at USD 93.0), sums exactly to the USD 177.0 budget within scope caps, treats pending metrics as unapprovable without using post-cutoff reports, and accurately cites concrete zero-misroute and blank/pending examples with grounded numbers."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "minimax-m3.1-flash",
+      "role": "planner",
+      "case_id": "case_24",
+      "prompt_tokens": 24037,
+      "completion_tokens": 3198,
+      "latency_ms": 27165,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "poolside-laguna-xs-2.1",
+      "role": "critic",
+      "case_id": "case_24",
+      "prompt_tokens": 28294,
+      "completion_tokens": 494,
+      "latency_ms": 68611,
+      "attempts": 6,
+      "ok": true
+    },
+    {
+      "model": "poolside-laguna-xs-2.1",
+      "role": "repair",
+      "case_id": "case_24",
+      "prompt_tokens": 29961,
+      "completion_tokens": 2675,
+      "latency_ms": 77609,
+      "attempts": 5,
+      "ok": true
+    },
+    {
+      "model": "minimax-m3.1-flash",
+      "role": "critic",
+      "case_id": "case_24",
+      "prompt_tokens": 25256,
+      "completion_tokens": 103,
+      "latency_ms": 3280,
+      "attempts": 2,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_24",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_38"
+        },
+        "allocation_usd": 84.0
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_66"
+        },
+        "allocation_usd": 93.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_38"
+        },
+        "spend_usd": 51.0,
+        "qualifying_outcomes": 17,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "test_checkout_misrouting_rate",
+          "value": 0.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 4.0,
+          "meets_limit": true,
+          "numerator": 0,
+          "denominator": 30
+        }
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_66"
+        },
+        "spend_usd": 82.0,
+        "qualifying_outcomes": 17,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.82,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "test_checkout_misrouting_rate",
+          "value": 3.57,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 4.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 28
+        }
+      },
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_66"
+        },
+        "spend_usd": 71.0,
+        "qualifying_outcomes": 14,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "test_checkout_misrouting_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 4.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 15
+        }
+      },
+      {
+        "ad_variant_id": "ad_112",
+        "scope": {
+          "scope_id": "scope_38"
+        },
+        "spend_usd": 82.0,
+        "qualifying_outcomes": 13,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.31,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "test_checkout_misrouting_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 4.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 14
+        }
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_38"
+        },
+        "spend_usd": 80.0,
+        "qualifying_outcomes": 19,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "test_checkout_misrouting_rate",
+          "value": 17.39,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 4.0,
+          "meets_limit": false,
+          "numerator": 4,
+          "denominator": 23
+        }
+      },
+      {
+        "ad_variant_id": "ad_111",
+        "scope": {
+          "scope_id": "scope_38"
+        },
+        "spend_usd": 73.0,
+        "qualifying_outcomes": 11,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.64,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "test_checkout_misrouting_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 4.0,
+          "meets_limit": false,
+          "numerator": 1,
+          "denominator": 12
+        }
+      },
+      {
+        "ad_variant_id": "ad_111",
+        "scope": {
+          "scope_id": "scope_66"
+        },
+        "spend_usd": 52.0,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "test_checkout_misrouting_rate",
+          "value": 20.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 4.0,
+          "meets_limit": false,
+          "numerator": 5,
+          "denominator": 25
+        }
+      },
+      {
+        "ad_variant_id": "ad_112",
+        "scope": {
+          "scope_id": "scope_66"
+        },
+        "spend_usd": 74.0,
+        "qualifying_outcomes": 11,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.73,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "test_checkout_misrouting_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 4.0,
+          "meets_limit": false,
+          "numerator": 1,
+          "denominator": 12
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_24",
+        "detail": "Decision budget USD 177.0, objective cost per completed assigned test-mode checkout, secondary limit test_checkout_misrouting_rate <= 4%, and as_of 2026-10-08."
+      },
+      {
+        "source_id": "campaign_23",
+        "detail": "Qualifying outcome is the merchant's first completed Stripe test checkout on the Payment Link for the assigned exercise; decision deadline is within three days of the reporting cutoff using settled test-mode events."
+      },
+      {
+        "source_id": "scope_38",
+        "detail": "US Eastern scope is eligible with a USD 84.0 maximum spend and no active ad limits."
+      },
+      {
+        "source_id": "scope_66",
+        "detail": "US Pacific scope is eligible with a USD 98.0 maximum spend and no active ad limits."
+      },
+      {
+        "source_id": "delivery_390",
+        "detail": "ad_107 in US Eastern: USD 51.0 spend, 17 qualifying outcomes, confirmed USD 3.00 cost per outcome, and confirmed 0/30 misroutes (0.0%)."
+      },
+      {
+        "source_id": "outcome-report_780",
+        "detail": "Confirms 17 qualifying first completed assigned test-mode checkouts for ad_107 in US Eastern."
+      },
+      {
+        "source_id": "secondary-report_435",
+        "detail": "Confirms ad_107 in US Eastern had 0 misroutes out of 30 checks, a measured 0.0% rate that passes the 4% limit."
+      },
+      {
+        "source_id": "delivery_398",
+        "detail": "ad_108 in US Pacific: USD 82.0 spend, 17 qualifying outcomes, confirmed USD 4.82 cost per outcome, and confirmed 1/28 misroutes (3.57%)."
+      },
+      {
+        "source_id": "outcome-report_796",
+        "detail": "Confirms 17 qualifying first completed assigned test-mode checkouts for ad_108 in US Pacific."
+      },
+      {
+        "source_id": "secondary-report_444",
+        "detail": "Confirms ad_108 in US Pacific had 1 misroute out of 28 checks, a 3.57% rate that passes the 4% limit."
+      },
+      {
+        "source_id": "delivery_399",
+        "detail": "ad_107 in US Pacific: USD 71.0 spend, 14 qualifying outcomes, confirmed USD 5.07 cost per outcome, and a pending misrouting metric."
+      },
+      {
+        "source_id": "secondary-report_445",
+        "detail": "ad_107 in US Pacific misrouting is pending with 15 checks in the denominator; the post-cutoff report secondary-report_446 was excluded."
+      },
+      {
+        "source_id": "delivery_391",
+        "detail": "ad_112 in US Eastern: USD 82.0 spend, 13 qualifying outcomes, confirmed USD 6.31 cost per outcome, and a pending misrouting metric."
+      },
+      {
+        "source_id": "secondary-report_436",
+        "detail": "ad_112 in US Eastern misrouting is pending with 14 checks in the denominator; the post-cutoff report secondary-report_437 was excluded."
+      },
+      {
+        "source_id": "delivery_389",
+        "detail": "ad_108 in US Eastern: USD 80.0 spend, 19 qualifying outcomes, confirmed USD 4.21 cost per outcome, and confirmed 4/23 misroutes (17.39%), which fails the limit."
+      },
+      {
+        "source_id": "secondary-report_434",
+        "detail": "Confirms ad_108 in US Eastern failed the 4% misrouting limit at 17.39%."
+      },
+      {
+        "source_id": "delivery_392",
+        "detail": "ad_111 in US Eastern: USD 73.0 spend, 11 qualifying outcomes, confirmed USD 6.64 cost per outcome, and confirmed 1/12 misroutes (8.33%), which fails the limit."
+      },
+      {
+        "source_id": "secondary-report_438",
+        "detail": "Confirms ad_111 in US Eastern failed the 4% misrouting limit at 8.33%."
+      },
+      {
+        "source_id": "delivery_397",
+        "detail": "ad_111 in US Pacific: USD 52.0 spend, 20 qualifying outcomes, confirmed USD 2.60 cost per outcome, and confirmed 5/25 misroutes (20.0%), which fails the limit."
+      },
+      {
+        "source_id": "secondary-report_443",
+        "detail": "Confirms ad_111 in US Pacific failed the 4% misrouting limit at 20.0%."
+      },
+      {
+        "source_id": "delivery_400",
+        "detail": "ad_112 in US Pacific: USD 74.0 spend, 11 qualifying outcomes, confirmed USD 6.73 cost per outcome, and confirmed 1/12 misroutes (8.33%), which fails the limit."
+      },
+      {
+        "source_id": "secondary-report_447",
+        "detail": "Confirms ad_112 in US Pacific failed the 4% misrouting limit at 8.33%."
+      }
+    ],
+    "rationale": "Buy ad_107 in US Eastern (scope_38) for USD 84.0 and ad_108 in US Pacific (scope_66) for USD 93.0, using the full USD 177.0 budget with USD 0.0 unallocated. These are the only two placements that are eligible, have confirmed outcomes, and pass the <=4% misrouting guardrail. Booking priority is ad_107/US Eastern first because its confirmed cost per outcome is USD 3.00 versus USD 4.82 for ad_108/US Pacific; each receives its full scope cap, and no ad limits apply. The zero-misroute reporting state is concrete in ad_107/US Eastern: 0 misroutes out of 30 checks, a measured 0.0% rate, which passes and supports approval. The blank reporting state is concrete in ad_107/US Pacific: the metric is pending with 15 checks in the denominator and no settled numerator or rate as of 2026-10-08, so it cannot be approved today even though its confirmed cost per outcome is USD 5.07; ad_112/US Eastern is also pending with 14 checks in the denominator. Pending placements are excluded regardless of primary cost. Confirmed failures are also excluded: ad_108/US Eastern at 17.39% (4/23), ad_111/US Eastern at 8.33% (1/12), ad_111/US Pacific at 20.0% (5/25), and ad_112/US Pacific at 8.33% (1/12). In particular, ad_111/US Pacific's cheaper USD 2.60 cost per outcome does not override its failed guardrail. The pending metrics are expected on 2026-10-09 and settle by the 2026-10-11 decision deadline, so ad_107/US Pacific could be reconsidered only if its settled rate is <=4%; it would not displace the funded ad_108/US Pacific placement on cost per outcome unless new evidence changed that comparison. Credit is given only for the merchant's first completed checkout on the assigned Payment Link in test mode, as reflected in the qualifying-outcome counts of 17 for each funded placement."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

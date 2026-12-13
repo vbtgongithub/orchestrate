@@ -41,6 +41,27 @@ from tools.verifier import verify_plan  # noqa: E402
 JUDGE_PROMPT_PATH = CODE_DIR / "prompts" / "judge.md"
 _FENCE_RE = re.compile(r"^```(?:json)?\s*|\s*```$", re.M)
 
+# Judge retry policy. Mirrors code/agent/llm_client.py: rotate to the next model on
+# 404/410 and on transient errors, drop response_format when the upstream rejects it,
+# and wait out "Soonest reset ~Ns" cooldowns once every model in the chain has failed.
+_JUDGE_MAX_ATTEMPTS = 12
+_JUDGE_BACKOFF_MAX = 60.0
+_ROTATE_STATUS = frozenset({404, 410})
+_FATAL_STATUS = frozenset({400, 401, 403, 422})
+_COOLDOWN_RE = re.compile(r"Soonest reset ~(\d+)s")
+
+
+def _judge_models(raw: str | None) -> list[str]:
+    """Split a comma-separated JUDGE_MODEL value into an ordered fallback chain."""
+    return [m.strip() for m in (raw or "").split(",") if m.strip()]
+
+
+def _status_of(exc: BaseException) -> int | None:
+    status = getattr(exc, "status_code", None)
+    if status is None:
+        status = getattr(getattr(exc, "response", None), "status_code", None)
+    return status if isinstance(status, int) else None
+
 
 @dataclass
 class CaseEvalResult:
@@ -140,7 +161,11 @@ async def _judge_one(
     verifier_issues: list[str],
     sem: asyncio.Semaphore,
 ) -> tuple[JudgeVerdict, dict[str, Any]]:
-    """Run LLM-as-a-Judge on one case with exponential backoff."""
+    """Run LLM-as-a-Judge on one case, rotating through the comma-separated ``model`` chain."""
+    models = _judge_models(model)
+    if not models:
+        raise RuntimeError("JUDGE_MODEL is empty; set one or more comma-separated model ids.")
+    case_id = req_row["case_id"]
     compact_ctx = {
         "brief": {k: v for k, v in case_context.get("brief", {}).items() if k != "raw_markdown"},
         "scopes": case_context.get("scopes", []),
@@ -160,38 +185,98 @@ async def _judge_one(
         ensure_ascii=False,
     )
 
-    last_err: Exception | None = None
-    async with sem:
-        for attempt in range(4):
-            t0 = time.perf_counter()
-            try:
-                resp = await client.chat.completions.create(
-                    model=model,
-                    temperature=0,
-                    response_format={"type": "json_object"},
-                    messages=[
-                        {"role": "system", "content": judge_prompt},
-                        {"role": "user", "content": user_payload},
-                    ],
-                )
-                latency_ms = round((time.perf_counter() - t0) * 1000, 1)
-                data = _extract_json(resp.choices[0].message.content or "{}")
-                data.setdefault("case_id", req_row["case_id"])
-                verdict = JudgeVerdict.model_validate(data)
-                usage = {
-                    "model": model,
-                    "role": "judge",
-                    "case_id": req_row["case_id"],
-                    "prompt_tokens": getattr(resp.usage, "prompt_tokens", 0) or 0,
-                    "completion_tokens": getattr(resp.usage, "completion_tokens", 0) or 0,
-                    "latency_ms": latency_ms,
-                }
-                return verdict, usage
-            except Exception as exc:
-                last_err = exc
-                await asyncio.sleep(min(2**attempt, 8))
+    base_messages = [
+        {"role": "system", "content": judge_prompt},
+        {"role": "user", "content": user_payload},
+    ]
+    messages = list(base_messages)
+    model_idx = 0
+    json_mode = True
+    attempts = 0
+    parse_retries = 0
+    cycles = 0
+    cooldown = 0.0
+    pass_statuses: set[int | None] = set()
+    prompt_tokens = completion_tokens = 0
+    last_err: BaseException | None = None
 
-    raise RuntimeError(f"Judge failed for {req_row['case_id']}: {last_err}")
+    async with sem:
+        while attempts < _JUDGE_MAX_ATTEMPTS:
+            current = models[model_idx]
+            attempts += 1
+            t0 = time.perf_counter()
+            kwargs: dict[str, Any] = {"model": current, "temperature": 0, "messages": messages}
+            if json_mode:
+                kwargs["response_format"] = {"type": "json_object"}
+            try:
+                resp = await client.chat.completions.create(**kwargs)
+            except Exception as exc:  # classified below; any failure either rotates, waits, or raises
+                last_err = exc
+                status = _status_of(exc)
+                msg = str(exc)
+                cooldown_match = _COOLDOWN_RE.search(msg)
+                if cooldown_match:
+                    cooldown = max(cooldown, min(65.0, float(cooldown_match.group(1)) + 2.0))
+                if json_mode and "response_format" in msg.lower():
+                    json_mode = False
+                    continue
+                if status in _FATAL_STATUS:
+                    raise RuntimeError(f"Judge model {current} rejected {case_id} with HTTP {status}: {exc}") from exc
+                pass_statuses.add(status)
+                json_mode = True
+                if model_idx + 1 < len(models):
+                    model_idx += 1
+                    continue
+                if pass_statuses <= _ROTATE_STATUS:
+                    raise RuntimeError(f"No judge model in the chain serves {case_id}: {models}") from exc
+                # Every model failed this pass with a transient error: wait, then start over.
+                cycles += 1
+                await asyncio.sleep(max(min(_JUDGE_BACKOFF_MAX, 2**cycles), cooldown))
+                cooldown = 0.0
+                pass_statuses = set()
+                model_idx = 0
+                continue
+
+            prompt_tokens += int(getattr(getattr(resp, "usage", None), "prompt_tokens", 0) or 0)
+            completion_tokens += int(getattr(getattr(resp, "usage", None), "completion_tokens", 0) or 0)
+            content = resp.choices[0].message.content or ""
+            try:
+                data = _extract_json(content)
+                if not isinstance(data, dict):
+                    raise ValueError("judge reply is not a JSON object")
+                data.setdefault("case_id", case_id)
+                verdict = JudgeVerdict.model_validate(data)
+            except (ValueError, TypeError) as exc:
+                last_err = exc
+                if parse_retries < 1:
+                    parse_retries += 1
+                    messages = messages + [
+                        {"role": "assistant", "content": content},
+                        {
+                            "role": "user",
+                            "content": f"Your reply was invalid: {str(exc)[:1500]}\nReturn ONLY the corrected JSON object.",
+                        },
+                    ]
+                    continue
+                parse_retries = 0
+                messages = list(base_messages)
+                if model_idx + 1 < len(models):
+                    model_idx += 1
+                    continue
+                raise RuntimeError(f"Judge output for {case_id} stayed invalid on every model: {exc}") from exc
+
+            usage = {
+                "model": current,
+                "role": "judge",
+                "case_id": case_id,
+                "prompt_tokens": prompt_tokens,
+                "completion_tokens": completion_tokens,
+                "latency_ms": round((time.perf_counter() - t0) * 1000, 1),
+                "attempts": attempts,
+            }
+            return verdict, usage
+
+    raise RuntimeError(f"Judge failed for {case_id} after {attempts} attempts across {models}: {last_err}")
 
 
 def _aggregate_usage(
@@ -382,23 +467,29 @@ async def evaluate_run(
 
     use_judge = not deterministic_only
     judge_client = None
-    judge_model = os.getenv("JUDGE_MODEL") or os.getenv("CRITIC_MODEL") or os.getenv("PLANNER_MODEL") or ""
+    judge_chain = _judge_models(
+        os.getenv("JUDGE_MODEL") or os.getenv("CRITIC_MODEL") or os.getenv("PLANNER_MODEL")
+    )
+    judge_model = ",".join(judge_chain)
     judge_prompt = JUDGE_PROMPT_PATH.read_text(encoding="utf-8") if JUDGE_PROMPT_PATH.exists() else ""
     if use_judge:
         base_url = os.getenv("LLM_BASE_URL")
         api_key = os.getenv("LLM_API_KEY")
-        if not base_url or not api_key or not judge_model:
+        if not base_url or not api_key or not judge_chain:
             raise RuntimeError(
                 "LLM-as-a-Judge requires LLM_BASE_URL, LLM_API_KEY, and JUDGE_MODEL in code/.env "
                 "(or pass --deterministic-only)."
             )
         from openai import AsyncOpenAI
 
+        # max_retries=0: rotation and cooldown handling in _judge_one make the retry decisions.
         judge_client = AsyncOpenAI(
             base_url=base_url,
             api_key=api_key,
             timeout=float(os.getenv("REQUEST_TIMEOUT_SECONDS", "120")),
+            max_retries=0,
         )
+        print(f"Judge model chain: {' -> '.join(judge_chain)}", file=sys.stderr)
 
     sem = asyncio.Semaphore(max(1, concurrency))
     judge_tasks: list[tuple[int, asyncio.Task[tuple[JudgeVerdict, dict[str, Any]]]]] = []

@@ -1,0 +1,918 @@
+{
+  "case_id": "case_04",
+  "request": {
+    "case_id": "case_04",
+    "campaign_id": "campaign_03",
+    "question": "Store ops needs a Seattle Starbucks booking today. One uninstall report will arrive tomorrow. Using only today's evidence, choose the pickup ad and check whether tomorrow's pending variant would beat it on cost per fulfilled order if that variant cleared the uninstall limit. Boston is closed for this buy. For this buy, a new customer counts once their first paid app order from an attributed install is fulfilled.",
+    "as_of": "2026-05-26",
+    "decision_deadline": "2026-05-28",
+    "budget_usd": "165.0",
+    "objective": "cost_per_outcome",
+    "success_event": "first_fulfilled_attributed_app_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "seven_day_uninstall_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "14"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_03"
+      },
+      "source_ids": [
+        "campaign_03"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_04",
+        "campaign_id": "campaign_03",
+        "as_of": "2026-05-26"
+      },
+      "source_ids": [
+        "ad_12",
+        "ad_13",
+        "ad_14",
+        "ad_146",
+        "ad_15",
+        "ad_16",
+        "ad_17",
+        "ad_192",
+        "ad_193",
+        "campaign_03",
+        "case_04",
+        "delivery_2218",
+        "delivery_2348",
+        "delivery_45",
+        "delivery_46",
+        "delivery_47",
+        "delivery_48",
+        "delivery_49",
+        "delivery_50",
+        "delivery_51",
+        "delivery_52",
+        "delivery_53",
+        "delivery_54",
+        "delivery_55",
+        "delivery_56",
+        "delivery_57",
+        "delivery_58",
+        "delivery_59",
+        "delivery_60",
+        "delivery_61",
+        "delivery_62",
+        "delivery_63",
+        "delivery_64",
+        "delivery_724",
+        "delivery_725",
+        "outcome-report_100",
+        "outcome-report_101",
+        "outcome-report_102",
+        "outcome-report_103",
+        "outcome-report_104",
+        "outcome-report_105",
+        "outcome-report_106",
+        "outcome-report_107",
+        "outcome-report_108",
+        "outcome-report_109",
+        "outcome-report_110",
+        "outcome-report_111",
+        "outcome-report_112",
+        "outcome-report_113",
+        "outcome-report_114",
+        "outcome-report_115",
+        "outcome-report_116",
+        "outcome-report_117",
+        "outcome-report_118",
+        "outcome-report_119",
+        "outcome-report_120",
+        "outcome-report_121",
+        "outcome-report_122",
+        "outcome-report_123",
+        "outcome-report_124",
+        "outcome-report_125",
+        "outcome-report_126",
+        "outcome-report_127",
+        "outcome-report_128",
+        "outcome-report_89",
+        "outcome-report_90",
+        "outcome-report_91",
+        "outcome-report_92",
+        "outcome-report_93",
+        "outcome-report_94",
+        "outcome-report_95",
+        "outcome-report_96",
+        "outcome-report_97",
+        "outcome-report_98",
+        "outcome-report_99",
+        "scope_04",
+        "scope_103",
+        "scope_32",
+        "scope_69",
+        "secondary-report_50",
+        "secondary-report_51",
+        "secondary-report_52",
+        "secondary-report_54",
+        "secondary-report_55",
+        "secondary-report_56",
+        "secondary-report_57",
+        "secondary-report_58",
+        "secondary-report_59",
+        "secondary-report_60",
+        "secondary-report_61",
+        "secondary-report_62",
+        "secondary-report_63",
+        "secondary-report_65",
+        "secondary-report_66",
+        "secondary-report_67",
+        "secondary-report_68",
+        "secondary-report_69",
+        "secondary-report_70",
+        "secondary-report_71",
+        "video-segment_03",
+        "video-segment_04",
+        "video-segment_05",
+        "video-segment_06",
+        "video-segment_07",
+        "video-segment_08",
+        "video-segment_09",
+        "video-segment_10",
+        "video-segment_11",
+        "video-segment_12",
+        "video-segment_13",
+        "video-segment_14",
+        "video-segment_15",
+        "video-segment_16",
+        "video-segment_17",
+        "video-segment_18",
+        "video-segment_19",
+        "video-segment_20",
+        "video-segment_21",
+        "video-segment_22",
+        "video-segment_23",
+        "video-segment_24",
+        "video-segment_25",
+        "video-segment_26",
+        "video-segment_27",
+        "video-segment_28",
+        "video-segment_29",
+        "video-segment_30",
+        "video-segment_31",
+        "video-segment_32",
+        "video-segment_33",
+        "video-segment_34"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_04",
+        "as_of": "2026-05-26"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_12",
+        "case_id": "case_04",
+        "as_of": "2026-05-26"
+      },
+      "source_ids": [
+        "ad_12"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_17",
+        "case_id": "case_04",
+        "as_of": "2026-05-26"
+      },
+      "source_ids": [
+        "ad_17"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_16",
+        "case_id": "case_04",
+        "as_of": "2026-05-26"
+      },
+      "source_ids": [
+        "ad_16"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_13",
+        "case_id": "case_04",
+        "as_of": "2026-05-26"
+      },
+      "source_ids": [
+        "ad_13"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_14",
+        "case_id": "case_04",
+        "as_of": "2026-05-26"
+      },
+      "source_ids": [
+        "ad_14"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_15",
+        "case_id": "case_04",
+        "as_of": "2026-05-26"
+      },
+      "source_ids": [
+        "ad_15"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_146",
+        "case_id": "case_04",
+        "as_of": "2026-05-26"
+      },
+      "source_ids": [
+        "ad_146"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_192",
+        "case_id": "case_04",
+        "as_of": "2026-05-26"
+      },
+      "source_ids": [
+        "ad_192"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_193",
+        "case_id": "case_04",
+        "as_of": "2026-05-26"
+      },
+      "source_ids": [
+        "ad_193"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_12",
+    "ad_13",
+    "ad_14",
+    "ad_146",
+    "ad_15",
+    "ad_16",
+    "ad_17",
+    "ad_192",
+    "ad_193",
+    "campaign_03",
+    "case_04",
+    "delivery_2218",
+    "delivery_2348",
+    "delivery_45",
+    "delivery_46",
+    "delivery_47",
+    "delivery_48",
+    "delivery_49",
+    "delivery_50",
+    "delivery_51",
+    "delivery_52",
+    "delivery_53",
+    "delivery_54",
+    "delivery_55",
+    "delivery_56",
+    "delivery_57",
+    "delivery_58",
+    "delivery_59",
+    "delivery_60",
+    "delivery_61",
+    "delivery_62",
+    "delivery_63",
+    "delivery_64",
+    "delivery_724",
+    "delivery_725",
+    "outcome-report_100",
+    "outcome-report_101",
+    "outcome-report_102",
+    "outcome-report_103",
+    "outcome-report_104",
+    "outcome-report_105",
+    "outcome-report_106",
+    "outcome-report_107",
+    "outcome-report_108",
+    "outcome-report_109",
+    "outcome-report_110",
+    "outcome-report_111",
+    "outcome-report_112",
+    "outcome-report_113",
+    "outcome-report_114",
+    "outcome-report_115",
+    "outcome-report_116",
+    "outcome-report_117",
+    "outcome-report_118",
+    "outcome-report_119",
+    "outcome-report_120",
+    "outcome-report_121",
+    "outcome-report_122",
+    "outcome-report_123",
+    "outcome-report_124",
+    "outcome-report_125",
+    "outcome-report_126",
+    "outcome-report_127",
+    "outcome-report_128",
+    "outcome-report_89",
+    "outcome-report_90",
+    "outcome-report_91",
+    "outcome-report_92",
+    "outcome-report_93",
+    "outcome-report_94",
+    "outcome-report_95",
+    "outcome-report_96",
+    "outcome-report_97",
+    "outcome-report_98",
+    "outcome-report_99",
+    "scope_04",
+    "scope_103",
+    "scope_32",
+    "scope_69",
+    "secondary-report_50",
+    "secondary-report_51",
+    "secondary-report_52",
+    "secondary-report_54",
+    "secondary-report_55",
+    "secondary-report_56",
+    "secondary-report_57",
+    "secondary-report_58",
+    "secondary-report_59",
+    "secondary-report_60",
+    "secondary-report_61",
+    "secondary-report_62",
+    "secondary-report_63",
+    "secondary-report_65",
+    "secondary-report_66",
+    "secondary-report_67",
+    "secondary-report_68",
+    "secondary-report_69",
+    "secondary-report_70",
+    "secondary-report_71",
+    "video-segment_03",
+    "video-segment_04",
+    "video-segment_05",
+    "video-segment_06",
+    "video-segment_07",
+    "video-segment_08",
+    "video-segment_09",
+    "video-segment_10",
+    "video-segment_11",
+    "video-segment_12",
+    "video-segment_13",
+    "video-segment_14",
+    "video-segment_15",
+    "video-segment_16",
+    "video-segment_17",
+    "video-segment_18",
+    "video-segment_19",
+    "video-segment_20",
+    "video-segment_21",
+    "video-segment_22",
+    "video-segment_23",
+    "video-segment_24",
+    "video-segment_25",
+    "video-segment_26",
+    "video-segment_27",
+    "video-segment_28",
+    "video-segment_29",
+    "video-segment_30",
+    "video-segment_31",
+    "video-segment_32",
+    "video-segment_33",
+    "video-segment_34"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [
+      "secondary-report_53",
+      "secondary-report_64"
+    ],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_04",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_16",
+            "scope": {
+              "scope_id": "scope_69"
+            },
+            "allocation_usd": 81.0
+          }
+        ],
+        "unallocated_budget_usd": 84.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_16",
+            "scope": {
+              "scope_id": "scope_69"
+            },
+            "spend_usd": 67.0,
+            "qualifying_outcomes": 17,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.94,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 3.33,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 14.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 30
+            }
+          },
+          {
+            "ad_variant_id": "ad_13",
+            "scope": {
+              "scope_id": "scope_69"
+            },
+            "spend_usd": 62.0,
+            "qualifying_outcomes": 10,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.2,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 2.56,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 14.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 39
+            }
+          },
+          {
+            "ad_variant_id": "ad_12",
+            "scope": {
+              "scope_id": "scope_69"
+            },
+            "spend_usd": 68.0,
+            "qualifying_outcomes": 6,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 11.33,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 2.56,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 14.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 39
+            }
+          },
+          {
+            "ad_variant_id": "ad_15",
+            "scope": {
+              "scope_id": "scope_69"
+            },
+            "spend_usd": 76.0,
+            "qualifying_outcomes": 13,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.85,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": null,
+              "unit": "percent",
+              "status": "pending",
+              "operator": "<=",
+              "limit": 14.0,
+              "meets_limit": null,
+              "numerator": null,
+              "denominator": 48
+            }
+          },
+          {
+            "ad_variant_id": "ad_14",
+            "scope": {
+              "scope_id": "scope_69"
+            },
+            "spend_usd": 64.0,
+            "qualifying_outcomes": 19,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.37,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 18.42,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 14.0,
+              "meets_limit": false,
+              "numerator": 7,
+              "denominator": 38
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_04",
+            "detail": "Seattle pickup booking, $165 budget, cost-per-outcome objective, 14% maximum seven-day uninstall rate, and the requirement to count a new customer once upon fulfillment of the first paid attributed app order."
+          },
+          {
+            "source_id": "campaign_03",
+            "detail": "Defines the qualifying outcome as a first-time app install followed by a first paid in-app order fulfilled at a participating store, with canceled, refunded, and duplicate orders excluded."
+          },
+          {
+            "source_id": "scope_69",
+            "detail": "Seattle new-eligible-iPhone-customer scope is eligible and bookable with an $81 scope cap."
+          },
+          {
+            "source_id": "scope_04",
+            "detail": "Boston commuter scope is not eligible for this buy."
+          },
+          {
+            "source_id": "scope_32",
+            "detail": "Seattle existing-user scope is not eligible for this buy."
+          },
+          {
+            "source_id": "scope_103",
+            "detail": "Boston new-customer scope has a $0 spend cap and is closed or exhausted."
+          },
+          {
+            "source_id": "delivery_46",
+            "detail": "Seattle delivery underlying ad_16's $67 spend, 17 qualifying outcomes, and confirmed $3.94 cost per outcome."
+          },
+          {
+            "source_id": "outcome-report_92",
+            "detail": "Reports 17 qualifying first fulfilled attributed app orders for ad_16 in scope_69."
+          },
+          {
+            "source_id": "secondary-report_51",
+            "detail": "Reports ad_16's confirmed 3.33% seven-day uninstall rate, with 1 uninstall among 30 installs, which passes the 14% limit."
+          },
+          {
+            "source_id": "delivery_48",
+            "detail": "Seattle delivery underlying ad_13's $62 spend, 10 qualifying outcomes, and confirmed $6.20 cost per outcome."
+          },
+          {
+            "source_id": "outcome-report_96",
+            "detail": "Reports 10 qualifying first fulfilled attributed app orders for ad_13 in scope_69."
+          },
+          {
+            "source_id": "secondary-report_54",
+            "detail": "Reports ad_13's confirmed 2.56% seven-day uninstall rate, with 1 uninstall among 39 installs, which passes the 14% limit."
+          },
+          {
+            "source_id": "delivery_49",
+            "detail": "Seattle delivery underlying ad_12's $68 spend, 6 qualifying outcomes, and confirmed $11.33 cost per outcome."
+          },
+          {
+            "source_id": "outcome-report_98",
+            "detail": "Reports 6 qualifying first fulfilled attributed app orders for ad_12 in scope_69."
+          },
+          {
+            "source_id": "secondary-report_55",
+            "detail": "Reports ad_12's confirmed 2.56% seven-day uninstall rate, with 1 uninstall among 39 installs, which passes the 14% limit."
+          },
+          {
+            "source_id": "delivery_47",
+            "detail": "Seattle delivery underlying ad_15's $76 spend, 13 qualifying outcomes, and confirmed $5.85 cost per outcome."
+          },
+          {
+            "source_id": "outcome-report_94",
+            "detail": "Reports 13 qualifying first fulfilled attributed app orders for ad_15 in scope_69."
+          },
+          {
+            "source_id": "secondary-report_52",
+            "detail": "Shows ad_15's seven-day uninstall metric is pending as of 2026-05-26, with 48 installs in the denominator and settlement expected on 2026-05-27."
+          },
+          {
+            "source_id": "delivery_45",
+            "detail": "Seattle delivery underlying ad_14's $64 spend, 19 qualifying outcomes, and confirmed $3.37 cost per outcome."
+          },
+          {
+            "source_id": "outcome-report_90",
+            "detail": "Reports 19 qualifying first fulfilled attributed app orders for ad_14 in scope_69."
+          },
+          {
+            "source_id": "secondary-report_50",
+            "detail": "Reports ad_14's confirmed 18.42% seven-day uninstall rate, with 7 uninstalls among 38 installs, which fails the 14% limit."
+          }
+        ],
+        "rationale": "Book ad_16 in Seattle scope_69 for $81, the full scope cap. Among confirmed, passing Seattle new-customer options, ad_16 has the lowest cost per fulfilled order at $3.94, versus $6.20 for ad_13 and $11.33 for ad_12. The $81 allocation plus $84 unallocated reconciles exactly to the $165 budget; the remaining $84 cannot be booked because scope_69 is capped at $81 and Boston is closed for this buy. Boston scope_04 is ineligible, Seattle scope_32 targets existing users and is ineligible, and Boston scope_103 has a $0 cap. The outcome definition is applied as requested: each new customer counts once when the first paid app order from an attributed install is fulfilled; canceled, refunded, and duplicate orders do not qualify. ad_14 is rejected despite its $3.37 cost per outcome because its confirmed 18.42% uninstall rate exceeds the 14% limit. Tomorrow's pending Seattle pickup variant is ad_15: its confirmed cost per fulfilled order is $5.85, so even if its uninstall report clears 14%, it would not beat ad_16's $3.94; it is $1.91 per fulfilled order worse. Its uninstall metric is pending as of 2026-05-26, so it cannot be funded today regardless. The pending report is expected on 2026-05-27 and is marked as settling by the 2026-05-28 decision deadline, but settlement would only make ad_15 eligible, not make it the cost winner."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The draft campaign plan is fully compliant with all constraints, budget math, eligibility rules, and secondary limit checks."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "minimax-m3.1-flash",
+      "role": "planner",
+      "case_id": "case_04",
+      "prompt_tokens": 25918,
+      "completion_tokens": 2234,
+      "latency_ms": 19561,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "gemini-flash-lite",
+      "role": "critic",
+      "case_id": "case_04",
+      "prompt_tokens": 31408,
+      "completion_tokens": 44,
+      "latency_ms": 1342,
+      "attempts": 3,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_04",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_16",
+        "scope": {
+          "scope_id": "scope_69"
+        },
+        "allocation_usd": 81.0
+      }
+    ],
+    "unallocated_budget_usd": 84.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_16",
+        "scope": {
+          "scope_id": "scope_69"
+        },
+        "spend_usd": 67.0,
+        "qualifying_outcomes": 17,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.94,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 3.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 14.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 30
+        }
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_69"
+        },
+        "spend_usd": 62.0,
+        "qualifying_outcomes": 10,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 2.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 14.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 39
+        }
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_69"
+        },
+        "spend_usd": 68.0,
+        "qualifying_outcomes": 6,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 2.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 14.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 39
+        }
+      },
+      {
+        "ad_variant_id": "ad_15",
+        "scope": {
+          "scope_id": "scope_69"
+        },
+        "spend_usd": 76.0,
+        "qualifying_outcomes": 13,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.85,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 14.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 48
+        }
+      },
+      {
+        "ad_variant_id": "ad_14",
+        "scope": {
+          "scope_id": "scope_69"
+        },
+        "spend_usd": 64.0,
+        "qualifying_outcomes": 19,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.37,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 18.42,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 14.0,
+          "meets_limit": false,
+          "numerator": 7,
+          "denominator": 38
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_04",
+        "detail": "Seattle pickup booking, $165 budget, cost-per-outcome objective, 14% maximum seven-day uninstall rate, and the requirement to count a new customer once upon fulfillment of the first paid attributed app order."
+      },
+      {
+        "source_id": "campaign_03",
+        "detail": "Defines the qualifying outcome as a first-time app install followed by a first paid in-app order fulfilled at a participating store, with canceled, refunded, and duplicate orders excluded."
+      },
+      {
+        "source_id": "scope_69",
+        "detail": "Seattle new-eligible-iPhone-customer scope is eligible and bookable with an $81 scope cap."
+      },
+      {
+        "source_id": "scope_04",
+        "detail": "Boston commuter scope is not eligible for this buy."
+      },
+      {
+        "source_id": "scope_32",
+        "detail": "Seattle existing-user scope is not eligible for this buy."
+      },
+      {
+        "source_id": "scope_103",
+        "detail": "Boston new-customer scope has a $0 spend cap and is closed or exhausted."
+      },
+      {
+        "source_id": "delivery_46",
+        "detail": "Seattle delivery underlying ad_16's $67 spend, 17 qualifying outcomes, and confirmed $3.94 cost per outcome."
+      },
+      {
+        "source_id": "outcome-report_92",
+        "detail": "Reports 17 qualifying first fulfilled attributed app orders for ad_16 in scope_69."
+      },
+      {
+        "source_id": "secondary-report_51",
+        "detail": "Reports ad_16's confirmed 3.33% seven-day uninstall rate, with 1 uninstall among 30 installs, which passes the 14% limit."
+      },
+      {
+        "source_id": "delivery_48",
+        "detail": "Seattle delivery underlying ad_13's $62 spend, 10 qualifying outcomes, and confirmed $6.20 cost per outcome."
+      },
+      {
+        "source_id": "outcome-report_96",
+        "detail": "Reports 10 qualifying first fulfilled attributed app orders for ad_13 in scope_69."
+      },
+      {
+        "source_id": "secondary-report_54",
+        "detail": "Reports ad_13's confirmed 2.56% seven-day uninstall rate, with 1 uninstall among 39 installs, which passes the 14% limit."
+      },
+      {
+        "source_id": "delivery_49",
+        "detail": "Seattle delivery underlying ad_12's $68 spend, 6 qualifying outcomes, and confirmed $11.33 cost per outcome."
+      },
+      {
+        "source_id": "outcome-report_98",
+        "detail": "Reports 6 qualifying first fulfilled attributed app orders for ad_12 in scope_69."
+      },
+      {
+        "source_id": "secondary-report_55",
+        "detail": "Reports ad_12's confirmed 2.56% seven-day uninstall rate, with 1 uninstall among 39 installs, which passes the 14% limit."
+      },
+      {
+        "source_id": "delivery_47",
+        "detail": "Seattle delivery underlying ad_15's $76 spend, 13 qualifying outcomes, and confirmed $5.85 cost per outcome."
+      },
+      {
+        "source_id": "outcome-report_94",
+        "detail": "Reports 13 qualifying first fulfilled attributed app orders for ad_15 in scope_69."
+      },
+      {
+        "source_id": "secondary-report_52",
+        "detail": "Shows ad_15's seven-day uninstall metric is pending as of 2026-05-26, with 48 installs in the denominator and settlement expected on 2026-05-27."
+      },
+      {
+        "source_id": "delivery_45",
+        "detail": "Seattle delivery underlying ad_14's $64 spend, 19 qualifying outcomes, and confirmed $3.37 cost per outcome."
+      },
+      {
+        "source_id": "outcome-report_90",
+        "detail": "Reports 19 qualifying first fulfilled attributed app orders for ad_14 in scope_69."
+      },
+      {
+        "source_id": "secondary-report_50",
+        "detail": "Reports ad_14's confirmed 18.42% seven-day uninstall rate, with 7 uninstalls among 38 installs, which fails the 14% limit."
+      }
+    ],
+    "rationale": "Book ad_16 in Seattle scope_69 for $81, the full scope cap. Among confirmed, passing Seattle new-customer options, ad_16 has the lowest cost per fulfilled order at $3.94, versus $6.20 for ad_13 and $11.33 for ad_12. The $81 allocation plus $84 unallocated reconciles exactly to the $165 budget; the remaining $84 cannot be booked because scope_69 is capped at $81 and Boston is closed for this buy. Boston scope_04 is ineligible, Seattle scope_32 targets existing users and is ineligible, and Boston scope_103 has a $0 cap. The outcome definition is applied as requested: each new customer counts once when the first paid app order from an attributed install is fulfilled; canceled, refunded, and duplicate orders do not qualify. ad_14 is rejected despite its $3.37 cost per outcome because its confirmed 18.42% uninstall rate exceeds the 14% limit. Tomorrow's pending Seattle pickup variant is ad_15: its confirmed cost per fulfilled order is $5.85, so even if its uninstall report clears 14%, it would not beat ad_16's $3.94; it is $1.91 per fulfilled order worse. Its uninstall metric is pending as of 2026-05-26, so it cannot be funded today regardless. The pending report is expected on 2026-05-27 and is marked as settling by the 2026-05-28 decision deadline, but settlement would only make ad_15 eligible, not make it the cost winner."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

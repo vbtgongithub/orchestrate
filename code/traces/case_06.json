@@ -1,0 +1,537 @@
+{
+  "case_id": "case_06",
+  "request": {
+    "case_id": "case_06",
+    "campaign_id": "campaign_05",
+    "question": "Postman's account lead wants one cost-per-download figure for the ad you would renew across the United States and Canada. Build it from the two approved deliveries and explain how that figure differs from the form-submission story. Then split the $160 using each market's own failed-delivery check and cap. Credit one download per eligible person when delivery of the guide advertised to them is confirmed.",
+    "as_of": "2026-02-04",
+    "decision_deadline": "2026-02-07",
+    "budget_usd": "160.0",
+    "objective": "cost_per_outcome",
+    "success_event": "unique_confirmed_intended_guide_download",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "guide_delivery_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "7"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_05"
+      },
+      "source_ids": [
+        "campaign_05"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_06",
+        "campaign_id": "campaign_05",
+        "as_of": "2026-02-04"
+      },
+      "source_ids": [
+        "ad_149",
+        "ad_150",
+        "ad_210",
+        "ad_211",
+        "ad_24",
+        "ad_25",
+        "ad_26",
+        "ad_27",
+        "campaign_05",
+        "case_06",
+        "delivery_100",
+        "delivery_85",
+        "delivery_86",
+        "delivery_87",
+        "delivery_88",
+        "delivery_89",
+        "delivery_90",
+        "delivery_91",
+        "delivery_92",
+        "delivery_93",
+        "delivery_94",
+        "delivery_95",
+        "delivery_96",
+        "delivery_97",
+        "delivery_98",
+        "delivery_99",
+        "outcome-report_169",
+        "outcome-report_170",
+        "outcome-report_171",
+        "outcome-report_172",
+        "outcome-report_173",
+        "outcome-report_174",
+        "outcome-report_175",
+        "outcome-report_176",
+        "outcome-report_177",
+        "outcome-report_178",
+        "outcome-report_179",
+        "outcome-report_180",
+        "outcome-report_181",
+        "outcome-report_182",
+        "outcome-report_183",
+        "outcome-report_184",
+        "outcome-report_185",
+        "outcome-report_186",
+        "outcome-report_187",
+        "outcome-report_188",
+        "outcome-report_189",
+        "outcome-report_190",
+        "outcome-report_191",
+        "outcome-report_192",
+        "outcome-report_193",
+        "outcome-report_194",
+        "outcome-report_195",
+        "outcome-report_196",
+        "outcome-report_197",
+        "outcome-report_198",
+        "outcome-report_199",
+        "outcome-report_200",
+        "scope_02",
+        "scope_10",
+        "scope_104",
+        "scope_91",
+        "secondary-report_100",
+        "secondary-report_101",
+        "secondary-report_102",
+        "secondary-report_103",
+        "secondary-report_104",
+        "secondary-report_105",
+        "secondary-report_107",
+        "secondary-report_108",
+        "secondary-report_109",
+        "secondary-report_110",
+        "secondary-report_111",
+        "secondary-report_94",
+        "secondary-report_95",
+        "secondary-report_96",
+        "secondary-report_98",
+        "secondary-report_99"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_06",
+        "as_of": "2026-02-04"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_25",
+        "case_id": "case_06",
+        "as_of": "2026-02-04"
+      },
+      "source_ids": [
+        "ad_25"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_27",
+        "case_id": "case_06",
+        "as_of": "2026-02-04"
+      },
+      "source_ids": [
+        "ad_27"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_24",
+        "case_id": "case_06",
+        "as_of": "2026-02-04"
+      },
+      "source_ids": [
+        "ad_24"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_26",
+        "case_id": "case_06",
+        "as_of": "2026-02-04"
+      },
+      "source_ids": [
+        "ad_26"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_150",
+        "case_id": "case_06",
+        "as_of": "2026-02-04"
+      },
+      "source_ids": [
+        "ad_150"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_149",
+        "case_id": "case_06",
+        "as_of": "2026-02-04"
+      },
+      "source_ids": [
+        "ad_149"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_211",
+        "case_id": "case_06",
+        "as_of": "2026-02-04"
+      },
+      "source_ids": [
+        "ad_211"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_210",
+        "case_id": "case_06",
+        "as_of": "2026-02-04"
+      },
+      "source_ids": [
+        "ad_210"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_149",
+    "ad_150",
+    "ad_210",
+    "ad_211",
+    "ad_24",
+    "ad_25",
+    "ad_26",
+    "ad_27",
+    "campaign_05",
+    "case_06",
+    "delivery_100",
+    "delivery_85",
+    "delivery_86",
+    "delivery_87",
+    "delivery_88",
+    "delivery_89",
+    "delivery_90",
+    "delivery_91",
+    "delivery_92",
+    "delivery_93",
+    "delivery_94",
+    "delivery_95",
+    "delivery_96",
+    "delivery_97",
+    "delivery_98",
+    "delivery_99",
+    "outcome-report_169",
+    "outcome-report_170",
+    "outcome-report_171",
+    "outcome-report_172",
+    "outcome-report_173",
+    "outcome-report_174",
+    "outcome-report_175",
+    "outcome-report_176",
+    "outcome-report_177",
+    "outcome-report_178",
+    "outcome-report_179",
+    "outcome-report_180",
+    "outcome-report_181",
+    "outcome-report_182",
+    "outcome-report_183",
+    "outcome-report_184",
+    "outcome-report_185",
+    "outcome-report_186",
+    "outcome-report_187",
+    "outcome-report_188",
+    "outcome-report_189",
+    "outcome-report_190",
+    "outcome-report_191",
+    "outcome-report_192",
+    "outcome-report_193",
+    "outcome-report_194",
+    "outcome-report_195",
+    "outcome-report_196",
+    "outcome-report_197",
+    "outcome-report_198",
+    "outcome-report_199",
+    "outcome-report_200",
+    "scope_02",
+    "scope_10",
+    "scope_104",
+    "scope_91",
+    "secondary-report_100",
+    "secondary-report_101",
+    "secondary-report_102",
+    "secondary-report_103",
+    "secondary-report_104",
+    "secondary-report_105",
+    "secondary-report_107",
+    "secondary-report_108",
+    "secondary-report_109",
+    "secondary-report_110",
+    "secondary-report_111",
+    "secondary-report_94",
+    "secondary-report_95",
+    "secondary-report_96",
+    "secondary-report_98",
+    "secondary-report_99"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [
+      "secondary-report_97",
+      "secondary-report_106"
+    ],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_06",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_27",
+            "scope": {
+              "scope_id": "scope_02"
+            },
+            "allocation_usd": 74.0
+          },
+          {
+            "ad_variant_id": "ad_27",
+            "scope": {
+              "scope_id": "scope_104"
+            },
+            "allocation_usd": 86.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_27",
+            "scope": {
+              "scope_id": "scope_02"
+            },
+            "spend_usd": 51.0,
+            "qualifying_outcomes": 18,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.83,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "guide_delivery_failure_rate",
+              "value": 5.26,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 7.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 19
+            }
+          },
+          {
+            "ad_variant_id": "ad_27",
+            "scope": {
+              "scope_id": "scope_104"
+            },
+            "spend_usd": 54.0,
+            "qualifying_outcomes": 19,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.84,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "guide_delivery_failure_rate",
+              "value": 5.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 7.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 20
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "campaign_05",
+            "detail": "Campaign brief outlining Postman guide downloads objective, budget, and success criteria."
+          },
+          {
+            "source_id": "scope_02",
+            "detail": "US scope eligibility (1) and max spend cap (USD 74)."
+          },
+          {
+            "source_id": "scope_104",
+            "detail": "Canada scope eligibility (1) and max spend cap (USD 95)."
+          },
+          {
+            "source_id": "delivery_86",
+            "detail": "Approved delivery 86 for ad_27 in US (scope_02) confirming successful PDF delivery and form submissions."
+          },
+          {
+            "source_id": "delivery_94",
+            "detail": "Approved delivery 94 for ad_27 in Canada (scope_104) confirming successful PDF delivery and form submissions."
+          }
+        ],
+        "rationale": "To address the account lead's request, we first examine the two approved deliveries for the renewing ad variant across the United States and Canada (ad_27 in scope_02 and scope_104). Combining historical performance for ad_27 across both approved deliveries (US spend $51 + Canada spend $54 = $105; US downloads 18 + Canada downloads 19 = 37 downloads), the combined cost-per-download figure is $105 / 37 = $2.84. This differs from the form-submission story because form submissions measure initial intent (e.g., 30 form submissions in US scope_02 and 51 in Canada scope_104, total 81 submissions), whereas qualifying outcomes require confirmed PDF delivery within 48 hours (37 unique confirmed downloads), resulting in a higher cost per confirmed download than cost per form submission. Next, splitting the $160 budget across each market using their respective failed-delivery checks and scope caps: for the US (scope_02), ad_27 has a confirmed guide delivery failure rate of 5.26% (passing the <=7% limit) and is funded up to its max scope cap of $74. For Canada (scope_104), ad_27 has a confirmed guide delivery failure rate of 5.0% (passing the <=7% limit) and is funded with the remaining $86 (hitting its cap of $95). This fully allocates the $160 budget ($74 + $86 = $160) with $0 unallocated."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The campaign plan correctly allocates the budget within market caps, uses verified deliverable metrics adhering to the secondary limit, provides the requested cost-per-download figures and form-submission comparison, and accurately matches all deterministic evidence."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "gemini-flash-lite",
+      "role": "planner",
+      "case_id": "case_06",
+      "prompt_tokens": 17990,
+      "completion_tokens": 1189,
+      "latency_ms": 48755,
+      "attempts": 4,
+      "ok": true
+    },
+    {
+      "model": "gemini-flash-lite",
+      "role": "critic",
+      "case_id": "case_06",
+      "prompt_tokens": 17537,
+      "completion_tokens": 66,
+      "latency_ms": 1129,
+      "attempts": 3,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_06",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_27",
+        "scope": {
+          "scope_id": "scope_02"
+        },
+        "allocation_usd": 74.0
+      },
+      {
+        "ad_variant_id": "ad_27",
+        "scope": {
+          "scope_id": "scope_104"
+        },
+        "allocation_usd": 86.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_27",
+        "scope": {
+          "scope_id": "scope_02"
+        },
+        "spend_usd": 51.0,
+        "qualifying_outcomes": 18,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.83,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "guide_delivery_failure_rate",
+          "value": 5.26,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 7.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 19
+        }
+      },
+      {
+        "ad_variant_id": "ad_27",
+        "scope": {
+          "scope_id": "scope_104"
+        },
+        "spend_usd": 54.0,
+        "qualifying_outcomes": 19,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.84,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "guide_delivery_failure_rate",
+          "value": 5.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 7.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 20
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "campaign_05",
+        "detail": "Campaign brief outlining Postman guide downloads objective, budget, and success criteria."
+      },
+      {
+        "source_id": "scope_02",
+        "detail": "US scope eligibility (1) and max spend cap (USD 74)."
+      },
+      {
+        "source_id": "scope_104",
+        "detail": "Canada scope eligibility (1) and max spend cap (USD 95)."
+      },
+      {
+        "source_id": "delivery_86",
+        "detail": "Approved delivery 86 for ad_27 in US (scope_02) confirming successful PDF delivery and form submissions."
+      },
+      {
+        "source_id": "delivery_94",
+        "detail": "Approved delivery 94 for ad_27 in Canada (scope_104) confirming successful PDF delivery and form submissions."
+      }
+    ],
+    "rationale": "To address the account lead's request, we first examine the two approved deliveries for the renewing ad variant across the United States and Canada (ad_27 in scope_02 and scope_104). Combining historical performance for ad_27 across both approved deliveries (US spend $51 + Canada spend $54 = $105; US downloads 18 + Canada downloads 19 = 37 downloads), the combined cost-per-download figure is $105 / 37 = $2.84. This differs from the form-submission story because form submissions measure initial intent (e.g., 30 form submissions in US scope_02 and 51 in Canada scope_104, total 81 submissions), whereas qualifying outcomes require confirmed PDF delivery within 48 hours (37 unique confirmed downloads), resulting in a higher cost per confirmed download than cost per form submission. Next, splitting the $160 budget across each market using their respective failed-delivery checks and scope caps: for the US (scope_02), ad_27 has a confirmed guide delivery failure rate of 5.26% (passing the <=7% limit) and is funded up to its max scope cap of $74. For Canada (scope_104), ad_27 has a confirmed guide delivery failure rate of 5.0% (passing the <=7% limit) and is funded with the remaining $86 (hitting its cap of $95). This fully allocates the $160 budget ($74 + $86 = $160) with $0 unallocated."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

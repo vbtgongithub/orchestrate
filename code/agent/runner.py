@@ -35,6 +35,43 @@ def _dumps(obj: Any) -> str:
     return json.dumps(obj, ensure_ascii=False, separators=(",", ":"), default=str)
 
 
+def _compact_packet(packet: dict) -> dict:
+    """Trim redundant creative metadata for LLM prompts while keeping full trace evidence."""
+    out = dict(packet)
+    creatives = packet.get("creatives")
+    if isinstance(creatives, dict):
+        compact_creatives: dict[str, Any] = {}
+        for ad_id, c in creatives.items():
+            if not isinstance(c, dict):
+                compact_creatives[ad_id] = c
+                continue
+            cc = {
+                k: v
+                for k, v in c.items()
+                if k not in (
+                    "copy_sentences",
+                    "media_paths",
+                    "shared_media_ad_ids",
+                    "segment_delivery_ids",
+                    "media_exists",
+                    "media_description_status",
+                )
+            }
+            if not cc.get("video_segments"):
+                if isinstance(cc.get("media_description"), dict):
+                    md = dict(cc["media_description"])
+                    md.pop("segments", None)
+                    cc["media_description"] = md
+                if isinstance(cc.get("media_descriptions"), list):
+                    cc["media_descriptions"] = [
+                        {k: v for k, v in d.items() if k != "segments"} if isinstance(d, dict) else d
+                        for d in cc["media_descriptions"]
+                    ]
+            compact_creatives[ad_id] = cc
+        out["creatives"] = compact_creatives
+    return out
+
+
 def _collect_source_ids(obj: Any, out: set[str] | None = None) -> list[str]:
     """Gather ids stored under ``source_id`` / ``comparison_id`` keys anywhere in ``obj``."""
     found = out if out is not None else set()
@@ -99,7 +136,7 @@ def _request_view(request_row: dict) -> dict:
 
 def _planner_user(request_row: dict, packet: dict) -> str:
     return ("## Request\n" + _dumps(_request_view(request_row)) +
-            "\n\n## Evidence (deterministic, as_of-filtered)\n" + _dumps(packet) +
+            "\n\n## Evidence (deterministic, as_of-filtered)\n" + _dumps(_compact_packet(packet)) +
             "\n\nReturn the CampaignPlan JSON object only.")
 
 
@@ -115,7 +152,7 @@ def _repair_user(request_row: dict, packet: dict, plan: CampaignPlan, verifier_i
 
 def _critic_user(request_row: dict, packet: dict, plan: CampaignPlan, verifier_issues: list[str]) -> str:
     return ("## Request\n" + _dumps(_request_view(request_row)) +
-            "\n\n## Evidence (deterministic, as_of-filtered)\n" + _dumps(packet) +
+            "\n\n## Evidence (deterministic, as_of-filtered)\n" + _dumps(_compact_packet(packet)) +
             "\n\n## Draft CampaignPlan\n" + _dumps(plan.model_dump(mode="json")) +
             "\n\n## verify_plan issues\n" + _dumps(verifier_issues) +
             "\n\nReturn the CriticVerdict JSON object only.")

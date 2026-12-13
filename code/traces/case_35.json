@@ -1,0 +1,476 @@
+{
+  "case_id": "case_35",
+  "request": {
+    "case_id": "case_35",
+    "campaign_id": "campaign_17",
+    "question": "The cheaper West Midlands Renault dealer has stopped taking appointments. Use the two signed ad limits to place today's $70. Then tell the dealer which route you would ask to reopen to absorb the unused money and support that request with the historical cost per attended drive for both ads. Treat an attended drive in the featured trim as one result per eligible business.",
+    "as_of": "2026-04-15",
+    "decision_deadline": "2026-04-19",
+    "budget_usd": "70",
+    "objective": "cost_per_outcome",
+    "success_event": "attended_eligible_kangoo_e_tech_test_drive",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "dealer_no_show_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "18"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_17"
+      },
+      "source_ids": [
+        "campaign_17"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_35",
+        "campaign_id": "campaign_17",
+        "as_of": "2026-04-15"
+      },
+      "source_ids": [
+        "ad-limit_07",
+        "ad-limit_08",
+        "ad_168",
+        "ad_169",
+        "ad_75",
+        "ad_76",
+        "ad_77",
+        "ad_78",
+        "ad_79",
+        "ad_80",
+        "campaign_17",
+        "case_35",
+        "delivery_2211",
+        "delivery_521",
+        "delivery_522",
+        "delivery_731",
+        "delivery_732",
+        "outcome-report_1041",
+        "outcome-report_1042",
+        "outcome-report_1043",
+        "outcome-report_1044",
+        "scope_126",
+        "secondary-report_582",
+        "secondary-report_583"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_35",
+        "as_of": "2026-04-15"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_79",
+        "case_id": "case_35",
+        "as_of": "2026-04-15"
+      },
+      "source_ids": [
+        "ad_79"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_75",
+        "case_id": "case_35",
+        "as_of": "2026-04-15"
+      },
+      "source_ids": [
+        "ad_75"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_77",
+        "case_id": "case_35",
+        "as_of": "2026-04-15"
+      },
+      "source_ids": [
+        "ad_77"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_78",
+        "case_id": "case_35",
+        "as_of": "2026-04-15"
+      },
+      "source_ids": [
+        "ad_78"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_76",
+        "case_id": "case_35",
+        "as_of": "2026-04-15"
+      },
+      "source_ids": [
+        "ad_76"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_80",
+        "case_id": "case_35",
+        "as_of": "2026-04-15"
+      },
+      "source_ids": [
+        "ad_80"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_168",
+        "case_id": "case_35",
+        "as_of": "2026-04-15"
+      },
+      "source_ids": [
+        "ad_168"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_169",
+        "case_id": "case_35",
+        "as_of": "2026-04-15"
+      },
+      "source_ids": [
+        "ad_169"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_07",
+    "ad-limit_08",
+    "ad_168",
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "ad_77",
+    "ad_78",
+    "ad_79",
+    "ad_80",
+    "campaign_17",
+    "case_35",
+    "delivery_2211",
+    "delivery_521",
+    "delivery_522",
+    "delivery_731",
+    "delivery_732",
+    "outcome-report_1041",
+    "outcome-report_1042",
+    "outcome-report_1043",
+    "outcome-report_1044",
+    "scope_126",
+    "secondary-report_582",
+    "secondary-report_583"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_35",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_76",
+            "scope": {
+              "scope_id": "scope_126"
+            },
+            "allocation_usd": 50.0
+          }
+        ],
+        "unallocated_budget_usd": 20.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_76",
+            "scope": {
+              "scope_id": "scope_126"
+            },
+            "spend_usd": 60.0,
+            "qualifying_outcomes": 12,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.0,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "dealer_no_show_rate",
+              "value": 10.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 18.0,
+              "meets_limit": true,
+              "numerator": 2,
+              "denominator": 20
+            }
+          },
+          {
+            "ad_variant_id": "ad_75",
+            "scope": {
+              "scope_id": "scope_126"
+            },
+            "spend_usd": 45.0,
+            "qualifying_outcomes": 15,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.0,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "dealer_no_show_rate",
+              "value": 10.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 18.0,
+              "meets_limit": true,
+              "numerator": 2,
+              "denominator": 20
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_35",
+            "detail": "Today's budget is $70, the objective is cost per attended eligible Kangoo E-Tech test drive, and the dealer no-show rate must be no more than 18%."
+          },
+          {
+            "source_id": "campaign_17",
+            "detail": "One attended test drive in the featured trim per eligible business is the qualifying outcome; the campaign targets owner-operators and small fleets in the West Midlands."
+          },
+          {
+            "source_id": "scope_126",
+            "detail": "The West Midlands scope is eligible and has a $70 spend cap."
+          },
+          {
+            "source_id": "ad-limit_07",
+            "detail": "The signed limit for ad_75 caps additional spend at $0 because its dealer has no remaining eligible appointments."
+          },
+          {
+            "source_id": "ad-limit_08",
+            "detail": "The signed limit for ad_76 permits $50 of additional spend in this window."
+          },
+          {
+            "source_id": "ad_75",
+            "detail": "Historical delivery_521 spent $45 for 15 attended eligible drives, a confirmed $3 cost per attended drive, with a 10% no-show rate."
+          },
+          {
+            "source_id": "ad_76",
+            "detail": "Historical delivery_522 spent $60 for 12 attended eligible drives, a confirmed $5 cost per attended drive, with a 10% no-show rate."
+          },
+          {
+            "source_id": "delivery_521",
+            "detail": "Historical delivery for ad_75 on 2026-04-05 generated the $45 spend and 15 qualifying attended drives."
+          },
+          {
+            "source_id": "delivery_522",
+            "detail": "Historical delivery for ad_76 on 2026-04-05 generated the $60 spend and 12 qualifying attended drives."
+          },
+          {
+            "source_id": "outcome-report_1042",
+            "detail": "Confirmed 15 qualifying attended drives for ad_75."
+          },
+          {
+            "source_id": "outcome-report_1044",
+            "detail": "Confirmed 12 qualifying attended drives for ad_76."
+          },
+          {
+            "source_id": "secondary-report_582",
+            "detail": "Confirmed ad_75 dealer no-show rate of 10%, with 2 no-shows among 20 booked drives."
+          },
+          {
+            "source_id": "secondary-report_583",
+            "detail": "Confirmed ad_76 dealer no-show rate of 10%, with 2 no-shows among 20 booked drives."
+          }
+        ],
+        "rationale": "Book $50 today to ad_76 in scope_126, its full signed capacity under ad-limit_08, and leave $20 unallocated. Although ad_75 has the lower historical cost per attended drive ($3 versus $5), its signed ad-limit_07 permits $0 because that dealer has stopped taking appointments, so it cannot receive today's spend. ad_76 is eligible, passes the confirmed no-show guardrail at 10% against the 18% maximum, and its $50 allocation is within both the $70 scope cap and its $50 ad limit. Ask the dealer to reopen the ad_75 route to absorb the unused $20: ad_75 historically cost $3 per attended drive ($45 for 15 drives), versus $5 for ad_76 ($60 for 12 drives), so reopening ad_75 would restore the cheaper route and could absorb the remaining money if its appointment capacity and signed limit are restored. Both ads have the same confirmed 10% no-show rate, 8 percentage points below the limit, and each counted one attended drive in the featured trim per eligible business. The $20 remains unallocated today because no eligible placement currently has capacity for it; it should be released to ad_75 only after the dealer reopens appointments and its booking limit permits the spend."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The draft correctly allocates $50 to the only fundable signed-limit placement (ad_76), leaves $20 unallocated, satisfies the confirmed no-show guardrail, and grounds the dealer-reopening request in the exact historical cost-per-attended-drive figures for both ads."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "minimax-m3.1-flash",
+      "role": "planner",
+      "case_id": "case_35",
+      "prompt_tokens": 9655,
+      "completion_tokens": 1274,
+      "latency_ms": 10354,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "minimax-m3.1-flash",
+      "role": "critic",
+      "case_id": "case_35",
+      "prompt_tokens": 9467,
+      "completion_tokens": 67,
+      "latency_ms": 1413,
+      "attempts": 2,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_35",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_126"
+        },
+        "allocation_usd": 50.0
+      }
+    ],
+    "unallocated_budget_usd": 20.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_126"
+        },
+        "spend_usd": 60.0,
+        "qualifying_outcomes": 12,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 10.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 2,
+          "denominator": 20
+        }
+      },
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_126"
+        },
+        "spend_usd": 45.0,
+        "qualifying_outcomes": 15,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 10.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 2,
+          "denominator": 20
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_35",
+        "detail": "Today's budget is $70, the objective is cost per attended eligible Kangoo E-Tech test drive, and the dealer no-show rate must be no more than 18%."
+      },
+      {
+        "source_id": "campaign_17",
+        "detail": "One attended test drive in the featured trim per eligible business is the qualifying outcome; the campaign targets owner-operators and small fleets in the West Midlands."
+      },
+      {
+        "source_id": "scope_126",
+        "detail": "The West Midlands scope is eligible and has a $70 spend cap."
+      },
+      {
+        "source_id": "ad-limit_07",
+        "detail": "The signed limit for ad_75 caps additional spend at $0 because its dealer has no remaining eligible appointments."
+      },
+      {
+        "source_id": "ad-limit_08",
+        "detail": "The signed limit for ad_76 permits $50 of additional spend in this window."
+      },
+      {
+        "source_id": "ad_75",
+        "detail": "Historical delivery_521 spent $45 for 15 attended eligible drives, a confirmed $3 cost per attended drive, with a 10% no-show rate."
+      },
+      {
+        "source_id": "ad_76",
+        "detail": "Historical delivery_522 spent $60 for 12 attended eligible drives, a confirmed $5 cost per attended drive, with a 10% no-show rate."
+      },
+      {
+        "source_id": "delivery_521",
+        "detail": "Historical delivery for ad_75 on 2026-04-05 generated the $45 spend and 15 qualifying attended drives."
+      },
+      {
+        "source_id": "delivery_522",
+        "detail": "Historical delivery for ad_76 on 2026-04-05 generated the $60 spend and 12 qualifying attended drives."
+      },
+      {
+        "source_id": "outcome-report_1042",
+        "detail": "Confirmed 15 qualifying attended drives for ad_75."
+      },
+      {
+        "source_id": "outcome-report_1044",
+        "detail": "Confirmed 12 qualifying attended drives for ad_76."
+      },
+      {
+        "source_id": "secondary-report_582",
+        "detail": "Confirmed ad_75 dealer no-show rate of 10%, with 2 no-shows among 20 booked drives."
+      },
+      {
+        "source_id": "secondary-report_583",
+        "detail": "Confirmed ad_76 dealer no-show rate of 10%, with 2 no-shows among 20 booked drives."
+      }
+    ],
+    "rationale": "Book $50 today to ad_76 in scope_126, its full signed capacity under ad-limit_08, and leave $20 unallocated. Although ad_75 has the lower historical cost per attended drive ($3 versus $5), its signed ad-limit_07 permits $0 because that dealer has stopped taking appointments, so it cannot receive today's spend. ad_76 is eligible, passes the confirmed no-show guardrail at 10% against the 18% maximum, and its $50 allocation is within both the $70 scope cap and its $50 ad limit. Ask the dealer to reopen the ad_75 route to absorb the unused $20: ad_75 historically cost $3 per attended drive ($45 for 15 drives), versus $5 for ad_76 ($60 for 12 drives), so reopening ad_75 would restore the cheaper route and could absorb the remaining money if its appointment capacity and signed limit are restored. Both ads have the same confirmed 10% no-show rate, 8 percentage points below the limit, and each counted one attended drive in the featured trim per eligible business. The $20 remains unallocated today because no eligible placement currently has capacity for it; it should be released to ad_75 only after the dealer reopens appointments and its booking limit permits the spend."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

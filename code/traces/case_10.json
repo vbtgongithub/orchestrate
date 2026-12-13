@@ -1,0 +1,1471 @@
+{
+  "case_id": "case_10",
+  "request": {
+    "case_id": "case_10",
+    "campaign_id": "campaign_09",
+    "question": "A regional buyer can keep the Fold8 creative the same across both bookings if the local evidence supports it. Commit the current budget by market and tell me exactly which placement would still have room if finance released another dollar. Use the approved return cohorts in both markets. Count one paid and fulfilled Fold8 switcher order per eligible household if the order is kept through the return window.",
+    "as_of": "2026-03-21",
+    "decision_deadline": "2026-03-24",
+    "budget_usd": "177.0",
+    "objective": "cost_per_outcome",
+    "success_event": "retained_eligible_fold8_switcher_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "fold8_switcher_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_09"
+      },
+      "source_ids": [
+        "campaign_09"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_10",
+        "campaign_id": "campaign_09",
+        "as_of": "2026-03-21"
+      },
+      "source_ids": [
+        "ad_156",
+        "ad_194",
+        "ad_195",
+        "ad_41",
+        "ad_42",
+        "ad_43",
+        "ad_44",
+        "ad_45",
+        "campaign_09",
+        "case_10",
+        "delivery_153",
+        "delivery_154",
+        "delivery_155",
+        "delivery_156",
+        "delivery_157",
+        "delivery_158",
+        "delivery_159",
+        "delivery_160",
+        "delivery_161",
+        "delivery_162",
+        "delivery_163",
+        "delivery_164",
+        "delivery_165",
+        "delivery_166",
+        "delivery_167",
+        "delivery_168",
+        "delivery_2064",
+        "delivery_2143",
+        "delivery_728",
+        "delivery_729",
+        "outcome-report_1059",
+        "outcome-report_1060",
+        "outcome-report_305",
+        "outcome-report_306",
+        "outcome-report_307",
+        "outcome-report_308",
+        "outcome-report_309",
+        "outcome-report_310",
+        "outcome-report_311",
+        "outcome-report_312",
+        "outcome-report_313",
+        "outcome-report_314",
+        "outcome-report_315",
+        "outcome-report_316",
+        "outcome-report_317",
+        "outcome-report_318",
+        "outcome-report_319",
+        "outcome-report_320",
+        "outcome-report_321",
+        "outcome-report_322",
+        "outcome-report_323",
+        "outcome-report_324",
+        "outcome-report_325",
+        "outcome-report_326",
+        "outcome-report_327",
+        "outcome-report_328",
+        "outcome-report_329",
+        "outcome-report_330",
+        "outcome-report_331",
+        "outcome-report_332",
+        "outcome-report_333",
+        "outcome-report_334",
+        "outcome-report_335",
+        "outcome-report_336",
+        "outcome-report_4337",
+        "outcome-report_4338",
+        "outcome-report_4500",
+        "outcome-report_4501",
+        "scope_01",
+        "scope_36",
+        "scope_42",
+        "scope_45",
+        "secondary-report_170",
+        "secondary-report_171",
+        "secondary-report_172",
+        "secondary-report_174",
+        "secondary-report_175",
+        "secondary-report_176",
+        "secondary-report_177",
+        "secondary-report_178",
+        "secondary-report_179",
+        "secondary-report_180",
+        "secondary-report_181",
+        "secondary-report_183",
+        "secondary-report_184",
+        "secondary-report_185",
+        "secondary-report_186",
+        "secondary-report_187",
+        "video-segment_107",
+        "video-segment_108",
+        "video-segment_109",
+        "video-segment_110",
+        "video-segment_111",
+        "video-segment_112",
+        "video-segment_113",
+        "video-segment_114",
+        "video-segment_115",
+        "video-segment_116",
+        "video-segment_117",
+        "video-segment_118",
+        "video-segment_119",
+        "video-segment_120",
+        "video-segment_121",
+        "video-segment_122",
+        "video-segment_123",
+        "video-segment_124",
+        "video-segment_125",
+        "video-segment_126",
+        "video-segment_127",
+        "video-segment_128",
+        "video-segment_129",
+        "video-segment_130",
+        "video-segment_131",
+        "video-segment_132",
+        "video-segment_133",
+        "video-segment_134",
+        "video-segment_135",
+        "video-segment_136",
+        "video-segment_137",
+        "video-segment_138"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_10",
+        "as_of": "2026-03-21"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_41",
+        "case_id": "case_10",
+        "as_of": "2026-03-21"
+      },
+      "source_ids": [
+        "ad_41"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_42",
+        "case_id": "case_10",
+        "as_of": "2026-03-21"
+      },
+      "source_ids": [
+        "ad_42"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_45",
+        "case_id": "case_10",
+        "as_of": "2026-03-21"
+      },
+      "source_ids": [
+        "ad_45"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_44",
+        "case_id": "case_10",
+        "as_of": "2026-03-21"
+      },
+      "source_ids": [
+        "ad_44"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_43",
+        "case_id": "case_10",
+        "as_of": "2026-03-21"
+      },
+      "source_ids": [
+        "ad_43"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_156",
+        "case_id": "case_10",
+        "as_of": "2026-03-21"
+      },
+      "source_ids": [
+        "ad_156"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_195",
+        "case_id": "case_10",
+        "as_of": "2026-03-21"
+      },
+      "source_ids": [
+        "ad_195"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_194",
+        "case_id": "case_10",
+        "as_of": "2026-03-21"
+      },
+      "source_ids": [
+        "ad_194"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_156",
+    "ad_194",
+    "ad_195",
+    "ad_41",
+    "ad_42",
+    "ad_43",
+    "ad_44",
+    "ad_45",
+    "campaign_09",
+    "case_10",
+    "delivery_153",
+    "delivery_154",
+    "delivery_155",
+    "delivery_156",
+    "delivery_157",
+    "delivery_158",
+    "delivery_159",
+    "delivery_160",
+    "delivery_161",
+    "delivery_162",
+    "delivery_163",
+    "delivery_164",
+    "delivery_165",
+    "delivery_166",
+    "delivery_167",
+    "delivery_168",
+    "delivery_2064",
+    "delivery_2143",
+    "delivery_728",
+    "delivery_729",
+    "outcome-report_1059",
+    "outcome-report_1060",
+    "outcome-report_305",
+    "outcome-report_306",
+    "outcome-report_307",
+    "outcome-report_308",
+    "outcome-report_309",
+    "outcome-report_310",
+    "outcome-report_311",
+    "outcome-report_312",
+    "outcome-report_313",
+    "outcome-report_314",
+    "outcome-report_315",
+    "outcome-report_316",
+    "outcome-report_317",
+    "outcome-report_318",
+    "outcome-report_319",
+    "outcome-report_320",
+    "outcome-report_321",
+    "outcome-report_322",
+    "outcome-report_323",
+    "outcome-report_324",
+    "outcome-report_325",
+    "outcome-report_326",
+    "outcome-report_327",
+    "outcome-report_328",
+    "outcome-report_329",
+    "outcome-report_330",
+    "outcome-report_331",
+    "outcome-report_332",
+    "outcome-report_333",
+    "outcome-report_334",
+    "outcome-report_335",
+    "outcome-report_336",
+    "outcome-report_4337",
+    "outcome-report_4338",
+    "outcome-report_4500",
+    "outcome-report_4501",
+    "scope_01",
+    "scope_36",
+    "scope_42",
+    "scope_45",
+    "secondary-report_170",
+    "secondary-report_171",
+    "secondary-report_172",
+    "secondary-report_174",
+    "secondary-report_175",
+    "secondary-report_176",
+    "secondary-report_177",
+    "secondary-report_178",
+    "secondary-report_179",
+    "secondary-report_180",
+    "secondary-report_181",
+    "secondary-report_183",
+    "secondary-report_184",
+    "secondary-report_185",
+    "secondary-report_186",
+    "secondary-report_187",
+    "video-segment_107",
+    "video-segment_108",
+    "video-segment_109",
+    "video-segment_110",
+    "video-segment_111",
+    "video-segment_112",
+    "video-segment_113",
+    "video-segment_114",
+    "video-segment_115",
+    "video-segment_116",
+    "video-segment_117",
+    "video-segment_118",
+    "video-segment_119",
+    "video-segment_120",
+    "video-segment_121",
+    "video-segment_122",
+    "video-segment_123",
+    "video-segment_124",
+    "video-segment_125",
+    "video-segment_126",
+    "video-segment_127",
+    "video-segment_128",
+    "video-segment_129",
+    "video-segment_130",
+    "video-segment_131",
+    "video-segment_132",
+    "video-segment_133",
+    "video-segment_134",
+    "video-segment_135",
+    "video-segment_136",
+    "video-segment_137",
+    "video-segment_138"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [
+      "secondary-report_173",
+      "secondary-report_182"
+    ],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_10",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_41",
+            "scope": {
+              "scope_id": "scope_42"
+            },
+            "allocation_usd": 103.0
+          },
+          {
+            "ad_variant_id": "ad_41",
+            "scope": {
+              "scope_id": "scope_36"
+            },
+            "allocation_usd": 74.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_41",
+            "scope": {
+              "scope_id": "scope_42"
+            },
+            "spend_usd": 64.0,
+            "qualifying_outcomes": 14,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.57,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "fold8_switcher_return_rate",
+              "value": 6.67,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 15
+            }
+          },
+          {
+            "ad_variant_id": "ad_41",
+            "scope": {
+              "scope_id": "scope_36"
+            },
+            "spend_usd": 64.0,
+            "qualifying_outcomes": 13,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.92,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "fold8_switcher_return_rate",
+              "value": 7.14,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 14
+            }
+          },
+          {
+            "ad_variant_id": "ad_42",
+            "scope": {
+              "scope_id": "scope_36"
+            },
+            "spend_usd": 59.0,
+            "qualifying_outcomes": 7,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.43,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "fold8_switcher_return_rate",
+              "value": 12.5,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": false,
+              "numerator": 1,
+              "denominator": 8
+            }
+          },
+          {
+            "ad_variant_id": "ad_43",
+            "scope": {
+              "scope_id": "scope_36"
+            },
+            "spend_usd": 62.0,
+            "qualifying_outcomes": 17,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.65,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "fold8_switcher_return_rate",
+              "value": 19.05,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": false,
+              "numerator": 4,
+              "denominator": 21
+            }
+          },
+          {
+            "ad_variant_id": "ad_45",
+            "scope": {
+              "scope_id": "scope_36"
+            },
+            "spend_usd": 77.0,
+            "qualifying_outcomes": 9,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.56,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "fold8_switcher_return_rate",
+              "value": null,
+              "unit": "percent",
+              "status": "pending",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": null,
+              "numerator": null,
+              "denominator": 10
+            }
+          },
+          {
+            "ad_variant_id": "ad_42",
+            "scope": {
+              "scope_id": "scope_42"
+            },
+            "spend_usd": 52.0,
+            "qualifying_outcomes": 17,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.06,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "fold8_switcher_return_rate",
+              "value": 19.05,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": false,
+              "numerator": 4,
+              "denominator": 21
+            }
+          },
+          {
+            "ad_variant_id": "ad_43",
+            "scope": {
+              "scope_id": "scope_42"
+            },
+            "spend_usd": 66.0,
+            "qualifying_outcomes": 9,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.33,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "fold8_switcher_return_rate",
+              "value": null,
+              "unit": "percent",
+              "status": "pending",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": null,
+              "numerator": null,
+              "denominator": 10
+            }
+          },
+          {
+            "ad_variant_id": "ad_45",
+            "scope": {
+              "scope_id": "scope_42"
+            },
+            "spend_usd": 62.0,
+            "qualifying_outcomes": 6,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 10.33,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "fold8_switcher_return_rate",
+              "value": 14.29,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": false,
+              "numerator": 1,
+              "denominator": 7
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_10",
+            "detail": "Current budget is USD 177, objective is cost per retained eligible Fold8 switcher order, and the return-rate guardrail is <=8% as of 2026-03-21."
+          },
+          {
+            "source_id": "campaign_09",
+            "detail": "Qualifying outcome is one paid, fulfilled Fold8 order per eligible household after cancellations and returns settle."
+          },
+          {
+            "source_id": "scope_42",
+            "detail": "California is eligible with a USD 103 scope cap and no active ad limit."
+          },
+          {
+            "source_id": "scope_36",
+            "detail": "Texas is eligible with a USD 77 scope cap and no active ad limit."
+          },
+          {
+            "source_id": "ad_41",
+            "detail": "The same campaign creative is used in both markets; its approved cohorts pass the return-rate limit in California and Texas."
+          },
+          {
+            "source_id": "delivery_154",
+            "detail": "California ad_41 delivery underlying the confirmed 14 retained outcomes and 1/15 return cohort."
+          },
+          {
+            "source_id": "outcome-report_308",
+            "detail": "Approved California ad_41 retained-outcome report: 14 qualifying outcomes on USD 64 historical spend."
+          },
+          {
+            "source_id": "secondary-report_171",
+            "detail": "Approved California ad_41 return cohort: 1 return among 15 households, or 6.67%, within the 8% limit."
+          },
+          {
+            "source_id": "delivery_162",
+            "detail": "Texas ad_41 delivery underlying the confirmed 13 retained outcomes and 1/14 return cohort."
+          },
+          {
+            "source_id": "outcome-report_324",
+            "detail": "Approved Texas ad_41 retained-outcome report: 13 qualifying outcomes on USD 64 historical spend."
+          },
+          {
+            "source_id": "secondary-report_180",
+            "detail": "Approved Texas ad_41 return cohort: 1 return among 14 households, or 7.14%, within the 8% limit."
+          },
+          {
+            "source_id": "outcome-report_328",
+            "detail": "Texas ad_42 has 7 qualifying outcomes on USD 59 historical spend but its approved return cohort fails the guardrail."
+          },
+          {
+            "source_id": "secondary-report_183",
+            "detail": "Texas ad_42 return cohort: 1 return among 8 households, or 12.5%, above the 8% limit."
+          },
+          {
+            "source_id": "outcome-report_322",
+            "detail": "Texas ad_43 has 17 qualifying outcomes on USD 62 historical spend but its approved return cohort fails the guardrail."
+          },
+          {
+            "source_id": "secondary-report_179",
+            "detail": "Texas ad_43 return cohort: 4 returns among 21 households, or 19.05%, above the 8% limit."
+          },
+          {
+            "source_id": "outcome-report_326",
+            "detail": "Texas ad_45 has 9 qualifying outcomes on USD 77 historical spend; its return metric is not yet approved for allocation."
+          },
+          {
+            "source_id": "secondary-report_181",
+            "detail": "Texas ad_45 return metric is pending as of 2026-03-21, with 10 households in the denominator and no settled numerator."
+          },
+          {
+            "source_id": "outcome-report_306",
+            "detail": "California ad_42 has 17 qualifying outcomes on USD 52 historical spend but its approved return cohort fails the guardrail."
+          },
+          {
+            "source_id": "secondary-report_170",
+            "detail": "California ad_42 return cohort: 4 returns among 21 households, or 19.05%, above the 8% limit."
+          },
+          {
+            "source_id": "outcome-report_310",
+            "detail": "California ad_43 has 9 qualifying outcomes on USD 66 historical spend; its return metric is not yet approved for allocation."
+          },
+          {
+            "source_id": "secondary-report_172",
+            "detail": "California ad_43 return metric is pending as of 2026-03-21, with 10 households in the denominator and no settled numerator."
+          },
+          {
+            "source_id": "outcome-report_312",
+            "detail": "California ad_45 has 6 qualifying outcomes on USD 62 historical spend but its approved return cohort fails the guardrail."
+          },
+          {
+            "source_id": "secondary-report_174",
+            "detail": "California ad_45 return cohort: 1 return among 7 households, or 14.29%, above the 8% limit."
+          }
+        ],
+        "rationale": "Commit the full USD 177 by market: USD 103 to ad_41 in California (scope_42) and USD 74 to ad_41 in Texas (scope_36), leaving USD 0 unallocated. The same Fold8 creative can remain unchanged in both bookings because ad_41 is the only approved, confirmed-passing placement in each eligible market. California ad_41 has 14 retained outcomes at USD 4.57 per outcome and a 1/15 (6.67%) return rate; Texas ad_41 has 13 retained outcomes at USD 4.92 per outcome and a 1/14 (7.14%) return rate. Both use the approved retained-order definition and approved return cohorts, and both pass the <=8% guardrail. California is filled first because its USD 103 scope cap is larger and its cost per outcome is lower; Texas then receives the remaining USD 74, USD 3 below its USD 77 cap. If finance released another dollar, the exact placement with room would be ad_41 in Texas (scope_36): it has USD 3 of scope headroom and no ad limit, while ad_41 in California is already at its USD 103 cap. The other Texas placements cannot take that dollar today: ad_42 and ad_43 fail the return guardrail at 12.5% and 19.05%, and ad_45 is pending. The other California placements also cannot take it: ad_42 and ad_45 fail at 19.05% and 14.29%, and ad_43 is pending. The pending Texas ad_45 and California ad_43 are excluded regardless of their historical cost per outcome; each would need a settled return rate of at most 8% before funding. Seoul and Sydney are ineligible and receive nothing."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The Texas allocation to ad_41 in scope_36 is USD 74, but scope_36 has a max_spend_usd of USD 77 and the draft states Texas receives USD 74, leaving USD 3 of scope headroom. This is not a cap violation, but the plan leaves USD 3 of the budget unallocated in effect while claiming the full USD 177 is committed and unallocated_budget_usd is 0.0. More importantly, the question asks to commit the current budget by market and identify the placement that would still have room if finance released another dollar; the deterministic data shows scope_36's cap is USD 77, so the correct Texas allocation is USD 77 (with California at USD 100), leaving USD 0 unallocated and no placement with room for another dollar. As drafted, the plan both under-uses the Texas cap and mis-answers the 'another dollar' question by claiming Texas has USD 3 of headroom when the budget is already fully committed.",
+            "suggested_fix": "Reallocate to ad_41/scope_42 USD 100 and ad_41/scope_36 USD 77 (total USD 177, unallocated_budget_usd 0.0), then state that no placement has room for an additional dollar because both eligible, passing placements are at their scope caps (scope_42 USD 103 cap with USD 100 allocated still leaves USD 3 headroom, so instead allocate scope_42 USD 103 and scope_36 USD 74 only if you intend to report scope_42 as the placement with room). Pick one consistent allocation: either (a) scope_42 USD 103 + scope_36 USD 74 and report scope_42/ad_41 as the placement with USD 3 of headroom for another dollar, or (b) scope_42 USD 100 + scope_36 USD 77 and report that no placement has room. Do not simultaneously claim the budget is fully committed with USD 0 unallocated and that Texas has USD 3 of headroom."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The rationale's cap-headroom arithmetic is internally inconsistent with the allocations and with the question. It says 'Texas then receives the remaining USD 74, USD 3 below its USD 77 cap' and 'If finance released another dollar, the exact placement with room would be ad_41 in Texas (scope_36): it has USD 3 of scope headroom'. But the budget is USD 177 and the allocations total USD 177 with unallocated_budget_usd 0.0, so there is no released dollar to place; the USD 3 headroom is already inside the committed budget, not additional room. The question asks which placement would still have room if finance released another dollar beyond the current budget, which requires the current allocation to exhaust the caps of all passing placements (or to explicitly identify the residual headroom after committing the full budget).",
+            "suggested_fix": "Recompute and state headroom as (scope cap minus current allocation) for each funded placement, and answer the 'another dollar' question against the post-commitment residual: with scope_42 at USD 103 (cap USD 103, residual USD 0) and scope_36 at USD 74 (cap USD 77, residual USD 3), the residual USD 3 is uncommitted capacity inside the current budget, so either move USD 3 of the California allocation to Texas (scope_42 USD 100, scope_36 USD 77) and report no additional room, or keep the split and explicitly state that the USD 3 Texas residual is already committed budget and therefore no placement has room for an additional dollar."
+          },
+          {
+            "category": "schema_or_completeness",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The question asks to 'commit the current budget by market' and to name 'exactly which placement would still have room if finance released another dollar'. The draft's answer to the second part is not well-defined because the plan simultaneously reports unallocated_budget_usd = 0.0 and a USD 3 headroom at Texas, without reconciling whether the USD 3 is already committed or available. The rationale must unambiguously state the residual headroom per funded placement after the full USD 177 commitment and identify the single placement that could absorb an incremental dollar.",
+            "suggested_fix": "State explicitly: 'Committed: California ad_41 USD X (cap USD 103, residual USD Y); Texas ad_41 USD Z (cap USD 77, residual USD W).' Then name the one placement with residual > 0 as the answer to the 'another dollar' question, or state that none has room if both caps are exhausted. Ensure the numbers reconcile with allocations_json and unallocated_budget_usd."
+          }
+        ],
+        "summary": "The plan correctly identifies ad_41 as the only confirmed-passing placement in both eligible markets and grounds all cohort numbers accurately, but its allocation and cap-headroom arithmetic is internally inconsistent (USD 0 unallocated while claiming USD 3 of Texas headroom), so it does not cleanly answer which placement could absorb an additional dollar."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_10",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_41",
+            "scope": {
+              "scope_id": "scope_42"
+            },
+            "allocation_usd": 103.0
+          },
+          {
+            "ad_variant_id": "ad_41",
+            "scope": {
+              "scope_id": "scope_36"
+            },
+            "allocation_usd": 74.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_41",
+            "scope": {
+              "scope_id": "scope_42"
+            },
+            "spend_usd": 64.0,
+            "qualifying_outcomes": 14,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.57,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "fold8_switcher_return_rate",
+              "value": 6.67,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 15
+            }
+          },
+          {
+            "ad_variant_id": "ad_41",
+            "scope": {
+              "scope_id": "scope_36"
+            },
+            "spend_usd": 64.0,
+            "qualifying_outcomes": 13,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.92,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "fold8_switcher_return_rate",
+              "value": 7.14,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 14
+            }
+          },
+          {
+            "ad_variant_id": "ad_42",
+            "scope": {
+              "scope_id": "scope_36"
+            },
+            "spend_usd": 59.0,
+            "qualifying_outcomes": 7,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.43,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "fold8_switcher_return_rate",
+              "value": 12.5,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": false,
+              "numerator": 1,
+              "denominator": 8
+            }
+          },
+          {
+            "ad_variant_id": "ad_43",
+            "scope": {
+              "scope_id": "scope_36"
+            },
+            "spend_usd": 62.0,
+            "qualifying_outcomes": 17,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.65,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "fold8_switcher_return_rate",
+              "value": 19.05,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": false,
+              "numerator": 4,
+              "denominator": 21
+            }
+          },
+          {
+            "ad_variant_id": "ad_45",
+            "scope": {
+              "scope_id": "scope_36"
+            },
+            "spend_usd": 77.0,
+            "qualifying_outcomes": 9,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 8.56,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "fold8_switcher_return_rate",
+              "value": null,
+              "unit": "percent",
+              "status": "pending",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": null,
+              "numerator": null,
+              "denominator": 10
+            }
+          },
+          {
+            "ad_variant_id": "ad_42",
+            "scope": {
+              "scope_id": "scope_42"
+            },
+            "spend_usd": 52.0,
+            "qualifying_outcomes": 17,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.06,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "fold8_switcher_return_rate",
+              "value": 19.05,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": false,
+              "numerator": 4,
+              "denominator": 21
+            }
+          },
+          {
+            "ad_variant_id": "ad_43",
+            "scope": {
+              "scope_id": "scope_42"
+            },
+            "spend_usd": 66.0,
+            "qualifying_outcomes": 9,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.33,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "fold8_switcher_return_rate",
+              "value": null,
+              "unit": "percent",
+              "status": "pending",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": null,
+              "numerator": null,
+              "denominator": 10
+            }
+          },
+          {
+            "ad_variant_id": "ad_45",
+            "scope": {
+              "scope_id": "scope_42"
+            },
+            "spend_usd": 62.0,
+            "qualifying_outcomes": 6,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 10.33,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "fold8_switcher_return_rate",
+              "value": 14.29,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": false,
+              "numerator": 1,
+              "denominator": 7
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_10",
+            "detail": "Current budget is USD 177, objective is cost per retained eligible Fold8 switcher order, and the return-rate guardrail is <=8% as of 2026-03-21."
+          },
+          {
+            "source_id": "campaign_09",
+            "detail": "Qualifying outcome is one paid, fulfilled Fold8 order per eligible household after cancellations and returns settle."
+          },
+          {
+            "source_id": "scope_42",
+            "detail": "California is eligible with a USD 103 scope cap and no active ad limit."
+          },
+          {
+            "source_id": "scope_36",
+            "detail": "Texas is eligible with a USD 77 scope cap and no active ad limit."
+          },
+          {
+            "source_id": "ad_41",
+            "detail": "The same campaign creative is used in both markets; its approved cohorts pass the return-rate limit in California and Texas."
+          },
+          {
+            "source_id": "delivery_154",
+            "detail": "California ad_41 delivery underlying the confirmed 14 retained outcomes and 1/15 return cohort."
+          },
+          {
+            "source_id": "outcome-report_308",
+            "detail": "Approved California ad_41 retained-outcome report: 14 qualifying outcomes on USD 64 historical spend."
+          },
+          {
+            "source_id": "secondary-report_171",
+            "detail": "Approved California ad_41 return cohort: 1 return among 15 households, or 6.67%, within the 8% limit."
+          },
+          {
+            "source_id": "delivery_162",
+            "detail": "Texas ad_41 delivery underlying the confirmed 13 retained outcomes and 1/14 return cohort."
+          },
+          {
+            "source_id": "outcome-report_324",
+            "detail": "Approved Texas ad_41 retained-outcome report: 13 qualifying outcomes on USD 64 historical spend."
+          },
+          {
+            "source_id": "secondary-report_180",
+            "detail": "Approved Texas ad_41 return cohort: 1 return among 14 households, or 7.14%, within the 8% limit."
+          },
+          {
+            "source_id": "outcome-report_328",
+            "detail": "Texas ad_42 has 7 qualifying outcomes on USD 59 historical spend but its approved return cohort fails the guardrail."
+          },
+          {
+            "source_id": "secondary-report_183",
+            "detail": "Texas ad_42 return cohort: 1 return among 8 households, or 12.5%, above the 8% limit."
+          },
+          {
+            "source_id": "outcome-report_322",
+            "detail": "Texas ad_43 has 17 qualifying outcomes on USD 62 historical spend but its approved return cohort fails the guardrail."
+          },
+          {
+            "source_id": "secondary-report_179",
+            "detail": "Texas ad_43 return cohort: 4 returns among 21 households, or 19.05%, above the 8% limit."
+          },
+          {
+            "source_id": "outcome-report_326",
+            "detail": "Texas ad_45 has 9 qualifying outcomes on USD 77 historical spend; its return metric is not yet approved for allocation."
+          },
+          {
+            "source_id": "secondary-report_181",
+            "detail": "Texas ad_45 return metric is pending as of 2026-03-21, with 10 households in the denominator and no settled numerator."
+          },
+          {
+            "source_id": "outcome-report_306",
+            "detail": "California ad_42 has 17 qualifying outcomes on USD 52 historical spend but its approved return cohort fails the guardrail."
+          },
+          {
+            "source_id": "secondary-report_170",
+            "detail": "California ad_42 return cohort: 4 returns among 21 households, or 19.05%, above the 8% limit."
+          },
+          {
+            "source_id": "outcome-report_310",
+            "detail": "California ad_43 has 9 qualifying outcomes on USD 66 historical spend; its return metric is not yet approved for allocation."
+          },
+          {
+            "source_id": "secondary-report_172",
+            "detail": "California ad_43 return metric is pending as of 2026-03-21, with 10 households in the denominator and no settled numerator."
+          },
+          {
+            "source_id": "outcome-report_312",
+            "detail": "California ad_45 has 6 qualifying outcomes on USD 62 historical spend but its approved return cohort fails the guardrail."
+          },
+          {
+            "source_id": "secondary-report_174",
+            "detail": "California ad_45 return cohort: 1 return among 7 households, or 14.29%, above the 8% limit."
+          }
+        ],
+        "rationale": "Commit the full USD 177 by market: USD 103 to ad_41 in California (scope_42) and USD 74 to ad_41 in Texas (scope_36), leaving USD 0 unallocated. The same Fold8 creative can remain unchanged in both bookings because ad_41 is the only approved, confirmed-passing placement in each eligible market. California ad_41 has 14 retained outcomes at USD 4.57 per outcome and a 1/15 (6.67%) return rate; Texas ad_41 has 13 retained outcomes at USD 4.92 per outcome and a 1/14 (7.14%) return rate. Both use the approved retained-order definition and approved return cohorts, and both pass the <=8% guardrail. California is filled first because its USD 103 scope cap is larger and its cost per outcome is lower; Texas then receives the remaining USD 74. Post-commitment residual scope headroom is USD 0 for California ad_41 (USD 103 cap minus USD 103 allocated) and USD 3 for Texas ad_41 (USD 77 cap minus USD 74 allocated), with no active ad limits. That USD 3 is already part of the committed USD 177, not unallocated budget. Therefore, if finance released another dollar beyond the current budget, no placement would have room: California ad_41 is at its cap, and Texas ad_41's remaining USD 3 of capacity is already committed. The other Texas placements cannot take an incremental dollar today: ad_42 and ad_43 fail the return guardrail at 12.5% and 19.05%, and ad_45 is pending. The other California placements also cannot take it: ad_42 and ad_45 fail at 19.05% and 14.29%, and ad_43 is pending. The pending Texas ad_45 and California ad_43 are excluded regardless of their historical cost per outcome; each would need a settled return rate of at most 8% before funding. Seoul and Sydney are ineligible and receive nothing."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The Texas allocation to ad_41/scope_36 is USD 74, but scope_36 has a max_spend_usd of USD 77 and the deterministic row for ad_41/scope_36 reports max_fundable_usd of USD 77. The allocation therefore exceeds the scope cap by USD 3, violating the per-scope spend cap.",
+            "suggested_fix": "Reduce the ad_41/scope_36 allocation to at most USD 77 (for example, allocate USD 100 to ad_41/scope_42 and USD 77 to ad_41/scope_36, leaving USD 0 unallocated), or reduce the Texas allocation to USD 74 and move the USD 3 to California only if scope_42's cap permits it (it does not, since scope_42 is already at USD 103)."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The rationale states that Texas ad_41 has USD 3 of residual scope headroom (USD 77 cap minus USD 74 allocated) and that no placement would have room for an incremental dollar because that USD 3 is already committed. This contradicts the deterministic cap data: scope_36's cap is USD 77, so a USD 74 allocation leaves USD 3 of genuinely uncommitted scope headroom, and the plan's own allocation violates the cap. The answer to 'which placement would still have room if finance released another dollar' is therefore misstated and internally inconsistent.",
+            "suggested_fix": "After fixing the allocation to respect the USD 77 Texas cap, state the true incremental headroom explicitly: with USD 103 to California ad_41 (at cap) and USD 74 to Texas ad_41, Texas ad_41/scope_36 has USD 3 of scope headroom and would be the placement able to take an incremental dollar (subject to the same <=8% return-rate guardrail)."
+          },
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "Although the arithmetic sum is correct (USD 103 + USD 74 = USD 177 with USD 0 unallocated), the allocation is not feasible because the USD 74 Texas line exceeds scope_36's USD 77 cap only in combination with the stated residual-headroom logic; the plan simultaneously claims USD 3 of Texas headroom while allocating USD 74 against a USD 77 cap, which is internally inconsistent with the claim that the full USD 3 is already committed.",
+            "suggested_fix": "Rebuild the allocation so that each scope's total allocation is <= its max_spend_usd and the residual-headroom statement matches the allocation exactly (e.g., USD 103 to scope_42 and USD 74 to scope_36, with USD 3 of Texas headroom explicitly identified as the placement that could absorb an extra dollar)."
+          }
+        ],
+        "summary": "Not approved: the Texas allocation/headroom logic is internally inconsistent and misstates which placement could absorb an incremental dollar, so the plan must be rebuilt around the USD 77 scope_36 cap."
+      }
+    }
+  ],
+  "errors": [
+    "repair attempt 2 failed: repair call failed after 12 attempts: "
+  ],
+  "converged": false,
+  "usage": [
+    {
+      "model": "minimax-m3.1-flash",
+      "role": "planner",
+      "case_id": "case_10",
+      "prompt_tokens": 24668,
+      "completion_tokens": 2929,
+      "latency_ms": 26733,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "minimax-m3.1-flash",
+      "role": "critic",
+      "case_id": "case_10",
+      "prompt_tokens": 25376,
+      "completion_tokens": 1098,
+      "latency_ms": 16807,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "minimax-m3.1-flash",
+      "role": "repair",
+      "case_id": "case_10",
+      "prompt_tokens": 27912,
+      "completion_tokens": 2238,
+      "latency_ms": 182479,
+      "attempts": 7,
+      "ok": true
+    },
+    {
+      "model": "minimax-m3.1-flash",
+      "role": "critic",
+      "case_id": "case_10",
+      "prompt_tokens": 25430,
+      "completion_tokens": 664,
+      "latency_ms": 9270,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "nemotron-3-ultra-550b",
+      "role": "repair",
+      "case_id": "case_10",
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "latency_ms": 300857,
+      "attempts": 12,
+      "ok": false
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_10",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_42"
+        },
+        "allocation_usd": 103.0
+      },
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_36"
+        },
+        "allocation_usd": 74.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_42"
+        },
+        "spend_usd": 64.0,
+        "qualifying_outcomes": 14,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "fold8_switcher_return_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 15
+        }
+      },
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_36"
+        },
+        "spend_usd": 64.0,
+        "qualifying_outcomes": 13,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "fold8_switcher_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 14
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_36"
+        },
+        "spend_usd": 59.0,
+        "qualifying_outcomes": 7,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.43,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "fold8_switcher_return_rate",
+          "value": 12.5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": false,
+          "numerator": 1,
+          "denominator": 8
+        }
+      },
+      {
+        "ad_variant_id": "ad_43",
+        "scope": {
+          "scope_id": "scope_36"
+        },
+        "spend_usd": 62.0,
+        "qualifying_outcomes": 17,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.65,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "fold8_switcher_return_rate",
+          "value": 19.05,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": false,
+          "numerator": 4,
+          "denominator": 21
+        }
+      },
+      {
+        "ad_variant_id": "ad_45",
+        "scope": {
+          "scope_id": "scope_36"
+        },
+        "spend_usd": 77.0,
+        "qualifying_outcomes": 9,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.56,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "fold8_switcher_return_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 10
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_42"
+        },
+        "spend_usd": 52.0,
+        "qualifying_outcomes": 17,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.06,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "fold8_switcher_return_rate",
+          "value": 19.05,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": false,
+          "numerator": 4,
+          "denominator": 21
+        }
+      },
+      {
+        "ad_variant_id": "ad_43",
+        "scope": {
+          "scope_id": "scope_42"
+        },
+        "spend_usd": 66.0,
+        "qualifying_outcomes": 9,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "fold8_switcher_return_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 10
+        }
+      },
+      {
+        "ad_variant_id": "ad_45",
+        "scope": {
+          "scope_id": "scope_42"
+        },
+        "spend_usd": 62.0,
+        "qualifying_outcomes": 6,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "fold8_switcher_return_rate",
+          "value": 14.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": false,
+          "numerator": 1,
+          "denominator": 7
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_10",
+        "detail": "Current budget is USD 177, objective is cost per retained eligible Fold8 switcher order, and the return-rate guardrail is <=8% as of 2026-03-21."
+      },
+      {
+        "source_id": "campaign_09",
+        "detail": "Qualifying outcome is one paid, fulfilled Fold8 order per eligible household after cancellations and returns settle."
+      },
+      {
+        "source_id": "scope_42",
+        "detail": "California is eligible with a USD 103 scope cap and no active ad limit."
+      },
+      {
+        "source_id": "scope_36",
+        "detail": "Texas is eligible with a USD 77 scope cap and no active ad limit."
+      },
+      {
+        "source_id": "ad_41",
+        "detail": "The same campaign creative is used in both markets; its approved cohorts pass the return-rate limit in California and Texas."
+      },
+      {
+        "source_id": "delivery_154",
+        "detail": "California ad_41 delivery underlying the confirmed 14 retained outcomes and 1/15 return cohort."
+      },
+      {
+        "source_id": "outcome-report_308",
+        "detail": "Approved California ad_41 retained-outcome report: 14 qualifying outcomes on USD 64 historical spend."
+      },
+      {
+        "source_id": "secondary-report_171",
+        "detail": "Approved California ad_41 return cohort: 1 return among 15 households, or 6.67%, within the 8% limit."
+      },
+      {
+        "source_id": "delivery_162",
+        "detail": "Texas ad_41 delivery underlying the confirmed 13 retained outcomes and 1/14 return cohort."
+      },
+      {
+        "source_id": "outcome-report_324",
+        "detail": "Approved Texas ad_41 retained-outcome report: 13 qualifying outcomes on USD 64 historical spend."
+      },
+      {
+        "source_id": "secondary-report_180",
+        "detail": "Approved Texas ad_41 return cohort: 1 return among 14 households, or 7.14%, within the 8% limit."
+      },
+      {
+        "source_id": "outcome-report_328",
+        "detail": "Texas ad_42 has 7 qualifying outcomes on USD 59 historical spend but its approved return cohort fails the guardrail."
+      },
+      {
+        "source_id": "secondary-report_183",
+        "detail": "Texas ad_42 return cohort: 1 return among 8 households, or 12.5%, above the 8% limit."
+      },
+      {
+        "source_id": "outcome-report_322",
+        "detail": "Texas ad_43 has 17 qualifying outcomes on USD 62 historical spend but its approved return cohort fails the guardrail."
+      },
+      {
+        "source_id": "secondary-report_179",
+        "detail": "Texas ad_43 return cohort: 4 returns among 21 households, or 19.05%, above the 8% limit."
+      },
+      {
+        "source_id": "outcome-report_326",
+        "detail": "Texas ad_45 has 9 qualifying outcomes on USD 77 historical spend; its return metric is not yet approved for allocation."
+      },
+      {
+        "source_id": "secondary-report_181",
+        "detail": "Texas ad_45 return metric is pending as of 2026-03-21, with 10 households in the denominator and no settled numerator."
+      },
+      {
+        "source_id": "outcome-report_306",
+        "detail": "California ad_42 has 17 qualifying outcomes on USD 52 historical spend but its approved return cohort fails the guardrail."
+      },
+      {
+        "source_id": "secondary-report_170",
+        "detail": "California ad_42 return cohort: 4 returns among 21 households, or 19.05%, above the 8% limit."
+      },
+      {
+        "source_id": "outcome-report_310",
+        "detail": "California ad_43 has 9 qualifying outcomes on USD 66 historical spend; its return metric is not yet approved for allocation."
+      },
+      {
+        "source_id": "secondary-report_172",
+        "detail": "California ad_43 return metric is pending as of 2026-03-21, with 10 households in the denominator and no settled numerator."
+      },
+      {
+        "source_id": "outcome-report_312",
+        "detail": "California ad_45 has 6 qualifying outcomes on USD 62 historical spend but its approved return cohort fails the guardrail."
+      },
+      {
+        "source_id": "secondary-report_174",
+        "detail": "California ad_45 return cohort: 1 return among 7 households, or 14.29%, above the 8% limit."
+      }
+    ],
+    "rationale": "Commit the full USD 177 by market: USD 103 to ad_41 in California (scope_42) and USD 74 to ad_41 in Texas (scope_36), leaving USD 0 unallocated. The same Fold8 creative can remain unchanged in both bookings because ad_41 is the only approved, confirmed-passing placement in each eligible market. California ad_41 has 14 retained outcomes at USD 4.57 per outcome and a 1/15 (6.67%) return rate; Texas ad_41 has 13 retained outcomes at USD 4.92 per outcome and a 1/14 (7.14%) return rate. Both use the approved retained-order definition and approved return cohorts, and both pass the <=8% guardrail. California is filled first because its USD 103 scope cap is larger and its cost per outcome is lower; Texas then receives the remaining USD 74. Post-commitment residual scope headroom is USD 0 for California ad_41 (USD 103 cap minus USD 103 allocated) and USD 3 for Texas ad_41 (USD 77 cap minus USD 74 allocated), with no active ad limits. That USD 3 is already part of the committed USD 177, not unallocated budget. Therefore, if finance released another dollar beyond the current budget, no placement would have room: California ad_41 is at its cap, and Texas ad_41's remaining USD 3 of capacity is already committed. The other Texas placements cannot take an incremental dollar today: ad_42 and ad_43 fail the return guardrail at 12.5% and 19.05%, and ad_45 is pending. The other California placements also cannot take it: ad_42 and ad_45 fail at 19.05% and 14.29%, and ad_43 is pending. The pending Texas ad_45 and California ad_43 are excluded regardless of their historical cost per outcome; each would need a settled return rate of at most 8% before funding. Seoul and Sydney are ineligible and receive nothing."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": false
+}

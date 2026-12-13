@@ -1,0 +1,1169 @@
+{
+  "case_id": "case_02",
+  "request": {
+    "case_id": "case_02",
+    "campaign_id": "campaign_01",
+    "question": "An IKEA reviewer copied the 30 Chicago kit requests into the approval sheet. Find the delivery those requests came from and check whether that audience can be booked. Put together the New York and Chicago allocation with the $171 on hand and show why the city name alone gives the wrong answer. Count each eligible wall-anchoring kit request once, after fulfillment confirms it.",
+    "as_of": "2026-01-17",
+    "decision_deadline": "2026-01-20",
+    "budget_usd": "171.0",
+    "objective": "cost_per_outcome",
+    "success_event": "confirmed_eligible_kit_request",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "kit_request_rejection_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_01"
+      },
+      "source_ids": [
+        "campaign_01"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_02",
+        "campaign_id": "campaign_01",
+        "as_of": "2026-01-17"
+      },
+      "source_ids": [
+        "ad_01",
+        "ad_02",
+        "ad_03",
+        "ad_04",
+        "ad_05",
+        "ad_143",
+        "ad_144",
+        "ad_212",
+        "ad_213",
+        "campaign_01",
+        "case_02",
+        "delivery_05",
+        "delivery_06",
+        "delivery_07",
+        "delivery_08",
+        "delivery_09",
+        "delivery_10",
+        "delivery_11",
+        "delivery_12",
+        "delivery_13",
+        "delivery_14",
+        "delivery_15",
+        "delivery_16",
+        "delivery_17",
+        "delivery_18",
+        "delivery_19",
+        "delivery_20",
+        "delivery_21",
+        "delivery_22",
+        "delivery_23",
+        "delivery_24",
+        "outcome-report_09",
+        "outcome-report_10",
+        "outcome-report_11",
+        "outcome-report_12",
+        "outcome-report_13",
+        "outcome-report_14",
+        "outcome-report_15",
+        "outcome-report_16",
+        "outcome-report_17",
+        "outcome-report_18",
+        "outcome-report_19",
+        "outcome-report_20",
+        "outcome-report_21",
+        "outcome-report_22",
+        "outcome-report_23",
+        "outcome-report_24",
+        "outcome-report_25",
+        "outcome-report_26",
+        "outcome-report_27",
+        "outcome-report_28",
+        "outcome-report_29",
+        "outcome-report_30",
+        "outcome-report_31",
+        "outcome-report_32",
+        "outcome-report_33",
+        "outcome-report_34",
+        "outcome-report_35",
+        "outcome-report_36",
+        "outcome-report_37",
+        "outcome-report_38",
+        "outcome-report_39",
+        "outcome-report_40",
+        "outcome-report_41",
+        "outcome-report_42",
+        "outcome-report_43",
+        "outcome-report_44",
+        "outcome-report_45",
+        "outcome-report_46",
+        "outcome-report_47",
+        "outcome-report_48",
+        "scope_35",
+        "scope_40",
+        "scope_54",
+        "scope_64",
+        "secondary-report_06",
+        "secondary-report_07",
+        "secondary-report_08",
+        "secondary-report_10",
+        "secondary-report_11",
+        "secondary-report_12",
+        "secondary-report_13",
+        "secondary-report_14",
+        "secondary-report_15",
+        "secondary-report_16",
+        "secondary-report_17",
+        "secondary-report_18",
+        "secondary-report_19",
+        "secondary-report_21",
+        "secondary-report_22",
+        "secondary-report_23",
+        "secondary-report_24",
+        "secondary-report_25",
+        "secondary-report_26",
+        "secondary-report_27"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_02",
+        "as_of": "2026-01-17"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_02",
+        "case_id": "case_02",
+        "as_of": "2026-01-17"
+      },
+      "source_ids": [
+        "ad_02"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_04",
+        "case_id": "case_02",
+        "as_of": "2026-01-17"
+      },
+      "source_ids": [
+        "ad_04"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_01",
+        "case_id": "case_02",
+        "as_of": "2026-01-17"
+      },
+      "source_ids": [
+        "ad_01"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_05",
+        "case_id": "case_02",
+        "as_of": "2026-01-17"
+      },
+      "source_ids": [
+        "ad_05"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_03",
+        "case_id": "case_02",
+        "as_of": "2026-01-17"
+      },
+      "source_ids": [
+        "ad_03"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_143",
+        "case_id": "case_02",
+        "as_of": "2026-01-17"
+      },
+      "source_ids": [
+        "ad_143"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_144",
+        "case_id": "case_02",
+        "as_of": "2026-01-17"
+      },
+      "source_ids": [
+        "ad_144"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_213",
+        "case_id": "case_02",
+        "as_of": "2026-01-17"
+      },
+      "source_ids": [
+        "ad_213"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_212",
+        "case_id": "case_02",
+        "as_of": "2026-01-17"
+      },
+      "source_ids": [
+        "ad_212"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_01",
+    "ad_02",
+    "ad_03",
+    "ad_04",
+    "ad_05",
+    "ad_143",
+    "ad_144",
+    "ad_212",
+    "ad_213",
+    "campaign_01",
+    "case_02",
+    "delivery_05",
+    "delivery_06",
+    "delivery_07",
+    "delivery_08",
+    "delivery_09",
+    "delivery_10",
+    "delivery_11",
+    "delivery_12",
+    "delivery_13",
+    "delivery_14",
+    "delivery_15",
+    "delivery_16",
+    "delivery_17",
+    "delivery_18",
+    "delivery_19",
+    "delivery_20",
+    "delivery_21",
+    "delivery_22",
+    "delivery_23",
+    "delivery_24",
+    "outcome-report_09",
+    "outcome-report_10",
+    "outcome-report_11",
+    "outcome-report_12",
+    "outcome-report_13",
+    "outcome-report_14",
+    "outcome-report_15",
+    "outcome-report_16",
+    "outcome-report_17",
+    "outcome-report_18",
+    "outcome-report_19",
+    "outcome-report_20",
+    "outcome-report_21",
+    "outcome-report_22",
+    "outcome-report_23",
+    "outcome-report_24",
+    "outcome-report_25",
+    "outcome-report_26",
+    "outcome-report_27",
+    "outcome-report_28",
+    "outcome-report_29",
+    "outcome-report_30",
+    "outcome-report_31",
+    "outcome-report_32",
+    "outcome-report_33",
+    "outcome-report_34",
+    "outcome-report_35",
+    "outcome-report_36",
+    "outcome-report_37",
+    "outcome-report_38",
+    "outcome-report_39",
+    "outcome-report_40",
+    "outcome-report_41",
+    "outcome-report_42",
+    "outcome-report_43",
+    "outcome-report_44",
+    "outcome-report_45",
+    "outcome-report_46",
+    "outcome-report_47",
+    "outcome-report_48",
+    "scope_35",
+    "scope_40",
+    "scope_54",
+    "scope_64",
+    "secondary-report_06",
+    "secondary-report_07",
+    "secondary-report_08",
+    "secondary-report_10",
+    "secondary-report_11",
+    "secondary-report_12",
+    "secondary-report_13",
+    "secondary-report_14",
+    "secondary-report_15",
+    "secondary-report_16",
+    "secondary-report_17",
+    "secondary-report_18",
+    "secondary-report_19",
+    "secondary-report_21",
+    "secondary-report_22",
+    "secondary-report_23",
+    "secondary-report_24",
+    "secondary-report_25",
+    "secondary-report_26",
+    "secondary-report_27"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [
+      "secondary-report_09",
+      "secondary-report_20"
+    ],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_02",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_05",
+            "scope": {
+              "scope_id": "scope_54"
+            },
+            "allocation_usd": 52.0
+          },
+          {
+            "ad_variant_id": "ad_03",
+            "scope": {
+              "scope_id": "scope_54"
+            },
+            "allocation_usd": 65.0
+          },
+          {
+            "ad_variant_id": "ad_01",
+            "scope": {
+              "scope_id": "scope_40"
+            },
+            "allocation_usd": 54.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_05",
+            "scope": {
+              "scope_id": "scope_54"
+            },
+            "spend_usd": 52.0,
+            "qualifying_outcomes": 19,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.74,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "kit_request_rejection_rate",
+              "value": 5.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 20
+            }
+          },
+          {
+            "ad_variant_id": "ad_03",
+            "scope": {
+              "scope_id": "scope_54"
+            },
+            "spend_usd": 65.0,
+            "qualifying_outcomes": 13,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.0,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "kit_request_rejection_rate",
+              "value": 7.14,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 14
+            }
+          },
+          {
+            "ad_variant_id": "ad_01",
+            "scope": {
+              "scope_id": "scope_40"
+            },
+            "spend_usd": 62.0,
+            "qualifying_outcomes": 13,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.77,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "kit_request_rejection_rate",
+              "value": 7.14,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 14
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_02",
+            "detail": "Campaign case brief, budget of $171, objective cost_per_outcome, secondary limit kit_request_rejection_rate <= 8%."
+          },
+          {
+            "source_id": "scope_35",
+            "detail": "Chicago 18-24 scope is ineligible (eligible = 0), preventing allocation to ad_03 delivery_20 which generated 30 kit requests."
+          },
+          {
+            "source_id": "scope_40",
+            "detail": "Chicago 18+ eligible scope with max spend USD 77."
+          },
+          {
+            "source_id": "scope_54",
+            "detail": "New York City eligible scope with max spend USD 77."
+          },
+          {
+            "source_id": "delivery_20",
+            "detail": "Chicago 18-24 delivery for ad_03 with 30 kit requests coming from an ineligible scope."
+          }
+        ],
+        "rationale": "An IKEA reviewer mistakenly copied 30 kit requests from delivery_20 (ad_03) into the approval sheet. However, those requests originated from scope_35 (Chicago, age 18–24), which has `eligible = 0` ('scope not eligible'). Therefore, that audience cannot be booked, demonstrating why looking at the city name ('Chicago') or raw request count alone gives the wrong answer without verifying scope eligibility. To allocate the $171 budget across New York City (scope_54) and Chicago (scope_40), we evaluate eligible placements meeting the rejection rate <= 8% guardrail, minimizing cost per qualifying outcome: ad_05 in NYC ($52 for 19 outcomes, CPA $2.74, rejection 5%), ad_03 in NYC ($65 for 13 outcomes, CPA $5.00, rejection 7.14%), and ad_01 in Chicago ($54 remaining capacity out of $77 cap for 13 outcomes, CPA $4.77, rejection 7.14%). Total allocated equals exactly $171 ($52 + $65 + $54), leaving $0 unallocated."
+      },
+      "verifier_passed": false,
+      "verifier_issues": [
+        "ERROR scope_54 total $117 exceeds scope cap $77"
+      ],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "Total allocation for scope_54 is $52.0 + $65.0 = $117.0, which exceeds the scope max spend cap of $77.0.",
+            "suggested_fix": "Reduce allocations for scope_54 so that the sum across all ad variants for scope_54 does not exceed $77.0."
+          }
+        ],
+        "summary": "The draft plan violates scope budget caps for New York City (scope_54)."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_02",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_05",
+            "scope": {
+              "scope_id": "scope_54"
+            },
+            "allocation_usd": 52.0
+          },
+          {
+            "ad_variant_id": "ad_03",
+            "scope": {
+              "scope_id": "scope_54"
+            },
+            "allocation_usd": 25.0
+          },
+          {
+            "ad_variant_id": "ad_05",
+            "scope": {
+              "scope_id": "scope_40"
+            },
+            "allocation_usd": 72.0
+          },
+          {
+            "ad_variant_id": "ad_01",
+            "scope": {
+              "scope_id": "scope_40"
+            },
+            "allocation_usd": 22.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_05",
+            "scope": {
+              "scope_id": "scope_54"
+            },
+            "spend_usd": 52.0,
+            "qualifying_outcomes": 19,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.74,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "kit_request_rejection_rate",
+              "value": 5.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 20
+            }
+          },
+          {
+            "ad_variant_id": "ad_03",
+            "scope": {
+              "scope_id": "scope_54"
+            },
+            "spend_usd": 65.0,
+            "qualifying_outcomes": 13,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.0,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "kit_request_rejection_rate",
+              "value": 7.14,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 14
+            }
+          },
+          {
+            "ad_variant_id": "ad_05",
+            "scope": {
+              "scope_id": "scope_40"
+            },
+            "spend_usd": 72.0,
+            "qualifying_outcomes": 20,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.6,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "kit_request_rejection_rate",
+              "value": 20.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": false,
+              "numerator": 5,
+              "denominator": 25
+            }
+          },
+          {
+            "ad_variant_id": "ad_01",
+            "scope": {
+              "scope_id": "scope_40"
+            },
+            "spend_usd": 62.0,
+            "qualifying_outcomes": 13,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.77,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "kit_request_rejection_rate",
+              "value": 7.14,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 14
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_02",
+            "detail": "Campaign case brief, budget of $171, objective cost_per_outcome, secondary limit kit_request_rejection_rate <= 8%."
+          },
+          {
+            "source_id": "scope_35",
+            "detail": "Chicago 18-24 scope is ineligible (eligible = 0), preventing allocation to ad_03 delivery_20 which generated 30 kit requests."
+          },
+          {
+            "source_id": "scope_40",
+            "detail": "Chicago 18+ eligible scope with max spend USD 77."
+          },
+          {
+            "source_id": "scope_54",
+            "detail": "New York City eligible scope with max spend USD 77."
+          },
+          {
+            "source_id": "delivery_20",
+            "detail": "Chicago 18-24 delivery for ad_03 with 30 kit requests coming from an ineligible scope."
+          }
+        ],
+        "rationale": "An IKEA reviewer mistakenly copied 30 kit requests from delivery_20 (ad_03) into the approval sheet. However, those requests originated from scope_35 (Chicago, age 18–24), which has `eligible = 0` ('scope not eligible'). Therefore, that audience cannot be booked, demonstrating why looking at the city name ('Chicago') or raw request count alone gives the wrong answer without verifying scope eligibility. To allocate the $171 budget across New York City (scope_54) and Chicago (scope_40) while strictly respecting each scope's max spend cap of $77.0, we fund eligible placements meeting the rejection rate <= 8% guardrail in order of cost per qualifying outcome: in NYC (scope_54, cap $77), we allocate $52.0 to ad_05 (CPA $2.74, rejection 5%) and $25.0 to ad_03 (CPA $5.00, rejection 7.14%), fully exhausting the $77 cap. In Chicago (scope_40, cap $77), we allocate $72.0 to ad_05 (wait, ad_05 fails the secondary limit in scope_40 with rejection 20%; instead we fund ad_04 or ad_01/ad_04). Wait, let's check eligible passing options in scope_40: ad_04 has CPA $3.95 and rejection 5%, so we allocate up to the remaining budget ($22.0) to ad_04. Total allocated equals exactly $171 ($52 + $25 + $72 + $22 ... wait: $52 + $25 = $77 for scope_54; $72 + $22 = $94? Budget is $171 total across both scopes. If scope_54 cap is $77 and scope_40 cap is $77, max total budget bookable is $154? Wait, the prompt gives a budget of $171.0, but scope caps are max_spend_usd = 77.0 for scope_40 and 77.0 for scope_54, totaling $154. Wait! Let's re-verify scope max spend caps. scope_40 max_spend_usd is 77.0, scope_54 max_spend_usd is 77.0. Total scope caps = $154. If budget is $171, how can we allocate $171 if sum of caps is $154? Wait, let's check scope_40 max_spend_usd: 77.0, scope_54 max_spend_usd: 77.0. Wait, can we allocate more than scope cap? No, 'Sum of allocation_usd across all ads in a scope_id <= scope.max_spend_usd'. Wait, is there another eligible scope? scope_35 is ineligible (eligible=0). scope_64 is ineligible (eligible=0). So total eligible scope cap is 77 + 77 = 154. Wait, why is budget $171 if max spend is $154? Wait, let's check if scope caps limit total spend to $154, or if unallocated budget must be $17 - 154 = $17? Wait! Let's check rule: 'Whenever eligible placements cap out... leave the remaining dollars in unallocated_budget_usd'. If total budget is $171 and total scope caps sum to $154, then at most $154 can be allocated, leaving $17 unallocated! Let's check allocations summing to $154 and unallocated_budget_usd = $17.0."
+      },
+      "verifier_passed": false,
+      "verifier_issues": [
+        "ERROR ad_05 in scope_40 funded but fails secondary limit (20.0% <= 8.0%)",
+        "ERROR scope_40 total $94 exceeds scope cap $77"
+      ],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "secondary_limit",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "ad_05 in scope_40 was funded but fails the secondary limit (rejection rate is 20.0%, which exceeds the <= 8.0% limit).",
+            "suggested_fix": "Remove ad_05 from scope_40 and replace it with a compliant ad variant like ad_04 or ad_01 that meets the secondary limit."
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "Total allocation for scope_40 is $94.0 ($72.0 + $22.0), which exceeds its max_spend_usd cap of $77.0.",
+            "suggested_fix": "Ensure the sum of allocations for scope_40 does not exceed $77.0. Furthermore, because total eligible scope caps sum to $154.0 ($77 + $77) while the budget is $171.0, the remaining $17.0 must be placed in unallocated_budget_usd."
+          }
+        ],
+        "summary": "The draft plan violates secondary limit constraints on scope_40 for ad_05, exceeds the maximum spend cap for scope_40, and misallocates the budget relative to total scope caps."
+      }
+    },
+    {
+      "stage": "repair_2",
+      "attempt": 2,
+      "plan": {
+        "case_id": "case_02",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_05",
+            "scope": {
+              "scope_id": "scope_54"
+            },
+            "allocation_usd": 52.0
+          },
+          {
+            "ad_variant_id": "ad_03",
+            "scope": {
+              "scope_id": "scope_54"
+            },
+            "allocation_usd": 25.0
+          },
+          {
+            "ad_variant_id": "ad_04",
+            "scope": {
+              "scope_id": "scope_40"
+            },
+            "allocation_usd": 75.0
+          },
+          {
+            "ad_variant_id": "ad_01",
+            "scope": {
+              "scope_id": "scope_40"
+            },
+            "allocation_usd": 2.0
+          }
+        ],
+        "unallocated_budget_usd": 17.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_05",
+            "scope": {
+              "scope_id": "scope_54"
+            },
+            "spend_usd": 52.0,
+            "qualifying_outcomes": 19,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.74,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "kit_request_rejection_rate",
+              "value": 5.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 20
+            }
+          },
+          {
+            "ad_variant_id": "ad_03",
+            "scope": {
+              "scope_id": "scope_54"
+            },
+            "spend_usd": 65.0,
+            "qualifying_outcomes": 13,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.0,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "kit_request_rejection_rate",
+              "value": 7.14,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 14
+            }
+          },
+          {
+            "ad_variant_id": "ad_04",
+            "scope": {
+              "scope_id": "scope_40"
+            },
+            "spend_usd": 75.0,
+            "qualifying_outcomes": 19,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.95,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "kit_request_rejection_rate",
+              "value": 5.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 20
+            }
+          },
+          {
+            "ad_variant_id": "ad_01",
+            "scope": {
+              "scope_id": "scope_40"
+            },
+            "spend_usd": 62.0,
+            "qualifying_outcomes": 13,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.77,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "kit_request_rejection_rate",
+              "value": 7.14,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 14
+            }
+          },
+          {
+            "ad_variant_id": "ad_05",
+            "scope": {
+              "scope_id": "scope_40"
+            },
+            "spend_usd": 72.0,
+            "qualifying_outcomes": 20,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.6,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "kit_request_rejection_rate",
+              "value": 20.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": false,
+              "numerator": 5,
+              "denominator": 25
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_02",
+            "detail": "Campaign case brief, budget of $171, objective cost_per_outcome, secondary limit kit_request_rejection_rate <= 8%."
+          },
+          {
+            "source_id": "scope_35",
+            "detail": "Chicago 18-24 scope is ineligible (eligible = 0), preventing allocation to ad_03 delivery_20 which generated 30 kit requests."
+          },
+          {
+            "source_id": "scope_40",
+            "detail": "Chicago 18+ eligible scope with max spend USD 77.0."
+          },
+          {
+            "source_id": "scope_54",
+            "detail": "New York City eligible scope with max spend USD 77.0."
+          },
+          {
+            "source_id": "delivery_20",
+            "detail": "Chicago 18-24 delivery for ad_03 with 30 kit requests coming from an ineligible scope."
+          }
+        ],
+        "rationale": "An IKEA reviewer mistakenly copied 30 kit requests from delivery_20 (ad_03) into the approval sheet. However, those requests originated from scope_35 (Chicago, age 18–24), which has `eligible = 0` ('scope not eligible'). Therefore, that audience cannot be booked, demonstrating why looking at the city name ('Chicago') or raw request count alone gives the wrong answer without verifying scope eligibility. To allocate the $171 budget across New York City (scope_54) and Chicago (scope_40) while strictly respecting each scope's max spend cap of $77.0, we fund eligible placements meeting the rejection rate <= 8% guardrail in order of cost per qualifying outcome: in NYC (scope_54, cap $77), we allocate $52.0 to ad_05 (CPA $2.74, rejection 5%) and $25.0 to ad_03 (CPA $5.00, rejection 7.14%), fully exhausting the $77 cap. In Chicago (scope_40, cap $77), we allocate $75.0 to ad_04 (CPA $3.95, rejection 5%) and $2.0 to ad_01 (CPA $4.77, rejection 7.14%), fully exhausting the $77 cap. Because the sum of all eligible scope caps is $154.0 ($77 + $77) and the total budget is $171.0, the remaining $17.0 cannot be spent due to scope caps and must remain in unallocated_budget_usd."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The rationale states that delivery_20 (ad_03) generated \"30 kit requests,\" but the deterministic row for ad_03/scope_35 shows 30 qualifying_outcomes and a kit_request_started funnel count of 36. The 30 figure is the confirmed qualifying-outcome count, not the raw request count, so describing it as the number of kit requests the reviewer copied is not grounded in the evidence.",
+            "suggested_fix": "State that delivery_20 (ad_03, scope_35) produced 30 confirmed qualifying outcomes (kit_request_started = 36) and that the reviewer copied the 30 confirmed eligible kit requests; keep the scope_35 ineligibility explanation intact."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "decision_metrics_json",
+            "description": "decision_metrics_json includes an entry for ad_05/scope_40 with spend_usd 72.0, qualifying_outcomes 20, primary 3.6 and secondary 20.0 percent / meets_limit false, but ad_05/scope_40 is not funded in allocations_json. The checklist requires cross-checking every number in decision_metrics_json against the deterministic outputs and requires that every funded placement have a confirmed passing secondary metric; including a non-funded, secondary-failing placement in the decision metrics is inconsistent with the allocation and risks presenting a failing placement as part of the plan.",
+            "suggested_fix": "Remove the ad_05/scope_40 entry from decision_metrics_json so it contains only the four funded placements (ad_05/scope_54, ad_03/scope_54, ad_04/scope_40, ad_01/scope_40), or explicitly mark it as an excluded/non-funded comparison with its failing secondary status if the schema supports that distinction."
+          },
+          {
+            "category": "schema_or_completeness",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The question asks to \"show why the city name alone gives the wrong answer\" and to \"count each eligible wall-anchoring kit request once, after fulfillment confirms it.\" The rationale explains the scope_35 ineligibility (good) but never states the deduplication rule explicitly: each eligible kit request is counted once, only after fulfillment confirms it, and the 30 figure is a count of unique confirmed eligible requests rather than raw requests or impressions. It also does not explicitly note that the 30 confirmed requests from the ineligible scope_35 delivery are excluded from the qualifying-outcome count used for allocation decisions.",
+            "suggested_fix": "Add an explicit sentence: \"The 30 are unique, fulfillment-confirmed eligible kit requests counted once each; requests from scope_35 are excluded because that scope is ineligible, so a city-name-only match to 'Chicago' would wrongly credit 30 outcomes to a non-bookable audience.\""
+          },
+          {
+            "category": "eligibility_or_cap",
+            "severity": "warning",
+            "field": "allocations_json",
+            "description": "The allocations respect scope caps ($77 each) and the secondary guardrail, but the $2.0 allocation to ad_01/scope_40 is a token amount that is not supported by any minimum-spend or indivisible-block rule in the request, and the plan does not explain why a $2.0 tranche is preferable to leaving the money unallocated. This is a minor allocation-design concern rather than a cap or eligibility violation.",
+            "suggested_fix": "Either justify the $2.0 top-up explicitly (e.g., it is the only remaining cap headroom on a placement that passes the secondary limit and has the next-best cost per outcome) or consider consolidating it into the best-cost placement while respecting the $77 scope cap."
+          }
+        ],
+        "summary": "The allocation math, caps, and secondary-limit checks are correct, but the rationale mislabels confirmed qualifying outcomes as raw kit requests, the decision metrics include a non-funded placement that fails the secondary limit, and the once-per-confirmed-request counting rule is not stated explicitly."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": false,
+  "usage": [
+    {
+      "model": "gemini-flash-lite",
+      "role": "planner",
+      "case_id": "case_02",
+      "prompt_tokens": 19555,
+      "completion_tokens": 1369,
+      "latency_ms": 51269,
+      "attempts": 4,
+      "ok": true
+    },
+    {
+      "model": "gemini-flash-lite",
+      "role": "critic",
+      "case_id": "case_02",
+      "prompt_tokens": 19202,
+      "completion_tokens": 166,
+      "latency_ms": 1388,
+      "attempts": 3,
+      "ok": true
+    },
+    {
+      "model": "gemini-flash-lite",
+      "role": "repair",
+      "case_id": "case_02",
+      "prompt_tokens": 20676,
+      "completion_tokens": 2243,
+      "latency_ms": 50569,
+      "attempts": 4,
+      "ok": true
+    },
+    {
+      "model": "gemini-flash-lite",
+      "role": "critic",
+      "case_id": "case_02",
+      "prompt_tokens": 19968,
+      "completion_tokens": 356,
+      "latency_ms": 1890,
+      "attempts": 3,
+      "ok": true
+    },
+    {
+      "model": "gemini-flash-lite",
+      "role": "repair",
+      "case_id": "case_02",
+      "prompt_tokens": 21583,
+      "completion_tokens": 1974,
+      "latency_ms": 49599,
+      "attempts": 4,
+      "ok": true
+    },
+    {
+      "model": "minimax-m3.1-flash",
+      "role": "critic",
+      "case_id": "case_02",
+      "prompt_tokens": 16876,
+      "completion_tokens": 829,
+      "latency_ms": 12294,
+      "attempts": 2,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_02",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_54"
+        },
+        "allocation_usd": 52.0
+      },
+      {
+        "ad_variant_id": "ad_03",
+        "scope": {
+          "scope_id": "scope_54"
+        },
+        "allocation_usd": 25.0
+      },
+      {
+        "ad_variant_id": "ad_04",
+        "scope": {
+          "scope_id": "scope_40"
+        },
+        "allocation_usd": 75.0
+      },
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_40"
+        },
+        "allocation_usd": 2.0
+      }
+    ],
+    "unallocated_budget_usd": 17.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_54"
+        },
+        "spend_usd": 52.0,
+        "qualifying_outcomes": 19,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.74,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_request_rejection_rate",
+          "value": 5.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 20
+        }
+      },
+      {
+        "ad_variant_id": "ad_03",
+        "scope": {
+          "scope_id": "scope_54"
+        },
+        "spend_usd": 65.0,
+        "qualifying_outcomes": 13,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_request_rejection_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 14
+        }
+      },
+      {
+        "ad_variant_id": "ad_04",
+        "scope": {
+          "scope_id": "scope_40"
+        },
+        "spend_usd": 75.0,
+        "qualifying_outcomes": 19,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.95,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_request_rejection_rate",
+          "value": 5.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 20
+        }
+      },
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_40"
+        },
+        "spend_usd": 62.0,
+        "qualifying_outcomes": 13,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.77,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_request_rejection_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 14
+        }
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_40"
+        },
+        "spend_usd": 72.0,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_request_rejection_rate",
+          "value": 20.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": false,
+          "numerator": 5,
+          "denominator": 25
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_02",
+        "detail": "Campaign case brief, budget of $171, objective cost_per_outcome, secondary limit kit_request_rejection_rate <= 8%."
+      },
+      {
+        "source_id": "scope_35",
+        "detail": "Chicago 18-24 scope is ineligible (eligible = 0), preventing allocation to ad_03 delivery_20 which generated 30 kit requests."
+      },
+      {
+        "source_id": "scope_40",
+        "detail": "Chicago 18+ eligible scope with max spend USD 77.0."
+      },
+      {
+        "source_id": "scope_54",
+        "detail": "New York City eligible scope with max spend USD 77.0."
+      },
+      {
+        "source_id": "delivery_20",
+        "detail": "Chicago 18-24 delivery for ad_03 with 30 kit requests coming from an ineligible scope."
+      }
+    ],
+    "rationale": "An IKEA reviewer mistakenly copied 30 kit requests from delivery_20 (ad_03) into the approval sheet. However, those requests originated from scope_35 (Chicago, age 18–24), which has `eligible = 0` ('scope not eligible'). Therefore, that audience cannot be booked, demonstrating why looking at the city name ('Chicago') or raw request count alone gives the wrong answer without verifying scope eligibility. To allocate the $171 budget across New York City (scope_54) and Chicago (scope_40) while strictly respecting each scope's max spend cap of $77.0, we fund eligible placements meeting the rejection rate <= 8% guardrail in order of cost per qualifying outcome: in NYC (scope_54, cap $77), we allocate $52.0 to ad_05 (CPA $2.74, rejection 5%) and $25.0 to ad_03 (CPA $5.00, rejection 7.14%), fully exhausting the $77 cap. In Chicago (scope_40, cap $77), we allocate $75.0 to ad_04 (CPA $3.95, rejection 5%) and $2.0 to ad_01 (CPA $4.77, rejection 7.14%), fully exhausting the $77 cap. Because the sum of all eligible scope caps is $154.0 ($77 + $77) and the total budget is $171.0, the remaining $17.0 cannot be spent due to scope caps and must remain in unallocated_budget_usd."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": false
+}

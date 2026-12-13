@@ -42,11 +42,12 @@ If **any** issue has `"severity": "blocker"`, `"approved"` MUST be `false`. Use 
 - Is the total allocated per `scope_id` `<= scope.max_spend_usd`?
 - Does every funded `(ad_variant_id, scope_id)` obey active `ad_limits` (`allocation_usd <= remaining_capacity` and `<= max_spend_usd`)?
 - Did the Planner accidentally fund a peer ad (`ad_source == "peer"`)?
-- Did the Planner leave money unallocated unnecessarily when a qualifying, eligible placement still had remaining cap, OR wrongly allocate money when caps/limits were exhausted?
+- Did the Planner leave money unallocated unnecessarily when a qualifying, eligible placement still had remaining cap, OR wrongly allocate money when caps/limits were exhausted? If `unallocated_budget_usd > 0` and any eligible, passing, fundable placement has `scope_headroom > 0` and `ad_limit_headroom > 0` (with no indivisible-block/single-winner rule), flag as a **blocker**. Also verify any stated cap-headroom arithmetic in `rationale`.
 
 ### 5. `numeric_grounding` (Blocker if violated)
 - Cross-check every number in `decision_metrics_json`, `comparisons_json`, `evidence_refs_json`, and `rationale` against the deterministic tool outputs (`spend_usd`, `qualifying_outcomes`, `primary.value`, `secondary.value`, `numerator`, `denominator`, `limit`, `max_spend_usd`, `remaining_capacity`).
 - Check derived calculations requested by `question` (e.g., `net_value`, `floor(quoted_budget / historical_spend * outcomes)`, stress-test `+1` failure/return rate, percentage-point cushion/gap, claims per `$100` spend, pooled multi-delivery A/B totals). Flag any arithmetic discrepancy as a **blocker**.
+- If `question` asks for a leader (most installs/outcomes) or all bookable winners in a market, verify against **all** rows in the deterministic performance table that the true leader was identified and no qualifying winner was omitted; flag omissions or wrong leaders as a **blocker**. Flag as a **blocker** if `rationale` computes a rate or gap from a `pending` (`value: null`) metric.
 
 ### 6. `creative_citation` (Blocker if requested and missing/fabricated)
 - If `question` asks for creative recommendations, edits, video timestamps, image details, ad copy quotes, or peer creative ideas:

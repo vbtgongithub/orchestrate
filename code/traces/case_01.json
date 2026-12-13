@@ -1,0 +1,879 @@
+{
+  "case_id": "case_01",
+  "request": {
+    "case_id": "case_01",
+    "campaign_id": "campaign_03",
+    "question": "Boston's cheaper Starbucks video is on the booking list and Seattle has a video and a text ad under review. Divide the $180 using the completed Boston comparison and the Seattle reports visible at cutoff. Explain why the pending Seattle text result cannot change today's booking, then propose a single opening-shot test with a timestamp. Count one first paid app order per new customer after an ad-attributed install, once a participating store fulfills it.",
+    "as_of": "2026-06-05",
+    "decision_deadline": "2026-06-07",
+    "budget_usd": "180.0",
+    "objective": "cost_per_outcome",
+    "success_event": "first_fulfilled_attributed_app_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "seven_day_uninstall_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10.0"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_03"
+      },
+      "source_ids": [
+        "campaign_03"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_01",
+        "campaign_id": "campaign_03",
+        "as_of": "2026-06-05"
+      },
+      "source_ids": [
+        "ab-test_01",
+        "ad-limit_01",
+        "ad_12",
+        "ad_13",
+        "ad_14",
+        "ad_146",
+        "ad_15",
+        "ad_16",
+        "ad_17",
+        "ad_192",
+        "ad_193",
+        "campaign_03",
+        "case_01",
+        "delivery_01",
+        "delivery_02",
+        "delivery_03",
+        "delivery_04",
+        "delivery_2218",
+        "delivery_2348",
+        "delivery_724",
+        "delivery_725",
+        "outcome-report_01",
+        "outcome-report_02",
+        "outcome-report_03",
+        "outcome-report_04",
+        "outcome-report_05",
+        "outcome-report_06",
+        "outcome-report_07",
+        "outcome-report_08",
+        "outcome-report_1049",
+        "outcome-report_1050",
+        "outcome-report_1051",
+        "outcome-report_1052",
+        "outcome-report_4661",
+        "outcome-report_4662",
+        "outcome-report_4930",
+        "outcome-report_4931",
+        "scope_110",
+        "scope_29",
+        "secondary-report_01",
+        "secondary-report_02",
+        "secondary-report_03",
+        "secondary-report_04",
+        "secondary-report_586",
+        "secondary-report_587",
+        "video-segment_01",
+        "video-segment_02",
+        "video-segment_471",
+        "video-segment_472"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_01",
+        "as_of": "2026-06-05"
+      },
+      "source_ids": [
+        "ab-test_01"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_12",
+        "case_id": "case_01",
+        "as_of": "2026-06-05"
+      },
+      "source_ids": [
+        "ad_12"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_17",
+        "case_id": "case_01",
+        "as_of": "2026-06-05"
+      },
+      "source_ids": [
+        "ad_17"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_16",
+        "case_id": "case_01",
+        "as_of": "2026-06-05"
+      },
+      "source_ids": [
+        "ad_16"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_13",
+        "case_id": "case_01",
+        "as_of": "2026-06-05"
+      },
+      "source_ids": [
+        "ad_13"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_14",
+        "case_id": "case_01",
+        "as_of": "2026-06-05"
+      },
+      "source_ids": [
+        "ad_14"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_15",
+        "case_id": "case_01",
+        "as_of": "2026-06-05"
+      },
+      "source_ids": [
+        "ad_15"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_146",
+        "case_id": "case_01",
+        "as_of": "2026-06-05"
+      },
+      "source_ids": [
+        "ad_146"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_192",
+        "case_id": "case_01",
+        "as_of": "2026-06-05"
+      },
+      "source_ids": [
+        "ad_192"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_193",
+        "case_id": "case_01",
+        "as_of": "2026-06-05"
+      },
+      "source_ids": [
+        "ad_193"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ab-test_01",
+    "ad-limit_01",
+    "ad_12",
+    "ad_13",
+    "ad_14",
+    "ad_146",
+    "ad_15",
+    "ad_16",
+    "ad_17",
+    "ad_192",
+    "ad_193",
+    "campaign_03",
+    "case_01",
+    "delivery_01",
+    "delivery_02",
+    "delivery_03",
+    "delivery_04",
+    "delivery_2218",
+    "delivery_2348",
+    "delivery_724",
+    "delivery_725",
+    "outcome-report_01",
+    "outcome-report_02",
+    "outcome-report_03",
+    "outcome-report_04",
+    "outcome-report_05",
+    "outcome-report_06",
+    "outcome-report_07",
+    "outcome-report_08",
+    "outcome-report_1049",
+    "outcome-report_1050",
+    "outcome-report_1051",
+    "outcome-report_1052",
+    "outcome-report_4661",
+    "outcome-report_4662",
+    "outcome-report_4930",
+    "outcome-report_4931",
+    "scope_110",
+    "scope_29",
+    "secondary-report_01",
+    "secondary-report_02",
+    "secondary-report_03",
+    "secondary-report_04",
+    "secondary-report_586",
+    "secondary-report_587",
+    "video-segment_01",
+    "video-segment_02",
+    "video-segment_471",
+    "video-segment_472"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [
+      "secondary-report_05"
+    ],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_01",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_13",
+            "scope": {
+              "scope_id": "scope_29"
+            },
+            "allocation_usd": 110.0
+          },
+          {
+            "ad_variant_id": "ad_12",
+            "scope": {
+              "scope_id": "scope_110"
+            },
+            "allocation_usd": 12.0
+          }
+        ],
+        "unallocated_budget_usd": 58.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_13",
+            "scope": {
+              "scope_id": "scope_29"
+            },
+            "spend_usd": 90.0,
+            "qualifying_outcomes": 15,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.0,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 3.33,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 30
+            }
+          },
+          {
+            "ad_variant_id": "ad_12",
+            "scope": {
+              "scope_id": "scope_110"
+            },
+            "spend_usd": 72.0,
+            "qualifying_outcomes": 8,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 9.0,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 4.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 25
+            }
+          },
+          {
+            "ad_variant_id": "ad_12",
+            "scope": {
+              "scope_id": "scope_29"
+            },
+            "spend_usd": 90.0,
+            "qualifying_outcomes": 9,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 10.0,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": null,
+              "unit": "percent",
+              "status": "pending",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": null,
+              "numerator": null,
+              "denominator": 28
+            }
+          },
+          {
+            "ad_variant_id": "ad_13",
+            "scope": {
+              "scope_id": "scope_110"
+            },
+            "spend_usd": 72.0,
+            "qualifying_outcomes": 12,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.0,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 12.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": false,
+              "numerator": 3,
+              "denominator": 25
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_13",
+            "element": "video opening shot",
+            "proposed_change": "Test replacing the current opening lifestyle shot with an opening that immediately shows the Starbucks app pickup-time selection interface, while keeping the existing copy, CTA, offer, audience, placement, and later scenes unchanged.",
+            "reference": "00:00–00:03",
+            "reason": "The opening segment had the largest drop-off at 41.53% and only 1.19 CTA clicks per 100 starts, versus 5.22 in the 00:03–00:04 app-interface segment. Moving the app interface into the opening isolates whether earlier product visibility reduces opening loss and improves cost per first fulfilled attributed app order.",
+            "source_id": "video-segment_01"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_01",
+            "arms": [
+              "A: Boston video control (arm_01; delivery_01; ad_13; scope_110)",
+              "B: Boston text treatment (arm_02; delivery_02; ad_12; scope_110)"
+            ],
+            "varied": [
+              "Attachment format only: video in arm_01 versus text in arm_02."
+            ],
+            "held_fixed": [
+              "Caption copy",
+              "CTA label",
+              "Offer",
+              "Audience",
+              "Placement",
+              "Delivery date",
+              "Total arm spend"
+            ],
+            "finding": "At equal $72 spend, arm_01, the Boston video control, produced 12 qualifying outcomes at $6.00 per outcome but failed the uninstall guardrail at 12.0% (3/25). Arm_02, the Boston text treatment, produced 8 qualifying outcomes at $9.00 per outcome and passed at 4.0% (1/25). The text treatment had four fewer outcomes and a 33.33% lower outcome count than the video control. Because the secondary guardrail is mandatory, the video control cannot be funded and the text treatment is the only Boston option that passes.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null
+          },
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "A: current lifestyle opening",
+              "B: app pickup-time interface opening"
+            ],
+            "varied": [
+              "Opening shot only: current lifestyle opening versus an app pickup-time-selection opening."
+            ],
+            "held_fixed": [
+              "Audience",
+              "Placement",
+              "Offer",
+              "CTA",
+              "Caption copy",
+              "All scenes after the opening",
+              "Equal per-arm spend"
+            ],
+            "finding": null,
+            "decision_rule": "After both arms settle, switch to arm B only if its cost per first fulfilled attributed app order is lower than arm A's and its seven-day uninstall rate is no more than 10.0%.",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": false
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_01",
+            "detail": "Sets the $180 booking budget, cost-per-outcome objective, 10.0% maximum seven-day uninstall rate, and the 2026-06-07 decision deadline."
+          },
+          {
+            "source_id": "campaign_03",
+            "detail": "Defines a qualifying outcome as one first paid app order per new customer after an ad-attributed install, fulfilled at a participating store, with canceled, refunded, and duplicate orders excluded."
+          },
+          {
+            "source_id": "scope_29",
+            "detail": "Seattle is eligible with a $110 scope cap and no placement-specific ad limit."
+          },
+          {
+            "source_id": "scope_110",
+            "detail": "Boston is eligible with a $70 scope cap."
+          },
+          {
+            "source_id": "ad-limit_01",
+            "detail": "Active Boston limit for ad_12 permits $55 of additional spend but leaves only $12 of remaining capacity."
+          },
+          {
+            "source_id": "delivery_03",
+            "detail": "Seattle ad_13 delivery supporting $90 spend, 15 qualifying outcomes, and the inspected video segments."
+          },
+          {
+            "source_id": "delivery_04",
+            "detail": "Seattle ad_12 delivery supporting $90 spend and 9 qualifying outcomes; its uninstall result remains pending."
+          },
+          {
+            "source_id": "delivery_01",
+            "detail": "Boston video arm in ab-test_01: $72 spend and 12 qualifying outcomes."
+          },
+          {
+            "source_id": "delivery_02",
+            "detail": "Boston text arm in ab-test_01: $72 spend and 8 qualifying outcomes."
+          },
+          {
+            "source_id": "outcome-report_06",
+            "detail": "Settled Seattle ad_13 outcome report supporting 15 qualifying outcomes."
+          },
+          {
+            "source_id": "outcome-report_08",
+            "detail": "Settled Seattle ad_12 outcome report supporting 9 qualifying outcomes."
+          },
+          {
+            "source_id": "outcome-report_02",
+            "detail": "Settled Boston video outcome report supporting 12 qualifying outcomes."
+          },
+          {
+            "source_id": "outcome-report_04",
+            "detail": "Settled Boston text outcome report supporting 8 qualifying outcomes."
+          },
+          {
+            "source_id": "secondary-report_03",
+            "detail": "Seattle ad_13 uninstall rate is confirmed at 3.33% (1/30), passing the 10.0% limit."
+          },
+          {
+            "source_id": "secondary-report_04",
+            "detail": "Seattle ad_12 uninstall rate is pending with 28 installs in the denominator."
+          },
+          {
+            "source_id": "secondary-report_01",
+            "detail": "Boston video uninstall rate is confirmed at 12.0% (3/25), failing the 10.0% limit."
+          },
+          {
+            "source_id": "secondary-report_02",
+            "detail": "Boston text uninstall rate is confirmed at 4.0% (1/25), passing the 10.0% limit."
+          },
+          {
+            "source_id": "ab-test_01",
+            "detail": "Completed Boston comparison isolates attachment format: video produced 12 outcomes at $6.00 but failed the uninstall limit, while text produced 8 outcomes at $9.00 and passed."
+          },
+          {
+            "source_id": "ad_13",
+            "detail": "Seattle video creative copy, CTA, app-interface scene, and opening-shot evidence used for the proposed test."
+          },
+          {
+            "source_id": "video-segment_01",
+            "detail": "Opening segment 00:00–00:03 had 41.53% drop-off and 1.19 CTA clicks per 100 starts."
+          },
+          {
+            "source_id": "video-segment_02",
+            "detail": "App-interface segment 00:03–00:04 had 84.06% retention and 5.22 CTA clicks per 100 starts."
+          }
+        ],
+        "rationale": "Book $110 to Seattle ad_13 and $12 to Boston ad_12, leaving $58 unallocated. Seattle ad_13 is the first priority because its confirmed $6.00 cost per outcome is lower than Boston ad_12's $9.00 and its 3.33% uninstall rate passes the 10.0% limit; its $110 allocation exhausts Seattle's scope cap. Boston ad_12 receives its full $12 remaining ad-limit capacity, leaving $58 of Boston scope headroom unusable because ad_13 failed the guardrail and ad_12 has no additional capacity. The completed Boston comparison shows that the cheaper video produced 12 outcomes at $6.00 but failed at 12.0% uninstall (3/25), whereas the text ad produced 8 outcomes at $9.00 and passed at 4.0% (1/25); therefore the text treatment is the only Boston placement eligible for booking, despite its higher cost per outcome. Seattle ad_12's $10.00 cost per outcome cannot change today's booking because its seven-day uninstall rate is pending, expected on 2026-06-08 after the 2026-06-07 decision deadline; pending status cannot be treated as passing. Even if it later passed, its $10.00 cost per outcome would rank behind both funded placements, so it would not displace them. The proposed opening-shot test changes only the first shot, replacing the lifestyle opening with the app pickup-time interface while holding copy, CTA, offer, audience, placement, and later scenes fixed. It is motivated by the 41.53% opening drop-off and 1.19 CTA clicks per 100 starts at 00:00–00:03 versus 5.22 at 00:03–00:04. The test cannot produce a settled decision by 2026-06-07 because its seven-day uninstall window must settle after delivery. Outcomes are counted once per new customer: one first paid app order after an ad-attributed install, only after fulfillment at a participating store, excluding canceled, refunded, and duplicate orders."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [
+        "WARN ab-test_01 lists arms ['A: Boston video control (arm_01; delivery_01; ad_13; scope_110)', 'B: Boston text treatment (arm_02; delivery_02; ad_12; scope_110)'] not recorded in the test"
+      ],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "comparison_logic",
+            "severity": "blocker",
+            "field": "comparisons_json[0].arms",
+            "description": "The analyzed Boston comparison does not reproduce the exact arms from ab-test_01. The deterministic output defines arm_01 as the Boston video control (ad_13, delivery_01, scope_110) and arm_02 as the Boston text treatment (ad_12, delivery_02, scope_110), but the draft's arm strings are paraphrased and do not match the recorded arm identifiers/structure. The verify_plan guardrail also flagged that these arms are not recorded in the test.",
+            "suggested_fix": "Replace the paraphrased arm strings with the exact arm records from ab-test_01, preserving arm_id, delivery_ids, ad_ids, scope_ids, regions, changed_element, held_fixed, and pooled spend/outcomes/primary/secondary results for arm_01 and arm_02."
+          },
+          {
+            "category": "test_feasibility",
+            "severity": "blocker",
+            "field": "comparisons_json[1].fits_deadline",
+            "description": "The proposed test sets fits_deadline to false without grounding that value in the deterministic evidence. The request supplies a 2026-06-07 decision deadline, but no test prices, delivery dates, or secondary window timing for the proposed test are provided, so the deadline feasibility cannot be asserted as a measured false; it must be derived from delivery plus the seven-day secondary window, which is not specified for the proposed test.",
+            "suggested_fix": "Either set fits_deadline to null and state that deadline feasibility cannot be determined without a delivery date and the seven-day secondary window, or compute it explicitly from a stated delivery date plus the seven-day secondary window and show the arithmetic against 2026-06-07."
+          },
+          {
+            "category": "schema_or_completeness",
+            "severity": "blocker",
+            "field": "comparisons_json[1].estimated_cost_usd / available_for_test_usd / fits_budget",
+            "description": "The proposed test leaves estimated_cost_usd, available_for_test_usd, and fits_budget null while the plan holds $58 unallocated. The request does not state test prices, so a cost cannot be invented, but the plan must not present a proposed test without clarifying whether the $58 unallocated budget is reserved for it. The checklist requires unallocated_budget_usd to be computed strictly from rollout allocations, which it is ($180 - $110 - $12 = $58), so the fix is to make the test's relationship to that $58 explicit rather than leaving the fields silently null.",
+            "suggested_fix": "State in the proposed comparison and rationale that no test prices were supplied, so estimated_cost_usd and fits_budget are not determinable, and that the $58 unallocated is computed solely as $180 - $110 - $12 from rollout allocations and is not reserved for the test."
+          }
+        ],
+        "summary": "Not approved: the analyzed Boston comparison does not reproduce the exact recorded arms (also flagged by verify_plan), and the proposed test's deadline and budget fields are asserted or left null without grounding."
+      }
+    }
+  ],
+  "errors": [
+    "repair attempt 1 failed: repair call failed after 14 attempts: "
+  ],
+  "converged": false,
+  "usage": [
+    {
+      "model": "minimax-m3.1-flash",
+      "role": "planner",
+      "case_id": "case_01",
+      "prompt_tokens": 34133,
+      "completion_tokens": 6073,
+      "latency_ms": 210227,
+      "attempts": 9,
+      "ok": true
+    },
+    {
+      "model": "minimax-m3.1-flash",
+      "role": "critic",
+      "case_id": "case_01",
+      "prompt_tokens": 16329,
+      "completion_tokens": 634,
+      "latency_ms": 24601,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "kilo-auto",
+      "role": "repair",
+      "case_id": "case_01",
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "latency_ms": 268511,
+      "attempts": 14,
+      "ok": false
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_01",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_29"
+        },
+        "allocation_usd": 110.0
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_110"
+        },
+        "allocation_usd": 12.0
+      }
+    ],
+    "unallocated_budget_usd": 58.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_29"
+        },
+        "spend_usd": 90.0,
+        "qualifying_outcomes": 15,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 3.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 30
+        }
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_110"
+        },
+        "spend_usd": 72.0,
+        "qualifying_outcomes": 8,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 4.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 25
+        }
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_29"
+        },
+        "spend_usd": 90.0,
+        "qualifying_outcomes": 9,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 28
+        }
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_110"
+        },
+        "spend_usd": 72.0,
+        "qualifying_outcomes": 12,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 12.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false,
+          "numerator": 3,
+          "denominator": 25
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_13",
+        "element": "video opening shot",
+        "proposed_change": "Test replacing the current opening lifestyle shot with an opening that immediately shows the Starbucks app pickup-time selection interface, while keeping the existing copy, CTA, offer, audience, placement, and later scenes unchanged.",
+        "reference": "00:00–00:03",
+        "reason": "The opening segment had the largest drop-off at 41.53% and only 1.19 CTA clicks per 100 starts, versus 5.22 in the 00:03–00:04 app-interface segment. Moving the app interface into the opening isolates whether earlier product visibility reduces opening loss and improves cost per first fulfilled attributed app order.",
+        "source_id": "video-segment_01"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_01",
+        "arms": [
+          "A: Boston video control (arm_01; delivery_01; ad_13; scope_110)",
+          "B: Boston text treatment (arm_02; delivery_02; ad_12; scope_110)"
+        ],
+        "varied": [
+          "Attachment format only: video in arm_01 versus text in arm_02."
+        ],
+        "held_fixed": [
+          "Caption copy",
+          "CTA label",
+          "Offer",
+          "Audience",
+          "Placement",
+          "Delivery date",
+          "Total arm spend"
+        ],
+        "finding": "At equal $72 spend, arm_01, the Boston video control, produced 12 qualifying outcomes at $6.00 per outcome but failed the uninstall guardrail at 12.0% (3/25). Arm_02, the Boston text treatment, produced 8 qualifying outcomes at $9.00 per outcome and passed at 4.0% (1/25). The text treatment had four fewer outcomes and a 33.33% lower outcome count than the video control. Because the secondary guardrail is mandatory, the video control cannot be funded and the text treatment is the only Boston option that passes.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: current lifestyle opening",
+          "B: app pickup-time interface opening"
+        ],
+        "varied": [
+          "Opening shot only: current lifestyle opening versus an app pickup-time-selection opening."
+        ],
+        "held_fixed": [
+          "Audience",
+          "Placement",
+          "Offer",
+          "CTA",
+          "Caption copy",
+          "All scenes after the opening",
+          "Equal per-arm spend"
+        ],
+        "finding": null,
+        "decision_rule": "After both arms settle, switch to arm B only if its cost per first fulfilled attributed app order is lower than arm A's and its seven-day uninstall rate is no more than 10.0%.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": false
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_01",
+        "detail": "Sets the $180 booking budget, cost-per-outcome objective, 10.0% maximum seven-day uninstall rate, and the 2026-06-07 decision deadline."
+      },
+      {
+        "source_id": "campaign_03",
+        "detail": "Defines a qualifying outcome as one first paid app order per new customer after an ad-attributed install, fulfilled at a participating store, with canceled, refunded, and duplicate orders excluded."
+      },
+      {
+        "source_id": "scope_29",
+        "detail": "Seattle is eligible with a $110 scope cap and no placement-specific ad limit."
+      },
+      {
+        "source_id": "scope_110",
+        "detail": "Boston is eligible with a $70 scope cap."
+      },
+      {
+        "source_id": "ad-limit_01",
+        "detail": "Active Boston limit for ad_12 permits $55 of additional spend but leaves only $12 of remaining capacity."
+      },
+      {
+        "source_id": "delivery_03",
+        "detail": "Seattle ad_13 delivery supporting $90 spend, 15 qualifying outcomes, and the inspected video segments."
+      },
+      {
+        "source_id": "delivery_04",
+        "detail": "Seattle ad_12 delivery supporting $90 spend and 9 qualifying outcomes; its uninstall result remains pending."
+      },
+      {
+        "source_id": "delivery_01",
+        "detail": "Boston video arm in ab-test_01: $72 spend and 12 qualifying outcomes."
+      },
+      {
+        "source_id": "delivery_02",
+        "detail": "Boston text arm in ab-test_01: $72 spend and 8 qualifying outcomes."
+      },
+      {
+        "source_id": "outcome-report_06",
+        "detail": "Settled Seattle ad_13 outcome report supporting 15 qualifying outcomes."
+      },
+      {
+        "source_id": "outcome-report_08",
+        "detail": "Settled Seattle ad_12 outcome report supporting 9 qualifying outcomes."
+      },
+      {
+        "source_id": "outcome-report_02",
+        "detail": "Settled Boston video outcome report supporting 12 qualifying outcomes."
+      },
+      {
+        "source_id": "outcome-report_04",
+        "detail": "Settled Boston text outcome report supporting 8 qualifying outcomes."
+      },
+      {
+        "source_id": "secondary-report_03",
+        "detail": "Seattle ad_13 uninstall rate is confirmed at 3.33% (1/30), passing the 10.0% limit."
+      },
+      {
+        "source_id": "secondary-report_04",
+        "detail": "Seattle ad_12 uninstall rate is pending with 28 installs in the denominator."
+      },
+      {
+        "source_id": "secondary-report_01",
+        "detail": "Boston video uninstall rate is confirmed at 12.0% (3/25), failing the 10.0% limit."
+      },
+      {
+        "source_id": "secondary-report_02",
+        "detail": "Boston text uninstall rate is confirmed at 4.0% (1/25), passing the 10.0% limit."
+      },
+      {
+        "source_id": "ab-test_01",
+        "detail": "Completed Boston comparison isolates attachment format: video produced 12 outcomes at $6.00 but failed the uninstall limit, while text produced 8 outcomes at $9.00 and passed."
+      },
+      {
+        "source_id": "ad_13",
+        "detail": "Seattle video creative copy, CTA, app-interface scene, and opening-shot evidence used for the proposed test."
+      },
+      {
+        "source_id": "video-segment_01",
+        "detail": "Opening segment 00:00–00:03 had 41.53% drop-off and 1.19 CTA clicks per 100 starts."
+      },
+      {
+        "source_id": "video-segment_02",
+        "detail": "App-interface segment 00:03–00:04 had 84.06% retention and 5.22 CTA clicks per 100 starts."
+      }
+    ],
+    "rationale": "Book $110 to Seattle ad_13 and $12 to Boston ad_12, leaving $58 unallocated. Seattle ad_13 is the first priority because its confirmed $6.00 cost per outcome is lower than Boston ad_12's $9.00 and its 3.33% uninstall rate passes the 10.0% limit; its $110 allocation exhausts Seattle's scope cap. Boston ad_12 receives its full $12 remaining ad-limit capacity, leaving $58 of Boston scope headroom unusable because ad_13 failed the guardrail and ad_12 has no additional capacity. The completed Boston comparison shows that the cheaper video produced 12 outcomes at $6.00 but failed at 12.0% uninstall (3/25), whereas the text ad produced 8 outcomes at $9.00 and passed at 4.0% (1/25); therefore the text treatment is the only Boston placement eligible for booking, despite its higher cost per outcome. Seattle ad_12's $10.00 cost per outcome cannot change today's booking because its seven-day uninstall rate is pending, expected on 2026-06-08 after the 2026-06-07 decision deadline; pending status cannot be treated as passing. Even if it later passed, its $10.00 cost per outcome would rank behind both funded placements, so it would not displace them. The proposed opening-shot test changes only the first shot, replacing the lifestyle opening with the app pickup-time interface while holding copy, CTA, offer, audience, placement, and later scenes fixed. It is motivated by the 41.53% opening drop-off and 1.19 CTA clicks per 100 starts at 00:00–00:03 versus 5.22 at 00:03–00:04. The test cannot produce a settled decision by 2026-06-07 because its seven-day uninstall window must settle after delivery. Outcomes are counted once per new customer: one first paid app order after an ad-attributed install, only after fulfillment at a participating store, excluding canceled, refunded, and duplicate orders."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": false
+}

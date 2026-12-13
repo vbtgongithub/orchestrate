@@ -1,0 +1,1474 @@
+{
+  "case_id": "case_28",
+  "request": {
+    "case_id": "case_28",
+    "campaign_id": "campaign_27",
+    "question": "Hershey's is checking whether the next Northeast and Midwest Creme Bar buys have enough room for a substitution error. Commit only to the strongest eligible placements. For each booked cohort, test whether a second substitution inside the same reviewed sample would still meet the limit. Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.",
+    "as_of": "2026-05-18",
+    "decision_deadline": "2026-05-21",
+    "budget_usd": "177.0",
+    "objective": "cost_per_outcome",
+    "success_event": "retained_order_with_featured_creme_bar",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "featured_bar_substitution_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "9"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_27"
+      },
+      "source_ids": [
+        "campaign_27"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_28",
+        "campaign_id": "campaign_27",
+        "as_of": "2026-05-18"
+      },
+      "source_ids": [
+        "ad_127",
+        "ad_128",
+        "ad_129",
+        "ad_130",
+        "ad_183",
+        "ad_208",
+        "ad_209",
+        "campaign_27",
+        "case_28",
+        "delivery_453",
+        "delivery_454",
+        "delivery_455",
+        "delivery_456",
+        "delivery_457",
+        "delivery_458",
+        "delivery_459",
+        "delivery_460",
+        "delivery_461",
+        "delivery_462",
+        "delivery_463",
+        "delivery_464",
+        "delivery_465",
+        "delivery_466",
+        "delivery_467",
+        "delivery_468",
+        "outcome-report_905",
+        "outcome-report_906",
+        "outcome-report_907",
+        "outcome-report_908",
+        "outcome-report_909",
+        "outcome-report_910",
+        "outcome-report_911",
+        "outcome-report_912",
+        "outcome-report_913",
+        "outcome-report_914",
+        "outcome-report_915",
+        "outcome-report_916",
+        "outcome-report_917",
+        "outcome-report_918",
+        "outcome-report_919",
+        "outcome-report_920",
+        "outcome-report_921",
+        "outcome-report_922",
+        "outcome-report_923",
+        "outcome-report_924",
+        "outcome-report_925",
+        "outcome-report_926",
+        "outcome-report_927",
+        "outcome-report_928",
+        "outcome-report_929",
+        "outcome-report_930",
+        "outcome-report_931",
+        "outcome-report_932",
+        "outcome-report_933",
+        "outcome-report_934",
+        "outcome-report_935",
+        "outcome-report_936",
+        "scope_22",
+        "scope_62",
+        "scope_81",
+        "scope_86",
+        "secondary-report_506",
+        "secondary-report_507",
+        "secondary-report_508",
+        "secondary-report_510",
+        "secondary-report_511",
+        "secondary-report_512",
+        "secondary-report_513",
+        "secondary-report_514",
+        "secondary-report_515",
+        "secondary-report_516",
+        "secondary-report_517",
+        "secondary-report_519",
+        "secondary-report_520",
+        "secondary-report_521",
+        "secondary-report_522",
+        "secondary-report_523",
+        "video-segment_347",
+        "video-segment_348",
+        "video-segment_349",
+        "video-segment_350",
+        "video-segment_351",
+        "video-segment_352",
+        "video-segment_353",
+        "video-segment_354",
+        "video-segment_355",
+        "video-segment_356",
+        "video-segment_357",
+        "video-segment_358",
+        "video-segment_359",
+        "video-segment_360",
+        "video-segment_361",
+        "video-segment_362",
+        "video-segment_363",
+        "video-segment_364",
+        "video-segment_365",
+        "video-segment_366",
+        "video-segment_367",
+        "video-segment_368",
+        "video-segment_369",
+        "video-segment_370",
+        "video-segment_371",
+        "video-segment_372",
+        "video-segment_373",
+        "video-segment_374",
+        "video-segment_375",
+        "video-segment_376",
+        "video-segment_377",
+        "video-segment_378"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_28",
+        "as_of": "2026-05-18"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_130",
+        "case_id": "case_28",
+        "as_of": "2026-05-18"
+      },
+      "source_ids": [
+        "ad_130"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_128",
+        "case_id": "case_28",
+        "as_of": "2026-05-18"
+      },
+      "source_ids": [
+        "ad_128"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_129",
+        "case_id": "case_28",
+        "as_of": "2026-05-18"
+      },
+      "source_ids": [
+        "ad_129"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_127",
+        "case_id": "case_28",
+        "as_of": "2026-05-18"
+      },
+      "source_ids": [
+        "ad_127"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_183",
+        "case_id": "case_28",
+        "as_of": "2026-05-18"
+      },
+      "source_ids": [
+        "ad_183"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_208",
+        "case_id": "case_28",
+        "as_of": "2026-05-18"
+      },
+      "source_ids": [
+        "ad_208"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_209",
+        "case_id": "case_28",
+        "as_of": "2026-05-18"
+      },
+      "source_ids": [
+        "ad_209"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_127",
+    "ad_128",
+    "ad_129",
+    "ad_130",
+    "ad_183",
+    "ad_208",
+    "ad_209",
+    "campaign_27",
+    "case_28",
+    "delivery_453",
+    "delivery_454",
+    "delivery_455",
+    "delivery_456",
+    "delivery_457",
+    "delivery_458",
+    "delivery_459",
+    "delivery_460",
+    "delivery_461",
+    "delivery_462",
+    "delivery_463",
+    "delivery_464",
+    "delivery_465",
+    "delivery_466",
+    "delivery_467",
+    "delivery_468",
+    "outcome-report_905",
+    "outcome-report_906",
+    "outcome-report_907",
+    "outcome-report_908",
+    "outcome-report_909",
+    "outcome-report_910",
+    "outcome-report_911",
+    "outcome-report_912",
+    "outcome-report_913",
+    "outcome-report_914",
+    "outcome-report_915",
+    "outcome-report_916",
+    "outcome-report_917",
+    "outcome-report_918",
+    "outcome-report_919",
+    "outcome-report_920",
+    "outcome-report_921",
+    "outcome-report_922",
+    "outcome-report_923",
+    "outcome-report_924",
+    "outcome-report_925",
+    "outcome-report_926",
+    "outcome-report_927",
+    "outcome-report_928",
+    "outcome-report_929",
+    "outcome-report_930",
+    "outcome-report_931",
+    "outcome-report_932",
+    "outcome-report_933",
+    "outcome-report_934",
+    "outcome-report_935",
+    "outcome-report_936",
+    "scope_22",
+    "scope_62",
+    "scope_81",
+    "scope_86",
+    "secondary-report_506",
+    "secondary-report_507",
+    "secondary-report_508",
+    "secondary-report_510",
+    "secondary-report_511",
+    "secondary-report_512",
+    "secondary-report_513",
+    "secondary-report_514",
+    "secondary-report_515",
+    "secondary-report_516",
+    "secondary-report_517",
+    "secondary-report_519",
+    "secondary-report_520",
+    "secondary-report_521",
+    "secondary-report_522",
+    "secondary-report_523",
+    "video-segment_347",
+    "video-segment_348",
+    "video-segment_349",
+    "video-segment_350",
+    "video-segment_351",
+    "video-segment_352",
+    "video-segment_353",
+    "video-segment_354",
+    "video-segment_355",
+    "video-segment_356",
+    "video-segment_357",
+    "video-segment_358",
+    "video-segment_359",
+    "video-segment_360",
+    "video-segment_361",
+    "video-segment_362",
+    "video-segment_363",
+    "video-segment_364",
+    "video-segment_365",
+    "video-segment_366",
+    "video-segment_367",
+    "video-segment_368",
+    "video-segment_369",
+    "video-segment_370",
+    "video-segment_371",
+    "video-segment_372",
+    "video-segment_373",
+    "video-segment_374",
+    "video-segment_375",
+    "video-segment_376",
+    "video-segment_377",
+    "video-segment_378"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [
+      "secondary-report_509",
+      "secondary-report_518"
+    ],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_28",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_127",
+            "scope": {
+              "scope_id": "scope_81"
+            },
+            "allocation_usd": 76.0
+          },
+          {
+            "ad_variant_id": "ad_128",
+            "scope": {
+              "scope_id": "scope_22"
+            },
+            "allocation_usd": 78.0
+          },
+          {
+            "ad_variant_id": "ad_129",
+            "scope": {
+              "scope_id": "scope_22"
+            },
+            "allocation_usd": 23.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_127",
+            "scope": {
+              "scope_id": "scope_81"
+            },
+            "spend_usd": 54.0,
+            "qualifying_outcomes": 20,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.7,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "featured_bar_substitution_rate",
+              "value": 4.76,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 9.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 21
+            }
+          },
+          {
+            "ad_variant_id": "ad_128",
+            "scope": {
+              "scope_id": "scope_22"
+            },
+            "spend_usd": 82.0,
+            "qualifying_outcomes": 20,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.1,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "featured_bar_substitution_rate",
+              "value": 4.76,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 9.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 21
+            }
+          },
+          {
+            "ad_variant_id": "ad_129",
+            "scope": {
+              "scope_id": "scope_22"
+            },
+            "spend_usd": 62.0,
+            "qualifying_outcomes": 13,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.77,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "featured_bar_substitution_rate",
+              "value": 7.14,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 9.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 14
+            }
+          },
+          {
+            "ad_variant_id": "ad_129",
+            "scope": {
+              "scope_id": "scope_81"
+            },
+            "spend_usd": 69.0,
+            "qualifying_outcomes": 14,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.93,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "featured_bar_substitution_rate",
+              "value": 6.67,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 9.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 15
+            }
+          },
+          {
+            "ad_variant_id": "ad_127",
+            "scope": {
+              "scope_id": "scope_22"
+            },
+            "spend_usd": 64.0,
+            "qualifying_outcomes": 23,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.78,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "featured_bar_substitution_rate",
+              "value": 17.86,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 9.0,
+              "meets_limit": false,
+              "numerator": 5,
+              "denominator": 28
+            }
+          },
+          {
+            "ad_variant_id": "ad_128",
+            "scope": {
+              "scope_id": "scope_81"
+            },
+            "spend_usd": 82.0,
+            "qualifying_outcomes": 22,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.73,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "featured_bar_substitution_rate",
+              "value": 18.52,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 9.0,
+              "meets_limit": false,
+              "numerator": 5,
+              "denominator": 27
+            }
+          },
+          {
+            "ad_variant_id": "ad_130",
+            "scope": {
+              "scope_id": "scope_22"
+            },
+            "spend_usd": 67.0,
+            "qualifying_outcomes": 15,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.47,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "featured_bar_substitution_rate",
+              "value": null,
+              "unit": "percent",
+              "status": "pending",
+              "operator": "<=",
+              "limit": 9.0,
+              "meets_limit": null,
+              "numerator": null,
+              "denominator": 16
+            }
+          },
+          {
+            "ad_variant_id": "ad_130",
+            "scope": {
+              "scope_id": "scope_81"
+            },
+            "spend_usd": 51.0,
+            "qualifying_outcomes": 17,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.0,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "featured_bar_substitution_rate",
+              "value": null,
+              "unit": "percent",
+              "status": "pending",
+              "operator": "<=",
+              "limit": 9.0,
+              "meets_limit": null,
+              "numerator": null,
+              "denominator": 18
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_28",
+            "detail": "Requires the strongest eligible Northeast and Midwest placements, a second-substitution stress test for each booked cohort, and counting only paid, fulfilled orders retaining a featured Creme Bar after returns and substitutions."
+          },
+          {
+            "source_id": "campaign_27",
+            "detail": "Defines the qualifying outcome as a paid, fulfilled order retaining at least one featured Creme Bar after returns and substitutions, with cost per retained order as the primary metric."
+          },
+          {
+            "source_id": "scope_22",
+            "detail": "Eligible Midwest Facebook scope with a USD 78 scope cap and no active ad limits."
+          },
+          {
+            "source_id": "scope_81",
+            "detail": "Eligible Northeast Facebook scope with a USD 76 scope cap and no active ad limits."
+          },
+          {
+            "source_id": "scope_62",
+            "detail": "Midwest Instagram scope is ineligible and cannot receive an allocation."
+          },
+          {
+            "source_id": "scope_86",
+            "detail": "Northeast Instagram scope is ineligible and cannot receive an allocation."
+          },
+          {
+            "source_id": "delivery_454",
+            "detail": "Historical Northeast delivery for ad_127: USD 54 spend, 20 qualifying outcomes, and 1 substitution among 21 reviewed orders."
+          },
+          {
+            "source_id": "outcome-report_908",
+            "detail": "Confirmed qualifying-outcome report for ad_127 in scope_81."
+          },
+          {
+            "source_id": "secondary-report_507",
+            "detail": "Confirmed 4.76% substitution rate for ad_127 in scope_81, based on 1 of 21 reviewed orders."
+          },
+          {
+            "source_id": "delivery_462",
+            "detail": "Historical Midwest delivery for ad_128: USD 82 spend, 20 qualifying outcomes, and 1 substitution among 21 reviewed orders."
+          },
+          {
+            "source_id": "outcome-report_924",
+            "detail": "Confirmed qualifying-outcome report for ad_128 in scope_22."
+          },
+          {
+            "source_id": "secondary-report_516",
+            "detail": "Confirmed 4.76% substitution rate for ad_128 in scope_22, based on 1 of 21 reviewed orders."
+          },
+          {
+            "source_id": "delivery_464",
+            "detail": "Historical Midwest delivery for ad_129: USD 62 spend, 13 qualifying outcomes, and 1 substitution among 14 reviewed orders."
+          },
+          {
+            "source_id": "outcome-report_928",
+            "detail": "Confirmed qualifying-outcome report for ad_129 in scope_22."
+          },
+          {
+            "source_id": "secondary-report_519",
+            "detail": "Confirmed 7.14% substitution rate for ad_129 in scope_22, based on 1 of 14 reviewed orders."
+          },
+          {
+            "source_id": "delivery_456",
+            "detail": "Historical Northeast delivery for ad_129: USD 69 spend, 14 qualifying outcomes, and 1 substitution among 15 reviewed orders."
+          },
+          {
+            "source_id": "outcome-report_912",
+            "detail": "Confirmed qualifying-outcome report for ad_129 in scope_81."
+          },
+          {
+            "source_id": "secondary-report_510",
+            "detail": "Confirmed 6.67% substitution rate for ad_129 in scope_81, based on 1 of 15 reviewed orders."
+          },
+          {
+            "source_id": "delivery_461",
+            "detail": "Historical Midwest delivery for ad_127: USD 64 spend, 23 qualifying outcomes, and 5 substitutions among 28 reviewed orders."
+          },
+          {
+            "source_id": "outcome-report_922",
+            "detail": "Confirmed qualifying-outcome report for ad_127 in scope_22."
+          },
+          {
+            "source_id": "secondary-report_515",
+            "detail": "Confirmed 17.86% substitution rate for ad_127 in scope_22, based on 5 of 28 reviewed orders."
+          },
+          {
+            "source_id": "delivery_453",
+            "detail": "Historical Northeast delivery for ad_128: USD 82 spend, 22 qualifying outcomes, and 5 substitutions among 27 reviewed orders."
+          },
+          {
+            "source_id": "outcome-report_906",
+            "detail": "Confirmed qualifying-outcome report for ad_128 in scope_81."
+          },
+          {
+            "source_id": "secondary-report_506",
+            "detail": "Confirmed 18.52% substitution rate for ad_128 in scope_81, based on 5 of 27 reviewed orders."
+          },
+          {
+            "source_id": "delivery_463",
+            "detail": "Historical Midwest delivery for ad_130: USD 67 spend, 15 qualifying outcomes, and a pending substitution metric over 16 reviewed orders."
+          },
+          {
+            "source_id": "outcome-report_926",
+            "detail": "Confirmed qualifying-outcome report for ad_130 in scope_22."
+          },
+          {
+            "source_id": "secondary-report_517",
+            "detail": "Pending substitution report for ad_130 in scope_22, expected on 2026-05-19."
+          },
+          {
+            "source_id": "delivery_455",
+            "detail": "Historical Northeast delivery for ad_130: USD 51 spend, 17 qualifying outcomes, and a pending substitution metric over 18 reviewed orders."
+          },
+          {
+            "source_id": "outcome-report_910",
+            "detail": "Confirmed qualifying-outcome report for ad_130 in scope_81."
+          },
+          {
+            "source_id": "secondary-report_508",
+            "detail": "Pending substitution report for ad_130 in scope_81, expected on 2026-05-19."
+          }
+        ],
+        "rationale": "Booked the three strongest eligible, confirmed-passing placements in ascending cost per retained order: ad_127/scope_81 at USD 2.70, ad_128/scope_22 at USD 4.10, and ad_129/scope_22 at USD 4.77. Allocations use available headroom rather than historical spend: USD 76 to ad_127/scope_81, USD 78 to ad_128/scope_22, and the remaining USD 23 to ad_129/scope_22. The USD 177 budget is fully reconciled with USD 0 unallocated; scope_22 receives exactly its USD 78 cap and scope_81 exactly its USD 76 cap, with no active ad limits. Second-substitution stress tests within each booked cohort's reviewed sample pass: ad_127/scope_81 would be 2/21 = 9.52%, which fails the 9% limit; ad_128/scope_22 would be 2/21 = 9.52%, which fails; ad_129/scope_22 would be 2/14 = 14.29%, which fails. Thus none of the booked cohorts has room for a second substitution under the strict <=9% guardrail, even though each currently passes. The booked cohorts' current rates are 4.76%, 4.76%, and 7.14%, respectively, with cushions of 4.24, 4.24, and 1.86 percentage points; each has only one substitution in its reviewed sample. ad_129/scope_81 also passes at 6.67% (1/15) and would reach 2/15 = 13.33% after another substitution, but it was not booked because its USD 4.93 cost per outcome is higher than the three booked placements and the Midwest scope cap was already exhausted. ad_127/scope_22 and ad_128/scope_81 were rejected because their confirmed substitution rates were 17.86% and 18.52%, respectively. ad_130/scope_22 and ad_130/scope_81 were not booked because their substitution metrics remain pending as of 2026-05-18; both are expected on 2026-05-19 and settle by the 2026-05-21 deadline, but pending placements cannot be funded. The Instagram scopes scope_62 and scope_86 are ineligible. All qualifying outcomes used here are paid, fulfilled orders retaining a featured Creme Bar after returns and substitutions."
+      },
+      "verifier_passed": false,
+      "verifier_issues": [
+        "ERROR scope_22 total $101 exceeds scope cap $78"
+      ],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "Total allocation to scope_22 is USD 101.00 (ad_128 USD 78.00 + ad_129 USD 23.00), exceeding the scope_22 max_spend_usd of USD 78.00. The deterministic verify_plan guardrail confirms this: \"scope_22 total $101 exceeds scope cap $78\".",
+            "suggested_fix": "Reduce the combined scope_22 allocations to at most USD 78.00 total. For example, keep ad_128/scope_22 at USD 78.00 and remove the USD 23.00 ad_129/scope_22 allocation, then reallocate the freed USD 23.00 to a qualifying placement with remaining cap (e.g., ad_129/scope_81, which is eligible, confirmed-passing at 6.67%, and has scope headroom up to USD 76.00), updating unallocated_budget_usd and the rationale accordingly."
+          },
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "Although the allocations sum to USD 177.00 with USD 0.00 unallocated, the budget is reconciled only by over-allocating scope_22 beyond its cap, so the plan is not executable as written.",
+            "suggested_fix": "Rebuild allocations so sum(allocation_usd) + unallocated_budget_usd == 177.0 while every scope total stays within its cap (scope_22 <= 78.0, scope_81 <= 76.0)."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The rationale states \"scope_22 receives exactly its USD 78 cap\", but the allocations give scope_22 USD 101.00, so this claim contradicts the plan's own allocations.",
+            "suggested_fix": "After fixing the allocations, restate the per-scope totals and caps so the narrative matches the allocation amounts exactly."
+          },
+          {
+            "category": "schema_or_completeness",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The question asks to commit only to placements with enough room for a second substitution inside the same reviewed sample, yet the plan books three cohorts (ad_127/scope_81, ad_128/scope_22, ad_129/scope_22) whose own stress test fails (2/21 = 9.52%, 2/21 = 9.52%, 2/14 = 14.29% under the <= 9% limit). The rationale explicitly concludes that none of the booked cohorts has room for a second substitution, so the committed placements do not satisfy the stated booking criterion.",
+            "suggested_fix": "Either fund only placements whose second-substitution stress test still meets the <= 9% limit (none of the confirmed-passing cohorts qualify, so allocations should be empty with the full USD 177.00 unallocated), or explicitly justify a different reading of \"enough room\" and ensure the funded set is consistent with the stated criterion. If allocations are emptied, keep the stress-test analysis in the rationale and set unallocated_budget_usd to 177.0."
+          }
+        ],
+        "summary": "Not approved: scope_22 is over-allocated by USD 23.00 beyond its USD 78 cap, and the booked cohorts all fail the requested second-substitution stress test."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_28",
+        "allocations_json": [],
+        "unallocated_budget_usd": 177.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_127",
+            "scope": {
+              "scope_id": "scope_81"
+            },
+            "spend_usd": 54.0,
+            "qualifying_outcomes": 20,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.7,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "featured_bar_substitution_rate",
+              "value": 4.76,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 9.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 21
+            }
+          },
+          {
+            "ad_variant_id": "ad_128",
+            "scope": {
+              "scope_id": "scope_22"
+            },
+            "spend_usd": 82.0,
+            "qualifying_outcomes": 20,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.1,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "featured_bar_substitution_rate",
+              "value": 4.76,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 9.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 21
+            }
+          },
+          {
+            "ad_variant_id": "ad_129",
+            "scope": {
+              "scope_id": "scope_22"
+            },
+            "spend_usd": 62.0,
+            "qualifying_outcomes": 13,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.77,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "featured_bar_substitution_rate",
+              "value": 7.14,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 9.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 14
+            }
+          },
+          {
+            "ad_variant_id": "ad_129",
+            "scope": {
+              "scope_id": "scope_81"
+            },
+            "spend_usd": 69.0,
+            "qualifying_outcomes": 14,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.93,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "featured_bar_substitution_rate",
+              "value": 6.67,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 9.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 15
+            }
+          },
+          {
+            "ad_variant_id": "ad_127",
+            "scope": {
+              "scope_id": "scope_22"
+            },
+            "spend_usd": 64.0,
+            "qualifying_outcomes": 23,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.78,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "featured_bar_substitution_rate",
+              "value": 17.86,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 9.0,
+              "meets_limit": false,
+              "numerator": 5,
+              "denominator": 28
+            }
+          },
+          {
+            "ad_variant_id": "ad_128",
+            "scope": {
+              "scope_id": "scope_81"
+            },
+            "spend_usd": 82.0,
+            "qualifying_outcomes": 22,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.73,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "featured_bar_substitution_rate",
+              "value": 18.52,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 9.0,
+              "meets_limit": false,
+              "numerator": 5,
+              "denominator": 27
+            }
+          },
+          {
+            "ad_variant_id": "ad_130",
+            "scope": {
+              "scope_id": "scope_22"
+            },
+            "spend_usd": 67.0,
+            "qualifying_outcomes": 15,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.47,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "featured_bar_substitution_rate",
+              "value": null,
+              "unit": "percent",
+              "status": "pending",
+              "operator": "<=",
+              "limit": 9.0,
+              "meets_limit": null,
+              "numerator": null,
+              "denominator": 16
+            }
+          },
+          {
+            "ad_variant_id": "ad_130",
+            "scope": {
+              "scope_id": "scope_81"
+            },
+            "spend_usd": 51.0,
+            "qualifying_outcomes": 17,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.0,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "featured_bar_substitution_rate",
+              "value": null,
+              "unit": "percent",
+              "status": "pending",
+              "operator": "<=",
+              "limit": 9.0,
+              "meets_limit": null,
+              "numerator": null,
+              "denominator": 18
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_28",
+            "detail": "Requires commitment only to the strongest eligible placements with room for a second substitution in the same reviewed sample, and counts only paid, fulfilled orders retaining a featured Creme Bar after returns and substitutions."
+          },
+          {
+            "source_id": "campaign_27",
+            "detail": "Defines the qualifying outcome as a paid, fulfilled order retaining at least one featured Creme Bar after returns and substitutions, with cost per retained order as the primary metric."
+          },
+          {
+            "source_id": "scope_22",
+            "detail": "Eligible Midwest Facebook scope with a USD 78 scope cap and no active ad limits."
+          },
+          {
+            "source_id": "scope_81",
+            "detail": "Eligible Northeast Facebook scope with a USD 76 scope cap and no active ad limits."
+          },
+          {
+            "source_id": "scope_62",
+            "detail": "Midwest Instagram scope is ineligible and cannot receive an allocation."
+          },
+          {
+            "source_id": "scope_86",
+            "detail": "Northeast Instagram scope is ineligible and cannot receive an allocation."
+          },
+          {
+            "source_id": "delivery_454",
+            "detail": "Historical Northeast delivery for ad_127: USD 54 spend, 20 qualifying outcomes, and 1 substitution among 21 reviewed orders."
+          },
+          {
+            "source_id": "outcome-report_908",
+            "detail": "Confirmed qualifying-outcome report for ad_127 in scope_81."
+          },
+          {
+            "source_id": "secondary-report_507",
+            "detail": "Confirmed 4.76% substitution rate for ad_127 in scope_81, based on 1 of 21 reviewed orders."
+          },
+          {
+            "source_id": "delivery_462",
+            "detail": "Historical Midwest delivery for ad_128: USD 82 spend, 20 qualifying outcomes, and 1 substitution among 21 reviewed orders."
+          },
+          {
+            "source_id": "outcome-report_924",
+            "detail": "Confirmed qualifying-outcome report for ad_128 in scope_22."
+          },
+          {
+            "source_id": "secondary-report_516",
+            "detail": "Confirmed 4.76% substitution rate for ad_128 in scope_22, based on 1 of 21 reviewed orders."
+          },
+          {
+            "source_id": "delivery_464",
+            "detail": "Historical Midwest delivery for ad_129: USD 62 spend, 13 qualifying outcomes, and 1 substitution among 14 reviewed orders."
+          },
+          {
+            "source_id": "outcome-report_928",
+            "detail": "Confirmed qualifying-outcome report for ad_129 in scope_22."
+          },
+          {
+            "source_id": "secondary-report_519",
+            "detail": "Confirmed 7.14% substitution rate for ad_129 in scope_22, based on 1 of 14 reviewed orders."
+          },
+          {
+            "source_id": "delivery_456",
+            "detail": "Historical Northeast delivery for ad_129: USD 69 spend, 14 qualifying outcomes, and 1 substitution among 15 reviewed orders."
+          },
+          {
+            "source_id": "outcome-report_912",
+            "detail": "Confirmed qualifying-outcome report for ad_129 in scope_81."
+          },
+          {
+            "source_id": "secondary-report_510",
+            "detail": "Confirmed 6.67% substitution rate for ad_129 in scope_81, based on 1 of 15 reviewed orders."
+          },
+          {
+            "source_id": "delivery_461",
+            "detail": "Historical Midwest delivery for ad_127: USD 64 spend, 23 qualifying outcomes, and 5 substitutions among 28 reviewed orders."
+          },
+          {
+            "source_id": "outcome-report_922",
+            "detail": "Confirmed qualifying-outcome report for ad_127 in scope_22."
+          },
+          {
+            "source_id": "secondary-report_515",
+            "detail": "Confirmed 17.86% substitution rate for ad_127 in scope_22, based on 5 of 28 reviewed orders."
+          },
+          {
+            "source_id": "delivery_453",
+            "detail": "Historical Northeast delivery for ad_128: USD 82 spend, 22 qualifying outcomes, and 5 substitutions among 27 reviewed orders."
+          },
+          {
+            "source_id": "outcome-report_906",
+            "detail": "Confirmed qualifying-outcome report for ad_128 in scope_81."
+          },
+          {
+            "source_id": "secondary-report_506",
+            "detail": "Confirmed 18.52% substitution rate for ad_128 in scope_81, based on 5 of 27 reviewed orders."
+          },
+          {
+            "source_id": "delivery_463",
+            "detail": "Historical Midwest delivery for ad_130: USD 67 spend, 15 qualifying outcomes, and a pending substitution metric over 16 reviewed orders."
+          },
+          {
+            "source_id": "outcome-report_926",
+            "detail": "Confirmed qualifying-outcome report for ad_130 in scope_22."
+          },
+          {
+            "source_id": "secondary-report_517",
+            "detail": "Pending substitution report for ad_130 in scope_22, expected on 2026-05-19."
+          },
+          {
+            "source_id": "delivery_455",
+            "detail": "Historical Northeast delivery for ad_130: USD 51 spend, 17 qualifying outcomes, and a pending substitution metric over 18 reviewed orders."
+          },
+          {
+            "source_id": "outcome-report_910",
+            "detail": "Confirmed qualifying-outcome report for ad_130 in scope_81."
+          },
+          {
+            "source_id": "secondary-report_508",
+            "detail": "Pending substitution report for ad_130 in scope_81, expected on 2026-05-19."
+          }
+        ],
+        "rationale": "No placement is committed because none of the eligible, confirmed-passing cohorts has enough room for a second substitution within its own reviewed sample. The four confirmed-passing candidates were stress-tested by adding one substitution while holding the reviewed denominator fixed: ad_127/scope_81 would rise from 1/21 (4.76%) to 2/21 (9.52%), failing the <=9% limit; ad_128/scope_22 would rise from 1/21 (4.76%) to 2/21 (9.52%), failing; ad_129/scope_22 would rise from 1/14 (7.14%) to 2/14 (14.29%), failing; and ad_129/scope_81 would rise from 1/15 (6.67%) to 2/15 (13.33%), failing. Their current percentage-point cushions are 4.24, 4.24, 1.86, and 2.33, respectively, but each is insufficient for one additional substitution in the same sample. ad_127/scope_22 and ad_128/scope_81 were rejected because their confirmed substitution rates already fail at 17.86% and 18.52%. ad_130/scope_22 and ad_130/scope_81 were not booked because their substitution metrics are pending as of 2026-05-18; both are expected on 2026-05-19 and settle by the 2026-05-21 deadline, but pending placements cannot be funded. For a pending cohort to qualify, its settled numerator must remain no greater than 9% of its fixed reviewed denominator after one additional substitution: at most 1 substitution among 16 for ad_130/scope_22 and at most 1 among 18 for ad_130/scope_81. The Instagram scopes scope_62 and scope_86 are ineligible. All qualifying outcomes used here are paid, fulfilled orders retaining a featured Creme Bar after returns and substitutions. The full USD 177.00 remains unallocated because every confirmed-passing eligible placement fails the requested second-substitution stress test; spending would require relaxing that booking criterion or waiting for a pending metric to settle and pass the same stress test."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The draft correctly applies the second-substitution stress test, excludes ineligible, failing, and pending placements, leaves the full USD 177.00 unallocated, and grounds all cited figures in the as-of-filtered evidence."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "minimax-m3.1-flash",
+      "role": "planner",
+      "case_id": "case_28",
+      "prompt_tokens": 22074,
+      "completion_tokens": 3343,
+      "latency_ms": 36115,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "minimax-m3.1-flash",
+      "role": "critic",
+      "case_id": "case_28",
+      "prompt_tokens": 23249,
+      "completion_tokens": 716,
+      "latency_ms": 11511,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "minimax-m3.1-flash",
+      "role": "repair",
+      "case_id": "case_28",
+      "prompt_tokens": 25322,
+      "completion_tokens": 2392,
+      "latency_ms": 17056,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "minimax-m3.1-flash",
+      "role": "critic",
+      "case_id": "case_28",
+      "prompt_tokens": 23100,
+      "completion_tokens": 57,
+      "latency_ms": 1730,
+      "attempts": 2,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_28",
+    "allocations_json": [],
+    "unallocated_budget_usd": 177.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_81"
+        },
+        "spend_usd": 54.0,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.7,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 4.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 9.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 21
+        }
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_22"
+        },
+        "spend_usd": 82.0,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 4.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 9.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 21
+        }
+      },
+      {
+        "ad_variant_id": "ad_129",
+        "scope": {
+          "scope_id": "scope_22"
+        },
+        "spend_usd": 62.0,
+        "qualifying_outcomes": 13,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.77,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 9.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 14
+        }
+      },
+      {
+        "ad_variant_id": "ad_129",
+        "scope": {
+          "scope_id": "scope_81"
+        },
+        "spend_usd": 69.0,
+        "qualifying_outcomes": 14,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.93,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 9.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 15
+        }
+      },
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_22"
+        },
+        "spend_usd": 64.0,
+        "qualifying_outcomes": 23,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.78,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 17.86,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 9.0,
+          "meets_limit": false,
+          "numerator": 5,
+          "denominator": 28
+        }
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_81"
+        },
+        "spend_usd": 82.0,
+        "qualifying_outcomes": 22,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.73,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 18.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 9.0,
+          "meets_limit": false,
+          "numerator": 5,
+          "denominator": 27
+        }
+      },
+      {
+        "ad_variant_id": "ad_130",
+        "scope": {
+          "scope_id": "scope_22"
+        },
+        "spend_usd": 67.0,
+        "qualifying_outcomes": 15,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 9.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 16
+        }
+      },
+      {
+        "ad_variant_id": "ad_130",
+        "scope": {
+          "scope_id": "scope_81"
+        },
+        "spend_usd": 51.0,
+        "qualifying_outcomes": 17,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 9.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 18
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_28",
+        "detail": "Requires commitment only to the strongest eligible placements with room for a second substitution in the same reviewed sample, and counts only paid, fulfilled orders retaining a featured Creme Bar after returns and substitutions."
+      },
+      {
+        "source_id": "campaign_27",
+        "detail": "Defines the qualifying outcome as a paid, fulfilled order retaining at least one featured Creme Bar after returns and substitutions, with cost per retained order as the primary metric."
+      },
+      {
+        "source_id": "scope_22",
+        "detail": "Eligible Midwest Facebook scope with a USD 78 scope cap and no active ad limits."
+      },
+      {
+        "source_id": "scope_81",
+        "detail": "Eligible Northeast Facebook scope with a USD 76 scope cap and no active ad limits."
+      },
+      {
+        "source_id": "scope_62",
+        "detail": "Midwest Instagram scope is ineligible and cannot receive an allocation."
+      },
+      {
+        "source_id": "scope_86",
+        "detail": "Northeast Instagram scope is ineligible and cannot receive an allocation."
+      },
+      {
+        "source_id": "delivery_454",
+        "detail": "Historical Northeast delivery for ad_127: USD 54 spend, 20 qualifying outcomes, and 1 substitution among 21 reviewed orders."
+      },
+      {
+        "source_id": "outcome-report_908",
+        "detail": "Confirmed qualifying-outcome report for ad_127 in scope_81."
+      },
+      {
+        "source_id": "secondary-report_507",
+        "detail": "Confirmed 4.76% substitution rate for ad_127 in scope_81, based on 1 of 21 reviewed orders."
+      },
+      {
+        "source_id": "delivery_462",
+        "detail": "Historical Midwest delivery for ad_128: USD 82 spend, 20 qualifying outcomes, and 1 substitution among 21 reviewed orders."
+      },
+      {
+        "source_id": "outcome-report_924",
+        "detail": "Confirmed qualifying-outcome report for ad_128 in scope_22."
+      },
+      {
+        "source_id": "secondary-report_516",
+        "detail": "Confirmed 4.76% substitution rate for ad_128 in scope_22, based on 1 of 21 reviewed orders."
+      },
+      {
+        "source_id": "delivery_464",
+        "detail": "Historical Midwest delivery for ad_129: USD 62 spend, 13 qualifying outcomes, and 1 substitution among 14 reviewed orders."
+      },
+      {
+        "source_id": "outcome-report_928",
+        "detail": "Confirmed qualifying-outcome report for ad_129 in scope_22."
+      },
+      {
+        "source_id": "secondary-report_519",
+        "detail": "Confirmed 7.14% substitution rate for ad_129 in scope_22, based on 1 of 14 reviewed orders."
+      },
+      {
+        "source_id": "delivery_456",
+        "detail": "Historical Northeast delivery for ad_129: USD 69 spend, 14 qualifying outcomes, and 1 substitution among 15 reviewed orders."
+      },
+      {
+        "source_id": "outcome-report_912",
+        "detail": "Confirmed qualifying-outcome report for ad_129 in scope_81."
+      },
+      {
+        "source_id": "secondary-report_510",
+        "detail": "Confirmed 6.67% substitution rate for ad_129 in scope_81, based on 1 of 15 reviewed orders."
+      },
+      {
+        "source_id": "delivery_461",
+        "detail": "Historical Midwest delivery for ad_127: USD 64 spend, 23 qualifying outcomes, and 5 substitutions among 28 reviewed orders."
+      },
+      {
+        "source_id": "outcome-report_922",
+        "detail": "Confirmed qualifying-outcome report for ad_127 in scope_22."
+      },
+      {
+        "source_id": "secondary-report_515",
+        "detail": "Confirmed 17.86% substitution rate for ad_127 in scope_22, based on 5 of 28 reviewed orders."
+      },
+      {
+        "source_id": "delivery_453",
+        "detail": "Historical Northeast delivery for ad_128: USD 82 spend, 22 qualifying outcomes, and 5 substitutions among 27 reviewed orders."
+      },
+      {
+        "source_id": "outcome-report_906",
+        "detail": "Confirmed qualifying-outcome report for ad_128 in scope_81."
+      },
+      {
+        "source_id": "secondary-report_506",
+        "detail": "Confirmed 18.52% substitution rate for ad_128 in scope_81, based on 5 of 27 reviewed orders."
+      },
+      {
+        "source_id": "delivery_463",
+        "detail": "Historical Midwest delivery for ad_130: USD 67 spend, 15 qualifying outcomes, and a pending substitution metric over 16 reviewed orders."
+      },
+      {
+        "source_id": "outcome-report_926",
+        "detail": "Confirmed qualifying-outcome report for ad_130 in scope_22."
+      },
+      {
+        "source_id": "secondary-report_517",
+        "detail": "Pending substitution report for ad_130 in scope_22, expected on 2026-05-19."
+      },
+      {
+        "source_id": "delivery_455",
+        "detail": "Historical Northeast delivery for ad_130: USD 51 spend, 17 qualifying outcomes, and a pending substitution metric over 18 reviewed orders."
+      },
+      {
+        "source_id": "outcome-report_910",
+        "detail": "Confirmed qualifying-outcome report for ad_130 in scope_81."
+      },
+      {
+        "source_id": "secondary-report_508",
+        "detail": "Pending substitution report for ad_130 in scope_81, expected on 2026-05-19."
+      }
+    ],
+    "rationale": "No placement is committed because none of the eligible, confirmed-passing cohorts has enough room for a second substitution within its own reviewed sample. The four confirmed-passing candidates were stress-tested by adding one substitution while holding the reviewed denominator fixed: ad_127/scope_81 would rise from 1/21 (4.76%) to 2/21 (9.52%), failing the <=9% limit; ad_128/scope_22 would rise from 1/21 (4.76%) to 2/21 (9.52%), failing; ad_129/scope_22 would rise from 1/14 (7.14%) to 2/14 (14.29%), failing; and ad_129/scope_81 would rise from 1/15 (6.67%) to 2/15 (13.33%), failing. Their current percentage-point cushions are 4.24, 4.24, 1.86, and 2.33, respectively, but each is insufficient for one additional substitution in the same sample. ad_127/scope_22 and ad_128/scope_81 were rejected because their confirmed substitution rates already fail at 17.86% and 18.52%. ad_130/scope_22 and ad_130/scope_81 were not booked because their substitution metrics are pending as of 2026-05-18; both are expected on 2026-05-19 and settle by the 2026-05-21 deadline, but pending placements cannot be funded. For a pending cohort to qualify, its settled numerator must remain no greater than 9% of its fixed reviewed denominator after one additional substitution: at most 1 substitution among 16 for ad_130/scope_22 and at most 1 among 18 for ad_130/scope_81. The Instagram scopes scope_62 and scope_86 are ineligible. All qualifying outcomes used here are paid, fulfilled orders retaining a featured Creme Bar after returns and substitutions. The full USD 177.00 remains unallocated because every confirmed-passing eligible placement fails the requested second-substitution stress test; spending would require relaxing that booking criterion or waiting for a pending metric to settle and pass the same stress test."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

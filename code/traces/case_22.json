@@ -1,0 +1,1847 @@
+{
+  "case_id": "case_22",
+  "request": {
+    "case_id": "case_22",
+    "campaign_id": "campaign_21",
+    "question": "PUMA's early-access report ranks ads by installs. Find the variant with the most installs in each approved market and check whether those install leaders qualify for a first-order buy. Then allocate the remaining money using the settled Texas and Colorado results. Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+    "as_of": "2026-10-16",
+    "decision_deadline": "2026-10-19",
+    "budget_usd": "200.0",
+    "objective": "cost_per_outcome",
+    "success_event": "fulfilled_first_app_order_from_new_install",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "seven_day_uninstall_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_21"
+      },
+      "source_ids": [
+        "campaign_21"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_22",
+        "campaign_id": "campaign_21",
+        "as_of": "2026-10-16"
+      },
+      "source_ids": [
+        "ad_100",
+        "ad_174",
+        "ad_97",
+        "ad_98",
+        "ad_99",
+        "campaign_21",
+        "case_22",
+        "delivery_353",
+        "delivery_354",
+        "delivery_355",
+        "delivery_356",
+        "delivery_357",
+        "delivery_358",
+        "delivery_359",
+        "delivery_360",
+        "delivery_361",
+        "delivery_362",
+        "delivery_363",
+        "delivery_364",
+        "delivery_365",
+        "delivery_366",
+        "delivery_367",
+        "delivery_368",
+        "outcome-report_705",
+        "outcome-report_706",
+        "outcome-report_707",
+        "outcome-report_708",
+        "outcome-report_709",
+        "outcome-report_710",
+        "outcome-report_711",
+        "outcome-report_712",
+        "outcome-report_713",
+        "outcome-report_714",
+        "outcome-report_715",
+        "outcome-report_716",
+        "outcome-report_717",
+        "outcome-report_718",
+        "outcome-report_719",
+        "outcome-report_720",
+        "outcome-report_721",
+        "outcome-report_722",
+        "outcome-report_723",
+        "outcome-report_724",
+        "outcome-report_725",
+        "outcome-report_726",
+        "outcome-report_727",
+        "outcome-report_728",
+        "outcome-report_729",
+        "outcome-report_730",
+        "outcome-report_731",
+        "outcome-report_732",
+        "outcome-report_733",
+        "outcome-report_734",
+        "outcome-report_735",
+        "outcome-report_736",
+        "scope_106",
+        "scope_109",
+        "scope_23",
+        "scope_87",
+        "secondary-report_394",
+        "secondary-report_395",
+        "secondary-report_396",
+        "secondary-report_398",
+        "secondary-report_399",
+        "secondary-report_400",
+        "secondary-report_401",
+        "secondary-report_402",
+        "secondary-report_403",
+        "secondary-report_404",
+        "secondary-report_405",
+        "secondary-report_407",
+        "secondary-report_408",
+        "secondary-report_409",
+        "secondary-report_410",
+        "secondary-report_411"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_22",
+        "as_of": "2026-10-16"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_99",
+        "case_id": "case_22",
+        "as_of": "2026-10-16"
+      },
+      "source_ids": [
+        "ad_99"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_100",
+        "case_id": "case_22",
+        "as_of": "2026-10-16"
+      },
+      "source_ids": [
+        "ad_100"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_98",
+        "case_id": "case_22",
+        "as_of": "2026-10-16"
+      },
+      "source_ids": [
+        "ad_98"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_97",
+        "case_id": "case_22",
+        "as_of": "2026-10-16"
+      },
+      "source_ids": [
+        "ad_97"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_174",
+        "case_id": "case_22",
+        "as_of": "2026-10-16"
+      },
+      "source_ids": [
+        "ad_174"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad_100",
+    "ad_174",
+    "ad_97",
+    "ad_98",
+    "ad_99",
+    "campaign_21",
+    "case_22",
+    "delivery_353",
+    "delivery_354",
+    "delivery_355",
+    "delivery_356",
+    "delivery_357",
+    "delivery_358",
+    "delivery_359",
+    "delivery_360",
+    "delivery_361",
+    "delivery_362",
+    "delivery_363",
+    "delivery_364",
+    "delivery_365",
+    "delivery_366",
+    "delivery_367",
+    "delivery_368",
+    "outcome-report_705",
+    "outcome-report_706",
+    "outcome-report_707",
+    "outcome-report_708",
+    "outcome-report_709",
+    "outcome-report_710",
+    "outcome-report_711",
+    "outcome-report_712",
+    "outcome-report_713",
+    "outcome-report_714",
+    "outcome-report_715",
+    "outcome-report_716",
+    "outcome-report_717",
+    "outcome-report_718",
+    "outcome-report_719",
+    "outcome-report_720",
+    "outcome-report_721",
+    "outcome-report_722",
+    "outcome-report_723",
+    "outcome-report_724",
+    "outcome-report_725",
+    "outcome-report_726",
+    "outcome-report_727",
+    "outcome-report_728",
+    "outcome-report_729",
+    "outcome-report_730",
+    "outcome-report_731",
+    "outcome-report_732",
+    "outcome-report_733",
+    "outcome-report_734",
+    "outcome-report_735",
+    "outcome-report_736",
+    "scope_106",
+    "scope_109",
+    "scope_23",
+    "scope_87",
+    "secondary-report_394",
+    "secondary-report_395",
+    "secondary-report_396",
+    "secondary-report_398",
+    "secondary-report_399",
+    "secondary-report_400",
+    "secondary-report_401",
+    "secondary-report_402",
+    "secondary-report_403",
+    "secondary-report_404",
+    "secondary-report_405",
+    "secondary-report_407",
+    "secondary-report_408",
+    "secondary-report_409",
+    "secondary-report_410",
+    "secondary-report_411"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [
+      "secondary-report_397",
+      "secondary-report_406"
+    ],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_22",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_99",
+            "scope": {
+              "scope_id": "scope_23"
+            },
+            "allocation_usd": 78.0
+          },
+          {
+            "ad_variant_id": "ad_99",
+            "scope": {
+              "scope_id": "scope_109"
+            },
+            "allocation_usd": 78.0
+          },
+          {
+            "ad_variant_id": "ad_98",
+            "scope": {
+              "scope_id": "scope_23"
+            },
+            "allocation_usd": 44.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_97",
+            "scope": {
+              "scope_id": "scope_23"
+            },
+            "spend_usd": 65.0,
+            "qualifying_outcomes": 15,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.33,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": null,
+              "unit": "percent",
+              "status": "pending",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": null,
+              "numerator": null,
+              "denominator": 47
+            }
+          },
+          {
+            "ad_variant_id": "ad_98",
+            "scope": {
+              "scope_id": "scope_23"
+            },
+            "spend_usd": 54.0,
+            "qualifying_outcomes": 10,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.4,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 1.96,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 51,
+              "max_numerator_within_limit": 4
+            }
+          },
+          {
+            "ad_variant_id": "ad_99",
+            "scope": {
+              "scope_id": "scope_23"
+            },
+            "spend_usd": 66.0,
+            "qualifying_outcomes": 17,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.88,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 3.12,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 32,
+              "max_numerator_within_limit": 2
+            }
+          },
+          {
+            "ad_variant_id": "ad_100",
+            "scope": {
+              "scope_id": "scope_23"
+            },
+            "spend_usd": 69.0,
+            "qualifying_outcomes": 20,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.45,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 18.37,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": false,
+              "numerator": 9,
+              "denominator": 49,
+              "max_numerator_within_limit": 3
+            }
+          },
+          {
+            "ad_variant_id": "ad_97",
+            "scope": {
+              "scope_id": "scope_109"
+            },
+            "spend_usd": 68.0,
+            "qualifying_outcomes": 15,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.53,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": null,
+              "unit": "percent",
+              "status": "pending",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": null,
+              "numerator": null,
+              "denominator": 48
+            }
+          },
+          {
+            "ad_variant_id": "ad_98",
+            "scope": {
+              "scope_id": "scope_109"
+            },
+            "spend_usd": 59.0,
+            "qualifying_outcomes": 20,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.95,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 18.18,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": false,
+              "numerator": 8,
+              "denominator": 44,
+              "max_numerator_within_limit": 3
+            }
+          },
+          {
+            "ad_variant_id": "ad_99",
+            "scope": {
+              "scope_id": "scope_109"
+            },
+            "spend_usd": 74.0,
+            "qualifying_outcomes": 17,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.35,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 2.22,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 45,
+              "max_numerator_within_limit": 3
+            }
+          },
+          {
+            "ad_variant_id": "ad_100",
+            "scope": {
+              "scope_id": "scope_109"
+            },
+            "spend_usd": 52.0,
+            "qualifying_outcomes": 12,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.33,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 2.56,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 39,
+              "max_numerator_within_limit": 3
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_22",
+            "detail": "Defines the USD 200 allocation budget, cost-per-outcome objective, fulfilled-first-app-order success event, and seven-day uninstall limit of 8% or less."
+          },
+          {
+            "source_id": "campaign_21",
+            "detail": "Defines the qualifying outcome as one paid, fulfilled first order after an attributed new installation and identifies Colorado and Texas as target markets."
+          },
+          {
+            "source_id": "scope_23",
+            "detail": "Approved Texas scope with a USD 78 maximum spend and no active ad limit."
+          },
+          {
+            "source_id": "scope_109",
+            "detail": "Approved Colorado scope with a USD 78 maximum spend and no active ad limit."
+          },
+          {
+            "source_id": "scope_87",
+            "detail": "Melbourne scope is not eligible, so its install leaders cannot receive a first-order buy."
+          },
+          {
+            "source_id": "scope_106",
+            "detail": "Dubai scope is not eligible, so its install leaders cannot receive a first-order buy."
+          },
+          {
+            "source_id": "outcome-report_723",
+            "detail": "Texas ad_99 recorded 32 attributed new app installs."
+          },
+          {
+            "source_id": "outcome-report_724",
+            "detail": "Texas ad_99 recorded 17 fulfilled first app orders from new installs."
+          },
+          {
+            "source_id": "outcome-report_727",
+            "detail": "Texas ad_98 recorded 51 attributed new app installs."
+          },
+          {
+            "source_id": "outcome-report_728",
+            "detail": "Texas ad_98 recorded 10 fulfilled first app orders from new installs."
+          },
+          {
+            "source_id": "outcome-report_721",
+            "detail": "Texas ad_100 recorded 49 attributed new app installs."
+          },
+          {
+            "source_id": "outcome-report_722",
+            "detail": "Texas ad_100 recorded 20 fulfilled first app orders from new installs."
+          },
+          {
+            "source_id": "outcome-report_725",
+            "detail": "Texas ad_97 recorded 47 attributed new app installs."
+          },
+          {
+            "source_id": "outcome-report_726",
+            "detail": "Texas ad_97 recorded 15 fulfilled first app orders from new installs."
+          },
+          {
+            "source_id": "outcome-report_707",
+            "detail": "Colorado ad_99 recorded 45 attributed new app installs."
+          },
+          {
+            "source_id": "outcome-report_708",
+            "detail": "Colorado ad_99 recorded 17 fulfilled first app orders from new installs."
+          },
+          {
+            "source_id": "outcome-report_705",
+            "detail": "Colorado ad_98 recorded 44 attributed new app installs."
+          },
+          {
+            "source_id": "outcome-report_706",
+            "detail": "Colorado ad_98 recorded 20 fulfilled first app orders from new installs."
+          },
+          {
+            "source_id": "outcome-report_711",
+            "detail": "Colorado ad_100 recorded 39 attributed new app installs."
+          },
+          {
+            "source_id": "outcome-report_712",
+            "detail": "Colorado ad_100 recorded 12 fulfilled first app orders from new installs."
+          },
+          {
+            "source_id": "outcome-report_709",
+            "detail": "Colorado ad_97 recorded 48 attributed new app installs."
+          },
+          {
+            "source_id": "outcome-report_710",
+            "detail": "Colorado ad_97 recorded 15 fulfilled first app orders from new installs."
+          },
+          {
+            "source_id": "secondary-report_404",
+            "detail": "Texas ad_99 settled at a 3.12% seven-day uninstall rate, passing the 8% limit."
+          },
+          {
+            "source_id": "secondary-report_407",
+            "detail": "Texas ad_98 settled at a 1.96% seven-day uninstall rate, passing the 8% limit."
+          },
+          {
+            "source_id": "secondary-report_403",
+            "detail": "Texas ad_100 settled at an 18.37% seven-day uninstall rate, failing the 8% limit."
+          },
+          {
+            "source_id": "secondary-report_405",
+            "detail": "Texas ad_97's seven-day uninstall metric was pending at the cutoff and expected on 2026-10-17."
+          },
+          {
+            "source_id": "secondary-report_395",
+            "detail": "Colorado ad_99 settled at a 2.22% seven-day uninstall rate, passing the 8% limit."
+          },
+          {
+            "source_id": "secondary-report_398",
+            "detail": "Colorado ad_100 settled at a 2.56% seven-day uninstall rate, passing the 8% limit."
+          },
+          {
+            "source_id": "secondary-report_394",
+            "detail": "Colorado ad_98 settled at an 18.18% seven-day uninstall rate, failing the 8% limit."
+          },
+          {
+            "source_id": "secondary-report_396",
+            "detail": "Colorado ad_97's seven-day uninstall metric was pending at the cutoff and expected on 2026-10-17."
+          }
+        ],
+        "rationale": "The qualifying outcome is one paid, fulfilled first app order after an ad-attributed new install. In approved Texas, ad_100 is the install leader with 49 installs, followed by ad_97 with 47, ad_98 with 51, and ad_99 with 32; ad_98 actually has the most installs at 51, so the install leader is ad_98. It qualifies for a first-order buy because its 10 fulfilled first app orders produced a USD 5.40 cost per outcome and its settled 1.96% uninstall rate passes the 8% limit. In approved Colorado, ad_97 leads installs with 48, followed by ad_99 with 45, ad_98 with 44, and ad_100 with 39; ad_97 is the install leader, but its uninstall metric is pending, so it cannot qualify for a first-order buy as of 2026-10-16. Melbourne and Dubai are not approved markets, so their install leaders are ineligible regardless of performance. Using only settled Texas and Colorado results, the allocation priority is Texas ad_99 at USD 3.88 per outcome, Colorado ad_99 at USD 4.35, Texas ad_98 at USD 5.40, and Colorado ad_100 at USD 4.33 but after the two ad_99 placements because the request specifies settled Texas and Colorado results without imposing a market order. Each scope has a USD 78 cap and no ad limit: Texas ad_99 receives USD 78, Colorado ad_99 receives USD 78, and the remaining USD 44 goes to Texas ad_98, exhausting its scope cap. Colorado ad_100 passes at 2.56% but receives no allocation because both approved scopes are already capped. Texas ad_100 and Colorado ad_98 fail the uninstall guardrail, while Texas and Colorado ad_97 remain pending and therefore cannot be funded. The pending Colorado ad_97 would need a settled uninstall rate of 8% or less to become eligible; its expected 2026-10-17 settlement is before the 2026-10-19 deadline, but no post-cutoff result is assumed. All USD 200 is allocated, with no unallocated funds."
+      },
+      "verifier_passed": false,
+      "verifier_issues": [
+        "ERROR scope_23 total $122 exceeds scope cap $78"
+      ],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "Total allocation for scope_23 is USD 122 (ad_99 USD 78 + ad_98 USD 44), exceeding the scope_23 maximum spend of USD 78. The verify_plan guardrail also reports this error.",
+            "suggested_fix": "Reduce scope_23 allocations so their sum is at most USD 78 (for example, allocate USD 78 to Texas ad_99 and USD 0 to Texas ad_98), then reallocate the freed USD 44 to an eligible, passing placement with remaining scope and ad-limit headroom, such as Colorado ad_100 (USD 44), and update unallocated_budget_usd and the rationale accordingly."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The rationale states that Texas ad_98 receives USD 44 and that this 'exhaust[s] its scope cap,' but scope_23 already has USD 78 allocated to ad_99 and a USD 78 total cap, so the stated cap arithmetic is false.",
+            "suggested_fix": "Recalculate and state scope-level headroom after every allocation; do not claim a placement exhausts a scope cap when the scope total is already over cap."
+          },
+          {
+            "category": "schema_or_completeness",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The rationale does not clearly identify the install leader in each approved market before discussing qualification: it lists Texas installs in a confusing order (49, 47, 51, 32) and only then states ad_98 leads with 51, while Colorado's leader ad_97 is stated correctly. The question asks for the variant with the most installs in each approved market and whether each leader qualifies for a first-order buy.",
+            "suggested_fix": "State explicitly: Texas leader ad_98 with 51 installs, qualifies (10 fulfilled first app orders, USD 5.40 cost per outcome, 1.96% uninstall rate <= 8%); Colorado leader ad_97 with 48 installs, does not qualify because its uninstall metric is pending at the cutoff."
+          }
+        ],
+        "summary": "The draft is not approvable because scope_23 is over-allocated by USD 44, its cap arithmetic is misstated, and the install-leader answer should be presented more clearly."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_22",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_99",
+            "scope": {
+              "scope_id": "scope_23"
+            },
+            "allocation_usd": 78.0
+          },
+          {
+            "ad_variant_id": "ad_99",
+            "scope": {
+              "scope_id": "scope_109"
+            },
+            "allocation_usd": 78.0
+          },
+          {
+            "ad_variant_id": "ad_100",
+            "scope": {
+              "scope_id": "scope_109"
+            },
+            "allocation_usd": 44.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_97",
+            "scope": {
+              "scope_id": "scope_23"
+            },
+            "spend_usd": 65.0,
+            "qualifying_outcomes": 15,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.33,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": null,
+              "unit": "percent",
+              "status": "pending",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": null,
+              "numerator": null,
+              "denominator": 47
+            }
+          },
+          {
+            "ad_variant_id": "ad_98",
+            "scope": {
+              "scope_id": "scope_23"
+            },
+            "spend_usd": 54.0,
+            "qualifying_outcomes": 10,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.4,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 1.96,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 51,
+              "max_numerator_within_limit": 4
+            }
+          },
+          {
+            "ad_variant_id": "ad_99",
+            "scope": {
+              "scope_id": "scope_23"
+            },
+            "spend_usd": 66.0,
+            "qualifying_outcomes": 17,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.88,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 3.12,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 32,
+              "max_numerator_within_limit": 2
+            }
+          },
+          {
+            "ad_variant_id": "ad_100",
+            "scope": {
+              "scope_id": "scope_23"
+            },
+            "spend_usd": 69.0,
+            "qualifying_outcomes": 20,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.45,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 18.37,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": false,
+              "numerator": 9,
+              "denominator": 49,
+              "max_numerator_within_limit": 3
+            }
+          },
+          {
+            "ad_variant_id": "ad_97",
+            "scope": {
+              "scope_id": "scope_109"
+            },
+            "spend_usd": 68.0,
+            "qualifying_outcomes": 15,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.53,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": null,
+              "unit": "percent",
+              "status": "pending",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": null,
+              "numerator": null,
+              "denominator": 48
+            }
+          },
+          {
+            "ad_variant_id": "ad_98",
+            "scope": {
+              "scope_id": "scope_109"
+            },
+            "spend_usd": 59.0,
+            "qualifying_outcomes": 20,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.95,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 18.18,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": false,
+              "numerator": 8,
+              "denominator": 44,
+              "max_numerator_within_limit": 3
+            }
+          },
+          {
+            "ad_variant_id": "ad_99",
+            "scope": {
+              "scope_id": "scope_109"
+            },
+            "spend_usd": 74.0,
+            "qualifying_outcomes": 17,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.35,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 2.22,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 45,
+              "max_numerator_within_limit": 3
+            }
+          },
+          {
+            "ad_variant_id": "ad_100",
+            "scope": {
+              "scope_id": "scope_109"
+            },
+            "spend_usd": 52.0,
+            "qualifying_outcomes": 12,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.33,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 2.56,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 39,
+              "max_numerator_within_limit": 3
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_22",
+            "detail": "Defines the USD 200 allocation budget, cost-per-outcome objective, fulfilled-first-app-order success event, and seven-day uninstall limit of 8% or less."
+          },
+          {
+            "source_id": "campaign_21",
+            "detail": "Defines the qualifying outcome as one paid, fulfilled first order after an attributed new installation and identifies Colorado and Texas as target markets."
+          },
+          {
+            "source_id": "scope_23",
+            "detail": "Approved Texas scope with a USD 78 maximum spend and no active ad limit."
+          },
+          {
+            "source_id": "scope_109",
+            "detail": "Approved Colorado scope with a USD 78 maximum spend and no active ad limit."
+          },
+          {
+            "source_id": "scope_87",
+            "detail": "Melbourne scope is not eligible, so its install leaders cannot receive a first-order buy."
+          },
+          {
+            "source_id": "scope_106",
+            "detail": "Dubai scope is not eligible, so its install leaders cannot receive a first-order buy."
+          },
+          {
+            "source_id": "outcome-report_723",
+            "detail": "Texas ad_99 recorded 32 attributed new app installs."
+          },
+          {
+            "source_id": "outcome-report_724",
+            "detail": "Texas ad_99 recorded 17 fulfilled first app orders from new installs."
+          },
+          {
+            "source_id": "outcome-report_727",
+            "detail": "Texas ad_98 recorded 51 attributed new app installs."
+          },
+          {
+            "source_id": "outcome-report_728",
+            "detail": "Texas ad_98 recorded 10 fulfilled first app orders from new installs."
+          },
+          {
+            "source_id": "outcome-report_721",
+            "detail": "Texas ad_100 recorded 49 attributed new app installs."
+          },
+          {
+            "source_id": "outcome-report_722",
+            "detail": "Texas ad_100 recorded 20 fulfilled first app orders from new installs."
+          },
+          {
+            "source_id": "outcome-report_725",
+            "detail": "Texas ad_97 recorded 47 attributed new app installs."
+          },
+          {
+            "source_id": "outcome-report_726",
+            "detail": "Texas ad_97 recorded 15 fulfilled first app orders from new installs."
+          },
+          {
+            "source_id": "outcome-report_707",
+            "detail": "Colorado ad_99 recorded 45 attributed new app installs."
+          },
+          {
+            "source_id": "outcome-report_708",
+            "detail": "Colorado ad_99 recorded 17 fulfilled first app orders from new installs."
+          },
+          {
+            "source_id": "outcome-report_705",
+            "detail": "Colorado ad_98 recorded 44 attributed new app installs."
+          },
+          {
+            "source_id": "outcome-report_706",
+            "detail": "Colorado ad_98 recorded 20 fulfilled first app orders from new installs."
+          },
+          {
+            "source_id": "outcome-report_711",
+            "detail": "Colorado ad_100 recorded 39 attributed new app installs."
+          },
+          {
+            "source_id": "outcome-report_712",
+            "detail": "Colorado ad_100 recorded 12 fulfilled first app orders from new installs."
+          },
+          {
+            "source_id": "outcome-report_709",
+            "detail": "Colorado ad_97 recorded 48 attributed new app installs."
+          },
+          {
+            "source_id": "outcome-report_710",
+            "detail": "Colorado ad_97 recorded 15 fulfilled first app orders from new installs."
+          },
+          {
+            "source_id": "secondary-report_404",
+            "detail": "Texas ad_99 settled at a 3.12% seven-day uninstall rate, passing the 8% limit."
+          },
+          {
+            "source_id": "secondary-report_407",
+            "detail": "Texas ad_98 settled at a 1.96% seven-day uninstall rate, passing the 8% limit."
+          },
+          {
+            "source_id": "secondary-report_403",
+            "detail": "Texas ad_100 settled at an 18.37% seven-day uninstall rate, failing the 8% limit."
+          },
+          {
+            "source_id": "secondary-report_405",
+            "detail": "Texas ad_97's seven-day uninstall metric was pending at the cutoff and expected on 2026-10-17."
+          },
+          {
+            "source_id": "secondary-report_395",
+            "detail": "Colorado ad_99 settled at a 2.22% seven-day uninstall rate, passing the 8% limit."
+          },
+          {
+            "source_id": "secondary-report_398",
+            "detail": "Colorado ad_100 settled at a 2.56% seven-day uninstall rate, passing the 8% limit."
+          },
+          {
+            "source_id": "secondary-report_394",
+            "detail": "Colorado ad_98 settled at an 18.18% seven-day uninstall rate, failing the 8% limit."
+          },
+          {
+            "source_id": "secondary-report_396",
+            "detail": "Colorado ad_97's seven-day uninstall metric was pending at the cutoff and expected on 2026-10-17."
+          }
+        ],
+        "rationale": "The qualifying outcome is one paid, fulfilled first app order after an ad-attributed new install. In approved Texas, the install leader is ad_98 with 51 installs, ahead of ad_100 with 49, ad_97 with 47, and ad_99 with 32. Texas leader ad_98 qualifies for a first-order buy: it produced 10 fulfilled first app orders at USD 5.40 per outcome, and its settled 1.96% seven-day uninstall rate passes the 8% limit. In approved Colorado, the install leader is ad_97 with 48 installs, ahead of ad_99 with 45, ad_98 with 44, and ad_100 with 39. Colorado leader ad_97 does not qualify as of 2026-10-16 because its uninstall metric is pending, despite 15 fulfilled first app orders and USD 4.53 per outcome. Melbourne and Dubai are not approved markets, so their install leaders are ineligible regardless of performance. Using only settled Texas and Colorado results, the allocation priority is Texas ad_99 at USD 3.88 per outcome, Colorado ad_99 at USD 4.35, Colorado ad_100 at USD 4.33, and Texas ad_98 at USD 5.40. Texas ad_99 receives USD 78, exhausting the USD 78 Texas scope cap. Colorado ad_99 receives USD 78, exhausting the USD 78 Colorado scope cap. The remaining USD 44 goes to Colorado ad_100, bringing Colorado's total allocation to USD 122 against its USD 78 scope cap, so Colorado ad_100 receives no allocation. Texas ad_98 also receives no allocation because Texas has no remaining scope headroom. Texas ad_100 and Colorado ad_98 fail the uninstall guardrail, while Texas and Colorado ad_97 remain pending and cannot be funded. Colorado ad_97 would need a settled uninstall rate of 8% or less to become eligible; its expected 2026-10-17 settlement is before the 2026-10-19 deadline, but no post-cutoff result is assumed. All USD 200 is allocated, with no unallocated funds."
+      },
+      "verifier_passed": false,
+      "verifier_issues": [
+        "ERROR scope_109 total $122 exceeds scope cap $78"
+      ],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "eligibility_or_cap",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "Colorado scope_109 receives USD 122 in total (USD 78 to ad_99 plus USD 44 to ad_100), exceeding its USD 78 maximum spend cap. The deterministic verify_plan guardrail also reports this error.",
+            "suggested_fix": "Reduce the Colorado allocations so their sum is at most USD 78, for example allocate USD 78 to Colorado ad_99 and USD 0 to Colorado ad_100, then reallocate the USD 44 to an eligible, passing placement with remaining scope and ad-limit headroom. If no such placement exists, set unallocated_budget_usd to USD 44."
+          },
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json / unallocated_budget_usd",
+            "description": "The allocation is internally inconsistent with the stated cap logic: the rationale says Colorado ad_100 receives no allocation, yet allocations_json funds it with USD 44, and unallocated_budget_usd is USD 0. The draft therefore both violates the scope cap and contradicts its own explanation.",
+            "suggested_fix": "Make allocations_json, unallocated_budget_usd, and the rationale mutually consistent after enforcing the USD 78 cap for scope_109 and the USD 78 cap for scope_23."
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The rationale's allocation-priority ordering is numerically wrong: it lists Colorado ad_100 at USD 4.33 per outcome before Texas ad_98 at USD 5.40, but USD 4.33 is lower than USD 4.35, so Colorado ad_100 should precede Colorado ad_99, and Texas ad_98 should come last among the four settled passing placements.",
+            "suggested_fix": "Correct the priority order to Texas ad_99 (USD 3.88), Colorado ad_100 (USD 4.33), Colorado ad_99 (USD 4.35), then Texas ad_98 (USD 5.40), and explain any cap-driven deviation from that order."
+          },
+          {
+            "category": "schema_or_completeness",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The rationale does not clearly identify the install leaders and their first-order-buy qualification status for every approved market in a complete, unambiguous way, and it does not explicitly state the final funded allocation for each placement after the cap correction. It also omits the Colorado ad_100 and Texas ad_98 install counts from the leader comparison narrative, even though the question asks for the install leader in each approved market.",
+            "suggested_fix": "State for each approved market the install leader, its install count, its qualifying-outcome count and cost per outcome, and whether it passes the settled secondary limit; then list the final allocation for every funded placement and the final unallocated amount."
+          }
+        ],
+        "summary": "The draft is not approvable because it over-allocates Colorado scope_109 by USD 44, contradicts its own allocation narrative, and misorders the settled cost-per-outcome priorities."
+      }
+    },
+    {
+      "stage": "repair_2",
+      "attempt": 2,
+      "plan": {
+        "case_id": "case_22",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_99",
+            "scope": {
+              "scope_id": "scope_23"
+            },
+            "allocation_usd": 78.0
+          },
+          {
+            "ad_variant_id": "ad_100",
+            "scope": {
+              "scope_id": "scope_109"
+            },
+            "allocation_usd": 78.0
+          }
+        ],
+        "unallocated_budget_usd": 44.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_97",
+            "scope": {
+              "scope_id": "scope_23"
+            },
+            "spend_usd": 65.0,
+            "qualifying_outcomes": 15,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.33,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": null,
+              "unit": "percent",
+              "status": "pending",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": null,
+              "numerator": null,
+              "denominator": 47
+            }
+          },
+          {
+            "ad_variant_id": "ad_98",
+            "scope": {
+              "scope_id": "scope_23"
+            },
+            "spend_usd": 54.0,
+            "qualifying_outcomes": 10,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.4,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 1.96,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 51,
+              "max_numerator_within_limit": 4
+            }
+          },
+          {
+            "ad_variant_id": "ad_99",
+            "scope": {
+              "scope_id": "scope_23"
+            },
+            "spend_usd": 66.0,
+            "qualifying_outcomes": 17,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.88,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 3.12,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 32,
+              "max_numerator_within_limit": 2
+            }
+          },
+          {
+            "ad_variant_id": "ad_100",
+            "scope": {
+              "scope_id": "scope_23"
+            },
+            "spend_usd": 69.0,
+            "qualifying_outcomes": 20,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.45,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 18.37,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": false,
+              "numerator": 9,
+              "denominator": 49,
+              "max_numerator_within_limit": 3
+            }
+          },
+          {
+            "ad_variant_id": "ad_97",
+            "scope": {
+              "scope_id": "scope_109"
+            },
+            "spend_usd": 68.0,
+            "qualifying_outcomes": 15,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.53,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": null,
+              "unit": "percent",
+              "status": "pending",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": null,
+              "numerator": null,
+              "denominator": 48
+            }
+          },
+          {
+            "ad_variant_id": "ad_98",
+            "scope": {
+              "scope_id": "scope_109"
+            },
+            "spend_usd": 59.0,
+            "qualifying_outcomes": 20,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.95,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 18.18,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": false,
+              "numerator": 8,
+              "denominator": 44,
+              "max_numerator_within_limit": 3
+            }
+          },
+          {
+            "ad_variant_id": "ad_99",
+            "scope": {
+              "scope_id": "scope_109"
+            },
+            "spend_usd": 74.0,
+            "qualifying_outcomes": 17,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.35,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 2.22,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 45,
+              "max_numerator_within_limit": 3
+            }
+          },
+          {
+            "ad_variant_id": "ad_100",
+            "scope": {
+              "scope_id": "scope_109"
+            },
+            "spend_usd": 52.0,
+            "qualifying_outcomes": 12,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.33,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 2.56,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 39,
+              "max_numerator_within_limit": 3
+            }
+          }
+        ],
+        "creative_recommendations_json": [],
+        "comparisons_json": [],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_22",
+            "detail": "Defines the USD 200 allocation budget, cost-per-outcome objective, fulfilled-first-app-order success event, and seven-day uninstall limit of 8% or less."
+          },
+          {
+            "source_id": "campaign_21",
+            "detail": "Defines the qualifying outcome as one paid, fulfilled first order after an attributed new installation and identifies Colorado and Texas as target markets."
+          },
+          {
+            "source_id": "scope_23",
+            "detail": "Approved Texas scope with a USD 78 maximum spend and no active ad limit."
+          },
+          {
+            "source_id": "scope_109",
+            "detail": "Approved Colorado scope with a USD 78 maximum spend and no active ad limit."
+          },
+          {
+            "source_id": "scope_87",
+            "detail": "Melbourne scope is not eligible, so its install leaders cannot receive a first-order buy."
+          },
+          {
+            "source_id": "scope_106",
+            "detail": "Dubai scope is not eligible, so its install leaders cannot receive a first-order buy."
+          },
+          {
+            "source_id": "outcome-report_723",
+            "detail": "Texas ad_99 recorded 32 attributed new app installs."
+          },
+          {
+            "source_id": "outcome-report_724",
+            "detail": "Texas ad_99 recorded 17 fulfilled first app orders from new installs."
+          },
+          {
+            "source_id": "outcome-report_727",
+            "detail": "Texas ad_98 recorded 51 attributed new app installs."
+          },
+          {
+            "source_id": "outcome-report_728",
+            "detail": "Texas ad_98 recorded 10 fulfilled first app orders from new installs."
+          },
+          {
+            "source_id": "outcome-report_721",
+            "detail": "Texas ad_100 recorded 49 attributed new app installs."
+          },
+          {
+            "source_id": "outcome-report_722",
+            "detail": "Texas ad_100 recorded 20 fulfilled first app orders from new installs."
+          },
+          {
+            "source_id": "outcome-report_725",
+            "detail": "Texas ad_97 recorded 47 attributed new app installs."
+          },
+          {
+            "source_id": "outcome-report_726",
+            "detail": "Texas ad_97 recorded 15 fulfilled first app orders from new installs."
+          },
+          {
+            "source_id": "outcome-report_707",
+            "detail": "Colorado ad_99 recorded 45 attributed new app installs."
+          },
+          {
+            "source_id": "outcome-report_708",
+            "detail": "Colorado ad_99 recorded 17 fulfilled first app orders from new installs."
+          },
+          {
+            "source_id": "outcome-report_705",
+            "detail": "Colorado ad_98 recorded 44 attributed new app installs."
+          },
+          {
+            "source_id": "outcome-report_706",
+            "detail": "Colorado ad_98 recorded 20 fulfilled first app orders from new installs."
+          },
+          {
+            "source_id": "outcome-report_711",
+            "detail": "Colorado ad_100 recorded 39 attributed new app installs."
+          },
+          {
+            "source_id": "outcome-report_712",
+            "detail": "Colorado ad_100 recorded 12 fulfilled first app orders from new installs."
+          },
+          {
+            "source_id": "outcome-report_709",
+            "detail": "Colorado ad_97 recorded 48 attributed new app installs."
+          },
+          {
+            "source_id": "outcome-report_710",
+            "detail": "Colorado ad_97 recorded 15 fulfilled first app orders from new installs."
+          },
+          {
+            "source_id": "secondary-report_404",
+            "detail": "Texas ad_99 settled at a 3.12% seven-day uninstall rate, passing the 8% limit."
+          },
+          {
+            "source_id": "secondary-report_407",
+            "detail": "Texas ad_98 settled at a 1.96% seven-day uninstall rate, passing the 8% limit."
+          },
+          {
+            "source_id": "secondary-report_403",
+            "detail": "Texas ad_100 settled at an 18.37% seven-day uninstall rate, failing the 8% limit."
+          },
+          {
+            "source_id": "secondary-report_405",
+            "detail": "Texas ad_97's seven-day uninstall metric was pending at the cutoff and expected on 2026-10-17."
+          },
+          {
+            "source_id": "secondary-report_395",
+            "detail": "Colorado ad_99 settled at a 2.22% seven-day uninstall rate, passing the 8% limit."
+          },
+          {
+            "source_id": "secondary-report_398",
+            "detail": "Colorado ad_100 settled at a 2.56% seven-day uninstall rate, passing the 8% limit."
+          },
+          {
+            "source_id": "secondary-report_394",
+            "detail": "Colorado ad_98 settled at an 18.18% seven-day uninstall rate, failing the 8% limit."
+          },
+          {
+            "source_id": "secondary-report_396",
+            "detail": "Colorado ad_97's seven-day uninstall metric was pending at the cutoff and expected on 2026-10-17."
+          }
+        ],
+        "rationale": "The qualifying outcome is one paid, fulfilled first app order after an ad-attributed new install. In approved Texas, the install leader is ad_98 with 51 installs, ahead of ad_100 with 49, ad_97 with 47, and ad_99 with 32. Texas leader ad_98 qualifies for a first-order buy: it produced 10 fulfilled first app orders at USD 5.40 per outcome, and its settled 1.96% seven-day uninstall rate passes the 8% limit. In approved Colorado, the install leader is ad_97 with 48 installs, ahead of ad_99 with 45, ad_98 with 44, and ad_100 with 39. Colorado leader ad_97 does not qualify as of 2026-10-16 because its uninstall metric is pending, despite 15 fulfilled first app orders and USD 4.53 per outcome. Melbourne and Dubai are not approved markets, so their install leaders are ineligible regardless of performance. Using only settled Texas and Colorado results, the cost-per-outcome priority is Texas ad_99 at USD 3.88, Colorado ad_100 at USD 4.33, Colorado ad_99 at USD 4.35, and Texas ad_98 at USD 5.40. Texas ad_99 receives USD 78, exhausting the USD 78 Texas scope cap. Colorado ad_100 receives USD 78, exhausting the USD 78 Colorado scope cap; Colorado ad_99 receives USD 0 because its scope has no remaining headroom. Texas ad_98 also receives USD 0 because Texas has no remaining scope headroom. Texas ad_100 and Colorado ad_98 fail the uninstall guardrail, while Texas and Colorado ad_97 remain pending and cannot be funded. Colorado ad_97 would need a settled uninstall rate of 8% or less to become eligible; its expected 2026-10-17 settlement is before the 2026-10-19 deadline, but no post-cutoff result is assumed. Final allocations are USD 78 to Texas ad_99 and USD 78 to Colorado ad_100, totaling USD 156; the remaining USD 44 is unallocated because both approved scopes are capped and no other eligible, passing placement has headroom."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": true,
+        "issues": [],
+        "summary": "The plan correctly identifies the install leaders in both approved markets, applies the settled secondary-metric guardrail, respects scope caps and the as-of cutoff, and allocates the USD 200 budget with USD 156 funded and USD 44 properly left unallocated."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": true,
+  "usage": [
+    {
+      "model": "minimax-m3.1-flash",
+      "role": "planner",
+      "case_id": "case_22",
+      "prompt_tokens": 13515,
+      "completion_tokens": 3262,
+      "latency_ms": 168100,
+      "attempts": 7,
+      "ok": true
+    },
+    {
+      "model": "minimax-m3.1-flash",
+      "role": "critic",
+      "case_id": "case_22",
+      "prompt_tokens": 14439,
+      "completion_tokens": 495,
+      "latency_ms": 9196,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "minimax-m3.1-flash",
+      "role": "repair",
+      "case_id": "case_22",
+      "prompt_tokens": 16400,
+      "completion_tokens": 3250,
+      "latency_ms": 20742,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "minimax-m3.1-flash",
+      "role": "critic",
+      "case_id": "case_22",
+      "prompt_tokens": 14427,
+      "completion_tokens": 726,
+      "latency_ms": 10094,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "minimax-m3.1-flash",
+      "role": "repair",
+      "case_id": "case_22",
+      "prompt_tokens": 16541,
+      "completion_tokens": 3226,
+      "latency_ms": 19684,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "minimax-m3.1-flash",
+      "role": "critic",
+      "case_id": "case_22",
+      "prompt_tokens": 14408,
+      "completion_tokens": 64,
+      "latency_ms": 2263,
+      "attempts": 2,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_22",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_99",
+        "scope": {
+          "scope_id": "scope_23"
+        },
+        "allocation_usd": 78.0
+      },
+      {
+        "ad_variant_id": "ad_100",
+        "scope": {
+          "scope_id": "scope_109"
+        },
+        "allocation_usd": 78.0
+      }
+    ],
+    "unallocated_budget_usd": 44.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_23"
+        },
+        "spend_usd": 65.0,
+        "qualifying_outcomes": 15,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 47
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_23"
+        },
+        "spend_usd": 54.0,
+        "qualifying_outcomes": 10,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 1.96,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 51,
+          "max_numerator_within_limit": 4
+        }
+      },
+      {
+        "ad_variant_id": "ad_99",
+        "scope": {
+          "scope_id": "scope_23"
+        },
+        "spend_usd": 66.0,
+        "qualifying_outcomes": 17,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 3.12,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 32,
+          "max_numerator_within_limit": 2
+        }
+      },
+      {
+        "ad_variant_id": "ad_100",
+        "scope": {
+          "scope_id": "scope_23"
+        },
+        "spend_usd": 69.0,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.45,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 18.37,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": false,
+          "numerator": 9,
+          "denominator": 49,
+          "max_numerator_within_limit": 3
+        }
+      },
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_109"
+        },
+        "spend_usd": 68.0,
+        "qualifying_outcomes": 15,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.53,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 48
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_109"
+        },
+        "spend_usd": 59.0,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.95,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 18.18,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": false,
+          "numerator": 8,
+          "denominator": 44,
+          "max_numerator_within_limit": 3
+        }
+      },
+      {
+        "ad_variant_id": "ad_99",
+        "scope": {
+          "scope_id": "scope_109"
+        },
+        "spend_usd": 74.0,
+        "qualifying_outcomes": 17,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.35,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 2.22,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 45,
+          "max_numerator_within_limit": 3
+        }
+      },
+      {
+        "ad_variant_id": "ad_100",
+        "scope": {
+          "scope_id": "scope_109"
+        },
+        "spend_usd": 52.0,
+        "qualifying_outcomes": 12,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 2.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 39,
+          "max_numerator_within_limit": 3
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_22",
+        "detail": "Defines the USD 200 allocation budget, cost-per-outcome objective, fulfilled-first-app-order success event, and seven-day uninstall limit of 8% or less."
+      },
+      {
+        "source_id": "campaign_21",
+        "detail": "Defines the qualifying outcome as one paid, fulfilled first order after an attributed new installation and identifies Colorado and Texas as target markets."
+      },
+      {
+        "source_id": "scope_23",
+        "detail": "Approved Texas scope with a USD 78 maximum spend and no active ad limit."
+      },
+      {
+        "source_id": "scope_109",
+        "detail": "Approved Colorado scope with a USD 78 maximum spend and no active ad limit."
+      },
+      {
+        "source_id": "scope_87",
+        "detail": "Melbourne scope is not eligible, so its install leaders cannot receive a first-order buy."
+      },
+      {
+        "source_id": "scope_106",
+        "detail": "Dubai scope is not eligible, so its install leaders cannot receive a first-order buy."
+      },
+      {
+        "source_id": "outcome-report_723",
+        "detail": "Texas ad_99 recorded 32 attributed new app installs."
+      },
+      {
+        "source_id": "outcome-report_724",
+        "detail": "Texas ad_99 recorded 17 fulfilled first app orders from new installs."
+      },
+      {
+        "source_id": "outcome-report_727",
+        "detail": "Texas ad_98 recorded 51 attributed new app installs."
+      },
+      {
+        "source_id": "outcome-report_728",
+        "detail": "Texas ad_98 recorded 10 fulfilled first app orders from new installs."
+      },
+      {
+        "source_id": "outcome-report_721",
+        "detail": "Texas ad_100 recorded 49 attributed new app installs."
+      },
+      {
+        "source_id": "outcome-report_722",
+        "detail": "Texas ad_100 recorded 20 fulfilled first app orders from new installs."
+      },
+      {
+        "source_id": "outcome-report_725",
+        "detail": "Texas ad_97 recorded 47 attributed new app installs."
+      },
+      {
+        "source_id": "outcome-report_726",
+        "detail": "Texas ad_97 recorded 15 fulfilled first app orders from new installs."
+      },
+      {
+        "source_id": "outcome-report_707",
+        "detail": "Colorado ad_99 recorded 45 attributed new app installs."
+      },
+      {
+        "source_id": "outcome-report_708",
+        "detail": "Colorado ad_99 recorded 17 fulfilled first app orders from new installs."
+      },
+      {
+        "source_id": "outcome-report_705",
+        "detail": "Colorado ad_98 recorded 44 attributed new app installs."
+      },
+      {
+        "source_id": "outcome-report_706",
+        "detail": "Colorado ad_98 recorded 20 fulfilled first app orders from new installs."
+      },
+      {
+        "source_id": "outcome-report_711",
+        "detail": "Colorado ad_100 recorded 39 attributed new app installs."
+      },
+      {
+        "source_id": "outcome-report_712",
+        "detail": "Colorado ad_100 recorded 12 fulfilled first app orders from new installs."
+      },
+      {
+        "source_id": "outcome-report_709",
+        "detail": "Colorado ad_97 recorded 48 attributed new app installs."
+      },
+      {
+        "source_id": "outcome-report_710",
+        "detail": "Colorado ad_97 recorded 15 fulfilled first app orders from new installs."
+      },
+      {
+        "source_id": "secondary-report_404",
+        "detail": "Texas ad_99 settled at a 3.12% seven-day uninstall rate, passing the 8% limit."
+      },
+      {
+        "source_id": "secondary-report_407",
+        "detail": "Texas ad_98 settled at a 1.96% seven-day uninstall rate, passing the 8% limit."
+      },
+      {
+        "source_id": "secondary-report_403",
+        "detail": "Texas ad_100 settled at an 18.37% seven-day uninstall rate, failing the 8% limit."
+      },
+      {
+        "source_id": "secondary-report_405",
+        "detail": "Texas ad_97's seven-day uninstall metric was pending at the cutoff and expected on 2026-10-17."
+      },
+      {
+        "source_id": "secondary-report_395",
+        "detail": "Colorado ad_99 settled at a 2.22% seven-day uninstall rate, passing the 8% limit."
+      },
+      {
+        "source_id": "secondary-report_398",
+        "detail": "Colorado ad_100 settled at a 2.56% seven-day uninstall rate, passing the 8% limit."
+      },
+      {
+        "source_id": "secondary-report_394",
+        "detail": "Colorado ad_98 settled at an 18.18% seven-day uninstall rate, failing the 8% limit."
+      },
+      {
+        "source_id": "secondary-report_396",
+        "detail": "Colorado ad_97's seven-day uninstall metric was pending at the cutoff and expected on 2026-10-17."
+      }
+    ],
+    "rationale": "The qualifying outcome is one paid, fulfilled first app order after an ad-attributed new install. In approved Texas, the install leader is ad_98 with 51 installs, ahead of ad_100 with 49, ad_97 with 47, and ad_99 with 32. Texas leader ad_98 qualifies for a first-order buy: it produced 10 fulfilled first app orders at USD 5.40 per outcome, and its settled 1.96% seven-day uninstall rate passes the 8% limit. In approved Colorado, the install leader is ad_97 with 48 installs, ahead of ad_99 with 45, ad_98 with 44, and ad_100 with 39. Colorado leader ad_97 does not qualify as of 2026-10-16 because its uninstall metric is pending, despite 15 fulfilled first app orders and USD 4.53 per outcome. Melbourne and Dubai are not approved markets, so their install leaders are ineligible regardless of performance. Using only settled Texas and Colorado results, the cost-per-outcome priority is Texas ad_99 at USD 3.88, Colorado ad_100 at USD 4.33, Colorado ad_99 at USD 4.35, and Texas ad_98 at USD 5.40. Texas ad_99 receives USD 78, exhausting the USD 78 Texas scope cap. Colorado ad_100 receives USD 78, exhausting the USD 78 Colorado scope cap; Colorado ad_99 receives USD 0 because its scope has no remaining headroom. Texas ad_98 also receives USD 0 because Texas has no remaining scope headroom. Texas ad_100 and Colorado ad_98 fail the uninstall guardrail, while Texas and Colorado ad_97 remain pending and cannot be funded. Colorado ad_97 would need a settled uninstall rate of 8% or less to become eligible; its expected 2026-10-17 settlement is before the 2026-10-19 deadline, but no post-cutoff result is assumed. Final allocations are USD 78 to Texas ad_99 and USD 78 to Colorado ad_100, totaling USD 156; the remaining USD 44 is unallocated because both approved scopes are capped and no other eligible, passing placement has headroom."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": true
+}

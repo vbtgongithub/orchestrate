@@ -21,7 +21,18 @@ load_dotenv(CODE_DIR / ".env")
 
 T = TypeVar("T", bound=BaseModel)
 
-ROLE_MODEL_ENV = {"planner": "PLANNER_MODEL", "repair": "PLANNER_MODEL", "critic": "CRITIC_MODEL"}
+ROLE_MODEL_ENV = {
+    "planner": "PLANNER_MODEL",
+    "repair": "PLANNER_MODEL",
+    "critic": "CRITIC_MODEL",
+    "judge": "JUDGE_MODEL",
+}
+ROLE_ENDPOINT_ENV = {
+    "planner": ("PLANNER_BASE_URL", "PLANNER_API_KEY"),
+    "repair": ("PLANNER_BASE_URL", "PLANNER_API_KEY"),
+    "critic": ("CRITIC_BASE_URL", "CRITIC_API_KEY"),
+    "judge": ("JUDGE_BASE_URL", "JUDGE_API_KEY"),
+}
 _FENCE_RE = re.compile(r"```(?:json)?\s*(.*?)```", re.DOTALL | re.IGNORECASE)
 
 
@@ -115,7 +126,7 @@ def _is_retryable(exc: BaseException) -> bool:
                         httpx.TimeoutException, asyncio.TimeoutError)):
         return True
     if isinstance(exc, openai.APIStatusError):
-        return exc.status_code in (408, 409, 429) or exc.status_code >= 500
+        return exc.status_code in (408, 409, 413, 429) or exc.status_code >= 500
     return False
 
 
@@ -124,13 +135,14 @@ class LLMClient:
 
     def __init__(self, base_url: str | None = None, api_key: str | None = None,
                  planner_model: str | None = None, critic_model: str | None = None,
-                 max_retries: int = 6, backoff_base: float = 2.0, backoff_max: float = 60.0,
+                 max_retries: int = 10, backoff_base: float = 2.0, backoff_max: float = 60.0,
                  timeout: float | None = None, client: Any | None = None) -> None:
         self.base_url = base_url or os.getenv("LLM_BASE_URL")
         self.api_key = api_key or os.getenv("LLM_API_KEY") or "none"
         self.models = {
             "planner": planner_model or os.getenv("PLANNER_MODEL", ""),
             "critic": critic_model or os.getenv("CRITIC_MODEL", ""),
+            "judge": os.getenv("JUDGE_MODEL", ""),
         }
         self.models["repair"] = self.models["planner"]
         self.max_retries = max_retries
@@ -140,27 +152,49 @@ class LLMClient:
         self.max_concurrency = int(os.getenv("MAX_CONCURRENCY", "8"))
         self.usage = UsageTracker()
         self._client = client
+        self._clients: dict[tuple[str | None, str], Any] = {}
+
+    def _client_for(self, role: str) -> Any:
+        if self._client is not None:
+            return self._client
+        url_env, key_env = ROLE_ENDPOINT_ENV.get(role, ("LLM_BASE_URL", "LLM_API_KEY"))
+        base_url = os.getenv(url_env) or self.base_url
+        api_key = os.getenv(key_env) or self.api_key
+        cache_key = (base_url, api_key)
+        if cache_key not in self._clients:
+            from openai import AsyncOpenAI
+
+            self._clients[cache_key] = AsyncOpenAI(
+                base_url=base_url, api_key=api_key, timeout=self.timeout, max_retries=0
+            )
+        return self._clients[cache_key]
 
     @property
     def client(self) -> Any:
-        if self._client is None:
-            from openai import AsyncOpenAI
-
-            self._client = AsyncOpenAI(base_url=self.base_url, api_key=self.api_key,
-                                       timeout=self.timeout, max_retries=0)
-        return self._client
+        return self._client_for("planner")
 
     def _model_for(self, role: str) -> str:
         model = self.models.get(role)
         if not model:
             raise LLMError(f"no model configured for role {role!r} ({ROLE_MODEL_ENV.get(role)})")
-        return model
+        return model.split(",")[0].strip()
 
-    async def _chat(self, model: str, messages: list[dict], json_mode: bool) -> Any:
+    def _models_for(self, role: str) -> list[str]:
+        raw = self.models.get(role)
+        if not raw:
+            raise LLMError(f"no model configured for role {role!r} ({ROLE_MODEL_ENV.get(role)})")
+        models = [m.strip() for m in raw.split(",") if m.strip()]
+        if not models:
+            raise LLMError(f"no model configured for role {role!r} ({ROLE_MODEL_ENV.get(role)})")
+        return models
+
+    async def _chat(self, role: str, model: str, messages: list[dict], json_mode: bool) -> Any:
         kwargs: dict[str, Any] = {"model": model, "messages": messages, "temperature": 0}
         if json_mode:
             kwargs["response_format"] = {"type": "json_object"}
-        return await asyncio.wait_for(self.client.chat.completions.create(**kwargs), timeout=self.timeout)
+        return await asyncio.wait_for(
+            self._client_for(role).chat.completions.create(**kwargs), timeout=self.timeout
+        )
 
     async def complete_json(self, role: str, system: str, user: str, model_cls: type[T],
                             case_id: str = "") -> T:
@@ -170,7 +204,9 @@ class LLMClient:
         ``response_format``, retries once without it. Parse/validation failures get
         one extra attempt that includes the error text.
         """
-        model = self._model_for(role)
+        models = self._models_for(role)
+        model_idx = 0
+        model = models[model_idx]
         messages = [{"role": "system", "content": system}, {"role": "user", "content": user}]
         json_mode = True
         parse_retries = 0
@@ -181,15 +217,26 @@ class LLMClient:
         while True:
             attempts += 1
             try:
-                resp = await self._chat(model, messages, json_mode)
+                resp = await self._chat(role, model, messages, json_mode)
             except Exception as exc:  # noqa: BLE001
                 last_exc = exc
                 status = getattr(exc, "status_code", None)
-                if json_mode and status == 400 and "response_format" in str(exc).lower():
+                if json_mode and "response_format" in str(exc).lower():
                     json_mode = False
                     continue
+                if (_is_retryable(exc) or status in (404, 410)) and model_idx + 1 < len(models):
+                    model_idx += 1
+                    model = models[model_idx]
+                    json_mode = True
+                    continue
                 if _is_retryable(exc) and attempts <= self.max_retries:
+                    model_idx = 0
+                    model = models[model_idx]
                     delay = min(self.backoff_max, self.backoff_base ** (attempts - 1)) * (0.5 + random.random() / 2)
+                    # Honor FreeLLM retryAtMs if it is a short cooldown (<= 65s)
+                    m_retry = re.search(r"Soonest reset ~(\d+)s", str(exc))
+                    if m_retry:
+                        delay = max(delay, min(65.0, float(m_retry.group(1)) + 2.0))
                     await asyncio.sleep(delay)
                     continue
                 self._record(model, role, case_id, prompt_tokens, completion_tokens, start, attempts, False)

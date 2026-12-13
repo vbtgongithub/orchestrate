@@ -1,0 +1,980 @@
+{
+  "case_id": "case_636",
+  "request": {
+    "case_id": "case_636",
+    "campaign_id": "campaign_30",
+    "question": "The release-notes team can reserve an experiment at $25 of media for each arm. First book the current Copilot ad with mature results up to the Northeast rollout cap. Draft a controlled test of the sentence about verification and tell the buyer how much room remains above the experiment's minimum. A rollout success is an attributed new install followed by a first assigned workflow whose output is verified.",
+    "as_of": "2026-11-22",
+    "decision_deadline": "2026-11-25",
+    "budget_usd": "150",
+    "objective": "cost_per_outcome",
+    "success_event": "first_verified_assigned_workflow_after_install",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "workflow_verification_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "6"
+  },
+  "tool_calls": [
+    {
+      "tool": "load_brief",
+      "args": {
+        "campaign_id": "campaign_30"
+      },
+      "source_ids": [
+        "campaign_30"
+      ]
+    },
+    {
+      "tool": "query_case_performance",
+      "args": {
+        "case_id": "case_636",
+        "campaign_id": "campaign_30",
+        "as_of": "2026-11-22"
+      },
+      "source_ids": [
+        "ad-limit_69",
+        "ad_139",
+        "ad_140",
+        "ad_141",
+        "ad_142",
+        "ad_187",
+        "ad_202",
+        "ad_203",
+        "campaign_30",
+        "case_636",
+        "delivery_810",
+        "delivery_811",
+        "outcome-report_1619",
+        "outcome-report_1620",
+        "outcome-report_1621",
+        "outcome-report_1622",
+        "scope_327",
+        "secondary-report_879",
+        "secondary-report_880"
+      ]
+    },
+    {
+      "tool": "query_ab_tests",
+      "args": {
+        "case_id": "case_636",
+        "as_of": "2026-11-22"
+      },
+      "source_ids": []
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_141",
+        "case_id": "case_636",
+        "as_of": "2026-11-22"
+      },
+      "source_ids": [
+        "ad_141"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_142",
+        "case_id": "case_636",
+        "as_of": "2026-11-22"
+      },
+      "source_ids": [
+        "ad_142"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_139",
+        "case_id": "case_636",
+        "as_of": "2026-11-22"
+      },
+      "source_ids": [
+        "ad_139"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_140",
+        "case_id": "case_636",
+        "as_of": "2026-11-22"
+      },
+      "source_ids": [
+        "ad_140"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_187",
+        "case_id": "case_636",
+        "as_of": "2026-11-22"
+      },
+      "source_ids": [
+        "ad_187"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_202",
+        "case_id": "case_636",
+        "as_of": "2026-11-22"
+      },
+      "source_ids": [
+        "ad_202"
+      ]
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_203",
+        "case_id": "case_636",
+        "as_of": "2026-11-22"
+      },
+      "source_ids": [
+        "ad_203"
+      ]
+    }
+  ],
+  "visible_source_ids": [
+    "ad-limit_69",
+    "ad_139",
+    "ad_140",
+    "ad_141",
+    "ad_142",
+    "ad_187",
+    "ad_202",
+    "ad_203",
+    "campaign_30",
+    "case_636",
+    "delivery_810",
+    "delivery_811",
+    "outcome-report_1619",
+    "outcome-report_1620",
+    "outcome-report_1621",
+    "outcome-report_1622",
+    "scope_327",
+    "secondary-report_879",
+    "secondary-report_880"
+  ],
+  "excluded_after_cutoff": {
+    "deliveries": [],
+    "outcome_reports": [],
+    "secondary_reports": [],
+    "ad_limits": [],
+    "ab_tests": [],
+    "video_segments": []
+  },
+  "history": [
+    {
+      "stage": "draft",
+      "attempt": 0,
+      "plan": {
+        "case_id": "case_636",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_139",
+            "scope": {
+              "scope_id": "scope_327"
+            },
+            "allocation_usd": 90.0
+          }
+        ],
+        "unallocated_budget_usd": 60.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_139",
+            "scope": {
+              "scope_id": "scope_327"
+            },
+            "spend_usd": 80.0,
+            "qualifying_outcomes": 19,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.21,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "workflow_verification_failure_rate",
+              "value": 5.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 20
+            }
+          },
+          {
+            "ad_variant_id": "ad_142",
+            "scope": {
+              "scope_id": "scope_327"
+            },
+            "spend_usd": 80.0,
+            "qualifying_outcomes": 22,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.64,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "workflow_verification_failure_rate",
+              "value": 8.33,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": false,
+              "numerator": 2,
+              "denominator": 24
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_139",
+            "element": "sentence about verification",
+            "proposed_change": "Test the current sentence against a revised sentence that explicitly says to verify the assigned workflow result before finishing the exercise.",
+            "reference": "Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.",
+            "reason": "The current ad_139 copy says to check the result, while ad_187 explicitly says to verify the assigned workflow result before finishing. The controlled test should isolate this sentence so the buyer can determine which wording better supports the defined success event: an attributed new install followed by a first assigned workflow whose output is verified.",
+            "source_id": "ad_139"
+          },
+          {
+            "ad_variant_id": "ad_187",
+            "element": "sentence about verification",
+            "proposed_change": "Use this explicit verification sentence as the challenger while retaining the remainder of the current ad_139 copy, media, CTA, audience, placement, and offer.",
+            "reference": "Verify the assigned workflow result before finishing the exercise.",
+            "reason": "The sentence directly names verification before completion, matching the campaign's success definition more explicitly than the current wording.",
+            "source_id": "ad_187"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "A: current ad_139 verification sentence",
+              "B: explicit verification sentence"
+            ],
+            "varied": [
+              "Only the sentence about verification"
+            ],
+            "held_fixed": [
+              "Audience",
+              "Northeast Facebook placement",
+              "Offer",
+              "Download CTA",
+              "Media",
+              "All other copy",
+              "$25 media spend per arm"
+            ],
+            "finding": null,
+            "decision_rule": "After both arms settle, select the challenger only if its cost per first verified completed workflow is lower than the current arm's cost per outcome and its workflow verification failure rate is confirmed at 6% or less.",
+            "estimated_cost_usd": 50.0,
+            "available_for_test_usd": 60.0,
+            "fits_budget": true,
+            "fits_deadline": false
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_636",
+            "detail": "Objective is cost per outcome; budget is $150; the secondary limit is workflow verification failure rate <= 6%; the decision deadline is 2026-11-25."
+          },
+          {
+            "source_id": "campaign_30",
+            "detail": "A qualifying outcome is a first completed starter workflow after an attributed new installation, verified against the exercise's expected output."
+          },
+          {
+            "source_id": "scope_327",
+            "detail": "Eligible Northeast Facebook scope with a $150 rollout cap."
+          },
+          {
+            "source_id": "ad-limit_69",
+            "detail": "Active Northeast rollout clearance for ad_139 caps its allocation at $90."
+          },
+          {
+            "source_id": "ad_139",
+            "detail": "Current Copilot ad copy says to run the assigned steps and check the result in the practice organization."
+          },
+          {
+            "source_id": "ad_187",
+            "detail": "Existing copy provides the explicit challenger sentence: Verify the assigned workflow result before finishing the exercise."
+          },
+          {
+            "source_id": "delivery_810",
+            "detail": "Mature ad_139 delivery dated 2026-11-13."
+          },
+          {
+            "source_id": "outcome-report_1620",
+            "detail": "Confirmed 19 qualifying outcomes for ad_139 after $80 of spend."
+          },
+          {
+            "source_id": "secondary-report_879",
+            "detail": "Confirmed ad_139 verification failure rate of 5% (1 of 20), which passes the 6% limit."
+          },
+          {
+            "source_id": "delivery_811",
+            "detail": "ad_142 delivery dated 2026-11-13."
+          },
+          {
+            "source_id": "outcome-report_1622",
+            "detail": "Confirmed 22 qualifying outcomes for ad_142 after $80 of spend."
+          },
+          {
+            "source_id": "secondary-report_880",
+            "detail": "Confirmed ad_142 verification failure rate of 8.33% (2 of 24), which fails the 6% limit."
+          }
+        ],
+        "rationale": "Book ad_139 for $90, its full signed Northeast rollout cap. Its mature results are confirmed: $80 of spend produced 19 qualifying outcomes at $4.21 per outcome, and its verification failure rate is 5% (1/20), within the <=6% guardrail. Although ad_142 has a lower $3.64 cost per outcome and 22 qualifying outcomes, its 8.33% failure rate (2/24) fails the guardrail, so it cannot be funded. The $90 booking leaves $60 unallocated. The controlled two-arm experiment costs $50 ($25 per arm), so $10 remains above the experiment's $50 minimum after the rollout booking. The test varies only the verification sentence, using ad_139's current wording against ad_187's explicit 'Verify the assigned workflow result before finishing the exercise.' The test fits the remaining budget, but it cannot meet the 2026-11-25 decision deadline: the six-day verification window requires delivery by 2026-11-19, which is before the 2026-11-22 as-of date, so the buyer must either accept a later decision or start the test earlier."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "test_feasibility",
+            "severity": "blocker",
+            "field": "comparisons_json[0].fits_deadline",
+            "description": "The proposed test cannot meet the decision deadline. The test requires delivery by 2026-11-19 to allow the 6-day verification window before the 2026-11-25 deadline, but the as_of date is 2026-11-22, making this impossible.",
+            "suggested_fix": "Set fits_deadline to false and explain that the test cannot be completed in time for the 2026-11-25 decision deadline, or propose an alternative approach that doesn't require the full verification window."
+          },
+          {
+            "category": "budget_math",
+            "severity": "blocker",
+            "field": "allocations_json",
+            "description": "The allocation books ad_139 for $90, but the ad_limit for ad_139 (ad-limit_69) has max_spend_usd of $90 and remaining_capacity is null. The Planner should verify whether the full $90 can be booked given the ad_limit constraints.",
+            "suggested_fix": "Verify that the $90 allocation for ad_139 is within the ad_limit's max_spend_usd of $90 and that remaining_capacity allows for this booking."
+          }
+        ],
+        "summary": "The plan has critical issues: the proposed test cannot meet the decision deadline (delivery would need to occur by 2026-11-19, but as_of is 2026-11-22), and there are questions about whether the full $90 allocation for ad_139 is feasible given the ad_limit constraints."
+      }
+    },
+    {
+      "stage": "repair_1",
+      "attempt": 1,
+      "plan": {
+        "case_id": "case_636",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_139",
+            "scope": {
+              "scope_id": "scope_327"
+            },
+            "allocation_usd": 90.0
+          }
+        ],
+        "unallocated_budget_usd": 60.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_139",
+            "scope": {
+              "scope_id": "scope_327"
+            },
+            "spend_usd": 80.0,
+            "qualifying_outcomes": 19,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.21,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "workflow_verification_failure_rate",
+              "value": 5.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 20
+            }
+          },
+          {
+            "ad_variant_id": "ad_142",
+            "scope": {
+              "scope_id": "scope_327"
+            },
+            "spend_usd": 80.0,
+            "qualifying_outcomes": 22,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.64,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "workflow_verification_failure_rate",
+              "value": 8.33,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": false,
+              "numerator": 2,
+              "denominator": 24
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_139",
+            "element": "sentence about verification",
+            "proposed_change": "Test the current sentence against a revised sentence that explicitly says to verify the assigned workflow result before finishing the exercise.",
+            "reference": "Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.",
+            "reason": "The current ad_139 copy says to check the result, while ad_187 explicitly says to verify the assigned workflow result before finishing. The controlled test should isolate this sentence so the buyer can determine which wording better supports the defined success event: an attributed new install followed by a first assigned workflow whose output is verified.",
+            "source_id": "ad_139"
+          },
+          {
+            "ad_variant_id": "ad_187",
+            "element": "sentence about verification",
+            "proposed_change": "Use this explicit verification sentence as the challenger while retaining the remainder of the current ad_139 copy, media, CTA, audience, placement, and offer.",
+            "reference": "Verify the assigned workflow result before finishing the exercise.",
+            "reason": "The sentence directly names verification before completion, matching the campaign's success definition more explicitly than the current wording.",
+            "source_id": "ad_187"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "A: current ad_139 verification sentence",
+              "B: explicit verification sentence"
+            ],
+            "varied": [
+              "Only the sentence about verification"
+            ],
+            "held_fixed": [
+              "Audience",
+              "Northeast Facebook placement",
+              "Offer",
+              "Download CTA",
+              "Media",
+              "All other copy",
+              "$25 media spend per arm"
+            ],
+            "finding": null,
+            "decision_rule": "After both arms settle, select the challenger only if its cost per first verified completed workflow is lower than the current arm's cost per outcome and its workflow verification failure rate is confirmed at 6% or less.",
+            "estimated_cost_usd": 50.0,
+            "available_for_test_usd": 60.0,
+            "fits_budget": true,
+            "fits_deadline": false
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_636",
+            "detail": "Objective is cost per outcome; budget is $150; the secondary limit is workflow verification failure rate <= 6%; the decision deadline is 2026-11-25."
+          },
+          {
+            "source_id": "campaign_30",
+            "detail": "A qualifying outcome is a first completed starter workflow after an attributed new installation, verified against the exercise's expected output."
+          },
+          {
+            "source_id": "scope_327",
+            "detail": "Eligible Northeast Facebook scope with a $150 rollout cap."
+          },
+          {
+            "source_id": "ad-limit_69",
+            "detail": "Active Northeast rollout clearance for ad_139 caps its allocation at $90."
+          },
+          {
+            "source_id": "ad_139",
+            "detail": "Current Copilot ad copy says to run the assigned steps and check the result in the practice organization."
+          },
+          {
+            "source_id": "ad_187",
+            "detail": "Existing copy provides the explicit challenger sentence: Verify the assigned workflow result before finishing the exercise."
+          },
+          {
+            "source_id": "delivery_810",
+            "detail": "Mature ad_139 delivery dated 2026-11-13."
+          },
+          {
+            "source_id": "outcome-report_1620",
+            "detail": "Confirmed 19 qualifying outcomes for ad_139 after $80 of spend."
+          },
+          {
+            "source_id": "secondary-report_879",
+            "detail": "Confirmed ad_139 verification failure rate of 5% (1 of 20), which passes the 6% limit."
+          },
+          {
+            "source_id": "delivery_811",
+            "detail": "ad_142 delivery dated 2026-11-13."
+          },
+          {
+            "source_id": "outcome-report_1622",
+            "detail": "Confirmed 22 qualifying outcomes for ad_142 after $80 of spend."
+          },
+          {
+            "source_id": "secondary-report_880",
+            "detail": "Confirmed ad_142 verification failure rate of 8.33% (2 of 24), which fails the 6% limit."
+          }
+        ],
+        "rationale": "Book ad_139 for $90, its full signed Northeast rollout cap. Its mature results are confirmed: $80 of spend produced 19 qualifying outcomes at $4.21 per outcome, and its verification failure rate is 5% (1/20), within the <=6% guardrail. Although ad_142 has a lower $3.64 cost per outcome and 22 qualifying outcomes, its 8.33% failure rate (2/24) fails the guardrail, so it cannot be funded. The $90 booking leaves $60 unallocated. The controlled two-arm experiment costs $50 ($25 per arm), so $10 remains above the experiment's $50 minimum after the rollout booking. The test varies only the verification sentence, using ad_139's current wording against ad_187's explicit 'Verify the assigned workflow result before finishing the exercise.' The test fits the remaining budget, but it cannot meet the 2026-11-25 decision deadline: the six-day verification window requires delivery by 2026-11-19, which is before the 2026-11-22 as-of date, so the buyer must either accept a later decision or start the test earlier."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "test_feasibility",
+            "severity": "blocker",
+            "field": "comparisons_json[0].fits_deadline",
+            "description": "The proposed test is marked fits_deadline: false, but the rationale states that the buyer must either accept a later decision or start the test earlier. Starting the test earlier is impossible because the as-of date is 2026-11-22 and the decision deadline is 2026-11-25; the six-day verification window cannot settle by the deadline. The draft therefore proposes a test that cannot produce a usable result by the stated decision deadline without an explicit buyer decision to accept a later decision.",
+            "suggested_fix": "Keep fits_deadline: false and state plainly that the test cannot deliver a decision-ready result by 2026-11-25; present the $50 test as a proposal contingent on the buyer explicitly accepting a post-deadline decision (or provide a decision date after the six-day verification window). Do not suggest starting the test earlier than the 2026-11-22 as-of date."
+          },
+          {
+            "category": "schema_or_completeness",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The question asks to 'tell the buyer how much room remains above the experiment's minimum.' The draft states that $10 remains above the experiment's $50 minimum after the rollout booking, but the request's stated experiment price is $25 of media per arm, so the experiment's minimum is $50 total and the remaining room above that minimum is $60 - $50 = $10. The draft's arithmetic is correct, but the rationale does not clearly distinguish the $50 minimum from the $60 available and does not explicitly answer the buyer's question in a decision-ready way (e.g., 'room above the minimum: $10').",
+            "suggested_fix": "State explicitly: 'The two-arm experiment minimum is $50 ($25 per arm); $60 is available after the $90 rollout booking, so $10 of room remains above the experiment minimum.'"
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "warning",
+            "field": "comparisons_json[0].finding",
+            "description": "finding is null for a proposed test, which is acceptable, but the draft does not record the baseline arm's confirmed metrics (cost per outcome $4.21 and failure rate 5%) that the decision rule compares against. This is not an arithmetic error, but adding the baseline makes the decision rule self-contained.",
+            "suggested_fix": "Optionally set finding to a short baseline note: 'Current ad_139 baseline: $4.21 cost per outcome, 5% verification failure rate (1/20), confirmed as of 2026-11-22.'"
+          }
+        ],
+        "summary": "The rollout allocation, budget math, caps, secondary-limit handling, and creative citations are correct, but the proposed test cannot meet the 2026-11-25 decision deadline and the draft's deadline handling must be made explicit and non-contradictory."
+      }
+    },
+    {
+      "stage": "repair_2",
+      "attempt": 2,
+      "plan": {
+        "case_id": "case_636",
+        "allocations_json": [
+          {
+            "ad_variant_id": "ad_139",
+            "scope": {
+              "scope_id": "scope_327"
+            },
+            "allocation_usd": 90.0
+          }
+        ],
+        "unallocated_budget_usd": 60.0,
+        "decision_metrics_json": [
+          {
+            "ad_variant_id": "ad_139",
+            "scope": {
+              "scope_id": "scope_327"
+            },
+            "spend_usd": 80.0,
+            "qualifying_outcomes": 19,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.21,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "workflow_verification_failure_rate",
+              "value": 5.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 20
+            }
+          },
+          {
+            "ad_variant_id": "ad_142",
+            "scope": {
+              "scope_id": "scope_327"
+            },
+            "spend_usd": 80.0,
+            "qualifying_outcomes": 22,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.64,
+              "unit": "USD",
+              "status": "confirmed"
+            },
+            "secondary": {
+              "name": "workflow_verification_failure_rate",
+              "value": 8.33,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 6.0,
+              "meets_limit": false,
+              "numerator": 2,
+              "denominator": 24
+            }
+          }
+        ],
+        "creative_recommendations_json": [
+          {
+            "ad_variant_id": "ad_139",
+            "element": "sentence about verification",
+            "proposed_change": "Retain the current sentence as the control and test it against a revised sentence that explicitly says to verify the assigned workflow result before finishing the exercise.",
+            "reference": "Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.",
+            "reason": "The current ad_139 copy asks the user to check the result, while the proposed challenger explicitly uses verification before completion. Isolating this sentence tests whether clearer wording supports the defined success event: an attributed new install followed by a first assigned workflow whose output is verified.",
+            "source_id": "ad_139"
+          },
+          {
+            "ad_variant_id": "ad_187",
+            "element": "sentence about verification",
+            "proposed_change": "Use this explicit verification sentence as the challenger while retaining the remainder of the current ad_139 copy, media, CTA, audience, placement, and offer.",
+            "reference": "Verify the assigned workflow result before finishing the exercise.",
+            "reason": "The sentence directly names verification before completion, matching the campaign's success definition more explicitly than the current wording.",
+            "source_id": "ad_187"
+          }
+        ],
+        "comparisons_json": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "A: current ad_139 verification sentence",
+              "B: explicit verification sentence"
+            ],
+            "varied": [
+              "Only the sentence about verification"
+            ],
+            "held_fixed": [
+              "Audience",
+              "Northeast Facebook placement",
+              "Offer",
+              "Download CTA",
+              "Media",
+              "All other copy",
+              "$25 media spend per arm"
+            ],
+            "finding": "Current ad_139 baseline: $4.21 cost per outcome and 5% workflow verification failure rate (1/20), confirmed as of 2026-11-22.",
+            "decision_rule": "After both arms settle, select the challenger only if its cost per first verified completed workflow is lower than the current arm's cost per outcome and its workflow verification failure rate is confirmed at 6% or less.",
+            "estimated_cost_usd": 50.0,
+            "available_for_test_usd": 60.0,
+            "fits_budget": true,
+            "fits_deadline": false
+          }
+        ],
+        "evidence_refs_json": [
+          {
+            "source_id": "case_636",
+            "detail": "Objective is cost per outcome; budget is $150; the secondary limit is workflow verification failure rate <= 6%; the decision deadline is 2026-11-25."
+          },
+          {
+            "source_id": "campaign_30",
+            "detail": "A qualifying outcome is a first completed starter workflow after an attributed new installation, verified against the exercise's expected output."
+          },
+          {
+            "source_id": "scope_327",
+            "detail": "Eligible Northeast Facebook scope with a $150 rollout cap."
+          },
+          {
+            "source_id": "ad-limit_69",
+            "detail": "Active Northeast rollout clearance for ad_139 caps its allocation at $90."
+          },
+          {
+            "source_id": "ad_139",
+            "detail": "Current Copilot ad copy says to run the assigned steps and check the result in the practice organization."
+          },
+          {
+            "source_id": "ad_187",
+            "detail": "Existing copy provides the explicit challenger sentence: Verify the assigned workflow result before finishing the exercise."
+          },
+          {
+            "source_id": "delivery_810",
+            "detail": "Mature ad_139 delivery dated 2026-11-13."
+          },
+          {
+            "source_id": "outcome-report_1620",
+            "detail": "Confirmed 19 qualifying outcomes for ad_139 after $80 of spend."
+          },
+          {
+            "source_id": "secondary-report_879",
+            "detail": "Confirmed ad_139 verification failure rate of 5% (1 of 20), which passes the 6% limit."
+          },
+          {
+            "source_id": "delivery_811",
+            "detail": "ad_142 delivery dated 2026-11-13."
+          },
+          {
+            "source_id": "outcome-report_1622",
+            "detail": "Confirmed 22 qualifying outcomes for ad_142 after $80 of spend."
+          },
+          {
+            "source_id": "secondary-report_880",
+            "detail": "Confirmed ad_142 verification failure rate of 8.33% (2 of 24), which fails the 6% limit."
+          }
+        ],
+        "rationale": "Book ad_139 for $90, its full signed Northeast rollout cap. Its mature results are confirmed: $80 of spend produced 19 qualifying outcomes at $4.21 per outcome, and its verification failure rate is 5% (1/20), within the <=6% guardrail. Although ad_142 has a lower $3.64 cost per outcome and 22 qualifying outcomes, its 8.33% failure rate (2/24) fails the guardrail, so it cannot be funded. The $90 booking leaves $60 unallocated. The two-arm experiment minimum is $50 ($25 per arm); $60 is available after the $90 rollout booking, so room above the experiment minimum is $10. The controlled test varies only the verification sentence, using ad_139's current wording against ad_187's explicit 'Verify the assigned workflow result before finishing the exercise.' The test fits the remaining budget, but it cannot deliver a decision-ready result by the 2026-11-25 deadline because the six-day verification window cannot settle by then. The $50 test is therefore a proposal contingent on the buyer explicitly accepting a post-deadline decision or providing a decision date after the verification window; it cannot be started earlier than the 2026-11-22 as-of date."
+      },
+      "verifier_passed": true,
+      "verifier_issues": [],
+      "critic": {
+        "approved": false,
+        "issues": [
+          {
+            "category": "test_feasibility",
+            "severity": "blocker",
+            "field": "comparisons_json[0].fits_deadline",
+            "description": "The draft sets fits_deadline to false, but the request provides a decision deadline of 2026-11-25 and asks for a controlled test to be drafted. The evidence shows a six-day secondary verification window (secondary_window_days: [6]) and no confirmed settlement date by the deadline. The draft therefore proposes a test that cannot produce a decision-ready result by the stated deadline without an explicit contingency, while the rationale leaves the buyer's acceptance of a post-deadline decision or a later decision date unresolved.",
+            "suggested_fix": "Keep fits_deadline as false, but make the proposal explicitly conditional and state the required buyer action: either accept a decision after the six-day verification window (and specify the resulting decision date) or provide a later decision date. Do not present the test as executable for a 2026-11-25 decision."
+          },
+          {
+            "category": "schema_or_completeness",
+            "severity": "blocker",
+            "field": "rationale",
+            "description": "The request asks to 'tell the buyer how much room remains above the experiment's minimum.' The rationale states that $60 is available and that room above the $50 minimum is $10, but it does not clearly distinguish the $60 remaining after the rollout booking from the $10 headroom above the experiment minimum in a single explicit buyer-facing answer. The requested headroom figure is present but is embedded in a longer paragraph rather than stated unambiguously as the answer.",
+            "suggested_fix": "State the buyer-facing headroom explicitly and separately: '$60 remains unallocated after the $90 rollout booking; the two-arm experiment minimum is $50 ($25 per arm), so $10 remains above the experiment minimum.'"
+          },
+          {
+            "category": "numeric_grounding",
+            "severity": "warning",
+            "field": "comparisons_json[0].finding",
+            "description": "The finding reports only the current ad_139 baseline and does not report the proposed arms' expected or historical primary and secondary results for both arms. This is acceptable for a proposed test, but the finding could be clearer that no arm results exist yet and that the baseline is the only confirmed reference.",
+            "suggested_fix": "Clarify the finding as: 'No arm results exist yet; the confirmed baseline is ad_139 at $4.21 cost per outcome and 5% verification failure rate (1/20) as of 2026-11-22.'"
+          }
+        ],
+        "summary": "The rollout allocation, budget math, caps, secondary-limit screening, and creative citations are correct, but the proposed test cannot meet the stated 2026-11-25 decision deadline and the buyer's requested headroom above the experiment minimum should be stated more explicitly."
+      }
+    }
+  ],
+  "errors": [],
+  "converged": false,
+  "usage": [
+    {
+      "model": "minimax-m3.1-flash",
+      "role": "planner",
+      "case_id": "case_636",
+      "prompt_tokens": 8764,
+      "completion_tokens": 1640,
+      "latency_ms": 19390,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "poolside-laguna-xs-2.1",
+      "role": "critic",
+      "case_id": "case_636",
+      "prompt_tokens": 9427,
+      "completion_tokens": 423,
+      "latency_ms": 51436,
+      "attempts": 6,
+      "ok": true
+    },
+    {
+      "model": "poolside-laguna-xs-2.1",
+      "role": "repair",
+      "case_id": "case_636",
+      "prompt_tokens": 10996,
+      "completion_tokens": 1412,
+      "latency_ms": 65862,
+      "attempts": 5,
+      "ok": true
+    },
+    {
+      "model": "minimax-m3.1-flash",
+      "role": "critic",
+      "case_id": "case_636",
+      "prompt_tokens": 8846,
+      "completion_tokens": 612,
+      "latency_ms": 9778,
+      "attempts": 2,
+      "ok": true
+    },
+    {
+      "model": "minimax-m3.1-flash",
+      "role": "repair",
+      "case_id": "case_636",
+      "prompt_tokens": 10634,
+      "completion_tokens": 1718,
+      "latency_ms": 12419,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "model": "minimax-m3.1-flash",
+      "role": "critic",
+      "case_id": "case_636",
+      "prompt_tokens": 8899,
+      "completion_tokens": 566,
+      "latency_ms": 8636,
+      "attempts": 2,
+      "ok": true
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_636",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_327"
+        },
+        "allocation_usd": 90.0
+      }
+    ],
+    "unallocated_budget_usd": 60.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_327"
+        },
+        "spend_usd": 80.0,
+        "qualifying_outcomes": 19,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 5.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 20
+        }
+      },
+      {
+        "ad_variant_id": "ad_142",
+        "scope": {
+          "scope_id": "scope_327"
+        },
+        "spend_usd": 80.0,
+        "qualifying_outcomes": 22,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.64,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": false,
+          "numerator": 2,
+          "denominator": 24
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "element": "sentence about verification",
+        "proposed_change": "Retain the current sentence as the control and test it against a revised sentence that explicitly says to verify the assigned workflow result before finishing the exercise.",
+        "reference": "Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.",
+        "reason": "The current ad_139 copy asks the user to check the result, while the proposed challenger explicitly uses verification before completion. Isolating this sentence tests whether clearer wording supports the defined success event: an attributed new install followed by a first assigned workflow whose output is verified.",
+        "source_id": "ad_139"
+      },
+      {
+        "ad_variant_id": "ad_187",
+        "element": "sentence about verification",
+        "proposed_change": "Use this explicit verification sentence as the challenger while retaining the remainder of the current ad_139 copy, media, CTA, audience, placement, and offer.",
+        "reference": "Verify the assigned workflow result before finishing the exercise.",
+        "reason": "The sentence directly names verification before completion, matching the campaign's success definition more explicitly than the current wording.",
+        "source_id": "ad_187"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: current ad_139 verification sentence",
+          "B: explicit verification sentence"
+        ],
+        "varied": [
+          "Only the sentence about verification"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Northeast Facebook placement",
+          "Offer",
+          "Download CTA",
+          "Media",
+          "All other copy",
+          "$25 media spend per arm"
+        ],
+        "finding": "Current ad_139 baseline: $4.21 cost per outcome and 5% workflow verification failure rate (1/20), confirmed as of 2026-11-22.",
+        "decision_rule": "After both arms settle, select the challenger only if its cost per first verified completed workflow is lower than the current arm's cost per outcome and its workflow verification failure rate is confirmed at 6% or less.",
+        "estimated_cost_usd": 50.0,
+        "available_for_test_usd": 60.0,
+        "fits_budget": true,
+        "fits_deadline": false
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_636",
+        "detail": "Objective is cost per outcome; budget is $150; the secondary limit is workflow verification failure rate <= 6%; the decision deadline is 2026-11-25."
+      },
+      {
+        "source_id": "campaign_30",
+        "detail": "A qualifying outcome is a first completed starter workflow after an attributed new installation, verified against the exercise's expected output."
+      },
+      {
+        "source_id": "scope_327",
+        "detail": "Eligible Northeast Facebook scope with a $150 rollout cap."
+      },
+      {
+        "source_id": "ad-limit_69",
+        "detail": "Active Northeast rollout clearance for ad_139 caps its allocation at $90."
+      },
+      {
+        "source_id": "ad_139",
+        "detail": "Current Copilot ad copy says to run the assigned steps and check the result in the practice organization."
+      },
+      {
+        "source_id": "ad_187",
+        "detail": "Existing copy provides the explicit challenger sentence: Verify the assigned workflow result before finishing the exercise."
+      },
+      {
+        "source_id": "delivery_810",
+        "detail": "Mature ad_139 delivery dated 2026-11-13."
+      },
+      {
+        "source_id": "outcome-report_1620",
+        "detail": "Confirmed 19 qualifying outcomes for ad_139 after $80 of spend."
+      },
+      {
+        "source_id": "secondary-report_879",
+        "detail": "Confirmed ad_139 verification failure rate of 5% (1 of 20), which passes the 6% limit."
+      },
+      {
+        "source_id": "delivery_811",
+        "detail": "ad_142 delivery dated 2026-11-13."
+      },
+      {
+        "source_id": "outcome-report_1622",
+        "detail": "Confirmed 22 qualifying outcomes for ad_142 after $80 of spend."
+      },
+      {
+        "source_id": "secondary-report_880",
+        "detail": "Confirmed ad_142 verification failure rate of 8.33% (2 of 24), which fails the 6% limit."
+      }
+    ],
+    "rationale": "Book ad_139 for $90, its full signed Northeast rollout cap. Its mature results are confirmed: $80 of spend produced 19 qualifying outcomes at $4.21 per outcome, and its verification failure rate is 5% (1/20), within the <=6% guardrail. Although ad_142 has a lower $3.64 cost per outcome and 22 qualifying outcomes, its 8.33% failure rate (2/24) fails the guardrail, so it cannot be funded. The $90 booking leaves $60 unallocated. The two-arm experiment minimum is $50 ($25 per arm); $60 is available after the $90 rollout booking, so room above the experiment minimum is $10. The controlled test varies only the verification sentence, using ad_139's current wording against ad_187's explicit 'Verify the assigned workflow result before finishing the exercise.' The test fits the remaining budget, but it cannot deliver a decision-ready result by the 2026-11-25 deadline because the six-day verification window cannot settle by then. The $50 test is therefore a proposal contingent on the buyer explicitly accepting a post-deadline decision or providing a decision date after the verification window; it cannot be started earlier than the 2026-11-22 as-of date."
+  },
+  "final_verifier_passed": true,
+  "final_critic_approved": false
+}
